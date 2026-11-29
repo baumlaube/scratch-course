@@ -22,7 +22,8 @@
     // nur setzen, wenn noch nicht da – sonst meldet der Beobachter jede Änderung erneut (Endlosschleife)
     if (b && !b.classList.contains("geloest")) b.classList.add("geloest");
   });
-  const pruefbar = (p) => [...p.querySelectorAll(".buehne")].filter((b) => !b.classList.contains("buehne-lesen"));
+  // Nur Bühnen mit Ziel oder Prüfung halten „Weiter“ zurück – nicht die zum freien Ausprobieren und nicht die im Start-Check.
+  const pruefbar = (p) => [...p.querySelectorAll(".buehne.buehne-pruefbar")].filter((b) => !b.closest(".diag"));
   const beobachte = (el, fn) => {
     new MutationObserver(fn).observe(el, { subtree: true, childList: true, attributes: true, attributeFilter: ["class", "disabled"] });
     setTimeout(fn, 0);
@@ -44,12 +45,13 @@
     const store = window.Kurs.store;
     const key = "register:" + (opts.key || location.pathname);
     const panels = Array.from(box.children).filter((e) => e.matches("section"));
-    const aufgabeDrin = (p) => p.querySelector(".choices") || pruefbar(p).length;
+    const aufgabeDrin = (p) => p.querySelector(".choices, .diag") || pruefbar(p).length;
     const auto = new Set(panels.filter((p) => !p.hasAttribute("data-wait") && !p.hasAttribute("data-frei") && aufgabeDrin(p)).map((p) => p.id));
     const wait = new Set(panels.filter((p) => p.hasAttribute("data-wait") || auto.has(p.id)).map((p) => p.id));
     const erledigt = (p) => [...p.querySelectorAll(".choices")].every((c) => [...c.querySelectorAll(".choice")].every((b) => b.disabled))
       && pruefbar(p).every((b) => b.classList.contains("geloest"))
-      && (!p.hasAttribute("data-richtig") || [...p.querySelectorAll(".quiz")].every((q) => q.classList.contains("alle-richtig")));
+      && (!p.hasAttribute("data-richtig") || [...p.querySelectorAll(".quiz")].every((q) => q.classList.contains("alle-richtig")))
+      && [...p.querySelectorAll(".diag")].every((x) => x.querySelector(".diag-score"));   // Start-Check: erst wenn der Bericht da ist
     let saved = {};
     try { saved = JSON.parse(store.get(key) || "{}"); } catch (e) { saved = {}; }
     const done = new Set((saved.done || []).filter((id) => wait.has(id)));
@@ -98,7 +100,8 @@
       });
       const warte = document.createElement("p");
       warte.className = "reg-warte";
-      warte.textContent = T(p.hasAttribute("data-richtig") ? "„Weiter“ kommt, wenn alle Antworten richtig sind."
+      warte.textContent = T(p.querySelector(".diag") ? "„Weiter“ kommt, wenn du den Start-Check fertig hast."
+        : p.hasAttribute("data-richtig") ? "„Weiter“ kommt, wenn alle Antworten richtig sind."
         : pruefbar(p).length ? "„Weiter“ kommt, wenn Robo die Aufgabe geschafft hat."
         : "„Weiter“ kommt, wenn du alle Fragen beantwortet hast.");
       nav.append(warte, nb);
@@ -176,7 +179,7 @@
       b.id = "reg-tab-" + p.id;
       b.setAttribute("role", "tab");
       b.setAttribute("aria-controls", p.id);
-      b.innerHTML = `<span class="reg-label">${text}</span><span class="reg-ok" aria-label="${T("geschafft")}">✔</span>`;
+      b.innerHTML = `<span class="reg-label">${text}</span><span class="reg-fuer">${T("für dich")}</span><span class="reg-ok" aria-label="${T("geschafft")}">✔</span>`;
       b.addEventListener("click", () => show(i));
       p.classList.add("reg-panel");
       p.setAttribute("role", "tabpanel");
@@ -186,6 +189,8 @@
         const pb = pruefbar(p);
         const ok = pb.length > 0 && pb.every((x) => x.classList.contains("geloest"));
         if (ok !== b.classList.contains("geschafft")) b.classList.toggle("geschafft", ok);
+        const fuerDich = p.classList.contains("ist-empfohlen");   // Start-Check: Station passt zu einer Lücke
+        if (fuerDich !== b.classList.contains("fuer-dich")) b.classList.toggle("fuer-dich", fuerDich);
       });
       return { b, p };
     });
@@ -209,6 +214,21 @@
       show(n); tabs[n].b.focus(); ev.preventDefault();
     });
     show(0);
+    // Links auf etwas im Übungsblock (z. B. „Üb hier: Station B“ im Start-Check-Bericht) öffnen den passenden Reiter
+    const oeffne = (id) => {
+      const ziel = id && document.getElementById(id);
+      const i = ziel ? tabs.findIndex((t) => t.p.contains(ziel)) : -1;
+      if (i < 0) return false;
+      show(i);
+      ziel.scrollIntoView({ behavior: "smooth", block: "start" });
+      return true;
+    };
+    document.addEventListener("click", (ev) => {
+      const a = ev.target.closest('a[href^="#"]');
+      if (a && oeffne(decodeURIComponent(a.getAttribute("href").slice(1)))) ev.preventDefault();
+    });
+    window.addEventListener("hashchange", () => oeffne(decodeURIComponent(location.hash.slice(1))));
+    if (location.hash) setTimeout(() => oeffne(decodeURIComponent(location.hash.slice(1))), 0);
   };
 
   window.Register = Register;

@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-05-variable" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 7">
+<nav class="path" aria-label="Lernpfad Klasse 7">
     <strong class="t">Klasse 7:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Die Variable: Robo merkt sich etwas</h1>
     <div class="meta">
       <span class="chip">Klasse 7 · Lektion 5</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Ein Spiel muss sich Dinge merken: deine Punkte, deine Leben, die Zeit. Dafür gibt es <strong>Variablen</strong>. Eine Variable ist wie ein Kästchen mit einem Namen, in dem ein Wert liegt. Heute baust du einen Klick-Zähler. Dabei lernst du, wie man einen Startwert setzt und weiterzählt.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Wörter für diese Lektion</summary>
     <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -74,23 +75,17 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <ul class="tasks">
-      <li><span class="badge basis">Antippen</span><span>Heute tippst oder klickst du oft auf Robo. Das geht mit Maus und Finger.</span></li>
-      <li><span class="badge basis">Anzeige</span><span>Oben links auf der Bühne steht die Variable mit ihrem Wert – wie in Scratch.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person tippt, die andere zählt laut mit und vergleicht mit der Anzeige.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Überleg -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Ein Speicher mit Namen">
     <h2><span class="step-no">1</span> Ein Speicher mit Namen <span class="chip">4 Minuten</span></h2>
+    <p class="note">💡 <strong>Antippen:</strong> Heute tippst oder klickst du oft auf Robo. Das geht mit Maus und Finger.</p>
+    <p class="note">💡 <strong>Anzeige:</strong> Oben links auf der Bühne steht die Variable mit ihrem Wert – wie in Scratch.</p>
     <p>Robo soll zählen, wie oft er angetippt wurde. Dafür braucht er einen <strong>Speicher</strong>. Stell dir eine Schachtel vor:
       Außen steht ein Name, innen liegt ein Zettel mit einer Zahl. Das ist eine <strong>Variable</strong>.</p>
     <div class="script-row">
@@ -118,8 +113,7 @@
     </div>
   </section>
 
-  <!-- 2 · Zuschauen -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Der Klick-Zähler">
     <h2><span class="step-no">2</span> Der Klick-Zähler <span class="chip">5 Minuten</span></h2>
     <p><strong>Probier aus:</strong> Klick auf ⚑ Start. Dann tipp Robo ein paar Mal an. Schau auf die Anzeige oben links.</p>
     <div id="b2"></div>
@@ -132,25 +126,22 @@
     <p class="fb" id="fb2"></p>
   </section>
 
-  <!-- 3 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Bau den Zähler selbst <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Bau den Zähler selbst">
+    <h2><span class="step-no">3</span> Bau den Zähler selbst <span class="chip">6 Minuten</span></h2>
     <p>Bau zwei Skripte: Bei ⚑ beginnt <em>Klicks</em> bei 0. Bei jedem Antippen zählt Robo 1 dazu. Dann: ⚑ und mindestens 3-mal antippen.</p>
     <div id="b3"></div>
     <p class="note">Ein Startblock, der unter das letzte Skript gezogen wird, beginnt ein neues Skript.</p>
   </section>
 
-  <!-- 4 · Lücke -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Punkte oder Leben? <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Punkte oder Leben?">
+    <h2><span class="step-no">4</span> Punkte oder Leben? <span class="chip">5 Minuten</span></h2>
     <p>Hier gibt es zwei Variablen: <em>Punkte</em> und <em>Leben</em>. Jedes Antippen soll <strong>2 Punkte</strong> bringen.
       Wähl im gelben Feld die richtige Variable und schreib die Zahl hinein. Dann: ⚑ und Robo antippen.</p>
     <div id="b4"></div>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Der Zähler fängt nicht neu an <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Der Zähler fängt nicht neu an <span class="chip">5 Minuten</span></h2>
     <p>Jonas hat einen Zähler gebaut. Tipp Robo 3-mal an. Dann klick auf ⚑ – und tipp noch einmal. Die Anzeige zeigt 4 statt 1.</p>
     <div id="b5"></div>
     <ol class="howto">
@@ -161,8 +152,7 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Merksatz -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="So funktioniert eine Variable">
     <h2><span class="step-no">6</span> So funktioniert eine Variable <span class="chip">2 Minuten</span></h2>
     <p class="rule">Eine <strong>Variable</strong> hat einen <strong>Bezeichner</strong> (Namen) und einen <strong>Wert</strong>.<br>
       <em>setze … auf</em> legt den Wert fest – am Anfang den <strong>Startwert</strong>. <em>ändere … um</em> zählt dazu (oder mit Minus weg).<br>
@@ -170,17 +160,45 @@
     <p class="note">Gute Bezeichner sagen, was drin ist: <em>Punkte</em>, <em>Leben</em>, <em>Zeit</em> – nicht <em>x1</em> oder <em>Ding</em>.</p>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Robo zählt seine Schritte <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Robo zählt seine Schritte" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Robo zählt seine Schritte <span class="chip">für Schnelle</span></h3>
     <p>Robo geht in 20er-Schritten, bis er den Rand berührt. Dabei zählt er mit. Am Ende sagt er, wie viele Schritte es waren.
       Zieh den runden Block <em>Schritte</em> in das Feld von <em>sage</em>.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Drei Leben" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Drei Leben</h3>
+    <p>Robo hat am Anfang 3 Leben. Jedes Antippen kostet ein Leben. Sind es 0, sagt Robo „Game over“ und versteckt sich. Bau die beiden Skripte fertig.</p>
+    <div id="bleben"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Der Rekord" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Der Rekord</h3>
+    <p>Robo zählt in 5 Sekunden deine Klicks. Danach vergleicht er: Ist <em>Klicks</em> größer als der alte <em>Rekord</em>, wird Klicks der neue Rekord.
+      Klick auf ⚑ und tipp, so schnell du kannst. Dann noch einmal – schaffst du einen neuen Rekord?</p>
+    <div id="brekord"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Klick links auf die Kategorie <strong>Variablen</strong> und dann auf <strong>Neue Variable</strong>. Name: <strong>Klicks</strong>, <strong>für alle Figuren</strong>, OK.</li>
+      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>setze Klicks auf 0</em>. Und: <em>Wenn diese Figur angeklickt wird</em> → <em>ändere Klicks um 1</em>.</li>
+      <li>Klick auf ⚑ und dann auf die Katze. Das Häkchen vor <em>Klicks</em> in der Blockliste schaltet die Anzeige ein und aus.</li>
+    </ol>
+  </section>
   </section>
 
   <section class="card merke">
@@ -192,33 +210,6 @@
       <li>Wähl Bezeichner, die sagen, was gespeichert wird.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Klick links auf die Kategorie <strong>Variablen</strong> und dann auf <strong>Neue Variable</strong>. Name: <strong>Klicks</strong>, <strong>für alle Figuren</strong>, OK.</li>
-      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>setze Klicks auf 0</em>. Und: <em>Wenn diese Figur angeklickt wird</em> → <em>ändere Klicks um 1</em>.</li>
-      <li>Klick auf ⚑ und dann auf die Katze. Das Häkchen vor <em>Klicks</em> in der Blockliste schaltet die Anzeige ein und aus.</li>
-    </ol>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-    <h3 class="sub"><span class="badge ueben">Üben</span> Drei Leben</h3>
-    <p>Robo hat am Anfang 3 Leben. Jedes Antippen kostet ein Leben. Sind es 0, sagt Robo „Game over“ und versteckt sich. Bau die beiden Skripte fertig.</p>
-    <div id="bleben"></div>
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Der Rekord</h3>
-    <p>Robo zählt in 5 Sekunden deine Klicks. Danach vergleicht er: Ist <em>Klicks</em> größer als der alte <em>Rekord</em>, wird Klicks der neue Rekord.
-      Klick auf ⚑ und tipp, so schnell du kannst. Dann noch einmal – schaffst du einen neuen Rekord?</p>
-    <div id="brekord"></div>
-  </section>
-
-  <nav class="pager">
-    <a href="04-kostueme.html">← Lektion 4: Bewegung durch Kostüme</a>
-    <a href="06-variablen-verfolgen.html">Lektion 6: Variablen verfolgen →</a>
-  </nav>
 </main>
 
 <footer>
@@ -363,6 +354,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return tr.vars.Rekord >= tr.vars.Klicks ? true : null;
     },
     ok: "✔ Der Rekord wird nur überschrieben, wenn du besser warst. Probier es gleich noch einmal!" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k7-05", after: "ueben", nr: "7.5" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

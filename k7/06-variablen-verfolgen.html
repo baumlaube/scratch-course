@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-06-variablen-verfolgen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 7">
+<nav class="path" aria-label="Lernpfad Klasse 7">
     <strong class="t">Klasse 7:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Variablen verfolgen</h1>
     <div class="meta">
       <span class="chip">Klasse 7 · Lektion 6</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Wenn ein Programm mit Variablen falsch zählt, hilft genaues Nachverfolgen: Welchen Wert hat die Variable nach jedem Block? Heute übst du das mit einer Werte-Tabelle. Außerdem lernst du, dass Variablen verschiedene Arten von Werten speichern: Zahlen, Text oder wahr/falsch. So findest du Fehler, ohne zu raten.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Wörter für diese Lektion</summary>
     <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -74,13 +75,14 @@
     </table></div>
   </details>
 
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Werte-Tabelle -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Zeile für Zeile">
     <h2><span class="step-no">1</span> Zeile für Zeile <span class="chip">5 Minuten</span></h2>
     <p>Mia verfolgt ihr Taschengeld. <strong>Überleg:</strong> Welchen Wert hat <em>Geld</em> nach jedem Block? Trag nur die Zahlen ein.</p>
     <div class="script-row">
@@ -97,9 +99,8 @@
     </div>
   </section>
 
-  <!-- 2 · Zwei Variablen -->
-  <section class="card">
-    <h2><span class="step-no">2</span> Zwei Variablen auf einmal <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-3" data-tab="Zwei Variablen auf einmal">
+    <h2><span class="step-no">2</span> Zwei Variablen auf einmal <span class="chip">6 Minuten</span></h2>
     <p>Jetzt gibt es <em>Punkte</em> und <em>Bonus</em>. Achtung: Ein runder Block wie <span data-script='[["var","Bonus"]]' data-small class="sb-inline"></span> liefert den <strong>Wert, den die Variable gerade hat</strong>.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["setvar","Punkte",3],["setvar","Bonus",5],["setvar","Punkte",["var","Bonus"]],["changevar","Bonus",["var","Punkte"]]]' data-small></div></figure>
@@ -112,8 +113,7 @@
     <div id="probe2" hidden><div id="b2"></div></div>
   </section>
 
-  <!-- 3 · Datentypen -->
-  <section class="card">
+  <section class="card" id="lern-4" data-tab="Zahl, Text oder wahr/falsch?">
     <h2><span class="step-no">3</span> Zahl, Text oder wahr/falsch? <span class="chip">6 Minuten</span></h2>
     <p>Werte haben einen <strong>Datentyp</strong>. Mit Zahlen kann man rechnen. Texte kann man verbinden. Und eine Bedingung liefert wahr oder falsch.</p>
     <p><strong>Überleg:</strong> Was sagt Robo?</p>
@@ -137,17 +137,15 @@
     </table></div>
   </section>
 
-  <!-- 4 · Lücke -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Robo meldet den Spielstand <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Robo meldet den Spielstand">
+    <h2><span class="step-no">4</span> Robo meldet den Spielstand <span class="chip">5 Minuten</span></h2>
     <p>Robo soll nicht nur „7“ sagen, sondern <strong>„Punkte: 7“</strong>. Dafür verbindet er einen Text mit dem Wert der Variable.
       Zieh <em>verbinde</em> in das Feld von <em>sage</em> und die Variable in das zweite Feld von <em>verbinde</em>.</p>
     <div id="b4"></div>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Der Zähler bleibt bei 1 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Der Zähler bleibt bei 1 <span class="chip">5 Minuten</span></h2>
     <p>Kai will bis 5 zählen. Klick auf ⚑ Start und schau in die Werte-Tabelle unter der Bühne: Robo sagt immer nur 1.</p>
     <div id="b5"></div>
     <ol class="howto">
@@ -158,25 +156,59 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Merksatz -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="So verfolgst du Variablen">
     <h2><span class="step-no">6</span> So verfolgst du Variablen <span class="chip">2 Minuten</span></h2>
     <p class="rule">Geh das Skript <strong>Block für Block</strong> durch und schreib nach jedem Block den Wert auf.<br>
       <em>setze</em> überschreibt den alten Wert. <em>ändere</em> rechnet mit dem alten Wert weiter.<br>
       Ein <em>setze</em> in der Schleife fängt in jeder Runde wieder von vorn an.</p>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> 1 + 2 + 3 + … + 10 <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · 1 + 2 + 3 + … + 10" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> 1 + 2 + 3 + … + 10 <span class="chip">für Schnelle</span></h3>
     <p>Robo soll alle Zahlen von 1 bis 10 zusammenzählen. Dafür braucht er zwei Variablen: <em>Zahl</em> zählt 1, 2, 3 …, <em>Summe</em> sammelt.
       Schau in die Werte-Tabelle, wenn es nicht klappt.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Eine Schleife verfolgen" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Eine Schleife verfolgen</h3>
+    <p>Trag nach jeder Runde den Wert von <em>Zahl</em> ein.</p>
+    <div class="script-row">
+      <figure><div data-script='["flag",["setvar","Zahl",1],["repeat",4,[["changevar","Zahl",["var","Zahl"]]]]]' data-small></div></figure>
+      <div style="flex:1;min-width:240px">
+        <div class="tbl-scroll"><table class="plain wt" id="wt3"></table></div>
+        <p><button type="button" class="btn" id="pruef3">Prüfen</button></p>
+        <p class="fb" id="fb3"></p>
+      </div>
+    </div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Ein Text, der rechnet" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Ein Text, der rechnet</h3>
+    <p><strong>Überleg:</strong> Was sagt Robo? <span data-script='[["say",["add",["join",3,4],1],2]]' data-small class="sb-inline"></span></p>
+    <div class="choices" id="predExp"><button type="button" class="choice">35</button><button type="button" class="choice">8</button><button type="button" class="choice">341</button></div>
+    <p class="fb" id="fbExp"></p>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Bei <strong>Operatoren</strong> findest du <em>( ) + ( )</em> und <em>verbinde Apfel und Banane</em>. Schreib 3 und 4 in die Felder.</li>
+      <li><strong>Klick einmal auf den Block</strong> (ohne Skript). Scratch zeigt in einer Blase seinen Wert: 7 bzw. 34.</li>
+      <li>Probier auch <em>( ) &gt; (50)</em> mit 3 und 2: Scratch zeigt <strong>true</strong>.</li>
+    </ol>
+  </section>
   </section>
 
   <section class="card merke">
@@ -188,40 +220,6 @@
       <li>Startwerte gehören <strong>vor</strong> die Schleife.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Bei <strong>Operatoren</strong> findest du <em>( ) + ( )</em> und <em>verbinde Apfel und Banane</em>. Schreib 3 und 4 in die Felder.</li>
-      <li><strong>Klick einmal auf den Block</strong> (ohne Skript). Scratch zeigt in einer Blase seinen Wert: 7 bzw. 34.</li>
-      <li>Probier auch <em>( ) &gt; (50)</em> mit 3 und 2: Scratch zeigt <strong>true</strong>.</li>
-    </ol>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-    <h3 class="sub"><span class="badge ueben">Üben</span> Eine Schleife verfolgen</h3>
-    <p>Trag nach jeder Runde den Wert von <em>Zahl</em> ein.</p>
-    <div class="script-row">
-      <figure><div data-script='["flag",["setvar","Zahl",1],["repeat",4,[["changevar","Zahl",["var","Zahl"]]]]]' data-small></div></figure>
-      <div style="flex:1;min-width:240px">
-        <div class="tbl-scroll"><table class="plain wt" id="wt3"></table></div>
-        <p><button type="button" class="btn" id="pruef3">Prüfen</button></p>
-        <p class="fb" id="fb3"></p>
-      </div>
-    </div>
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Ein Text, der rechnet</h3>
-    <p><strong>Überleg:</strong> Was sagt Robo? <span data-script='[["say",["add",["join",3,4],1],2]]' data-small class="sb-inline"></span></p>
-    <div class="choices" id="predExp"><button type="button" class="choice">35</button><button type="button" class="choice">8</button><button type="button" class="choice">341</button></div>
-    <p class="fb" id="fbExp"></p>
-  </section>
-
-  <nav class="pager">
-    <a href="05-variable.html">← Lektion 5: Die Variable</a>
-    <a href="07-struktogramm.html">Lektion 7: Struktogramm und Skript →</a>
-  </nav>
 </main>
 
 <footer>
@@ -359,6 +357,11 @@ document.addEventListener("DOMContentLoaded", () => {
   pick($("predExp"), { right: 0, fb: $("fbExp"),
     miss: [null, "Erst wird verbunden: 3 und 4 ergibt 34. Dann kommt 1 dazu.", "Das Plus rechnet – es hängt nicht an."],
     why: "verbinde 3 und 4 ergibt den Text 34. Weil darin nur Ziffern stehen, kann Scratch damit rechnen: 34 + 1 = 35." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k7-06", after: "ueben", nr: "7.6" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

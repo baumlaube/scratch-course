@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-03-pixel-vektor" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 7">
+<nav class="path" aria-label="Lernpfad Klasse 7">
     <strong class="t">Klasse 7:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Pixel oder Vektor?</h1>
     <div class="meta">
       <span class="chip">Klasse 7 · Lektion 3</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Bilder am Computer gibt es in zwei Arten: aus vielen kleinen Punkten (Pixel) oder aus Formen (Vektor). Die Fotos von deinem Handy sind zum Beispiel Pixelbilder. Wenn du ganz nah heranzoomst, siehst du den Unterschied sofort. Heute färbst du Robo im Malprogramm von Scratch um und lässt ihn per Programm sein Kostüm wechseln. Das brauchst du später für deine eigenen Spielfiguren.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Wörter für diese Lektion</summary>
     <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -75,13 +76,14 @@
     </table></div>
   </details>
 
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Zoom -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Ganz nah heran">
     <h2><span class="step-no">1</span> Ganz nah heran <span class="chip">6 Minuten</span></h2>
     <p>Hier ist Robo zweimal: links als <strong>Pixelgrafik</strong>, rechts als <strong>Vektorgrafik</strong>. Beide sehen gleich aus.</p>
     <p><strong>Überleg:</strong> Was passiert, wenn du ganz nah an Robos Auge heranzoomst?</p>
@@ -104,8 +106,7 @@
     </div>
   </section>
 
-  <!-- 2 · Formen haben Attribute -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Formen sind Objekte">
     <h2><span class="step-no">2</span> Formen sind Objekte <span class="chip">3 Minuten</span></h2>
     <p>In einer Vektorgrafik ist jede Form ein <strong>Objekt</strong> mit Attributen. So sieht Robos Kopf als Objektkarte aus:</p>
     <div class="script-row">
@@ -125,9 +126,8 @@
     </div>
   </section>
 
-  <!-- 3 · In Scratch umfärben -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Robo umfärben – im echten Scratch <span class="badge basis">Basis</span> <span class="chip">9 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Robo umfärben – im echten Scratch">
+    <h2><span class="step-no">3</span> Robo umfärben – im echten Scratch <span class="chip">9 Minuten</span></h2>
     <p>Lade dir Robo herunter. Dann bekommt Robo in Scratch ein zweites Kostüm in einer neuen Farbe.</p>
     <p><a class="btn" href="../downloads/Robo.sprite3" download>⬇ Robo.sprite3 herunterladen</a>
       <a class="btn secondary" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
@@ -141,24 +141,21 @@
     <p class="note">Kein Scratch zur Hand? Dann mach gleich mit Schritt 4 weiter. Den Download brauchst du in Lektion 4 und 8 wieder.</p>
   </section>
 
-  <!-- 4 · Kostüm per Programm -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Antippen färbt um <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Antippen färbt um">
+    <h2><span class="step-no">4</span> Antippen färbt um <span class="chip">5 Minuten</span></h2>
     <p>Robo hat hier zwei Kostüme: <strong>blau</strong> und <strong>rot</strong>. Tippst du Robo an, wird er rot. Drückst du die Leertaste, wird er wieder blau. Bau zwei Skripte.</p>
     <div id="b4"></div>
     <p class="note">Ein Startblock, der unter das letzte Skript gezogen wird, beginnt ein neues Skript. Danach: Robo antippen und die Leertaste (oder den Knopf) drücken.</p>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Ampel hängt <span class="badge basis">Basis</span> <span class="chip">4 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Ampel hängt <span class="chip">4 Minuten</span></h2>
     <p>Kais Robo hat drei Kostüme: rot, gelb, grün. Bei jedem Antippen soll er zur nächsten Farbe wechseln. Tipp Robo ein paar Mal an: Er bleibt gelb.</p>
     <div id="b5"></div>
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Merksatz -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="Pixel und Vektor im Vergleich">
     <h2><span class="step-no">6</span> Pixel und Vektor im Vergleich <span class="chip">2 Minuten</span></h2>
     <div class="tbl-scroll"><table class="plain">
       <tr><th></th><th>Pixelgrafik (Rastergrafik)</th><th>Vektorgrafik</th></tr>
@@ -169,17 +166,48 @@
     </table></div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Ein Knopf für beides <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Ein Knopf für beides" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Ein Knopf für beides <span class="chip">für Schnelle</span></h3>
     <p>Jetzt soll <strong>jedes</strong> Antippen die Farbe wechseln: blau → rot → blau … Nimm <em>falls … sonst</em> und frag nach dem Attribut <em>Kostüm Nummer</em>:
       Ist es 1 (blau), dann wechsle zu rot – sonst zu blau.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Mein Farb-Robo in Scratch" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Mein Farb-Robo in Scratch</h3>
+    <p>Mach in Scratch noch mehr Kostüme: grün, lila, gestreift … Ändere auch die <strong>Randfarbe</strong> und die <strong>Randbreite</strong> (die Zahl daneben). Lass Robo dann bei jedem Klick das nächste Kostüm anziehen.</p>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Pixel zählen" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Pixel zählen</h3>
+    <p>Ein Bild ist 480 Pixel breit und 360 Pixel hoch – so groß wie die Scratch-Bühne. <strong>Überleg:</strong> Wie viele Pixel hat das Bild?</p>
+    <div class="choices" id="predExp">
+      <button type="button" class="choice">840</button>
+      <button type="button" class="choice">172 800</button>
+      <button type="button" class="choice">48 360</button>
+    </div>
+    <p class="fb" id="fbExp"></p>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Nimm deinen Robo mit dem Kostüm <strong>blau</strong> aus Schritt 3. Klick auf den Reiter <strong>Skripte</strong>.</li>
+      <li>Bau: <em>Wenn diese Figur angeklickt wird</em> → <em>wechsle zu Kostüm blau</em> und <em>Wenn Taste Leertaste gedrückt wird</em> → <em>wechsle zu Kostüm Robo-a</em>.</li>
+      <li>Klick auf Robo, dann drück die Leertaste. 💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>.</li>
+    </ol>
+  </section>
   </section>
 
   <section class="card merke">
@@ -192,41 +220,11 @@
     </ul>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Nimm deinen Robo mit dem Kostüm <strong>blau</strong> aus Schritt 3. Klick auf den Reiter <strong>Skripte</strong>.</li>
-      <li>Bau: <em>Wenn diese Figur angeklickt wird</em> → <em>wechsle zu Kostüm blau</em> und <em>Wenn Taste Leertaste gedrückt wird</em> → <em>wechsle zu Kostüm Robo-a</em>.</li>
-      <li>Klick auf Robo, dann drück die Leertaste. 💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>.</li>
-    </ol>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-    <h3 class="sub"><span class="badge ueben">Üben</span> Mein Farb-Robo in Scratch</h3>
-    <p>Mach in Scratch noch mehr Kostüme: grün, lila, gestreift … Ändere auch die <strong>Randfarbe</strong> und die <strong>Randbreite</strong> (die Zahl daneben). Lass Robo dann bei jedem Klick das nächste Kostüm anziehen.</p>
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Pixel zählen</h3>
-    <p>Ein Bild ist 480 Pixel breit und 360 Pixel hoch – so groß wie die Scratch-Bühne. <strong>Überleg:</strong> Wie viele Pixel hat das Bild?</p>
-    <div class="choices" id="predExp">
-      <button type="button" class="choice">840</button>
-      <button type="button" class="choice">172 800</button>
-      <button type="button" class="choice">48 360</button>
-    </div>
-    <p class="fb" id="fbExp"></p>
-  </section>
-
   <details class="card">
     <summary><strong>Für Lehrkräfte</strong></summary>
     <p><strong>Download:</strong> <a href="../downloads/Robo.sprite3" download>Robo.sprite3</a> – die Figur Robo mit zwei Vektor-Kostümen (Robo-a, Robo-b).
       Sie wird in Scratch über <strong>Figur wählen → Figur hochladen</strong> geladen, nicht über „Datei“. Am iPad landet sie nach dem Herunterladen in der App <strong>Dateien</strong>.</p>
   </details>
-
-  <nav class="pager">
-    <a href="02-objekte.html">← Lektion 2: Robo ist ein Objekt</a>
-    <a href="04-kostueme.html">Lektion 4: Bewegung durch Kostüme →</a>
-  </nav>
 </main>
 
 <footer>
@@ -359,6 +357,11 @@ document.addEventListener("DOMContentLoaded", () => {
   pick($("predExp"), { right: 1, fb: $("fbExp"),
     miss: ["Das ist 480 + 360. Ein Bild ist ein Rechteck aus Pixeln: Breite mal Höhe.", null, "Rechne Breite mal Höhe: 480 × 360."],
     why: "480 × 360 = 172 800 Pixel – und für jedes speichert die Pixelgrafik eine Farbe." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k7-03", after: "ueben", nr: "7.3" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

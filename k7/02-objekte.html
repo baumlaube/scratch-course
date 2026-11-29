@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-02-objekte" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 7">
+<nav class="path" aria-label="Lernpfad Klasse 7">
     <strong class="t">Klasse 7:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Robo ist ein Objekt</h1>
     <div class="meta">
       <span class="chip">Klasse 7 · Lektion 2</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Jeder Mensch hat einen Steckbrief: Name, Größe, Wohnort. Auch Robo hat so einen Steckbrief, zum Beispiel seinen Ort auf der Bühne, seine Richtung und seine Größe. In der Informatik sagt man: Robo ist ein <strong>Objekt</strong> mit <strong>Attributen</strong>. Heute liest du Robos Steckbrief und änderst seine Werte mit Blöcken.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Wörter für diese Lektion</summary>
     <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -75,23 +76,16 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Du übst mit der <strong>Übungsbühne</strong>. Neu: Unter der Bühne steht der <strong>Figurenbereich</strong> – dort siehst du Robos Attributwerte, während er läuft.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Werte</span><span>In die <strong>gelben Felder</strong> schreibst du Zahlen. Mehr musst du nicht tippen.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest die Werte vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Objektkarte -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Robos Steckbrief: die Objektkarte">
     <h2><span class="step-no">1</span> Robos Steckbrief: die Objektkarte <span class="chip">5 Minuten</span></h2>
+    <p class="note">💡 <strong>Werte:</strong> In die <strong>gelben Felder</strong> schreibst du Zahlen. Mehr musst du nicht tippen.</p>
     <p>Robo ist ein <strong>Objekt</strong>. Ein Objekt hat <strong>Attribute</strong> – das sind seine Eigenschaften. Jedes Attribut hat gerade einen <strong>Wert</strong>.
       Das schreibt man in eine <strong>Objektkarte</strong>:</p>
     <div class="script-row">
@@ -120,8 +114,7 @@
     </div>
   </section>
 
-  <!-- 2 · Vorhersagen -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Was steht danach in der Objektkarte?">
     <h2><span class="step-no">2</span> Was steht danach in der Objektkarte? <span class="chip">6 Minuten</span></h2>
     <div class="script-row">
       <figure><div data-script='["flag",["goto",-100,0],["setsize",100],["repeat",3,[["changex",50],["changesize",20]]],["hide"]]' data-small></div></figure>
@@ -146,9 +139,8 @@
     </div>
   </section>
 
-  <!-- 3 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Robo kommt näher <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Robo kommt näher">
+    <h2><span class="step-no">3</span> Robo kommt näher <span class="chip">6 Minuten</span></h2>
     <p>Robo ist weit weg – also klein. Dann kommt er näher und wird immer größer, bis er doppelt so groß ist wie normal (Größe 200).</p>
     <div id="b3"></div>
     <ol class="howto">
@@ -158,17 +150,15 @@
     </ol>
   </section>
 
-  <!-- 4 · Lücke -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Robo zaubert sich weg <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Robo zaubert sich weg">
+    <h2><span class="step-no">4</span> Robo zaubert sich weg <span class="chip">5 Minuten</span></h2>
     <p>Robo verschwindet, taucht beim Stern wieder auf und sagt „Hokuspokus!“. Der Stern steht bei <strong>x: 120 y: 80</strong>. Schreib diese Zahlen in die gelben Felder.</p>
     <p><strong>Überleg:</strong> Welche Attribute ändert das Skript? Schau beim Abspielen in den Figurenbereich.</p>
     <div id="b4"></div>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo wird immer größer <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo wird immer größer <span class="chip">5 Minuten</span></h2>
     <p>Mia will, dass Robo von Größe 100 auf 200 wächst. Klick auf ⚑ Start – und dann <strong>noch einmal</strong>. Was passiert beim zweiten Mal?</p>
     <p class="note">Diese Bühne merkt sich die Attributwerte – genau wie das echte Scratch.</p>
     <div id="b5"></div>
@@ -180,8 +170,7 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Merksatz -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="Objekt, Attribut, Methode">
     <h2><span class="step-no">6</span> Objekt, Attribut, Methode <span class="chip">2 Minuten</span></h2>
     <p class="rule">Ein <strong>Objekt</strong> hat <strong>Attribute</strong>. Jedes Attribut hat einen <strong>Wert</strong>.<br>
       <strong>Methoden</strong> sind das, was das Objekt tun kann. Sie ändern oft einen Attributwert.<br>
@@ -193,17 +182,44 @@
     </div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Robo sagt seine Größe <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Robo sagt seine Größe" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Robo sagt seine Größe <span class="chip">für Schnelle</span></h3>
     <p>Den Wert eines Attributs kann man auch <strong>lesen</strong>: Der runde Block <span data-script='[["groesse"]]' data-small class="sb-inline"></span> liefert Robos Größe.
       Zieh ihn in das weiße Feld von <em>sage</em>. Robo soll nacheinander 150, 200, 250 und 300 sagen.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Versteckspiel" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Versteckspiel</h3>
+    <p>Bei ⚑ versteckt sich Robo. Tippst du die <strong>Leertaste</strong> (oder den Knopf), taucht er wieder auf – doppelt so groß. Bau zwei Skripte.</p>
+    <div id="bversteck"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Robo pulsiert" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Robo pulsiert</h3>
+    <p>Robo soll immer weiter wachsen und schrumpfen – wie ein Herz, das schlägt: 5-mal größer werden, 5-mal kleiner werden, und das fortlaufend. Wann hat Robo welche Größe?</p>
+    <div id="bherz"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Unter der Bühne, über der Figurenliste, stehen die Attributwerte der Katze: <strong>Figur</strong> (Name), <strong>x</strong>, <strong>y</strong>, <strong>Zeige dich</strong> (zwei Augen-Knöpfe), <strong>Größe</strong>, <strong>Richtung</strong>.</li>
+      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>setze Größe auf 50 %</em> → <em>wiederhole 6 mal</em> → darin <em>ändere Größe um 25</em> und <em>warte 0.2 Sekunden</em>. Klick auf ⚑ und schau auf <strong>Größe</strong>.</li>
+      <li>Bei <strong>Aussehen</strong> ganz unten: Setz ein Häkchen vor <em>Größe</em>. Jetzt zeigt die Bühne den Wert die ganze Zeit an.</li>
+    </ol>
+  </section>
   </section>
 
   <section class="card merke">
@@ -215,34 +231,6 @@
       <li>Scratch merkt sich die Werte. Darum setzt man am Anfang den <strong>Startwert</strong>.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Unter der Bühne, über der Figurenliste, stehen die Attributwerte der Katze: <strong>Figur</strong> (Name), <strong>x</strong>, <strong>y</strong>, <strong>Zeige dich</strong> (zwei Augen-Knöpfe), <strong>Größe</strong>, <strong>Richtung</strong>.</li>
-      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>setze Größe auf 50 %</em> → <em>wiederhole 6 mal</em> → darin <em>ändere Größe um 25</em> und <em>warte 0.2 Sekunden</em>. Klick auf ⚑ und schau auf <strong>Größe</strong>.</li>
-      <li>Bei <strong>Aussehen</strong> ganz unten: Setz ein Häkchen vor <em>Größe</em>. Jetzt zeigt die Bühne den Wert die ganze Zeit an.</li>
-    </ol>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Versteckspiel</h3>
-    <p>Bei ⚑ versteckt sich Robo. Tippst du die <strong>Leertaste</strong> (oder den Knopf), taucht er wieder auf – doppelt so groß. Bau zwei Skripte.</p>
-    <div id="bversteck"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Robo pulsiert</h3>
-    <p>Robo soll immer weiter wachsen und schrumpfen – wie ein Herz, das schlägt: 5-mal größer werden, 5-mal kleiner werden, und das fortlaufend. Wann hat Robo welche Größe?</p>
-    <div id="bherz"></div>
-  </section>
-
-  <nav class="pager">
-    <a href="01-start-check.html">← Lektion 1: Start-Check</a>
-    <a href="03-pixel-vektor.html">Lektion 3: Pixel oder Vektor? →</a>
-  </nav>
 </main>
 
 <footer>
@@ -381,6 +369,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return gut && tr.size >= 140 ? true : null;
     },
     ok: "✔ Bumm-bumm! Größe pendelt zwischen 100 und 150." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k7-02", after: "ueben", nr: "7.2" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

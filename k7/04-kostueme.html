@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-04-kostueme" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 7">
+<nav class="path" aria-label="Lernpfad Klasse 7">
     <strong class="t">Klasse 7:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Bewegung durch Kostüme</h1>
     <div class="meta">
       <span class="chip">Klasse 7 · Lektion 4</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Ein Zeichentrickfilm besteht aus vielen Einzelbildern, die schnell hintereinander kommen. Genau so bewegt sich Robo: Er wechselt schnell zwischen seinen Kostümen. Heute lässt du Robo winken und gehen und findest das richtige Tempo. Zum Schluss zeichnest du in Scratch ein eigenes Kostüm.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Wörter für diese Lektion</summary>
     <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -74,13 +75,14 @@
     </table></div>
   </details>
 
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Daumenkino -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Wie im Daumenkino">
     <h2><span class="step-no">1</span> Wie im Daumenkino <span class="chip">3 Minuten</span></h2>
     <p>Robo hat drei Kostüme. Sie unterscheiden sich nur am Arm:</p>
     <div class="script-row" id="bilder"></div>
@@ -93,8 +95,7 @@
     <p class="fb" id="fb1"></p>
   </section>
 
-  <!-- 2 · Zuschauen -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Robo winkt">
     <h2><span class="step-no">2</span> Robo winkt <span class="chip">4 Minuten</span></h2>
     <p><strong>Schau zu:</strong> Klick auf ⚑ Start. Im Figurenbereich siehst du, wie sich das Attribut <strong>Kostüm</strong> ändert.</p>
     <div id="b2"></div>
@@ -107,9 +108,8 @@
     <p class="fb" id="fb2"></p>
   </section>
 
-  <!-- 3 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Robo winkt im Gehen <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Robo winkt im Gehen">
+    <h2><span class="step-no">3</span> Robo winkt im Gehen <span class="chip">5 Minuten</span></h2>
     <p>Robo soll 10 kleine Schritte nach rechts gehen und dabei winken. Bau die Schleife.</p>
     <div id="b3"></div>
     <ol class="howto">
@@ -118,17 +118,15 @@
     </ol>
   </section>
 
-  <!-- 4 · Lücke: Tempo -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Das richtige Tempo <span class="badge basis">Basis</span> <span class="chip">4 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Das richtige Tempo">
+    <h2><span class="step-no">4</span> Das richtige Tempo <span class="chip">4 Minuten</span></h2>
     <p>Wie lange zeigt Robo jedes Bild? Schreib eine Zahl in das gelbe Feld und probier aus. Das Winken soll flüssig aussehen – nicht zu langsam und nicht zu schnell.</p>
     <div id="b4"></div>
     <p class="note">0.5 bedeutet eine halbe Sekunde. Schreib den Punkt wie in Scratch: <strong>0.2</strong>.</p>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo flackert <span class="badge basis">Basis</span> <span class="chip">4 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo flackert <span class="chip">4 Minuten</span></h2>
     <p>Elif wollte Robo winkend gehen lassen. Klick auf ⚑ Start: Robo flitzt hinüber und der Arm flackert nur.</p>
     <div id="b5"></div>
     <ol class="howto">
@@ -139,9 +137,8 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · In Scratch zeichnen -->
-  <section class="card">
-    <h2><span class="step-no">6</span> Dein eigenes Kostüm – im echten Scratch <span class="badge basis">Basis</span> <span class="chip">7 Minuten</span></h2>
+  <section class="card" id="lern-7" data-tab="Dein eigenes Kostüm – im echten Scratch">
+    <h2><span class="step-no">6</span> Dein eigenes Kostüm – im echten Scratch <span class="chip">7 Minuten</span></h2>
     <p>Robo bekommt ein Kostüm, das du selbst zeichnest. Nimm deinen Robo aus Lektion 3 – oder lade ihn neu herunter.</p>
     <p><a class="btn secondary" href="../downloads/Robo.sprite3" download>⬇ Robo.sprite3</a>
       <a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
@@ -156,16 +153,32 @@
       <em>wechsle zum nächsten Kostüm</em> geht reihum. <em>wechsle zu Kostüm …</em> wählt ein bestimmtes – gut für das <strong>Startkostüm</strong>.</p>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Bis zum Rand – und stehen bleiben <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Bis zum Rand – und stehen bleiben" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Bis zum Rand – und stehen bleiben <span class="chip">für Schnelle</span></h3>
     <p>Robo geht winkend, <strong>bis</strong> er den Rand berührt. Dann bleibt er stehen – mit dem Arm unten (Kostüm Robo-a).</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-2" data-tab="★ Hin und her winken" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Hin und her winken</h3>
+    <p>Robo soll den Arm hoch und wieder runter bewegen: a → c → b → c → a … Das geht nicht mit <em>nächstes Kostüm</em> allein. Nimm <em>wechsle zu Kostüm</em> und baue die Reihenfolge selbst, 3-mal hintereinander.</p>
+    <div id="bhin"></div>
+    </section>
+
+    <section id="ueb-3" data-tab="★ Ein Daumenkino in Scratch" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Ein Daumenkino in Scratch</h3>
+    <p>Zeichne in Scratch eine eigene Figur mit <strong>vier</strong> Kostümen, z. B. eine Blume, die aufgeht, oder einen Ball, der hüpft. Kleine Unterschiede von Bild zu Bild wirken am besten.</p>
+    </section>
   </section>
 
   <section class="card merke">
@@ -177,21 +190,6 @@
       <li>Mit <em>wechsle zu Kostüm …</em> setzt man das <strong>Startkostüm</strong>.</li>
     </ul>
   </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-    <h3 class="sub"><span class="badge ueben">Üben</span> Hin und her winken</h3>
-    <p>Robo soll den Arm hoch und wieder runter bewegen: a → c → b → c → a … Das geht nicht mit <em>nächstes Kostüm</em> allein. Nimm <em>wechsle zu Kostüm</em> und baue die Reihenfolge selbst, 3-mal hintereinander.</p>
-    <div id="bhin"></div>
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Ein Daumenkino in Scratch</h3>
-    <p>Zeichne in Scratch eine eigene Figur mit <strong>vier</strong> Kostümen, z. B. eine Blume, die aufgeht, oder einen Ball, der hüpft. Kleine Unterschiede von Bild zu Bild wirken am besten.</p>
-  </section>
-
-  <nav class="pager">
-    <a href="03-pixel-vektor.html">← Lektion 3: Pixel oder Vektor?</a>
-    <a href="05-variable.html">Lektion 5: Die Variable →</a>
-  </nav>
 </main>
 
 <footer>
@@ -321,6 +319,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return r.body.filter((n) => n.op === "wait").length >= 4 ? true : "Nach jedem Kostüm kurz warten – sonst flackert es.";
     },
     ok: "✔ Hoch und wieder runter – wie ein richtiges Winken." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k7-04", after: "ueben", nr: "7.4" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

@@ -640,6 +640,7 @@
     const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme }) : null;
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
+    if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
     el.innerHTML = `
       <div class="buehne-stage">
         <div class="buehne-canvas"><canvas width="480" height="360" aria-label="${T("Bühne")}"></canvas><div class="buehne-bubble" hidden></div></div>

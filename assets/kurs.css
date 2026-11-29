@@ -323,6 +323,8 @@ details.woerter td { text-align: start; }
 .reg-frei .reg-tab.active { color: var(--text); }
 .reg-frei .reg-ok { display: none; flex: none; color: var(--basis); font-weight: 900; }
 .reg-frei .reg-tab.geschafft .reg-ok { display: inline; }
+.reg-frei .reg-fuer { display: none; flex: none; padding: 1px 7px; border-radius: 999px; background: var(--plus); color: #fff; font-size: 12px; font-weight: 800; }
+.reg-frei .reg-tab.fuer-dich .reg-fuer { display: inline; }
 .ueben-block > .reg-panel[data-stufe="pflicht"] { --st: var(--basis); }
 .ueben-block > .reg-panel[data-stufe="plus"] { --st: var(--plus); }
 .ueben-block > .reg-panel[data-stufe="frei"] { --st: var(--expedition); }

@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-08-fangspiel-fertig" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 6">
+<nav class="path" aria-label="Lernpfad Klasse 6">
     <strong class="t">Klasse 6:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Projekt Fangspiel 2: Meteore und Ziel</h1>
     <div class="meta">
       <span class="chip">Klasse 6 · Lektion 8</span>
@@ -63,7 +64,7 @@
     <p class="erklaerung">Heute wird dein Fangspiel fertig. Es kommen Meteore dazu, die Robo nicht berühren darf, und ein Ziel. Dafür brauchst du <em>falls</em>, <em>wiederhole bis</em> und eine Spielschleife, also alles, was du in Klasse 6 gelernt hast. Zum Schluss testest du dein Spiel und machst es zu deinem eigenen.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für dieses Projekt</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -75,24 +76,17 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Die Steuerung und die Sterne vom letzten Mal sind schon da. Heute machst du daraus ein richtiges Spiel.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Tasten</span><span>Am PC: Pfeiltasten (vorher einmal auf die Bühne tippen). Am iPad: die <strong>Knöpfe unter der Bühne</strong> halten.</span></li>
-      <li><span class="badge basis">Testen</span><span>Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person baut, die andere testet. Nach jedem Schritt wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Überleg -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Wohin mit dem Meteor?">
     <h2><span class="step-no">1</span> Überleg: Wohin mit dem Meteor? <span class="chip">3 Minuten</span></h2>
+    <p class="note">💡 <strong>Tasten:</strong> Am PC: Pfeiltasten (vorher einmal auf die Bühne tippen). Am iPad: die <strong>Knöpfe unter der Bühne</strong> halten.</p>
+    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
     <p>Ein Meteor fliegt über die Bühne. Berührt Robo ihn, ist das Spiel aus. Robo muss also <strong>immer wieder</strong> fragen: <em>Wird Meteor berührt?</em></p>
     <p><strong>Überleg:</strong> Wo muss diese Frage stehen?</p>
     <div class="choices" id="pred1">
@@ -103,27 +97,24 @@
     <p class="fb" id="fb1"></p>
   </section>
 
-  <!-- 2 · Game over -->
-  <section class="card">
-    <h2><span class="step-no">2</span> Game over <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-3" data-tab="Game over">
+    <h2><span class="step-no">2</span> Game over <span class="chip">6 Minuten</span></h2>
     <p>Bau in die Spielschleife: <em>falls wird Meteor berührt?, dann</em> → <em>sage Autsch!</em> → <em>stoppe alles</em>.
       Dann teste: Flieg absichtlich gegen den Meteor.</p>
     <div id="b2"></div>
     <p class="note">Den Meteor wählst du im Sechseck <em>wird … berührt?</em> aus der Liste: Mauszeiger, Rand, Stern – oder <strong>Meteor</strong>.</p>
   </section>
 
-  <!-- 3 · Ziel -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Das Ziel: wiederhole bis <span class="badge basis">Basis</span> <span class="chip">7 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Das Ziel: wiederhole bis">
+    <h2><span class="step-no">3</span> Das Ziel: wiederhole bis <span class="chip">7 Minuten</span></h2>
     <p>Jetzt soll man auch <strong>gewinnen</strong> können: Oben rechts ist das grüne Ziel. Dafür ist die Spielschleife jetzt <em>wiederhole bis</em>:
       Das Spiel läuft, bis Robo im Ziel ist. Danach sagt er „Gewonnen!“.</p>
     <p><strong>Überleg:</strong> Welche Bedingung gehört in das gelbe Feld? Zieh sie hinein. Dann spiel: Sammle Sterne, weich dem Meteor aus – und flieg ins Ziel.</p>
     <div id="b3"></div>
   </section>
 
-  <!-- 4 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Elif hat das Spiel nachgebaut. Klick auf ⚑: Robo ruft sofort „Gewonnen!“ – obwohl er noch gar nicht im Ziel ist.</p>
     <div id="b4"></div>
     <ol class="howto">
@@ -135,9 +126,8 @@
     <div id="hints4"></div>
   </section>
 
-  <!-- 5 · Stand 2 -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Dein Spiel, Stand 2: spielen und anpassen <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Dein Spiel, Stand 2: spielen und anpassen">
+    <h2><span class="step-no">5</span> Dein Spiel, Stand 2: spielen und anpassen <span class="chip">6 Minuten</span></h2>
     <p>Das ist das fertige Spiel. Wähl die <strong>Schwierigkeit</strong> – dein Skript nimmst du mit. Wie viele Sterne schaffst du, bevor du ins Ziel fliegst?</p>
     <div class="choices" id="stufe" role="group" aria-label="Schwierigkeit">
       <button type="button" class="choice" data-stufe="0">leicht: 1 Meteor</button>
@@ -148,8 +138,7 @@
     <p><strong>Anpassen:</strong> Tipp im Skript auf die Zahlen. Wie schnell soll Robo sein? Wo soll er starten? Was soll er sagen?</p>
   </section>
 
-  <!-- 6 · Rückblick -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="Alles drin, was du in Klasse 6 gelernt hast">
     <h2><span class="step-no">6</span> Alles drin, was du in Klasse 6 gelernt hast <span class="chip">2 Minuten</span></h2>
     <p class="note">Nur anschauen: das Struktogramm deines Spiels. Findest du alles wieder?</p>
     <div class="script-row">
@@ -181,17 +170,47 @@
     </div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Turbo <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Turbo" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Turbo <span class="chip">für Schnelle</span></h3>
     <p>Hältst du zusätzlich die <strong>Leertaste</strong>, fliegt Robo doppelt so schnell nach rechts. Bau ein <em>falls … sonst</em> <strong>in</strong> das falls für ▶:
       Leertaste gedrückt? Dann x um 10. Sonst x um 5. Flieg dann ins Ziel.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Neues Level: rote Wände" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Neues Level: rote Wände</h3>
+    <p>In diesem Level stehen rote Wände im Weg. Berührt Robo eine Wand, muss er zurück zum Start. Bau die Frage dafür in die Spielschleife.</p>
+    <div id="bwand"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Schutzschild" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Schutzschild</h3>
+    <p>Solange du die <strong>Leertaste</strong> hältst, hat Robo ein Schutzschild: Meteore tun ihm nichts. Dafür brauchst du ein falls <strong>im</strong> falls – und den Block <em>nicht</em>.</p>
+    <div id="bschild"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <p>Lade dein Spiel von letzter Stunde (<strong>Datei → Von deinem Computer hochladen</strong>) oder bau die Steuerung neu.</p>
+    <ol class="howto">
+      <li><strong>Meteor:</strong> Figur wählen → <strong>Rocks</strong>. Sein Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → <em>gehe 5 er Schritt</em> und <em>pralle vom Rand ab</em>.</li>
+      <li><strong>Game over:</strong> In die Spielschleife der Katze: <em>falls wird Rocks berührt?, dann</em> → <em>sage Autsch!</em> → <em>stoppe alles</em>.</li>
+      <li><strong>Ziel:</strong> Klick unten rechts auf die <strong>Bühne</strong>, dann auf <strong>Bühnenbilder</strong>. Mal mit dem Rechteck ein grünes Feld in eine Ecke.
+        Die Spielschleife wird <em>wiederhole bis wird Farbe grün berührt?</em> (Farbe mit der Pipette wählen). Darunter: <em>sage Gewonnen!</em></li>
+    </ol>
+    <p class="note">💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. ⌨️ Am iPad ohne Tastatur: Steuerung mit <em>Maustaste gedrückt?</em> und <em>drehe dich zu Mauszeiger</em> wie letzte Stunde.</p>
+  </section>
   </section>
 
   <section class="card merke">
@@ -205,43 +224,12 @@
   </section>
 
   <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <p>Lade dein Spiel von letzter Stunde (<strong>Datei → Von deinem Computer hochladen</strong>) oder bau die Steuerung neu.</p>
-    <ol class="howto">
-      <li><strong>Meteor:</strong> Figur wählen → <strong>Rocks</strong>. Sein Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → <em>gehe 5 er Schritt</em> und <em>pralle vom Rand ab</em>.</li>
-      <li><strong>Game over:</strong> In die Spielschleife der Katze: <em>falls wird Rocks berührt?, dann</em> → <em>sage Autsch!</em> → <em>stoppe alles</em>.</li>
-      <li><strong>Ziel:</strong> Klick unten rechts auf die <strong>Bühne</strong>, dann auf <strong>Bühnenbilder</strong>. Mal mit dem Rechteck ein grünes Feld in eine Ecke.
-        Die Spielschleife wird <em>wiederhole bis wird Farbe grün berührt?</em> (Farbe mit der Pipette wählen). Darunter: <em>sage Gewonnen!</em></li>
-    </ol>
-    <p class="note">💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. ⌨️ Am iPad ohne Tastatur: Steuerung mit <em>Maustaste gedrückt?</em> und <em>drehe dich zu Mauszeiger</em> wie letzte Stunde.</p>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Neues Level: rote Wände</h3>
-    <p>In diesem Level stehen rote Wände im Weg. Berührt Robo eine Wand, muss er zurück zum Start. Bau die Frage dafür in die Spielschleife.</p>
-    <div id="bwand"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Schutzschild</h3>
-    <p>Solange du die <strong>Leertaste</strong> hältst, hat Robo ein Schutzschild: Meteore tun ihm nichts. Dafür brauchst du ein falls <strong>im</strong> falls – und den Block <em>nicht</em>.</p>
-    <div id="bschild"></div>
-  </section>
-
-  <section class="card">
     <h2><span class="step-no">🎓</span> Klasse 6 geschafft! Wie geht es weiter?</h2>
     <p>Du kannst jetzt Programme bauen, die <strong>entscheiden</strong> und <strong>wiederholen, bis etwas passiert</strong>. Damit hast du ein ganzes Spiel gebaut.</p>
     <p><strong>In Klasse 7</strong> werden die Figuren zu <strong>Objekten</strong>: Sie haben Eigenschaften wie x, y und Größe. Du gestaltest Robos Kostüme selbst – und lernst
       <strong>Variablen</strong> kennen. Dann zählt dein Programm die Sterne selbst, ohne Hilfe der Bühne. Am Ende baust du das Klick-Spiel <em>Robo-Fang</em>.</p>
     <p><a class="btn secondary" href="../index.html#k7">Zur Übersicht Klasse 7</a></p>
   </section>
-
-  <nav class="pager">
-    <a href="07-projekt-fangspiel.html">← Lektion 7: Projekt Fangspiel 1: Robo jagt Sterne</a>
-    <a href="../k7/01-start-check.html">Klasse 7 · Lektion 1: Start-Check →</a>
-  </nav>
 </main>
 
 <footer>
@@ -426,6 +414,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return gut ? true : "Gewonnen – aber noch ohne Schutzschild. Ins falls für den Meteor gehört ein zweites falls: <em>nicht Taste Leertaste gedrückt?</em> – erst dann <em>stoppe alles</em>.";
     },
     ok: "✔ Schutzschild! falls im falls: Game over gibt es nur, wenn der Meteor trifft <strong>und</strong> die Leertaste nicht gedrückt ist." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k6-08", after: "ueben", nr: "6.8" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

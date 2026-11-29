@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-04-falls-sonst" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 6">
+<nav class="path" aria-label="Lernpfad Klasse 6">
     <strong class="t">Klasse 6:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Zwei Wege: falls … sonst</h1>
     <div class="meta">
       <span class="chip">Klasse 6 · Lektion 4</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Oft gibt es zwei Möglichkeiten: Falls es regnet, nimmst du den Schirm, sonst die Sonnenbrille. Mit <em>falls … sonst</em> kann Robo genauso entscheiden. Er nimmt immer genau einen von zwei Wegen. Heute baust du solche Entscheidungen und lernst, wann ein <em>falls … sonst</em> besser ist als zwei einzelne <em>falls</em>.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für diese Lektion</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -74,24 +75,16 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Du übst mit der <strong>Übungsbühne</strong> direkt hier im Browser. Sie funktioniert mit Maus und mit Finger.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Zwei Lücken</span><span><em>falls … sonst</em> hat <strong>zwei</strong> Lücken: oben für <em>dann</em>, unten für <em>sonst</em>. Zieh jeden Block in die richtige Lücke.</span></li>
-      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> lässt Robo laufen. Mit 👣 siehst du, ob die Bedingung <span class="sb-val wahr">wahr</span> oder <span class="sb-val falsch">falsch</span> ist.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Überleg -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Entweder – oder">
     <h2><span class="step-no">1</span> Überleg: Entweder – oder <span class="chip">4 Minuten</span></h2>
+    <p class="note">💡 <strong>Zwei Lücken:</strong> <em>falls … sonst</em> hat <strong>zwei</strong> Lücken: oben für <em>dann</em>, unten für <em>sonst</em>. Zieh jeden Block in die richtige Lücke.</p>
     <p><em>Falls es regnet, dann nehme ich den Schirm. <strong>Sonst</strong> nehme ich die Sonnenbrille.</em><br>
       Es gibt zwei Wege. Du nimmst immer <strong>genau einen</strong> davon.</p>
     <div class="script-row">
@@ -110,8 +103,7 @@
     </div>
   </section>
 
-  <!-- 2 · Zuschauen -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Robo und die Pfützen">
     <h2><span class="step-no">2</span> Robo und die Pfützen <span class="chip">5 Minuten</span></h2>
     <p>Robo läuft über die Bühne. Bei jedem Schritt fragt er: <em>Stehe ich im Wasser?</em></p>
     <div class="script-row">
@@ -132,9 +124,8 @@
     </div>
   </section>
 
-  <!-- 3 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Robo hüpft hin und her <span class="badge basis">Basis</span> <span class="chip">7 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Robo hüpft hin und her">
+    <h2><span class="step-no">3</span> Robo hüpft hin und her <span class="chip">7 Minuten</span></h2>
     <p>Robo soll hüpfen: Steht er auf <strong>Rot</strong>, springt er nach Grün. <strong>Sonst</strong> springt er zurück nach Rot. Das dreimal.</p>
     <div id="b3"></div>
     <ol class="howto">
@@ -144,18 +135,16 @@
     </ol>
   </section>
 
-  <!-- 4 · Lücke -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Robo bremst <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Robo bremst">
+    <h2><span class="step-no">4</span> Robo bremst <span class="chip">5 Minuten</span></h2>
     <p>Robo läuft los und sagt „Los!“. <strong>Solange</strong> du die Leertaste drückst, bleibt er stehen und sagt „Halt!“.</p>
     <p><strong>Überleg:</strong> Welche Bedingung gehört in das gelbe Feld? Zieh sie hinein (oder tipp sie an). Dann ⚑ Start – und halte Robo <strong>genau am Stern</strong> an.</p>
     <div id="b4"></div>
     <p class="note">⌨ Am PC drückst du die Leertaste. 👆 Am iPad hältst du den Knopf <strong>Leertaste</strong> unter der Bühne. Ist Robo am Stern vorbei: einfach noch einmal ⚑.</p>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Elif hat das Pfützen-Skript nachgebaut. Klick auf ⚑ Start: Robo sagt „Platsch!“ auf dem Trockenen – und „Trocken.“ im Wasser.</p>
     <div id="b5"></div>
     <ol class="howto">
@@ -167,8 +156,7 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Zwei falls oder falls … sonst? -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="Zwei falls – oder ein falls … sonst?">
     <h2><span class="step-no">6</span> Zwei falls – oder ein falls … sonst? <span class="chip">3 Minuten</span></h2>
     <p>Kai hat das Hüpfen aus Schritt 3 mit <strong>zwei</strong> falls-Blöcken gebaut. Robo steht am Anfang auf Rot.</p>
     <div class="script-row">
@@ -217,17 +205,47 @@
     </div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Drei Wege <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Drei Wege" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Drei Wege <span class="chip">für Schnelle</span></h3>
     <p>Auf <strong>Rot</strong> sagt Robo „Stopp!“, auf <strong>Grün</strong> „Los!“. Sonst sagt er „Hmm.“<br>
       Tipp: Ein <em>falls … sonst</em> passt auch <strong>in</strong> die sonst-Lücke eines anderen.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Robo fliegt" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Robo fliegt</h3>
+    <p>Drückst du die Leertaste, steigt Robo. <strong>Sonst</strong> sinkt er. Bau das falls … sonst in die Schleife und flieg durch die Lücke zum Stern.
+      Berührt Robo die rote Wand, muss er zurück an den Start.</p>
+    <div id="bflieg"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Die Wege tauschen – ohne Blöcke zu verschieben" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Die Wege tauschen – ohne Blöcke zu verschieben</h3>
+    <p>Das ist Elifs falsches Pfützen-Skript. Repariere es diesmal <strong>anders</strong>: Du darfst die beiden <em>sage</em>-Blöcke nicht anfassen.
+      Es gibt einen Block <em>nicht</em>. Er dreht eine Bedingung um: aus wahr wird falsch, aus falsch wird wahr.
+      Zieh die Bedingung aus dem falls, setz <em>nicht</em> hinein – und die Bedingung in <em>nicht</em>.</p>
+    <div id="bexp"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em>.</li>
+      <li>Hol <em>falls … , dann … sonst</em> bei <strong>Steuerung</strong> und setz es in die Schleife. Ins Sechseck: <em>wird Mauszeiger berührt?</em> (bei <strong>Fühlen</strong>).</li>
+      <li>Bei <em>dann</em>: <em>sage Kitzelt!</em> Bei <em>sonst</em>: <em>sage Hallo!</em> (bei <strong>Aussehen</strong>). Klick auf ⚑ und fahr mit der Maus über die Katze. Am iPad: Finger auf die Katze legen.</li>
+    </ol>
+  </section>
   </section>
 
   <section class="card merke">
@@ -239,37 +257,6 @@
       <li>Im Struktogramm stehen bei <em>falls … sonst</em> in beiden Spalten Blöcke.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em>.</li>
-      <li>Hol <em>falls … , dann … sonst</em> bei <strong>Steuerung</strong> und setz es in die Schleife. Ins Sechseck: <em>wird Mauszeiger berührt?</em> (bei <strong>Fühlen</strong>).</li>
-      <li>Bei <em>dann</em>: <em>sage Kitzelt!</em> Bei <em>sonst</em>: <em>sage Hallo!</em> (bei <strong>Aussehen</strong>). Klick auf ⚑ und fahr mit der Maus über die Katze. Am iPad: Finger auf die Katze legen.</li>
-    </ol>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Robo fliegt</h3>
-    <p>Drückst du die Leertaste, steigt Robo. <strong>Sonst</strong> sinkt er. Bau das falls … sonst in die Schleife und flieg durch die Lücke zum Stern.
-      Berührt Robo die rote Wand, muss er zurück an den Start.</p>
-    <div id="bflieg"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Die Wege tauschen – ohne Blöcke zu verschieben</h3>
-    <p>Das ist Elifs falsches Pfützen-Skript. Repariere es diesmal <strong>anders</strong>: Du darfst die beiden <em>sage</em>-Blöcke nicht anfassen.
-      Es gibt einen Block <em>nicht</em>. Er dreht eine Bedingung um: aus wahr wird falsch, aus falsch wird wahr.
-      Zieh die Bedingung aus dem falls, setz <em>nicht</em> hinein – und die Bedingung in <em>nicht</em>.</p>
-    <div id="bexp"></div>
-  </section>
-
-  <nav class="pager">
-    <a href="03-falls-dann.html">← Lektion 3: Robo entscheidet: falls … dann</a>
-    <a href="05-wiederhole-bis.html">Lektion 5: Bis es passt: wiederhole bis →</a>
-  </nav>
 </main>
 
 <footer>
@@ -449,6 +436,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Noch vertauscht. Zieh die Bedingung heraus, setz <em>nicht</em> ins falls und die Bedingung in <em>nicht</em>.";
     },
     ok: "✔ Mit <em>nicht</em> ist die Frage umgedreht: „Stehe ich <strong>nicht</strong> im Wasser?“ – dann „Trocken.“" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k6-04", after: "ueben", nr: "6.4" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

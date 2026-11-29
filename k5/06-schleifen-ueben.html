@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-06-schleifen-ueben" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 5">
+<nav class="path" aria-label="Lernpfad Klasse 5">
     <strong class="t">Klasse 5:</strong>
     <ol>
       <li class="done"><a href="01-programmieren.html" title="1 · Was ist Programmieren?">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Schleifen üben – Robo malt, winkt und spricht</h1>
     <div class="meta">
       <span class="chip">Klasse 5 · Lektion 6</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Mit einer Schleife kann Robo noch viel mehr als Quadrate malen. Heute übst du sie: Robo malt Vielecke und Muster, winkt und spricht. Damit er sich bewegt, wechselt er sein Kostüm, wie bei einem Daumenkino. Und du lernst, warum dabei ein kleines <em>warte</em> so wichtig ist.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für diese Lektion</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -74,25 +75,16 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Viele kleine Aufgaben mit der <strong>Übungsbühne</strong>. Sie funktioniert mit Maus und mit Finger.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Ziehen</span><span>Zieh Blöcke von <em>Blöcke</em> nach <em>Skript</em>. Tippen geht auch: Dann hängt der Block unten dran.</span></li>
-      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> lässt Robo laufen. 🐢 ist die Zeitlupe, 👣 geht Block für Block.</span></li>
-      <li><span class="badge basis">Vorlage</span><span>Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Vorhersagen: Sechseck -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Was malt Robo?">
     <h2><span class="step-no">1</span> Überleg: Was malt Robo? <span class="chip">4 Minuten</span></h2>
+    <p class="note">💡 <strong>Vorlage:</strong> Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["repeat",6,[["move",60],["right",60]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -112,18 +104,16 @@
     </div>
   </section>
 
-  <!-- 2 · Lücke: Achteck -->
-  <section class="card">
-    <h2><span class="step-no">2</span> Das Achteck <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-3" data-tab="Das Achteck">
+    <h2><span class="step-no">2</span> Das Achteck <span class="chip">5 Minuten</span></h2>
     <div id="b2"></div>
     <p>Ein Achteck hat <strong>8 Ecken</strong> – wie ein Stoppschild. Schreib die richtigen Zahlen in die <strong>gelben Felder</strong>.</p>
     <p class="rule">Vieleck: so viele Runden wie Ecken.<br>Drehung = <strong>360 : Ecken</strong>.</p>
     <div id="hints2"></div>
   </section>
 
-  <!-- 3 · Puzzle: Animation -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Robo winkt – mit Schleife <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Robo winkt – mit Schleife">
+    <h2><span class="step-no">3</span> Robo winkt – mit Schleife <span class="chip">6 Minuten</span></h2>
     <p>Weißt du noch? Robo hat <strong>zwei Kostüme</strong>. Der Block <em>wechsle zum nächsten Kostüm</em> schaltet um.</p>
     <div class="robo-kostueme">
       <figure><span id="kost0"></span><figcaption>Kostüm 1: Arm unten</figcaption></figure>
@@ -142,9 +132,8 @@
     </div>
   </section>
 
-  <!-- 4 · Fehlerdetektiv: warte vergessen -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Fehlerdetektiv: Robo winkt nicht 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv: Robo winkt nicht 🔍 <span class="chip">5 Minuten</span></h2>
     <div id="b4"></div>
     <p>Jonas will, dass Robo 10-mal winkt. Klick auf ⚑ Start. Man sieht fast nichts!</p>
     <p><strong>Überleg:</strong> Hat Robo das Kostüm gewechselt?</p>
@@ -164,8 +153,7 @@
     <div id="hints4"></div>
   </section>
 
-  <!-- 5 · Vorhersagen: sage in der Schleife -->
-  <section class="card">
+  <section class="card" id="lern-6" data-tab="Was sagt Robo?">
     <h2><span class="step-no">5</span> Überleg: Was sagt Robo? <span class="chip">4 Minuten</span></h2>
     <div class="script-row">
       <figure><div id="skript5"></div></figure>
@@ -186,9 +174,8 @@
     </div>
   </section>
 
-  <!-- 6 · Fehlerdetektiv: falsche Anzahl -->
-  <section class="card">
-    <h2><span class="step-no">6</span> Fehlerdetektiv: das Zickzack 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-7" data-tab="Detektiv">
+    <h2><span class="step-no">6</span> Fehlerdetektiv: das Zickzack 🔍 <span class="chip">5 Minuten</span></h2>
     <div id="b6"></div>
     <p>Elif will ein Zickzack-Muster mit <strong>5 Spitzen</strong> malen – wie die graue Vorlage. Klick auf ⚑ Start.</p>
     <p>Stell dir die Detektiv-Fragen: Was <strong>soll</strong> passieren? Was <strong>passiert</strong>? <strong>Welche Zahl</strong> ist falsch?</p>
@@ -196,17 +183,49 @@
     <div id="hints6"></div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Der Stern <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Der Stern" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Der Stern <span class="chip">für Schnelle</span></h3>
     <p>Robo soll den grauen Stern malen. Er hat 5 Spitzen. Die Blöcke sind schon da – aber eine Zahl musst du selbst finden.</p>
     <div id="bplus"></div>
     <div id="hintsplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Robo spaziert" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Robo spaziert</h3>
+    <p>Robo soll zum Stern laufen und dabei mit dem Arm schwingen: In jeder Runde geht er <strong>20 Schritte</strong>,
+      wechselt das Kostüm und wartet kurz. Hol dir die Blöcke selbst. Wie viele Runden braucht er bis zum Stern?</p>
+    <div id="bspazier"></div>
+    <div id="hintsspazier"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Zauber-Sterne" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Zauber-Sterne</h3>
+    <p>Probier <em>wiederhole 8 mal: gehe 100, drehe dich ↻ um 135 Grad</em>. Was entsteht?
+      Und was passiert bei <em>wiederhole 9 mal … 160 Grad</em> oder <em>wiederhole 12 mal … 150 Grad</em>?</p>
+    <div id="bzauber"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Hol dir <em>Wenn ⚑ angeklickt wird</em> (<strong>Ereignisse</strong>) und <em>wiederhole 10 mal</em> (<strong>Steuerung</strong>).</li>
+      <li>In die Schleife: <em>wechsle zum nächsten Kostüm</em> (<strong>Aussehen</strong>) und <em>warte 0.5 Sekunden</em> (<strong>Steuerung</strong>).</li>
+      <li>Klick auf die grüne Flagge ⚑. Die Katze hat auch zwei Kostüme – sie läuft auf der Stelle.</li>
+    </ol>
+    <p class="note">In Scratch schreibst du eine Kommazahl mit <strong>Punkt</strong>: <em>0.5</em> statt <em>0,5</em>.
+      Bonus: Setz noch <em>gehe 10 er Schritt</em> in die Schleife. Dann läuft die Katze wirklich los.</p>
+  </section>
   </section>
 
   <section class="card merke">
@@ -218,39 +237,6 @@
       <li>Was in der Schleife steht, läuft in jeder Runde. Was darunter steht, läuft nur einmal – am Ende.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Hol dir <em>Wenn ⚑ angeklickt wird</em> (<strong>Ereignisse</strong>) und <em>wiederhole 10 mal</em> (<strong>Steuerung</strong>).</li>
-      <li>In die Schleife: <em>wechsle zum nächsten Kostüm</em> (<strong>Aussehen</strong>) und <em>warte 0.5 Sekunden</em> (<strong>Steuerung</strong>).</li>
-      <li>Klick auf die grüne Flagge ⚑. Die Katze hat auch zwei Kostüme – sie läuft auf der Stelle.</li>
-    </ol>
-    <p class="note">In Scratch schreibst du eine Kommazahl mit <strong>Punkt</strong>: <em>0.5</em> statt <em>0,5</em>.
-      Bonus: Setz noch <em>gehe 10 er Schritt</em> in die Schleife. Dann läuft die Katze wirklich los.</p>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Robo spaziert</h3>
-    <p>Robo soll zum Stern laufen und dabei mit dem Arm schwingen: In jeder Runde geht er <strong>20 Schritte</strong>,
-      wechselt das Kostüm und wartet kurz. Hol dir die Blöcke selbst. Wie viele Runden braucht er bis zum Stern?</p>
-    <div id="bspazier"></div>
-    <div id="hintsspazier"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Zauber-Sterne</h3>
-    <p>Probier <em>wiederhole 8 mal: gehe 100, drehe dich ↻ um 135 Grad</em>. Was entsteht?
-      Und was passiert bei <em>wiederhole 9 mal … 160 Grad</em> oder <em>wiederhole 12 mal … 150 Grad</em>?</p>
-    <div id="bzauber"></div>
-  </section>
-
-  <nav class="pager">
-    <a href="05-schleife.html">← Lektion 5: Die Schleife</a>
-    <a href="07-schleife-in-der-schleife.html">Lektion 7: Schleife in der Schleife →</a>
-  </nav>
 </main>
 
 <footer>
@@ -465,6 +451,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Bau das Skript: Flagge, Stift ein, wiederhole 8 mal – darin gehe 100 und drehe dich 135 Grad.";
     },
     ok: "✔ Ein Zauberstern! Robo ist genau dort angekommen, wo er losging." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k5-06", after: "ueben", nr: "5.6" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

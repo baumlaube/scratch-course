@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-06-alles-zusammen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 6">
+<nav class="path" aria-label="Lernpfad Klasse 6">
     <strong class="t">Klasse 6:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Alles zusammen: Schleifen und Fragen ineinander</h1>
     <div class="meta">
       <span class="chip">Klasse 6 · Lektion 6</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Jetzt setzt du zusammen, was du kannst: Ein <em>falls</em> steckt in einer Schleife, oder eine Schleife steckt in einem <em>falls</em>. So kann Robo in jeder Runde neu entscheiden. Genau so funktionieren Spiele. Heute baust du solche Schachteln und ordnest Struktogramme den passenden Skripten zu.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für diese Lektion</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -75,24 +76,16 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Du übst mit der <strong>Übungsbühne</strong> direkt hier im Browser. Sie funktioniert mit Maus und mit Finger.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Innen</span><span>Ein Block mit Lücke (Schleife, falls) nimmt andere Blöcke <strong>in sich</strong> auf. Zieh sie in die Lücke, bis die Markierung eingerückt ist.</span></li>
-      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> lässt Robo laufen. 👣 zeigt Runden und <span class="sb-val wahr">wahr</span> / <span class="sb-val falsch">falsch</span>.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Überleg -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Was steckt worin?">
     <h2><span class="step-no">1</span> Überleg: Was steckt worin? <span class="chip">4 Minuten</span></h2>
+    <p class="note">💡 <strong>Innen:</strong> Ein Block mit Lücke (Schleife, falls) nimmt andere Blöcke <strong>in sich</strong> auf. Zieh sie in die Lücke, bis die Markierung eingerückt ist.</p>
     <div class="script-row">
       <figure><div data-script='[["repeat",5,[["move",20],["if",["touch","rand"],[["right",180]]]]]]' data-small></div><figcaption>A: falls <strong>in</strong> der Schleife</figcaption></figure>
       <div style="flex:1;min-width:220px">
@@ -119,9 +112,8 @@
     </div>
   </section>
 
-  <!-- 2 · Puzzle: falls in der Schleife -->
-  <section class="card">
-    <h2><span class="step-no">2</span> Robo sucht hin und her <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-3" data-tab="Robo sucht hin und her">
+    <h2><span class="step-no">2</span> Robo sucht hin und her <span class="chip">6 Minuten</span></h2>
     <p>Robo läuft nach rechts. Der Stern liegt aber <strong>hinter</strong> ihm. Robo soll laufen, <strong>bis</strong> er den Stern findet – und am Rand umdrehen.</p>
     <div id="b2"></div>
     <ol class="howto">
@@ -131,9 +123,8 @@
     </ol>
   </section>
 
-  <!-- 3 · Puzzle: Schleife im falls -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Robo auf dem Trampolin <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Robo auf dem Trampolin">
+    <h2><span class="step-no">3</span> Robo auf dem Trampolin <span class="chip">6 Minuten</span></h2>
     <p>Steht Robo auf dem Trampolin (blau), hüpft er <strong>dreimal</strong>. Sonst sagt er „Kein Trampolin!“.</p>
     <div id="b3"></div>
     <ol class="howto">
@@ -144,16 +135,14 @@
     <p class="note">Die Bühne prüft dein Skript zweimal: einmal auf dem Trampolin und einmal daneben.</p>
   </section>
 
-  <!-- 4 · Zuordnen -->
-  <section class="card">
+  <section class="card" id="lern-5" data-tab="Struktogramm und Skript: Was gehört zusammen?">
     <h2><span class="step-no">4</span> Struktogramm und Skript: Was gehört zusammen? <span class="chip">6 Minuten</span></h2>
     <p>Im Struktogramm siehst du die Schachtelung genau: Was <strong>innen</strong> steht, ist eingerückt oder steht in einer Spalte.</p>
     <div id="zuordnen"></div>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Ben will Robo mit ◀ und ▶ steuern. Klick auf ⚑ Start und drück die Pfeiltasten (oder die Knöpfe): Robo rührt sich nicht.</p>
     <div id="b5"></div>
     <ol class="howto">
@@ -165,23 +154,52 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Merksatz -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="So funktioniert Schachtelung">
     <h2><span class="step-no">6</span> So funktioniert Schachtelung <span class="chip">2 Minuten</span></h2>
     <p class="rule"><strong>falls in der Schleife:</strong> Robo fragt in <strong>jeder Runde</strong> neu.<br>
       <strong>Schleife im falls:</strong> Die ganze Schleife läuft nur, wenn die Bedingung <strong>wahr</strong> ist.</p>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Drei Schachteln <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Drei Schachteln" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Drei Schachteln <span class="chip">für Schnelle</span></h3>
     <p>Robo läuft über die Bühne. Auf <strong>jedem</strong> Trampolin hüpft er zweimal. Dafür brauchst du drei Schachteln: Schleife – falls – Schleife.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Steuern in alle Richtungen" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Steuern in alle Richtungen</h3>
+    <p>Bau die Steuerung mit allen vier Pfeilen. Hol damit den Stern oben rechts – ohne die rote Wand zu berühren. Berührst du sie, musst du zurück zum Start.</p>
+    <div id="bvier"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Der Pfützen-Melder" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Der Pfützen-Melder</h3>
+    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. Bei jedem Schritt meldet er: „Platsch!“ im Wasser, sonst „Trocken.“
+      Du brauchst: Schleife außen, falls … sonst innen. Diesmal ohne Hilfe.</p>
+    <div id="bexp"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <p>Bau die Steuerung aus Schritt 5. Die brauchst du im Fangspiel.</p>
+    <ol class="howto">
+      <li><em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em>.</li>
+      <li>Darin vier <em>falls … , dann</em>. In die Sechsecke: <em>Taste Pfeil nach rechts gedrückt?</em> usw. (bei <strong>Fühlen</strong>).</li>
+      <li>In die falls: <em>ändere x um 5</em>, <em>ändere x um −5</em>, <em>ändere y um 5</em>, <em>ändere y um −5</em>. Klick auf ⚑ und steuere.</li>
+    </ol>
+    <p class="note">⌨️ Am iPad ohne Tastatur gibt es keine Pfeiltasten. Dann so: <em>falls Maustaste gedrückt?, dann</em> → darin <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze läuft zu deinem Finger.</p>
+  </section>
   </section>
 
   <section class="card merke">
@@ -193,37 +211,6 @@
       <li>Im Struktogramm erkennst du die Schachtelung am Einrücken und an den Spalten.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <p>Bau die Steuerung aus Schritt 5. Die brauchst du im Fangspiel.</p>
-    <ol class="howto">
-      <li><em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em>.</li>
-      <li>Darin vier <em>falls … , dann</em>. In die Sechsecke: <em>Taste Pfeil nach rechts gedrückt?</em> usw. (bei <strong>Fühlen</strong>).</li>
-      <li>In die falls: <em>ändere x um 5</em>, <em>ändere x um −5</em>, <em>ändere y um 5</em>, <em>ändere y um −5</em>. Klick auf ⚑ und steuere.</li>
-    </ol>
-    <p class="note">⌨️ Am iPad ohne Tastatur gibt es keine Pfeiltasten. Dann so: <em>falls Maustaste gedrückt?, dann</em> → darin <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze läuft zu deinem Finger.</p>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Steuern in alle Richtungen</h3>
-    <p>Bau die Steuerung mit allen vier Pfeilen. Hol damit den Stern oben rechts – ohne die rote Wand zu berühren. Berührst du sie, musst du zurück zum Start.</p>
-    <div id="bvier"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Der Pfützen-Melder</h3>
-    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. Bei jedem Schritt meldet er: „Platsch!“ im Wasser, sonst „Trocken.“
-      Du brauchst: Schleife außen, falls … sonst innen. Diesmal ohne Hilfe.</p>
-    <div id="bexp"></div>
-  </section>
-
-  <nav class="pager">
-    <a href="05-wiederhole-bis.html">← Lektion 5: Bis es passt: wiederhole bis</a>
-    <a href="07-projekt-fangspiel.html">Lektion 7: Projekt Fangspiel 1: Robo jagt Sterne →</a>
-  </nav>
 </main>
 
 <footer>
@@ -433,6 +420,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.";
     },
     ok: "✔ Pfützen-Melder fertig: Schleife außen, falls … sonst innen. Alles, was du in Klasse 6 gelernt hast, in einem Skript!" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k6-06", after: "ueben", nr: "6.6" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

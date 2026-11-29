@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-07-projekt-fangspiel" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 6">
+<nav class="path" aria-label="Lernpfad Klasse 6">
     <strong class="t">Klasse 6:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Projekt Fangspiel 1: Robo jagt Sterne</h1>
     <div class="meta">
       <span class="chip">Klasse 6 · Lektion 7</span>
@@ -63,7 +64,7 @@
     <p class="erklaerung">In den nächsten zwei Stunden baust du dein eigenes Spiel: Robo jagt Sterne. Du baust es Schritt für Schritt und probierst nach jedem Schritt aus, ob alles klappt. Heute geht es um die Steuerung: Robo fliegt dorthin, wohin du ihn lenkst. Am Ende der Stunde kannst du dein Spiel schon spielen.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für dieses Projekt</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -75,25 +76,18 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Heute und nächste Stunde baust du ein kleines Spiel – hier in der <strong>Übungsbühne</strong>.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Tasten</span><span>Am PC steuerst du mit den <strong>Pfeiltasten</strong>. Tipp vorher einmal auf die Bühne.</span></li>
-      <li><span class="badge basis">iPad</span><span>Ohne Tastatur hältst du die <strong>Knöpfe unter der Bühne</strong> ◀ ▲ ▼ ▶. Sie wirken genau wie die Tasten.</span></li>
-      <li><span class="badge basis">Testen</span><span>Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person baut, die andere testet. Nach jedem Schritt wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Der Plan -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Der Plan: Sternenjagd">
     <h2><span class="step-no">1</span> Der Plan: Sternenjagd <span class="chip">4 Minuten</span></h2>
+    <p class="note">💡 <strong>Tasten:</strong> Am PC steuerst du mit den <strong>Pfeiltasten</strong>. Tipp vorher einmal auf die Bühne.</p>
+    <p class="note">💡 <strong>iPad:</strong> Ohne Tastatur hältst du die <strong>Knöpfe unter der Bühne</strong> ◀ ▲ ▼ ▶. Sie wirken genau wie die Tasten.</p>
+    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
     <p>Robo fliegt durchs All und sammelt Sterne. So sehen die <strong>Spielregeln</strong> aus:</p>
     <div class="tbl-scroll"><table class="plain">
       <tr><th>heute</th><td>1. Robo fliegt mit den Pfeilen in alle Richtungen.<br>2. Berührt Robo einen Stern, ist er gefangen. Oben links zählt die Bühne mit: <strong>★ 3</strong>.</td></tr>
@@ -108,26 +102,23 @@
     <p class="fb" id="fb1"></p>
   </section>
 
-  <!-- 2 · rechts und links -->
-  <section class="card">
-    <h2><span class="step-no">2</span> Steuerung: rechts und links <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-3" data-tab="Steuerung: rechts und links">
+    <h2><span class="step-no">2</span> Steuerung: rechts und links <span class="chip">6 Minuten</span></h2>
     <p>Bau zwei Fragen in die Spielschleife: <em>Taste Pfeil nach rechts gedrückt?</em> und <em>Taste Pfeil nach links gedrückt?</em>
       Klick dann auf ⚑ und flieg zum Stern.</p>
     <div id="b2"></div>
     <p class="note">Bei <strong>▶</strong> wird x größer (+5). Bei <strong>◀</strong> wird x kleiner (−5).</p>
   </section>
 
-  <!-- 3 · hoch und runter -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Steuerung: hoch und runter <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Steuerung: hoch und runter">
+    <h2><span class="step-no">3</span> Steuerung: hoch und runter <span class="chip">5 Minuten</span></h2>
     <p>Rechts und links sind schon da. Bau noch zwei Fragen für <strong>▲</strong> und <strong>▼</strong> dazu. Dann flieg zum Stern oben rechts.</p>
     <div id="b3"></div>
     <p class="note">Hoch und runter ist <strong>y</strong>: hoch +5, runter −5.</p>
   </section>
 
-  <!-- 4 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Kai hat die Steuerung mit <em>falls … sonst</em> gebaut. Klick auf ⚑: Robo saust nach links, obwohl niemand drückt.</p>
     <div id="b4"></div>
     <ol class="howto">
@@ -139,17 +130,15 @@
     <div id="hints4"></div>
   </section>
 
-  <!-- 5 · Sterne fangen: Stand 1 -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Sterne fangen – dein Spiel, Stand 1 <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Sterne fangen – dein Spiel, Stand 1">
+    <h2><span class="step-no">5</span> Sterne fangen – dein Spiel, Stand 1 <span class="chip">6 Minuten</span></h2>
     <p>Jetzt ist die Steuerung fertig. Der Stern springt weg, sobald Robo ihn fängt – und die Bühne zählt mit. <strong>Fang 5 Sterne!</strong></p>
     <div id="b5"></div>
     <p><strong>Anpassen:</strong> Zu langsam? Tipp im Skript auf die Zahlen und mach Robo schneller, z. B. 8 statt 5 (und −8 statt −5).
       Probier aus, was sich gut spielt.</p>
   </section>
 
-  <!-- 6 · Die Spielschleife -->
-  <section class="card">
+  <section class="card" id="lern-7" data-tab="Die Spielschleife">
     <h2><span class="step-no">6</span> Die Spielschleife <span class="chip">3 Minuten</span></h2>
     <p class="rule">Fast jedes Spiel hat eine <strong>Spielschleife</strong>. Sie läuft das ganze Spiel lang.<br>
       In jeder Runde fragt sie: Welche Taste ist gedrückt? – und bewegt die Figur.</p>
@@ -174,18 +163,47 @@
     </div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Robo schaut, wohin er fliegt <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Robo schaut, wohin er fliegt" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Robo schaut, wohin er fliegt <span class="chip">für Schnelle</span></h3>
     <p>Fliegt Robo nach links, schaut er immer noch nach rechts. Ändere das: Bei ◀ soll er <em>setze Richtung auf −90 Grad</em>, bei ▶ <em>setze Richtung auf 90 Grad</em>.
       Dann fang 3 Sterne.</p>
     <div id="bplus"></div>
     <p class="note">Hier dreht sich Robo nur nach links und rechts – er steht nie auf dem Kopf. In Scratch heißt das <strong>Drehtyp links-rechts</strong>.</p>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Doppelt so viele Sterne" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Doppelt so viele Sterne</h3>
+    <p>Hier gibt es <strong>zwei</strong> Sterne. Fang 10! Die Steuerung baust du noch einmal selbst – wird es schon schneller?</p>
+    <div id="bzwei"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Steuern wie ein Auto" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Steuern wie ein Auto</h3>
+    <p>Andere Idee: ◀ und ▶ <strong>drehen</strong> Robo. ▲ lässt ihn <strong>vorwärts</strong> fliegen, in die Richtung, in die er schaut. Bau diese Steuerung und fang 5 Sterne.</p>
+    <div id="bauto"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Bau die Steuerung für die Katze: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → vier <em>falls</em> mit <em>Taste Pfeil … gedrückt?</em></li>
+      <li>Hol eine zweite Figur: unten rechts <strong>Figur wählen</strong> → den Stern <strong>Star</strong>.</li>
+      <li>Der Stern bekommt ein eigenes Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → <em>falls wird Figur1 berührt?, dann</em> → <em>gehe zu Zufallsposition</em>.</li>
+    </ol>
+    <p class="note">⌨️ Am iPad ohne Tastatur: <em>falls Maustaste gedrückt?, dann</em> → <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze fliegt zu deinem Finger.<br>
+      💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. Nächste Stunde lädst du es mit <strong>Datei → Von deinem Computer hochladen</strong>.</p>
+  </section>
   </section>
 
   <section class="card merke">
@@ -198,42 +216,12 @@
     </ul>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Bau die Steuerung für die Katze: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → vier <em>falls</em> mit <em>Taste Pfeil … gedrückt?</em></li>
-      <li>Hol eine zweite Figur: unten rechts <strong>Figur wählen</strong> → den Stern <strong>Star</strong>.</li>
-      <li>Der Stern bekommt ein eigenes Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → <em>falls wird Figur1 berührt?, dann</em> → <em>gehe zu Zufallsposition</em>.</li>
-    </ol>
-    <p class="note">⌨️ Am iPad ohne Tastatur: <em>falls Maustaste gedrückt?, dann</em> → <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze fliegt zu deinem Finger.<br>
-      💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. Nächste Stunde lädst du es mit <strong>Datei → Von deinem Computer hochladen</strong>.</p>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Doppelt so viele Sterne</h3>
-    <p>Hier gibt es <strong>zwei</strong> Sterne. Fang 10! Die Steuerung baust du noch einmal selbst – wird es schon schneller?</p>
-    <div id="bzwei"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Steuern wie ein Auto</h3>
-    <p>Andere Idee: ◀ und ▶ <strong>drehen</strong> Robo. ▲ lässt ihn <strong>vorwärts</strong> fliegen, in die Richtung, in die er schaut. Bau diese Steuerung und fang 5 Sterne.</p>
-    <div id="bauto"></div>
-  </section>
-
   <details class="card">
     <summary><strong>Für Lehrkräfte</strong></summary>
     <p>Die Übungsbühne zählt die gefangenen Sterne selbst (★ oben links). So kommt das Spiel ohne Variablen aus – die kommen erst in Klasse 7.
       Im echten Scratch gibt es diesen Zähler nicht; dort springt der Stern nur weg.</p>
     <p>Lektion 8 beginnt mit dem fertigen Stand 1 in der Bühne. Wer heute nicht fertig wird, verliert also nichts.</p>
   </details>
-
-  <nav class="pager">
-    <a href="06-alles-zusammen.html">← Lektion 6: Alles zusammen</a>
-    <a href="08-fangspiel-fertig.html">Lektion 8: Projekt Fangspiel 2: Meteore und Ziel →</a>
-  </nav>
 </main>
 
 <footer>
@@ -395,6 +383,11 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["if"], ["keypressed", "rechts"], ["keypressed", "links"], ["keypressed", "oben"], ["right", 5], ["left", 5], ["move", 5]],
     check(tr) { return tr.gefangen >= 5 ? true : null; },
     ok: "✔ 5 Sterne mit Auto-Steuerung! Drehen und vorwärts – so steuert man auch Raumschiffe in vielen Spielen." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k6-07", after: "ueben", nr: "6.7" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

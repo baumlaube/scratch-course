@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-07-schleife-in-der-schleife" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 </head>
 <body>
 
@@ -39,7 +40,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 5">
+<nav class="path" aria-label="Lernpfad Klasse 5">
     <strong class="t">Klasse 5:</strong>
     <ol>
       <li class="done"><a href="01-programmieren.html" title="1 · Was ist Programmieren?">1</a></li>
@@ -53,7 +54,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Schleife in der Schleife – Robo malt eine Blume</h1>
     <div class="meta">
       <span class="chip">Klasse 5 · Lektion 7</span>
@@ -62,7 +63,7 @@
     <p class="erklaerung">Eine Schleife kann auch in einer anderen Schleife stecken. Dann wird es spannend: Aus einem Quadrat wird eine ganze Blume. Heute lernst du, wie oft ein Block dann läuft. Und du baust schöne Muster mit nur wenigen Blöcken.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für diese Lektion</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -74,25 +75,16 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Du übst mit der <strong>Übungsbühne</strong> direkt hier im Browser. Sie funktioniert mit Maus und mit Finger.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Ziehen</span><span>Zieh Blöcke von <em>Blöcke</em> nach <em>Skript</em>. Tippen geht auch: Dann hängt der Block unten dran.</span></li>
-      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> lässt Robo laufen. 🐢 ist die Zeitlupe, 👣 geht Block für Block.</span></li>
-      <li><span class="badge basis">Vorlage</span><span>Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Zählen -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="Wie oft sagt Robo „Hallo!“?">
     <h2><span class="step-no">1</span> Überleg: Wie oft sagt Robo „Hallo!“? <span class="chip">5 Minuten</span></h2>
+    <p class="note">💡 <strong>Vorlage:</strong> Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["repeat",4,[["repeat",3,[["say","Hallo!",0.5]]]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -116,8 +108,7 @@
     </div>
   </section>
 
-  <!-- 2 · Zuschauen: Blume -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Die Blume aus Quadraten">
     <h2><span class="step-no">2</span> Die Blume aus Quadraten <span class="chip">6 Minuten</span></h2>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["repeat",6,[["repeat",4,[["move",70],["right",90]]],["right",60]]]]' data-small></div></figure>
@@ -157,26 +148,23 @@
     </div>
   </section>
 
-  <!-- 3 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">3</span> Bau die Blume selbst <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-4" data-tab="Bau die Blume selbst">
+    <h2><span class="step-no">3</span> Bau die Blume selbst <span class="chip">6 Minuten</span></h2>
     <div id="b3"></div>
     <p>Zieh die Blöcke ins Skript. Fang mit der <strong>äußeren</strong> Schleife an. Dann kommt die innere Schleife <strong>in</strong> die äußere.</p>
     <p class="note">Achte auf den blauen Strich: Er zeigt, in welche Schleife der Block kommt.</p>
     <div id="hints3"></div>
   </section>
 
-  <!-- 4 · Lücke: Windrad -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Das Windrad aus Dreiecken <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Das Windrad aus Dreiecken">
+    <h2><span class="step-no">4</span> Das Windrad aus Dreiecken <span class="chip">5 Minuten</span></h2>
     <div id="b4"></div>
     <p>Die innere Schleife malt ein Dreieck. Robo soll <strong>8 Dreiecke</strong> rundherum malen. Schreib die Zahlen in die <strong>gelben Felder</strong>.</p>
     <div id="hints4"></div>
   </section>
 
-  <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv: die Fahnenkette 🔍 <span class="badge basis">Basis</span> <span class="chip">6 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv: die Fahnenkette 🔍 <span class="chip">6 Minuten</span></h2>
     <div id="b5"></div>
     <p>Kai will eine Kette aus <strong>4 Fahnen</strong> malen – wie die graue Vorlage. Klick auf ⚑ Start. Robo malt Chaos!</p>
     <p><strong>Die Detektiv-Fragen:</strong></p>
@@ -189,17 +177,48 @@
     <div id="hints5"></div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Die große Blume <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">5 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Die große Blume" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Die große Blume <span class="chip">für Schnelle</span></h3>
     <p>Diese Blume hat <strong>12 Quadrate</strong>. Bau sie selbst. Zwei Zahlen musst du ändern – welche?</p>
     <div id="bplus"></div>
     <div id="hintsplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">5 Minuten</span></h2>
-    <div id="quiz"></div>
+    <section id="ueb-3" data-tab="★ Die Bienenwaben-Blume" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Die Bienenwaben-Blume</h3>
+    <p>Diesmal malt die innere Schleife ein <strong>Sechseck</strong>. Robo malt 6 Sechsecke rundherum. Hol dir die Blöcke selbst.</p>
+    <div id="bwabe"></div>
+    <div id="hintswabe"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="★ Deine eigene Blume" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Deine eigene Blume</h3>
+    <p>Hier malt die innere Schleife fast einen Kreis. Probier es aus. Dann ändere die Zahlen:
+      mehr Kreise, größere Kreise, andere Drehung. Welche Blume gefällt dir am besten?</p>
+    <div id="bkreis"></div>
+    </section>
+
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Unten links auf <strong>Erweiterung hinzufügen</strong> klicken und <strong>Malstift</strong> wählen.</li>
+      <li>Bau die Blume nach: zwei Blöcke <em>wiederhole … mal</em> (<strong>Steuerung</strong>), einer im anderen.</li>
+      <li>Klick auf die grüne Flagge ⚑. Probier dann andere Zahlen: 8 Quadrate? 10 Fünfecke?</li>
+    </ol>
+    <p class="note">Damit die Katze immer in der Mitte anfängt, setz unter die Flagge: <em>lösche alles</em>, <em>gehe zu x: 0 y: 0</em>
+      und <em>setze Richtung auf 90 Grad</em>.</p>
+  </section>
   </section>
 
   <section class="card merke">
@@ -211,38 +230,6 @@
       <li>Blume: Die innere Schleife malt die Form. Die äußere sagt, wie viele. Danach drehen: <strong>360 : Anzahl</strong>.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Unten links auf <strong>Erweiterung hinzufügen</strong> klicken und <strong>Malstift</strong> wählen.</li>
-      <li>Bau die Blume nach: zwei Blöcke <em>wiederhole … mal</em> (<strong>Steuerung</strong>), einer im anderen.</li>
-      <li>Klick auf die grüne Flagge ⚑. Probier dann andere Zahlen: 8 Quadrate? 10 Fünfecke?</li>
-    </ol>
-    <p class="note">Damit die Katze immer in der Mitte anfängt, setz unter die Flagge: <em>lösche alles</em>, <em>gehe zu x: 0 y: 0</em>
-      und <em>setze Richtung auf 90 Grad</em>.</p>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Die Bienenwaben-Blume</h3>
-    <p>Diesmal malt die innere Schleife ein <strong>Sechseck</strong>. Robo malt 6 Sechsecke rundherum. Hol dir die Blöcke selbst.</p>
-    <div id="bwabe"></div>
-    <div id="hintswabe"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Deine eigene Blume</h3>
-    <p>Hier malt die innere Schleife fast einen Kreis. Probier es aus. Dann ändere die Zahlen:
-      mehr Kreise, größere Kreise, andere Drehung. Welche Blume gefällt dir am besten?</p>
-    <div id="bkreis"></div>
-  </section>
-
-  <nav class="pager">
-    <a href="06-schleifen-ueben.html">← Lektion 6: Schleifen üben</a>
-    <a href="08-mein-projekt.html">Lektion 8: Mein Projekt →</a>
-  </nav>
 </main>
 
 <footer>
@@ -434,6 +421,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Für eine Blume brauchst du eine Schleife in der Schleife.";
     },
     ok: "✔ Deine eigene Blume! Ändere die Zahlen und probier weiter." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k5-07", after: "ueben", nr: "5.7" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>

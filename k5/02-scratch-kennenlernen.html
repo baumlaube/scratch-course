@@ -22,11 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-02-scratch-kennenlernen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=36b4dd2819"></script>
-<script src="../assets/buehne.js?v=a89a39db39"></script>
+<script src="../assets/register.js?v=7466e87fcb"></script>
+<script src="../assets/buehne.js?v=77854bf44b"></script>
 <style>
   .skizze { width: 100%; max-width: 640px; height: auto; display: block; margin: 10px 0; }
   .legende { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 6px 16px; }
@@ -45,7 +46,7 @@
 </header>
 
 <main class="wrap">
-  <nav class="path" aria-label="Lernpfad Klasse 5">
+<nav class="path" aria-label="Lernpfad Klasse 5">
     <strong class="t">Klasse 5:</strong>
     <ol>
       <li class="done"><a href="01-programmieren.html" title="1 · Was ist Programmieren?">1</a></li>
@@ -59,7 +60,7 @@
     </ol>
   </nav>
 
-  <section class="hero">
+<section class="hero">
     <h1>Scratch kennenlernen – Robo bekommt Blöcke</h1>
     <div class="meta">
       <span class="chip">Klasse 5 · Lektion 2</span>
@@ -68,7 +69,7 @@
     <p class="erklaerung">Scratch ist ein Programm, mit dem du selbst programmierst. Du setzt Befehle zusammen wie Puzzleteile. Heute lernst du, wo in Scratch was ist, und baust dein erstes kleines Skript. Und du erfährst, warum jedes Skript einen Startblock braucht.</p>
   </section>
 
-  <details class="card woerter">
+<details class="card woerter">
     <summary>📖 Scratch-Wörter für diese Lektion</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
@@ -82,8 +83,10 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card" id="lern-info" data-tab="Die Übungsbühne">
+    <h2><span class="step-no">ℹ</span> Die Übungsbühne</h2>
     <p class="lead">Du übst mit der <strong>Übungsbühne</strong> direkt hier im Browser. Sie funktioniert mit Maus und mit Finger.</p>
     <ul class="tasks">
       <li><span class="badge basis">Ziehen</span><span>Zieh Blöcke von <em>Blöcke</em> nach <em>Skript</em>. Tippen geht auch: Dann hängt der Block unten dran.</span></li>
@@ -94,13 +97,12 @@
     <p class="note">Die Übungsbühne stellt Robo vor jedem Start an den Anfang zurück. Das echte Scratch macht das nicht – dazu am Ende mehr.</p>
   </section>
 
-  <section class="card wdh">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
-  <!-- 1 · Die Oberfläche -->
-  <section class="card">
+  <section class="card" id="lern-2" data-tab="So sieht Scratch aus">
     <h2><span class="step-no">1</span> So sieht Scratch aus <span class="chip">6 Minuten</span></h2>
     <p class="lead">Eine einfache Skizze. Das echte Scratch ist bunter – aber die Teile sind an denselben Stellen.</p>
     <svg class="skizze" viewBox="0 0 640 380" role="img" aria-label="Skizze von Scratch: links die Blockpalette, in der Mitte der Skriptbereich, rechts oben die Bühne mit grüner Flagge, rechts unten die Figuren">
@@ -153,8 +155,7 @@
     <p class="fb" id="fb1"></p>
   </section>
 
-  <!-- 2 · Der Startblock -->
-  <section class="card">
+  <section class="card" id="lern-3" data-tab="Der Startblock">
     <h2><span class="step-no">2</span> Der Startblock <span class="chip">5 Minuten</span></h2>
     <p>Kai hat nur diesen einen Block in sein Skript gezogen:</p>
     <div data-script='[["move",200]]' data-small></div>
@@ -173,8 +174,7 @@
     </div>
   </section>
 
-  <!-- 3 · Zuschauen -->
-  <section class="card">
+  <section class="card" id="lern-4" data-tab="Schritt für Schritt zuschauen">
     <h2><span class="step-no">3</span> Schritt für Schritt zuschauen <span class="chip">3 Minuten</span></h2>
     <div data-script='["flag",["say","Hallo! Ich bin Robo.",2],["move",200]]' data-small></div>
     <p><strong>Überleg:</strong> Was macht Robo zuerst?</p>
@@ -190,26 +190,23 @@
     </div>
   </section>
 
-  <!-- 4 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Dein erstes Skript <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-5" data-tab="Dein erstes Skript">
+    <h2><span class="step-no">4</span> Dein erstes Skript <span class="chip">5 Minuten</span></h2>
     <div id="b4"></div>
     <p>Robo soll zum <strong>ersten Stern</strong> in der Mitte gehen, dort <strong>„Hallo!“</strong> sagen und dann zum <strong>zweiten Stern</strong> weiterlaufen.
       Zieh die Blöcke ins Skript – in der richtigen Reihenfolge.</p>
   </section>
 
-  <!-- 5 · Lücke -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Wie weit bis zum Stern? <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-6" data-tab="Wie weit bis zum Stern?">
+    <h2><span class="step-no">5</span> Wie weit bis zum Stern? <span class="chip">5 Minuten</span></h2>
     <div id="b5"></div>
     <p>Schreib die richtige Zahl in das <strong>gelbe Feld</strong>, damit Robo genau auf dem Stern stehen bleibt.</p>
     <p class="note">Tipp: Die Bühne hat Kästchen. Ein Kästchen ist <strong>40 Schritte</strong> breit.</p>
     <div id="hints5"></div>
   </section>
 
-  <!-- 6 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">6</span> Fehlerdetektiv 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="lern-7" data-tab="Detektiv">
+    <h2><span class="step-no">6</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <div id="b6"></div>
     <p>Elif will: Robo läuft zum Stern und sagt <strong>dort</strong> „Geschafft!“. Klick auf ⚑ Start. Was ist anders?</p>
     <p><strong>Die Detektiv-Fragen:</strong></p>
@@ -222,29 +219,36 @@
     <div id="hints6"></div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Drei Sterne <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Drei Sterne" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Drei Sterne <span class="chip">für Schnelle</span></h3>
     <p>Robo soll zu <strong>jedem</strong> der drei Sterne laufen. Bei jedem Stern sagt er „Hallo!“. Hol dir die Blöcke selbst – du darfst sie mehrmals nehmen.</p>
     <div id="bplus"></div>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
-    <div id="quiz"></div>
-  </section>
+    <section id="ueb-3" data-tab="★ Robo stellt sich vor" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Robo stellt sich vor</h3>
+    <p>Ändere, was Robo sagt: Tipp in das weiße Feld im sage-Block und schreib deinen eigenen Satz. Wie lange soll Robo sprechen?</p>
+    <div id="bfrei"></div>
+    </section>
 
-  <section class="card merke">
-    <h2>Merke</h2>
-    <ul>
-      <li>Scratch hat eine <strong>Blockpalette</strong> (links), einen <strong>Skriptbereich</strong> (Mitte) und eine <strong>Bühne</strong> mit der <strong>Figur</strong> (rechts).</li>
-      <li>Ein <strong>Skript</strong> sind Blöcke, die zusammenhängen. Es läuft von oben nach unten.</li>
-      <li>Ganz oben steht der <strong>Startblock</strong> <em>Wenn ⚑ angeklickt wird</em>. Ohne ihn passiert nichts.</li>
-    </ul>
-  </section>
+    <section id="ueb-4" data-tab="★ Geht es auch ohne Flagge?" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Geht es auch ohne Flagge?</h3>
+    <p>Klick im echten Scratch <strong>direkt</strong> auf einen Block im Skriptbereich – ohne Flagge. Was passiert?
+      Und was passiert, wenn du <strong>zwei</strong> Skripte mit Startblock baust und dann auf ⚑ klickst?</p>
+    </section>
 
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
+    <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Links auf <strong>Ereignisse</strong> (gelb) tippen. <em>Wenn ⚑ angeklickt wird</em> in den Skriptbereich ziehen.</li>
@@ -255,24 +259,16 @@
       Zurückholen kannst du sie, indem du sie auf der Bühne mit dem Finger oder der Maus wegziehst.
       Am iPad läuft Scratch im Browser (Safari) – ohne App und ohne Konto.</p>
   </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Robo stellt sich vor</h3>
-    <p>Ändere, was Robo sagt: Tipp in das weiße Feld im sage-Block und schreib deinen eigenen Satz. Wie lange soll Robo sprechen?</p>
-    <div id="bfrei"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Geht es auch ohne Flagge?</h3>
-    <p>Klick im echten Scratch <strong>direkt</strong> auf einen Block im Skriptbereich – ohne Flagge. Was passiert?
-      Und was passiert, wenn du <strong>zwei</strong> Skripte mit Startblock baust und dann auf ⚑ klickst?</p>
   </section>
 
-  <nav class="pager">
-    <a href="01-programmieren.html">← Lektion 1: Was ist Programmieren?</a>
-    <a href="03-befehle-der-reihe-nach.html">Lektion 3: Befehle der Reihe nach →</a>
-  </nav>
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Scratch hat eine <strong>Blockpalette</strong> (links), einen <strong>Skriptbereich</strong> (Mitte) und eine <strong>Bühne</strong> mit der <strong>Figur</strong> (rechts).</li>
+      <li>Ein <strong>Skript</strong> sind Blöcke, die zusammenhängen. Es läuft von oben nach unten.</li>
+      <li>Ganz oben steht der <strong>Startblock</strong> <em>Wenn ⚑ angeklickt wird</em>. Ohne ihn passiert nichts.</li>
+    </ul>
+  </section>
 </main>
 
 <footer>
@@ -417,6 +413,11 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!say", "Ich heiße Robo.", 2], ["!say", "Und du?", 2]],
     check(tr) { return tr.says.join("") !== "Ich heiße Robo.Und du?" ? true : "Robo sagt noch die alten Sätze. Tipp in das weiße Feld und ändere den Text."; },
     ok: "✔ Robo spricht jetzt deine Sätze!" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k5-02", after: "ueben", nr: "5.2" });
+  window.Register.frei(document.getElementById("ueben"));
+
 });
 </script>
 </body>
