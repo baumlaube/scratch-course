@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wertzuweisung · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 3 im Scratch-Lernpfad Klasse 8: Wertzuweisung. Robo rechnet mit deinen Antworten – an der Kino-Kasse und beim Einkaufen. Erst rechts rechnen, dann speichern.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/03-wertzuweisung.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/03-wertzuweisung.html">
+<meta property="og:title" content="Wertzuweisung · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 3 im Scratch-Lernpfad Klasse 8: Wertzuweisung. Robo rechnet mit deinen Antworten – an der Kino-Kasse und beim Einkaufen. Erst rechts rechnen, dann speichern.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=6a3047280b">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-03-wertzuweisung" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=aa90d5c67d"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="now"><span title="3 · Wertzuweisung" aria-current="step">3</span></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="soon"><span title="5 · Rätselspiel – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Die Kulisse als Spielfeld – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Quiz und der erste eigene Block – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Projekt: Tic-Tac-Toe – in Arbeit">8</span></li>
+      <li class="soon"><span title="9 · Projekt: Tic-Tac-Toe, Teil 2 – in Arbeit">9</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Wertzuweisung: Robo rechnet mit</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 3</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">An der Kasse tippt die Verkäuferin ein, wie viele Karten du willst, und die Kasse rechnet den Preis aus. Genau das macht heute Robo: Er rechnet mit deiner Antwort und speichert das Ergebnis in einer Variable. Das heißt <strong>Wertzuweisung</strong>. Wichtig ist dabei die Reihenfolge: Erst wird gerechnet, dann gespeichert. Wer das verstanden hat, findet viele Rechenfehler in Programmen sofort.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Wertzuweisung <small>die Wertzuweisungen</small></th><td>Eine Variable bekommt einen Wert: <em>setze Preis auf …</em></td></tr>
+      <tr><th class="wort">der Ausdruck <small>die Ausdrücke</small></th><td>Eine Rechnung im Feld, z. B. <em>(Antwort) * (8)</em>. Scratch rechnet sie aus.</td></tr>
+      <tr><th class="wort">überschreiben <small>es überschreibt</small></th><td>Der neue Wert ersetzt den alten. Der alte ist weg.</td></tr>
+      <tr><th class="wort">die Summe <small>die Summen</small></th><td>Das Ergebnis, wenn man Zahlen zusammenzählt.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Erst rechnen, dann speichern">
+    <h2><span class="step-no">1</span> Erst rechnen, dann speichern <span class="chip">5 Minuten</span></h2>
+    <p>Eine Kinokarte kostet 8 Euro. Robo fragt, wie viele Karten du willst:</p>
+    <div data-script='["flag",["ask","Wie viele Karten?"],["setvar","Preis",["mul",["answer"],8]],["say",["join",["var","Preis"]," Euro"],2]]' data-small></div>
+    <p><strong>Überleg:</strong> Du tippst 3. Welchen Wert hat <em>Preis</em> danach?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">38</button>
+      <button type="button" class="choice">24</button>
+      <button type="button" class="choice">3</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="probe1" hidden>
+      <p>Prüf nach: Klick auf ⚑ Start und tipp eine Zahl ein. Die Werte-Tabelle zeigt, was in <em>Preis</em> landet.</p>
+      <div id="b1"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Die Kino-Kasse">
+    <h2><span class="step-no">2</span> Die Kino-Kasse <span class="chip">6 Minuten</span></h2>
+    <p>Bau die Kino-Kasse nach. Der Ausdruck <em>(Antwort) * (8)</em> kommt in das Feld von <em>setze Preis auf</em>.</p>
+    <p class="note">💡 Runde Blöcke kommen von innen nach außen zusammen: erst <em>Antwort</em> in das linke Feld von <em>* (8)</em>, dann das Ganze in <em>setze</em>. Unter dem Antwortfeld kannst du eine Zahl auch antippen.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Werte verfolgen" data-wait="„Weiter“ kommt, wenn die Tabelle stimmt.">
+    <h2><span class="step-no">3</span> Werte verfolgen <span class="chip">6 Minuten</span></h2>
+    <p>Kai und Elif spielen. Ihre Punkte stehen in zwei Variablen. <strong>Überleg:</strong> Welche Werte stehen nach jedem Block da? Rechne immer zuerst die rechte Seite mit den Werten aus der Zeile darüber aus.</p>
+    <div class="script-row">
+      <figure><div data-script='["flag",["setvar","Kai",5],["setvar","Elif",["add",["var","Kai"],3]],["setvar","Kai",["mul",["var","Elif"],2]],["setvar","Elif",["sub",["var","Kai"],["var","Elif"]]]]' data-small></div></figure>
+      <div style="flex:1;min-width:240px">
+        <div class="tbl-scroll"><table class="plain wt" id="wt3"></table></div>
+        <p><button type="button" class="btn" id="pruef3">Prüfen</button></p>
+        <p class="fb" id="fb3"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Sich selbst überschreiben">
+    <h2><span class="step-no">4</span> Sich selbst überschreiben <span class="chip">4 Minuten</span></h2>
+    <p>Eine Variable darf auch in ihrem eigenen Ausdruck stehen: <span data-script='[["setvar","Punkte",["add",["var","Punkte"],1]]]' data-small class="sb-inline"></span></p>
+    <p><strong>Überleg:</strong> <em>Punkte</em> ist gerade 4. Welchen Wert hat <em>Punkte</em> danach?</p>
+    <div class="choices" id="pred4">
+      <button type="button" class="choice">1</button>
+      <button type="button" class="choice">Das geht nicht.</button>
+      <button type="button" class="choice">5</button>
+    </div>
+    <p class="fb" id="fb4"></p>
+    <div id="probe4" hidden>
+      <p>Schau mit 👣 zu, wie sich <em>Punkte</em> in jeder Runde selbst überschreibt.</p>
+      <div id="b4"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Kasse vergisst <span class="chip">7 Minuten</span></h2>
+    <p>Elif kauft drei Dinge. Robo fragt dreimal nach dem Preis und soll alles zusammenzählen. Klick auf ⚑ Start und tipp z. B. 2, 5 und 3 an.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Was <strong>soll</strong> Robo bei 2, 5 und 3 sagen?</li>
+      <li>Was sagt er <strong>wirklich</strong>? Schau in die Werte-Tabelle: Was passiert mit <em>Summe</em> in jeder Runde?</li>
+      <li>Welcher <strong>Ausdruck</strong> ist falsch?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="So geht Wertzuweisung">
+    <h2><span class="step-no">6</span> So geht Wertzuweisung <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Bei <em>setze … auf (Ausdruck)</em> rechnet Scratch <strong>zuerst</strong> den Ausdruck aus.<br>
+      <strong>Dann</strong> landet das Ergebnis in der Variable. Der alte Wert ist überschrieben.<br>
+      Zum Zusammenzählen: <em>setze Summe auf (Summe + Antwort)</em> – oder kurz <em>ändere Summe um (Antwort)</em>.</p>
+    <p>Im Struktogramm schreibt man eine Wertzuweisung mit einem Pfeil nach links:</p>
+    <div class="nsd" aria-label="Struktogramm: Summe bekommt den Wert Summe plus Antwort"><div class="nsd-row">Summe ← Summe + Antwort</div></div>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Der Pizza-Teiler" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Der Pizza-Teiler <span class="chip">für Schnelle</span></h3>
+    <p>Eine große Pizza hat 12 Stücke. Robo fragt, wie viele ihr seid, speichert in <em>Stücke</em>, wie viel jeder bekommt, und sagt es. Bau das Skript ohne Hilfe.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Mal drei" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Mal drei, mal drei, mal drei</h3>
+    <p>Trag nach jeder Zeile den Wert von <em>Zahl</em> ein.</p>
+    <div class="script-row">
+      <figure><div data-script='["flag",["setvar","Zahl",1],["repeat",3,[["setvar","Zahl",["mul",["var","Zahl"],3]]]]]' data-small></div></figure>
+      <div style="flex:1;min-width:240px">
+        <div class="tbl-scroll"><table class="plain wt" id="wtU"></table></div>
+        <p><button type="button" class="btn" id="pruefU">Prüfen</button></p>
+        <p class="fb" id="fbU"></p>
+      </div>
+    </div>
+    </section>
+
+    <section id="ueb-3" data-tab="★ Werte tauschen" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Werte tauschen</h3>
+    <p>Kai hat 3 Punkte, Elif hat 8. Die beiden wollen tauschen. Mit <em>setze Kai auf (Elif)</em> und <em>setze Elif auf (Kai)</em> klappt es nicht – probier es aus! Mit der Hilfsvariable <em>Merker</em> geht es.</p>
+    <div id="bexp"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Klick bei <strong>Variablen</strong> auf <strong>Neue Variable</strong> und nenn sie <em>Preis</em>.</li>
+      <li>Bau die Kino-Kasse: <em>frage (Wie viele Karten?) und warte</em>, dann <em>setze Preis auf ( )</em> mit <em>( ) * ( )</em> aus den Operatoren, darin <em>Antwort</em> und 8.</li>
+      <li>Klick auf ⚑ und tipp 4 ein. Auf der Bühne zeigt die Variablen-Anzeige jetzt 32.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Eine <strong>Wertzuweisung</strong> gibt einer Variable einen Wert: <em>setze … auf (Ausdruck)</em>.</li>
+      <li>Erst wird der <strong>Ausdruck</strong> ausgerechnet, dann gespeichert. Der alte Wert ist weg.</li>
+      <li><em>setze Punkte auf (Punkte + 1)</em> rechnet mit dem alten Wert – wie <em>ändere Punkte um 1</em>.</li>
+      <li>Im Struktogramm: <strong>Summe ← Summe + Antwort</strong>.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Robo kann jetzt rechnen. Nächste Stunde vergleicht er Zahlen – und du lernst, wie man ein Programm richtig testet: <a href="04-vergleich.html">Lektion 4: Größer, kleiner, gleich</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  const pos = (tr, op) => tr.script.findIndex((n) => n.op === op);
+  const isNum = (v) => String(v).trim() !== "" && !Number.isNaN(Number(String(v).replace(",", ".")));
+  const N = (v) => Number(String(v).replace(",", "."));
+  const zeig = (el, text, gut) => { el.className = "fb show " + (gut ? "ok" : "hint"); el.innerHTML = text; };
+  const zeigeBuehne = (id, b) => { $(id).hidden = false; b.el.dispatchEvent(new Event("resize")); };
+
+  /** Werte-Tabelle zum Ausfüllen: zeilen = [[Blocktext, Wert je Variable …]]; Wert {fest: v} wird nur gezeigt */
+  function wertetabelle(id, vars, zeilen, knopf, fb, tipps, fertig) {
+    const t = $(id);
+    t.innerHTML = `<tr><th>Block</th>${vars.map((v) => `<th>${v}</th>`).join("")}</tr>`
+      + zeilen.map(([txt, ...w], i) => `<tr><td>${txt}</td>${w.map((x, j) => `<td>${x && x.fest !== undefined ? `<strong>${x.fest}</strong>`
+        : `<input inputmode="numeric" autocomplete="off" data-i="${i}" data-j="${j}" aria-label="${vars[j]} nach Zeile ${i + 1}">`}</td>`).join("")}</tr>`).join("");
+    $(knopf).addEventListener("click", () => {
+      let falsch = 0, erst = null;
+      t.querySelectorAll("input").forEach((inp) => {
+        const soll = zeilen[+inp.dataset.i][+inp.dataset.j + 1];
+        const gut = Number(inp.value.replace(",", ".").replace("−", "-")) === soll && inp.value.trim() !== "";
+        inp.classList.toggle("richtig", gut); inp.classList.toggle("falsch", !gut);
+        if (!gut) { falsch++; if (erst === null) erst = +inp.dataset.i; }
+      });
+      if (!falsch) zeig($(fb), "✔ Alles richtig!", true);
+      else zeig($(fb), `Noch ${falsch} Feld${falsch === 1 ? "" : "er"} falsch (rot). ${tipps(erst)}`, false);
+      if (fertig && !falsch) fertig();
+    });
+  }
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Robo fragt zweimal. Du tippst 5, dann 8. Was liefert <em>Antwort</em> danach?", options: ["8", "5", "13"], right: 0,
+      miss: [null, "5 war die erste Eingabe. Sie ist schon überschrieben.", "<em>Antwort</em> zählt nicht zusammen."],
+      why: "<em>Antwort</em> liefert immer die letzte Eingabe." },
+    { q: "Was kommt in einem Programm <strong>zuerst</strong>?", options: ["die Eingabe", "die Ausgabe", "egal"], right: 0,
+      miss: [null, "Ohne Eingabe gibt es noch nichts zum Ausgeben.", "Nein – erst fragen, dann antworten. Sonst sagt Robo „Hallo“ ohne Namen."],
+      why: "EVA: Eingabe, Verarbeitung, Ausgabe." },
+  ]);
+
+  /* 1 · Erst rechnen, dann speichern */
+  const b1 = B.create($("b1"), { mode: "lesen", wertetabelle: true, variablen: { Preis: 0 }, antwortKnoepfe: ["1", "2", "3", "4"], start: S0,
+    script: ["flag", ["ask", "Wie viele Karten?"], ["setvar", "Preis", ["mul", ["answer"], 8]], ["say", ["join", ["var", "Preis"], " Euro"], 2]] });
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Scratch hängt hier nichts aneinander. Das Mal-Zeichen rechnet: 3 · 8.", null, "3 ist deine Antwort. Gespeichert wird aber das Ergebnis der Rechnung."],
+    why: "Scratch rechnet zuerst 3 · 8 = 24 aus. Erst dann landet 24 in <em>Preis</em>.",
+    onDone: () => zeigeBuehne("probe1", b1) });
+
+  /* 2 · Kino-Kasse bauen */
+  B.create($("b2"), { mode: "puzzle", wertetabelle: true, variablen: { Preis: 0 }, antwortKnoepfe: ["2", "3", "5"], start: S0, script: ["!flag"],
+    palette: [["say", ["join", ["var", "Preis"], " Euro"], 2], ["answer"], ["setvar", "Preis", ""], ["ask", "Wie viele Karten?"], ["mul", "", 8]],
+    check(tr) {
+      if (!tr.fragen.length) return "Robo fragt nicht. Es fehlt die Eingabe.";
+      const iS = pos(tr, "setvar"), iA = pos(tr, "ask"), iO = pos(tr, "say");
+      if (iS >= 0 && iS < iA) return "<em>setze</em> steht vor der Frage. Da gibt es noch keine Antwort zum Rechnen.";
+      if (iO >= 0 && iO < iS) return "Robo sagt den Preis, bevor er ihn ausgerechnet hat. Erst rechnen, dann sagen.";
+      if (!isNum(tr.antwort)) return "Tipp eine Zahl ein.";
+      const p = tr.vars.Preis;
+      if (String(p) === String(tr.antwort)) return "In <em>Preis</em> steht nur die Anzahl. Wo wird mal 8 gerechnet?";
+      if (N(p) === N(tr.antwort) * 8 && tr.says[0] === `${p} Euro`) return true;
+      if (p === "" || iS < 0) return "<em>Preis</em> ist leer. Zieh den Ausdruck in das Feld von <em>setze Preis auf</em>.";
+      if (N(p) === 0) return "Das Ergebnis ist 0. Steckt <em>Antwort</em> im linken Feld von <em>* (8)</em>?";
+      return null;
+    }, ok: "✔ Die Kasse rechnet! Eingabe (Anzahl) → Verarbeitung (mal 8) → Ausgabe (Preis)." });
+
+  /* 3 · Werte verfolgen */
+  wertetabelle("wt3", ["Kai", "Elif"], [
+    ["setze Kai auf 5", 5, { fest: 0 }], ["setze Elif auf (Kai + 3)", 5, 8], ["setze Kai auf (Elif * 2)", 16, 8], ["setze Elif auf (Kai − Elif)", 16, 8]], "pruef3", "fb3",
+    (i) => (i === 1 ? "Kai ist 5. Also 5 + 3." : i === 2 ? "Elif ist jetzt 8. Also 8 · 2." : i === 3 ? "Kai ist 16, Elif ist 8. Also 16 − 8."
+      : "Eine Variable behält ihren Wert, bis sie selbst neu gesetzt wird."),
+    () => window.Register.done("lern-4"));
+
+  /* 4 · Sich selbst überschreiben */
+  const b4 = B.create($("b4"), { mode: "lesen", wertetabelle: true, variablen: { Punkte: 0 }, start: S0,
+    script: ["flag", ["setvar", "Punkte", 4], ["repeat", 3, [["setvar", "Punkte", ["add", ["var", "Punkte"], 1]]]], ["say", ["var", "Punkte"], 2]] });
+  pick($("pred4"), { right: 2, fb: $("fb4"),
+    miss: ["Da wird nicht „auf 1“ gesetzt, sondern auf <em>Punkte + 1</em>. Erst rechnen: 4 + 1.", "Doch! Scratch rechnet zuerst mit dem alten Wert und speichert dann das Ergebnis.", null],
+    why: "Erst rechnen mit dem alten Wert (4 + 1 = 5), dann überschreiben: Punkte = 5.",
+    onDone: () => zeigeBuehne("probe4", b4) });
+
+  /* 5 · Detektiv: Summe merkt sich nur den letzten Preis */
+  B.create($("b5"), { mode: "frei", wertetabelle: true, variablen: { Summe: 0 }, antwortKnoepfe: ["2", "5", "3"], start: S0,
+    script: ["!flag", ["!setvar", "Summe", 0], ["!repeat", 3, [["!ask", "Was kostet das?"], ["!setvar", "Summe", ["answer"]]]], ["!say", ["!join", "Zusammen: ", ["!var", "Summe"]], 3]],
+    palette: [["add", ["var", "Summe"], ["answer"]], ["answer"], ["var", "Summe"]],
+    check(tr) {
+      if (tr.eingaben.length < 3) return null;
+      if (!tr.eingaben.every(isNum)) return "Tipp drei Zahlen ein.";
+      const soll = tr.eingaben.reduce((s, v) => s + N(v), 0);
+      if (tr.says[0] === `Zusammen: ${soll}`) return true;
+      if (N(tr.vars.Summe) === N(tr.eingaben[2])) return `Robo sagt nur den letzten Preis. In jeder Runde überschreibt <em>setze Summe auf (Antwort)</em> den alten Wert.`;
+      return `Robo sagt „${tr.says[0]}“. Gesucht: Zusammen: ${soll}.`;
+    }, ok: "✔ Fall gelöst! Summe ← Summe + Antwort: Jeder Preis kommt dazu." });
+  hints($("hints5"), [
+    "Die Werte-Tabelle zeigt: <em>Summe</em> ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.",
+    "Die neue Summe ist die <strong>alte Summe plus</strong> der neue Preis. Dafür gibt es den Block <em>(Summe) + (Antwort)</em>.",
+    "Lösung: Zieh <em>Antwort</em> aus <em>setze Summe auf</em> heraus (zurück zu den Blöcken). Dann zieh <em>(Summe) + (Antwort)</em> in das leere Feld.",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Welchen Wert hat <em>x</em> danach?", html: sm([["setvar", "x", ["mul", 3, 4]]]), options: ["12", "34", "7"], right: 0,
+      miss: [null, "Das Mal-Zeichen hängt nichts an – es rechnet.", "Das wäre 3 + 4."],
+      why: "Erst rechnen: 3 · 4 = 12. Dann speichern." },
+    { q: "<em>Punkte</em> ist 10. Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", ["sub", ["var", "Punkte"], 3]]]), options: ["7", "3", "13"], right: 0,
+      miss: [null, "Es wird nicht auf 3 gesetzt, sondern auf 10 − 3.", "Hier steht ein Minus."],
+      why: "Erst rechnen mit dem alten Wert: 10 − 3 = 7." },
+    { q: "Was passiert bei <em>setze</em> mit dem <strong>alten</strong> Wert der Variable?", options: ["Er wird überschrieben.", "Er wird dazugezählt.", "Er bleibt auch gespeichert."], right: 0,
+      miss: [null, "Dazuzählen macht nur ein Ausdruck wie <em>(Summe) + (Antwort)</em> – oder <em>ändere</em>.", "Eine Variable speichert immer nur <strong>einen</strong> Wert."],
+      why: "Eine Variable hat immer nur einen Wert. Der neue ersetzt den alten." },
+    { q: "Vorher: a = 2, b = 5. Welchen Wert hat <em>b</em> danach?", html: sm([["setvar", "a", ["var", "b"]], ["setvar", "b", ["var", "a"]]]), options: ["5", "2", "7"], right: 0,
+      miss: [null, "Achtung: a ist nach dem ersten Block schon 5. Die 2 ist weg.", "Hier wird nichts zusammengezählt."],
+      why: "Erst wird a = 5. Dann bekommt b den Wert von a – also auch 5. Die 2 ist verloren." },
+  ]);
+
+  /* Plus · Pizza-Teiler */
+  B.create($("bplus"), { mode: "frei", variablen: { "Stücke": 0 }, antwortKnoepfe: ["2", "3", "4", "6"], start: S0, script: ["!flag"],
+    palette: [["ask", "Wie viele seid ihr?"], ["setvar", "Stücke", ""], ["div", "", ""], ["mul", "", ""], ["answer"], ["say", ["var", "Stücke"], 2]],
+    check(tr) {
+      if (!tr.fragen.length) return "Robo fragt nicht. Es fehlt die Eingabe.";
+      if (!isNum(tr.antwort) || N(tr.antwort) === 0) return "Tipp eine Zahl ein (nicht 0).";
+      const soll = 12 / N(tr.antwort), st = N(tr.vars["Stücke"]);
+      if (Math.abs(st - soll) < 1e-6 && Math.abs(N(tr.says[0]) - soll) < 1e-6) return true;
+      if (Math.abs(st - N(tr.antwort) / 12) < 1e-6) return "Andersherum: 12 Stücke geteilt durch die Anzahl.";
+      return `Bei ${tr.antwort} Personen bekommt jeder 12 / ${tr.antwort} = ${Math.round(soll * 100) / 100} Stücke.`;
+    }, ok: "✔ Gerecht geteilt! Bei 5 Personen gibt es übrigens 2.4 Stücke – Scratch rechnet mit Kommazahlen (mit Punkt geschrieben)." });
+
+  /* Freiwillig · Mal drei */
+  wertetabelle("wtU", ["Zahl"], [["setze Zahl auf 1", 1], ["Runde 1: setze Zahl auf (Zahl * 3)", 3], ["Runde 2", 9], ["Runde 3", 27]], "pruefU", "fbU",
+    () => "In jeder Runde: alter Wert mal 3.");
+
+  /* Expedition · Werte tauschen */
+  B.create($("bexp"), { mode: "frei", variablen: { Kai: 3, Elif: 8, Merker: 0 }, start: S0, script: ["!flag", ["!setvar", "Kai", 3], ["!setvar", "Elif", 8]],
+    palette: [["setvar", "Kai", ["var", "Elif"]], ["setvar", "Elif", ["var", "Kai"]], ["setvar", "Merker", ["var", "Kai"]], ["setvar", "Elif", ["var", "Merker"]]],
+    check(tr) {
+      if (tr.vars.Kai === 8 && tr.vars.Elif === 3) return true;
+      if (tr.vars.Kai === 8 && tr.vars.Elif === 8) return "Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in <em>Merker</em>.";
+      return null;
+    }, ok: "✔ Getauscht! Der Merker hebt den alten Wert auf, bevor er überschrieben wird." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-03", after: "ueben", nr: "8.3" });
+  window.Register.frei(document.getElementById("ueben"));
+
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Größer, kleiner, gleich · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 4 im Scratch-Lernpfad Klasse 8: Größenvergleich. Mit >, < und = entscheidet Robo – und mit einer Testtabelle prüfst du, ob dein Programm auch an der Grenze stimmt.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/04-vergleich.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/04-vergleich.html">
+<meta property="og:title" content="Größer, kleiner, gleich · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 4 im Scratch-Lernpfad Klasse 8: Größenvergleich. Mit &gt;, &lt; und = entscheidet Robo – und mit einer Testtabelle prüfst du, ob dein Programm auch an der Grenze stimmt.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=6a3047280b">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-04-vergleich" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=aa90d5c67d"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="now"><span title="4 · Größer, kleiner, gleich" aria-current="step">4</span></li>
+      <li class="soon"><span title="5 · Rätselspiel – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Die Kulisse als Spielfeld – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Quiz und der erste eigene Block – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Projekt: Tic-Tac-Toe – in Arbeit">8</span></li>
+      <li class="soon"><span title="9 · Projekt: Tic-Tac-Toe, Teil 2 – in Arbeit">9</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Größer, kleiner, gleich – und richtig testen</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 4</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Viele Programme vergleichen Zahlen: Ist der Akku fast leer? Bist du alt genug für den Film? Dafür gibt es drei Vergleiche: größer, kleiner und gleich. Heute lernst du sie – und wie du mit einer <strong>Testtabelle</strong> prüfst, ob dein Programm wirklich stimmt. Die meisten Fehler verstecken sich nämlich genau an der Grenze.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">der Vergleich <small>die Vergleiche</small></th><td>Zwei Werte werden verglichen. Das Ergebnis ist wahr oder falsch.</td></tr>
+      <tr><th class="wort">größer als <small>&gt;</small></th><td>8 &gt; 5 ist wahr. 5 &gt; 5 ist falsch.</td></tr>
+      <tr><th class="wort">kleiner als <small>&lt;</small></th><td>3 &lt; 5 ist wahr. 5 &lt; 5 ist falsch.</td></tr>
+      <tr><th class="wort">der Grenzfall <small>die Grenzfälle</small></th><td>Der Wert genau an der Grenze, z. B. 12 bei „ab 12“.</td></tr>
+      <tr><th class="wort">die Testtabelle <small>die Testtabellen</small></th><td>Eingabe, erwartetes Ergebnis und tatsächliches Ergebnis nebeneinander.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Wahr oder falsch?">
+    <h2><span class="step-no">1</span> Wahr oder falsch? <span class="chip">5 Minuten</span></h2>
+    <p>Ein Vergleich ist ein Sechseck: Er liefert <strong>wahr</strong> oder <strong>falsch</strong>. Darum passt er in <em>falls</em> und <em>wiederhole bis</em>.</p>
+    <p><strong>Überleg:</strong> Wahr oder falsch?</p>
+    <div class="wf">
+      <p><strong>a)</strong> <span data-script='[["gt",7,7]]' data-small class="sb-inline"></span></p>
+      <div class="choices" id="v1"><button type="button" class="choice">wahr</button><button type="button" class="choice">falsch</button></div>
+      <p class="fb" id="fbv1"></p>
+      <p><strong>b)</strong> <span data-script='[["eq",7,7]]' data-small class="sb-inline"></span></p>
+      <div class="choices" id="v2"><button type="button" class="choice">wahr</button><button type="button" class="choice">falsch</button></div>
+      <p class="fb" id="fbv2"></p>
+      <p><strong>c)</strong> <span data-script='[["lt",8,10]]' data-small class="sb-inline"></span></p>
+      <div class="choices" id="v3"><button type="button" class="choice">wahr</button><button type="button" class="choice">falsch</button></div>
+      <p class="fb" id="fbv3"></p>
+    </div>
+    <p class="note">💡 Die Spitze zeigt immer auf die <strong>kleinere</strong> Zahl: 8 &lt; 10, 10 &gt; 8.</p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Ab 12 Jahren">
+    <h2><span class="step-no">2</span> Ab 12 Jahren <span class="chip">6 Minuten</span></h2>
+    <p>Kai hat einen Kino-Einlass gebaut. Der Film ist <strong>ab 12 Jahren</strong>:</p>
+    <div data-script='["flag",["ask","Wie alt bist du?"],["ifelse",["gt",["answer"],12],[["say","Viel Spaß im Film!",2]],[["say","Leider zu jung.",2]]]]' data-small></div>
+    <p><strong>Überleg:</strong> Elif ist genau 12. Was sagt Robo?</p>
+    <div class="choices" id="pred2">
+      <button type="button" class="choice">Viel Spaß im Film!</button>
+      <button type="button" class="choice">Leider zu jung.</button>
+    </div>
+    <p class="fb" id="fb2"></p>
+    <div id="teil2" hidden>
+      <p><strong>Teste es:</strong> Klick dreimal auf ⚑ Start und tipp jedes Mal eine andere Zahl aus der Tabelle an. Die letzte Spalte füllt sich.</p>
+      <div class="script-row">
+        <div id="b2"></div>
+        <div style="flex:1;min-width:240px"><div class="tbl-scroll"><table class="plain tt" id="tt2"></table></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Die Grenze reparieren">
+    <h2><span class="step-no">3</span> Die Grenze reparieren <span class="chip">5 Minuten</span></h2>
+    <p>Repariere den Kino-Einlass: Welche Zahl gehört in das gelbe Feld, damit 12-Jährige rein dürfen, 11-Jährige aber nicht? Nach jedem Start testet die Bühne alle drei Zahlen und trägt das Ergebnis in die Tabelle ein.</p>
+    <div class="script-row">
+      <div id="b3"></div>
+      <div style="flex:1;min-width:240px"><div class="tbl-scroll"><table class="plain tt" id="tt3"></table></div></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Zu groß, zu klein, Treffer">
+    <h2><span class="step-no">4</span> Zu groß, zu klein, Treffer! <span class="chip">7 Minuten</span></h2>
+    <p>Robo denkt sich die Zahl 50. Bei einem Rateversuch gibt es <strong>drei</strong> Möglichkeiten – ein <em>falls … sonst</em> hat aber nur zwei Wege.
+      Darum steckt im <em>sonst</em> ein zweites <em>falls … sonst</em>:</p>
+    <div id="nsd4"></div>
+    <p>Bau das Skript nach dem Struktogramm fertig.</p>
+    <div class="script-row">
+      <div id="b4"></div>
+      <div style="flex:1;min-width:240px"><div class="tbl-scroll"><table class="plain tt" id="tt4"></table></div></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Testen statt raten <span class="chip">5 Minuten</span></h2>
+    <p>Mia hat das Ratespiel anders gebaut. Teste es: Klick auf ⚑ und tipp 30 an, dann 50, dann 70.</p>
+    <div class="script-row">
+      <div id="b5"></div>
+      <div style="flex:1;min-width:240px"><div class="tbl-scroll"><table class="plain tt" id="tt5"></table></div></div>
+    </div>
+    <ol class="howto">
+      <li>In welchen Zeilen passen <strong>erwartet</strong> und <strong>tatsächlich</strong> nicht zusammen?</li>
+      <li>Welcher Weg läuft bei 30? Schau mit 👣 zu.</li>
+      <li>Welche zwei <em>sage</em>-Blöcke sind <strong>vertauscht</strong>?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="So testest du">
+    <h2><span class="step-no">6</span> So testest du <span class="chip">2 Minuten</span></h2>
+    <p class="rule"><strong>&gt;</strong> größer, <strong>&lt;</strong> kleiner, <strong>=</strong> gleich. Die Grenze selbst ist bei &gt; und &lt; <strong>falsch</strong>.<br>
+      Teste immer drei Zahlen: <strong>genau die Grenze</strong>, eins darunter, eins darüber.<br>
+      Schreib vorher auf, was du <strong>erwartest</strong>. Dann vergleich mit dem, was <strong>tatsächlich</strong> passiert.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Wer ist älter?" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Wer ist älter? <span class="chip">für Schnelle</span></h3>
+    <p>Robo fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript.
+      Nach jedem Start testet die Bühne drei Fälle und trägt sie in die Tabelle ein.</p>
+    <div class="script-row">
+      <div id="bplus"></div>
+      <div style="flex:1;min-width:240px"><div class="tbl-scroll"><table class="plain tt" id="ttplus"></table></div></div>
+    </div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Welche Zahlen testen?" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Welche Zahlen testest du?</h3>
+    <p>Im Freibad zahlen Kinder <strong>unter 6 Jahren</strong> keinen Eintritt. Jonas baut dafür ein Programm. <strong>Überleg:</strong> Mit welchen drei Zahlen testet er am besten?</p>
+    <div class="choices" id="predU"><button type="button" class="choice">1, 10 und 50</button><button type="button" class="choice">nur 6</button><button type="button" class="choice">5, 6 und 7</button></div>
+    <p class="fb" id="fbU"></p>
+    </section>
+
+    <section id="ueb-3" data-tab="★ Kann man Wörter vergleichen?" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Kann man Wörter vergleichen?</h3>
+    <p><strong>Überleg:</strong> Was sagt Robo? <span data-script='[["say",["lt","Apfel","Banane"],2]]' data-small class="sb-inline"></span></p>
+    <div class="choices" id="predExp"><button type="button" class="choice">false</button><button type="button" class="choice">true</button><button type="button" class="choice">Das geht nicht.</button></div>
+    <p class="fb" id="fbExp"></p>
+    <div id="bexp"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Bau den Kino-Einlass: <em>frage (Wie alt bist du?) und warte</em>, darunter <em>falls … dann … sonst</em> (Steuerung).</li>
+      <li>Zieh <em>( ) &gt; (50)</em> aus den Operatoren in das Sechseck, darin <em>Antwort</em> und 11.</li>
+      <li>Mach eine Testtabelle in dein Heft: Eingabe 11, 12, 13 – erwartet – tatsächlich. Teste und trag ein.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Vergleiche: <strong>&gt;</strong> größer, <strong>&lt;</strong> kleiner, <strong>=</strong> gleich. Sie liefern wahr oder falsch.</li>
+      <li>„Ab 12“ heißt <em>Antwort &gt; 11</em> – denn 12 &gt; 12 ist falsch.</li>
+      <li>Drei Fälle (größer, kleiner, gleich): ein <em>falls … sonst</em> im <em>sonst</em> eines anderen.</li>
+      <li><strong>Testtabelle</strong>: Grenze, eins darunter, eins darüber – erwartet gegen tatsächlich.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Robo kennt jetzt „zu groß“ und „zu klein“. Nächste Stunde denkt er sich eine geheime Zufallszahl aus – und du musst sie erraten: <strong>Lektion 5: Rätselspiel</strong> (in Arbeit).</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  const nsd = (label, inner) => `<div class="nsd" aria-label="${label}">${inner}</div>`;
+  const row = (t) => `<div class="nsd-row">${t}</div>`;
+  const wenn = (q, w, f) => `<div class="nsd-if"><div class="nsd-cond"><span class="nsd-q">${q}</span><span class="nsd-w">wahr</span><span class="nsd-f">falsch</span></div>`
+    + `<div class="nsd-cols"><div class="nsd-col">${w}</div><div class="nsd-col">${f}</div></div></div>`;
+
+  /** Testtabelle: faelle = [{ ein: ["12"], text: "12", soll: "…" }]. eintragen(ein, ist) füllt die Zeile; pruefe(skripte) rechnet alle Fälle durch. */
+  function testtabelle(id, faelle, kopf) {
+    const t = $(id), ist = faelle.map(() => null);
+    function zeichne() {
+      t.innerHTML = `<tr><th>${kopf || "Eingabe"}</th><th>erwartet</th><th>tatsächlich</th></tr>`
+        + faelle.map((f, i) => `<tr><td><strong>${esc(f.text || f.ein.join(", "))}</strong></td><td>${esc(f.soll)}</td>`
+          + (ist[i] === null ? `<td class="tt-leer">–</td>` : `<td class="${ist[i] === f.soll ? "tt-ok" : "tt-no"}">${esc(ist[i] || "(nichts)")} ${ist[i] === f.soll ? "✔" : "✘"}</td>`) + "</tr>").join("");
+    }
+    zeichne();
+    return {
+      eintragen(ein, wert) { const i = faelle.findIndex((f) => f.ein.join("|") === ein.join("|")); if (i >= 0) { ist[i] = wert; zeichne(); } },
+      pruefe(skripte, opt) {
+        faelle.forEach((f, i) => { ist[i] = B.simulateAll(skripte, S0, Object.assign({ antworten: f.ein }, opt || {})).says.join(" ") || ""; });
+        zeichne();
+        return faelle.every((f, i) => ist[i] === f.soll);
+      },
+      get alleRichtig() { return faelle.every((f, i) => ist[i] === f.soll); },
+    };
+  }
+  const KINO = [{ ein: ["11"], soll: "Leider zu jung." }, { ein: ["12"], soll: "Viel Spaß im Film!" }, { ein: ["13"], soll: "Viel Spaß im Film!" }];
+  const RATEN = [{ ein: ["30"], soll: "Zu klein!" }, { ein: ["50"], soll: "Treffer!" }, { ein: ["70"], soll: "Zu groß!" }];
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "<em>Punkte</em> ist 6. Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", ["mul", ["var", "Punkte"], 2]]]), options: ["12", "2", "62"], right: 0,
+      miss: [null, "Gesetzt wird nicht auf 2, sondern auf <em>Punkte · 2</em>.", "Das Mal-Zeichen rechnet – es hängt nichts an."],
+      why: "Erst rechnen mit dem alten Wert: 6 · 2 = 12. Dann speichern." },
+    { q: "Welcher Block passt in das Feld von <em>falls</em>?", options: [sm([["touch", "rand"]]), sm([["answer"]]), sm([["say", "Hallo!", 2]])], right: 0,
+      miss: [null, "<em>Antwort</em> ist rund – sie liefert einen Wert, aber kein wahr oder falsch.", "<em>sage</em> ist ein Befehl, keine Frage."],
+      why: "In <em>falls</em> passt nur ein Sechseck: Es liefert wahr oder falsch." },
+  ]);
+
+  /* 1 · Wahr oder falsch */
+  pick($("v1"), { right: 1, fb: $("fbv1"), miss: ["7 ist nicht größer als 7 – beide sind gleich groß."], why: "Gleich ist nicht größer: 7 &gt; 7 ist <strong>falsch</strong>." });
+  pick($("v2"), { right: 0, fb: $("fbv2"), miss: [null, "7 und 7 sind genau gleich."], why: "7 = 7 ist <strong>wahr</strong>." });
+  pick($("v3"), { right: 0, fb: $("fbv3"), miss: [null, "8 ist kleiner als 10. Die Spitze zeigt auf die 8."], why: "8 &lt; 10 ist <strong>wahr</strong>." });
+
+  /* 2 · Ab 12: testen */
+  const KINO_FALSCH = ["flag", ["!ask", "Wie alt bist du?"], ["!ifelse", ["!gt", ["!answer"], 12], [["!say", "Viel Spaß im Film!", 2]], [["!say", "Leider zu jung.", 2]]]];
+  const tt2 = testtabelle("tt2", KINO, "Alter");
+  const b2 = B.create($("b2"), { mode: "lesen", antwortKnoepfe: ["11", "12", "13"], start: S0, script: KINO_FALSCH,
+    onRun: (tr) => { if (tr.eingaben.length) tt2.eintragen([tr.eingaben[0].trim()], tr.says.join(" ")); } });
+  pick($("pred2"), { right: 1, fb: $("fb2"),
+    miss: ["Rechne genau: Ist 12 &gt; 12? Nein – 12 ist nicht größer als 12."],
+    why: "12 &gt; 12 ist falsch. Elif muss draußen bleiben – obwohl der Film ab 12 ist! Das ist ein Fehler genau an der Grenze.",
+    onDone: () => { $("teil2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
+
+  /* 3 · Grenze reparieren */
+  const tt3 = testtabelle("tt3", KINO, "Alter");
+  B.create($("b3"), { mode: "frei", edit: "gaps", antwortKnoepfe: ["11", "12", "13"], start: S0,
+    script: ["!flag", ["!ask", "Wie alt bist du?"], ["!ifelse", ["!gt", ["!answer"], "?"], [["!say", "Viel Spaß im Film!", 2]], [["!say", "Leider zu jung.", 2]]]],
+    check(tr) {
+      const ok = tt3.pruefe(tr.skripte);
+      const ok2 = ["10", "14", "30"].every((a) => B.simulateAll(tr.skripte, S0, { antworten: [a] }).says[0] === (Number(a) >= 12 ? "Viel Spaß im Film!" : "Leider zu jung."));
+      if (ok && ok2) return true;
+      const g = String(tr.script[2].args.b.args.b).trim();
+      if (g === "12") return "Mit 12 ist es wieder Kais Fehler: 12 &gt; 12 ist falsch. Welche Zahl ist <strong>eins kleiner</strong>?";
+      if (g === "13") return "Jetzt muss man sogar 14 sein. Die Grenze rückt in die falsche Richtung.";
+      return "Schau in die Tabelle: Welche Zeile ist rot? Für 12 soll die Bedingung wahr sein, für 11 falsch.";
+    }, ok: "✔ Alle drei Tests bestanden! <em>Antwort &gt; 11</em> heißt: ab 12." });
+
+  /* 4 · Geschachtelt: zu groß, zu klein, Treffer */
+  $("nsd4").innerHTML = nsd("Struktogramm: Frage Rate meine Zahl. Verzweigung Antwort größer 50? Wahr: sage Zu groß. Falsch: Verzweigung Antwort kleiner 50? Wahr: sage Zu klein. Falsch: sage Treffer.",
+    row("frage „Rate meine Zahl!“") + wenn("Antwort &gt; 50?", row("sage „Zu groß!“"), wenn("Antwort &lt; 50?", row("sage „Zu klein!“"), row("sage „Treffer!“"))));
+  const tt4 = testtabelle("tt4", RATEN, "Rateversuch");
+  B.create($("b4"), { mode: "puzzle", antwortKnoepfe: ["30", "50", "70"], start: S0,
+    script: ["!flag", ["!ask", "Rate meine Zahl!"], ["!ifelse", ["!gt", ["!answer"], 50], [["!say", "Zu groß!", 2]], []]],
+    palette: [["say", "Treffer!", 2], ["lt", ["answer"], 50], ["ifelse"], ["say", "Zu klein!", 2]],
+    check(tr) {
+      if (tt4.pruefe(tr.skripte)) return true;
+      const aussen = tr.script[2];
+      const innen = (aussen.body2 || []).find((n) => n.op === "ifelse");
+      if (!innen) return (aussen.body2 || []).length ? "Im <em>sonst</em> fehlt das zweite <em>falls … sonst</em>." : "Zieh das zweite <em>falls … sonst</em> in das <em>sonst</em>.";
+      if (!innen.args.b) return "Im zweiten <em>falls</em> fehlt die Bedingung: <em>Antwort &lt; 50</em>.";
+      return "Schau in die Tabelle, welche Zeile rot ist. Stehen „Zu klein!“ und „Treffer!“ am richtigen Platz?";
+    }, ok: "✔ Drei Fälle, drei Antworten – alle Tests grün!" });
+
+  /* 5 · Detektiv: vertauschte Ausgaben finden */
+  const tt5 = testtabelle("tt5", RATEN, "Rateversuch");
+  B.create($("b5"), { mode: "frei", edit: false, antwortKnoepfe: ["30", "50", "70"], start: S0,
+    script: ["!flag", ["!ask", "Rate meine Zahl!"], ["!ifelse", ["!lt", ["!answer"], 50], [["say", "Zu groß!", 2]], [["!ifelse", ["!eq", ["!answer"], 50], [["say", "Treffer!", 2]], [["say", "Zu klein!", 2]]]]]],
+    onRun: (tr) => { if (tr.eingaben.length) tt5.eintragen([tr.eingaben[0].trim()], tr.says.join(" ")); },
+    check(tr) {
+      const ok = RATEN.every((f) => B.simulateAll(tr.skripte, S0, { antworten: f.ein }).says.join(" ") === f.soll);
+      if (ok) { tt5.pruefe(tr.skripte); return true; }
+      return tr.eingaben.length ? null : null;
+    }, ok: "✔ Getestet, gefunden, repariert! Bei &lt; 50 heißt es „Zu klein!“." });
+  hints($("hints5"), [
+    "Bei 30 und 70 stimmt es nicht, bei 50 schon. Der Fehler liegt also nicht beim Treffer.",
+    "Bei 30 ist <em>Antwort &lt; 50</em> wahr. Was sagt Robo dann? Was <strong>sollte</strong> er sagen?",
+    "Lösung: Tausch „Zu groß!“ und „Zu klein!“. Zieh einen der beiden Blöcke kurz zur Seite, dann den anderen an seinen Platz.",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Wahr oder falsch?", html: sm([["gt", 5, 5]]), options: ["falsch", "wahr"], right: 0,
+      miss: [null, "5 ist gleich 5 – aber nicht größer."],
+      why: "Die Grenze selbst ist bei &gt; falsch." },
+    { q: "Ein Spiel ist <strong>ab 16</strong>. Welche Bedingung lässt genau die Richtigen spielen?", options: [sm([["gt", ["answer"], 15]]), sm([["gt", ["answer"], 16]]), sm([["lt", ["answer"], 16]])], right: 0,
+      miss: [null, "Mit &gt; 16 dürfen 16-Jährige nicht spielen.", "&lt; 16 ist wahr für die, die noch zu jung sind."],
+      why: "Antwort &gt; 15 ist wahr für 16, 17, 18 …" },
+    { q: "Mit welchen Zahlen testest du „ab 12“ am besten?", options: ["11, 12 und 13", "1, 50 und 100", "nur 12"], right: 0,
+      miss: [null, "So weit weg von der Grenze siehst du den typischen Fehler nicht.", "Eine Zahl reicht nicht: Darunter und darüber muss es auch stimmen."],
+      why: "Grenze, eins darunter, eins darüber." },
+    { q: "Du tippst 50. Was sagt Robo?", html: sm([["ifelse", ["gt", ["answer"], 50], [["say", "Zu groß!", 2]], [["ifelse", ["lt", ["answer"], 50], [["say", "Zu klein!", 2]], [["say", "Treffer!", 2]]]]]]),
+      options: ["Treffer!", "Zu groß!", "Zu klein!"], right: 0,
+      miss: [null, "50 &gt; 50 ist falsch – Robo geht in den sonst-Weg.", "Auch 50 &lt; 50 ist falsch. Es bleibt der letzte Weg."],
+      why: "Beide Vergleiche sind falsch. Übrig bleibt: Treffer!" },
+  ]);
+
+  /* Plus · Wer ist älter? */
+  const ALT = [{ ein: ["14", "12"], text: "14 und 12", soll: "Die erste Person ist älter." }, { ein: ["12", "14"], text: "12 und 14", soll: "Die zweite Person ist älter." },
+    { ein: ["13", "13"], text: "13 und 13", soll: "Gleich alt!" }];
+  const ttp = testtabelle("ttplus", ALT, "Alter");
+  B.create($("bplus"), { mode: "frei", variablen: { Erste: 0 }, start: S0, script: ["!flag"],
+    palette: [["ask", "Wie alt ist die erste Person?"], ["ask", "Wie alt ist die zweite Person?"], ["setvar", "Erste", ["answer"]],
+      ["ifelse"], ["gt", ["var", "Erste"], ["answer"]], ["lt", ["var", "Erste"], ["answer"]], ["eq", ["var", "Erste"], ["answer"]],
+      ["say", "Die erste Person ist älter.", 2], ["say", "Die zweite Person ist älter.", 2], ["say", "Gleich alt!", 2]],
+    check: (tr) => (ttp.pruefe(tr.skripte, { variablen: { Erste: 0 } }) ? true : tr.fragen.length < 2 ? "Robo soll zwei Personen fragen." : "Schau in die Tabelle, welcher Fall noch nicht stimmt."),
+    ok: "✔ Alle drei Fälle stimmen – auch „gleich alt“!" });
+
+  /* Freiwillig */
+  pick($("predU"), { right: 2, fb: $("fbU"),
+    miss: ["So weit weg von der Grenze 6 findest du einen Fehler an der Grenze nicht.", "Eine Zahl reicht nicht. Auch darunter und darüber muss es stimmen.", null],
+    why: "Die Grenze ist 6. Also: 5 (frei), 6 (zahlt), 7 (zahlt)." });
+  pick($("predExp"), { right: 1, fb: $("fbExp"),
+    miss: ["Scratch vergleicht Wörter nach dem Alphabet. A kommt vor B.", null, "Doch – Scratch vergleicht Wörter nach dem Alphabet."],
+    why: "Wörter vergleicht Scratch nach dem Alphabet: „Apfel“ kommt vor „Banane“, ist also „kleiner“. Groß- und Kleinschreibung zählt dabei nicht." });
+  B.create($("bexp"), { mode: "lesen", start: S0, script: ["flag", ["say", ["lt", "Apfel", "Banane"], 2], ["say", ["eq", "Robo", "robo"], 2]] });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-04", after: "ueben", nr: "8.4" });
+  window.Register.frei(document.getElementById("ueben"));
+
+});
+</script>
+</body>
+</html>

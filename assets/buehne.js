@@ -57,6 +57,7 @@
     // Wahrheitswert-Blöcke (Sechseck): geben wahr oder falsch
     touch:    { cat: "sensing", bool: true, parts: ["wird", { k: "w", d: "rand", t: "dd", opts: "ziele" }, "berührt?"] },
     color:    { cat: "sensing", bool: true, parts: ["wird Farbe", { k: "f", d: "rot", t: "color" }, "berührt?"] },
+    ask:      { cat: "sensing", parts: ["frage", { k: "t", d: "Wie heißt du?", t: "text" }, "und warte"] },
     keypressed: { cat: "sensing", bool: true, parts: ["Taste", { k: "k", d: "leertaste", t: "dd", opts: "tasten" }, "gedrückt?"] },
     not:      { cat: "operators", bool: true, parts: ["nicht", { k: "b", t: "bool" }] },
     gt:       { cat: "operators", bool: true, parts: [{ k: "a", d: "", t: "text" }, ">", { k: "b", d: 50, t: "text" }] },
@@ -70,6 +71,7 @@
     ypos:     { cat: "motion",  rep: true, parts: ["y-Position"] },
     richtung: { cat: "motion",  rep: true, parts: ["Richtung"] },
     groesse:  { cat: "looks",   rep: true, parts: ["Größe"] },
+    answer:   { cat: "sensing", rep: true, parts: ["Antwort"] },
     kostuemnr:{ cat: "looks",   rep: true, parts: ["Kostüm", { k: "w", d: "nummer", t: "dd", opts: "nrname" }] },
     add:      { cat: "operators", rep: true, parts: [{ k: "a", d: "" }, "+", { k: "b", d: "" }] },
     sub:      { cat: "operators", rep: true, parts: [{ k: "a", d: "" }, "-", { k: "b", d: "" }] },
@@ -267,7 +269,7 @@
       bubble: null, welt, obj: (welt.objekte || []).map((o) => ({ r: 18, ...o, hit: 0, weg: false })), gefangen: 0,
       size: 100, visible: true, vars: { ...(welt.variablen || {}) }, nKost: (welt.kostueme || KOSTUEME).length,
       keys: new Set(), maus: welt.maus || null, tasten: 0, conds: { wahr: 0, falsch: 0 }, randBeruehrt: 0, seed: 7,
-      limit: MAX_STEPS, halt: false };
+      limit: MAX_STEPS, halt: false, answer: "", fragen: [], eingaben: [], antworten: [...(welt.antworten || [])] };
   }
   /** Wert eines Feldes: Zahl/Text – oder das Ergebnis eines Werte-Blocks */
   const fmt = (v) => (typeof v === "number" ? String(Math.round(v * 1e9) / 1e9) : typeof v === "boolean" ? String(v) : String(v));
@@ -282,6 +284,7 @@
       case "ypos": return Math.round(s.y * 1e6) / 1e6;
       case "richtung": return s.dir;
       case "groesse": return s.size;
+      case "answer": return s.answer;
       case "kostuemnr": return a.w === "name" ? ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name : s.costume + 1;
       case "add": return zahl(A()) + zahl(Bv());
       case "sub": return zahl(A()) - zahl(Bv());
@@ -454,6 +457,13 @@
             if (s.halt || th.end) return;
           }
           continue;
+        case "ask": {                                    // frage … und warte: live wartet die Bühne auf eine Eingabe
+          const frage = fmt(val(s, n.args.t));
+          s.fragen.push(frage);
+          if (s.live) yield { t: "ask", n, frage };
+          else { s.answer = s.antworten.length ? String(s.antworten.shift()) : ""; s.eingaben.push(s.answer); }
+          continue;
+        }
         case "stop":
           if (n.args.w === "dieses Skript") th.end = true; else s.halt = "stop";
           yield { t: "stop", n };
@@ -541,7 +551,7 @@
       blocks: all.reduce((k, st) => k + count(st), 0), hat: all.some((st) => st[0] && st[0].op === "flag"),
       errors: s.errors, script: all[0] || [], skripte: all, gefangen: s.gefangen, tasten: s.tasten, conds: { ...s.conds },
       randBeruehrt: s.randBeruehrt, gestoppt: s.halt === "stop", endlos: s.halt === "limit" || !!s.endlos, bubble: s.bubble,
-      vars: { ...s.vars }, size: s.size, visible: s.visible, kostuem: ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name,
+      vars: { ...s.vars }, antwort: s.answer, fragen: s.fragen.slice(), eingaben: s.eingaben.slice(), size: s.size, visible: s.visible, kostuem: ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name,
       objekte: s.obj.map((o) => ({ name: o.name, x: o.x, y: o.y, weg: o.weg })),
       beruehrt: (w) => beruehrt(s, w), farbe: (f) => farbeBeruehrt(s, f) };
   }
@@ -628,7 +638,7 @@
   function create(el, cfg) {
     cfg = Object.assign({ mode: "frei", edit: true, start: { x: 0, y: 0, dir: 90 }, palette: [], script: [] }, cfg);
     const pointer = { x: null, y: null };                 // Mauszeiger / Finger auf der Bühne
-    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME };
+    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [] };
     const startStacks = () => { const st = cfg.scripts ? cfg.scripts.map(parseList) : [parseList(cfg.script)]; return st.length ? st : [[]]; };
     let stacks = startStacks();
     // Puzzle: die Ablage enthält genau die Blöcke, die verbaut werden sollen (jeder nur einmal)
@@ -637,13 +647,14 @@
     const editable = cfg.mode !== "lesen";
     const hasPalette = editable && (cfg.mode === "puzzle" || (cfg.palette && cfg.palette.length > 0));
     const editMode = cfg.mode === "puzzle" ? false : cfg.edit;
-    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme }) : null;
+    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten }) : null;
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
     el.innerHTML = `
       <div class="buehne-stage">
         <div class="buehne-canvas"><canvas width="480" height="360" aria-label="${T("Bühne")}"></canvas><div class="buehne-bubble" hidden></div></div>
+        <form class="buehne-ask" hidden><p class="buehne-ask-q"></p><div class="buehne-ask-row"><input type="text" autocomplete="off" enterkeyhint="done" aria-label="${T("Antwort")}"><button type="submit" class="btn" title="${T("Antwort abschicken")}">✓</button></div>${(cfg.antwortKnoepfe || []).length ? `<div class="buehne-ask-tipp">${cfg.antwortKnoepfe.map((a) => `<button type="button" class="btn secondary" data-a="${esc(a)}">${esc(a)}</button>`).join("")}</div>` : ""}</form>
         <div class="buehne-ctrl">
           <button type="button" class="btn go" title="${T("Start (grüne Flagge)")}">${FLAG}<span>${T("Start")}</span></button>
           <button type="button" class="btn secondary stop" title="${T("Stopp")}" disabled>⏹</button>
@@ -798,6 +809,26 @@
       bubble.hidden = false;
       placeBubble();
     }
+    /* frage … und warte: Frage in der Sprechblase (oder über dem Feld, wenn Robo versteckt ist), Antwort unten eintippen */
+    const askForm = el.querySelector(".buehne-ask"), askIn = askForm.querySelector("input"), askQ = askForm.querySelector(".buehne-ask-q");
+    let askWait = null;
+    function askUser(frage) {
+      return new Promise((res) => {
+        askWait = res;
+        if (S.visible) { sayBubble(frage || null); askQ.textContent = ""; askQ.hidden = true; }
+        else { askQ.textContent = frage; askQ.hidden = !frage; }
+        askIn.value = ""; askForm.hidden = false;
+        if (!stepMode) try { askIn.focus({ preventScroll: true }); } catch (e) { /* egal */ }
+      });
+    }
+    function answer(v) {
+      if (!askWait) return;
+      const r = askWait; askWait = null;
+      askForm.hidden = true; sayBubble(null);
+      r(String(v));
+    }
+    askForm.addEventListener("submit", (ev) => { ev.preventDefault(); answer(askIn.value); });
+    askForm.addEventListener("click", (ev) => { const b = ev.target.closest("[data-a]"); if (b) answer(b.dataset.a); });
     function placeBubble() {
       const r = canvas.getBoundingClientRect(), k = r.width / 480;
       bubble.style.left = `${Math.max(4, Math.min(r.width - 120, (240 + vis.x + 18) * k))}px`;
@@ -1228,6 +1259,14 @@
           await pause(tok, !!e.runde);
           break;
         case "stop": hi(th, e.n.id); break;
+        case "ask": {
+          hi(th, e.n.id);
+          const v = await askUser(e.frage);
+          if (!alive(tok)) break;
+          S.answer = v; S.eingaben.push(v);
+          await pause(tok);
+          break;
+        }
         case "block": {
           hi(th, e.n.id);
           await animate(e.from, S, tok);
@@ -1258,7 +1297,7 @@
       const tok = Symbol("lauf");
       run = { token: tok, threads: new Set(), anlass, interaktiv: interaktiv(), forever: stacks.some((st) => { let f = false; walk(st, (n) => { if (n.op === "forever") f = true; }); return f; }) };
       if (cfg.seed === undefined) S.seed = 1 + Math.floor(Math.random() * 2147483645);
-      S.halt = false; S.steps = 0; S.limit = run.forever || run.interaktiv || anlass !== "flag" ? Infinity : cfg.limit || MAX_STEPS;
+      S.halt = false; S.live = true; S.steps = 0; S.limit = run.forever || run.interaktiv || anlass !== "flag" ? Infinity : cfg.limit || MAX_STEPS;
       el.classList.add("running");
       $(".stop").disabled = false;
       aktiv = onKey;
@@ -1287,7 +1326,7 @@
     function werteZeile(n) {
       if (!werteEl) return;
       const vs = Object.keys(welt.variablen), a = n.args;
-      const w = isNode(a.n) ? "(…)" : fmt(a.n);
+      const w = isNode(a.n) ? (a.n.op === "answer" ? "(Antwort)" : a.n.op === "var" ? `(${a.n.args.v})` : "(…)") : fmt(a.n);
       const txt = n.op === "setvar" ? `setze ${a.v} auf ${w}` : `ändere ${a.v} um ${w}`;
       werteEl.insertAdjacentHTML("beforeend", `<tr><td>${++werteNr}</td><td>${esc(txt)}</td>${vs.map((v) => `<td>${esc(fmt(S.vars[v]))}</td>`).join("")}</tr>`);
     }
@@ -1363,6 +1402,7 @@
     function stop() {
       if (run) { run = null; el.classList.remove("running"); $(".stop").disabled = true; showRun(); S.bubble = null; sayBubble(null); }
       stepWaits.splice(0).forEach((r) => r());
+      if (askWait) answer("");
     }
 
     $(".go").addEventListener("click", () => { stepMode = false; start(); });
@@ -1386,12 +1426,15 @@
       /** alles auf Anfang: Variablen, Attribute, Werte-Tabelle */
       reset: () => { stop(); resetStage(true); werteLeer(); },
       run: () => { stepMode = false; return start(); },
-      stop, simulate: () => simulateAll(stacks, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme }),
+      stop, simulate: () => simulateAll(stacks, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten }),
       count: () => stacks.reduce((k, st) => k + count(st), 0),
       feedback: (msg, kind) => say(msg, kind),
       /** Taste drücken (wie Knopf oder Tastatur): taste("rechts") drückt kurz, taste("rechts", true/false) hält / lässt los */
       taste: (k, halten) => { if (halten === false) keyUp(k); else { keyDown(k); if (halten !== true) keyUp(k); } },
       klick: () => trigger("click"),
+      /** Antwort auf „frage … und warte“ (wie Eintippen + ✓) */
+      antworte: (t) => answer(t),
+      get fragt() { return !!askWait; },
       /** wartet, bis nichts mehr läuft */
       fertig: () => new Promise((r) => { const f = () => (run ? setTimeout(f, 20) : r()); f(); }),
       get state() { return S; },

@@ -4,7 +4,7 @@
                         „Weiter“ erscheint, sobald der Schritt bearbeitet ist – das erkennt das Skript selbst:
                         alle Auswahlfragen beantwortet (.choices), alle prüfbaren Bühnen gelöst (Robo hat die Aufgabe geschafft),
                         bei data-richtig zusätzlich der Kurz-Check ganz richtig. Reine Erklärschritte: „Weiter“ sofort.
-                        data-wait + Register.done(id) für Sonderfälle, data-frei = nie sperren.
+                        data-wait(="eigener Wartetext") + Register.done(id) für Sonderfälle, data-frei = nie sperren.
                         Erledigte Reiter werden grün und lassen sich wieder öffnen.
    Register.frei(box) – ÜBUNGSBLOCK: alle Reiter immer offen, frei hin und her springen (die Schulbrowser merken sich
                         den Stand der Vorwoche nicht; Üben zu Hause). Gelöste Übungen bekommen ein ✔ am Reiter.
@@ -100,7 +100,7 @@
       });
       const warte = document.createElement("p");
       warte.className = "reg-warte";
-      warte.textContent = T(p.querySelector(".diag") ? "„Weiter“ kommt, wenn du den Start-Check fertig hast."
+      warte.textContent = T(p.dataset.wait ? p.dataset.wait : p.querySelector(".diag") ? "„Weiter“ kommt, wenn du den Start-Check fertig hast."
         : p.hasAttribute("data-richtig") ? "„Weiter“ kommt, wenn alle Antworten richtig sind."
         : pruefbar(p).length ? "„Weiter“ kommt, wenn Robo die Aufgabe geschafft hat."
         : "„Weiter“ kommt, wenn du alle Fragen beantwortet hast.");

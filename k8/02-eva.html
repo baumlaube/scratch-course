@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robo fragt, du antwortest · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 2 im Scratch-Lernpfad Klasse 8: Eingabe – Verarbeitung – Ausgabe. Mit „frage … und warte“ und „Antwort“ baust du einen Begrüßungs-Bot – und merkst dir mehrere Antworten in Variablen.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/02-eva.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/02-eva.html">
+<meta property="og:title" content="Robo fragt, du antwortest · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 2 im Scratch-Lernpfad Klasse 8: Eingabe – Verarbeitung – Ausgabe. Mit „frage … und warte“ und „Antwort“ baust du einen Begrüßungs-Bot – und merkst dir mehrere Antworten in Variablen.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=6a3047280b">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-02-eva" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=aa90d5c67d"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="now"><span title="2 · Robo fragt, du antwortest" aria-current="step">2</span></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="soon"><span title="5 · Rätselspiel – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Die Kulisse als Spielfeld – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Quiz und der erste eigene Block – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Projekt: Tic-Tac-Toe – in Arbeit">8</span></li>
+      <li class="soon"><span title="9 · Projekt: Tic-Tac-Toe, Teil 2 – in Arbeit">9</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Robo fragt, du antwortest</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 2</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Fast jedes Programm arbeitet nach demselben Muster: Es bekommt etwas, macht etwas damit und zeigt ein Ergebnis. Am Fahrkartenautomaten tippst du dein Ziel ein, der Automat sucht den Preis heraus und zeigt ihn an. Das heißt <strong>Eingabe – Verarbeitung – Ausgabe</strong>. Heute baust du so ein Programm: einen Bot, der dich nach deinem Namen fragt und dich begrüßt.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Eingabe <small>die Eingaben</small></th><td>Was ins Programm hineinkommt, z. B. was du eintippst.</td></tr>
+      <tr><th class="wort">die Verarbeitung <small>–</small></th><td>Was das Programm damit macht: rechnen, verbinden, entscheiden.</td></tr>
+      <tr><th class="wort">die Ausgabe <small>die Ausgaben</small></th><td>Was das Programm zeigt oder sagt.</td></tr>
+      <tr><th class="wort">das EVA-Prinzip <small>–</small></th><td>Eingabe → Verarbeitung → Ausgabe, in dieser Reihenfolge.</td></tr>
+      <tr><th class="wort">die Antwort <small>die Antworten</small></th><td>Runder Block in Scratch. Er liefert, was zuletzt eingetippt wurde.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Robo fragt">
+    <h2><span class="step-no">1</span> Robo fragt <span class="chip">5 Minuten</span></h2>
+    <p>Der Block <span data-script='[["ask","Wie heißt du?"]]' data-small class="sb-inline"></span> zeigt eine Frage und <strong>wartet</strong>, bis du etwas eintippst.
+      Was du eintippst, liefert danach der runde Block <span data-script='[["answer"]]' data-small class="sb-inline"></span>.</p>
+    <div data-script='["flag",["ask","Wie heißt du?"],["say",["join","Hallo ",["answer"]],2]]' data-small></div>
+    <p><strong>Überleg:</strong> Elif tippst „Elif“ ein. Was sagt Robo?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Hallo Antwort</button>
+      <button type="button" class="choice">Wie heißt du?</button>
+      <button type="button" class="choice">Hallo Elif</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="probe1" hidden>
+      <p>Jetzt du: Klick auf ⚑ Start, tipp deinen Namen unter der Bühne ein und drück ✓.</p>
+      <div id="b1"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Eingabe, Verarbeitung, Ausgabe">
+    <h2><span class="step-no">2</span> Eingabe, Verarbeitung, Ausgabe <span class="chip">5 Minuten</span></h2>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th></th><th>Fahrkartenautomat</th><th>Scratch</th></tr>
+      <tr><td><strong>E</strong>ingabe</td><td>Du tippst dein Ziel ein.</td><td><em>frage … und warte</em></td></tr>
+      <tr><td><strong>V</strong>erarbeitung</td><td>Der Automat sucht den Preis.</td><td>rechnen, <em>verbinde</em>, <em>falls</em></td></tr>
+      <tr><td><strong>A</strong>usgabe</td><td>Er zeigt den Preis an.</td><td><em>sage</em></td></tr>
+    </table></div>
+    <p>Robo verdoppelt eine Zahl: <span data-script='[["ask","Gib eine Zahl ein."],["say",["mul",["answer"],2],2]]' data-small class="sb-inline"></span></p>
+    <p><strong>Überleg:</strong> Was ist was?</p>
+    <div class="wf">
+      <p><strong>a)</strong> <span data-script='[["ask","Gib eine Zahl ein."]]' data-small class="sb-inline"></span></p>
+      <div class="choices" id="eva1"><button type="button" class="choice">Eingabe</button><button type="button" class="choice">Verarbeitung</button><button type="button" class="choice">Ausgabe</button></div>
+      <p class="fb" id="fbeva1"></p>
+      <p><strong>b)</strong> <span data-script='[["mul",["answer"],2]]' data-small class="sb-inline"></span></p>
+      <div class="choices" id="eva2"><button type="button" class="choice">Eingabe</button><button type="button" class="choice">Verarbeitung</button><button type="button" class="choice">Ausgabe</button></div>
+      <p class="fb" id="fbeva2"></p>
+      <p><strong>c)</strong> <span data-script='[["say","",2]]' data-small class="sb-inline"></span></p>
+      <div class="choices" id="eva3"><button type="button" class="choice">Eingabe</button><button type="button" class="choice">Verarbeitung</button><button type="button" class="choice">Ausgabe</button></div>
+      <p class="fb" id="fbeva3"></p>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Der Begrüßungs-Bot">
+    <h2><span class="step-no">3</span> Der Begrüßungs-Bot <span class="chip">6 Minuten</span></h2>
+    <p>Bau den Bot selbst: Robo fragt nach deinem Namen und sagt „Hallo“ und deinen Namen.</p>
+    <p class="note">💡 Runde Blöcke ziehst du <strong>in</strong> ein Feld: zuerst <em>verbinde</em> in das Feld von <em>sage</em>, dann <em>Antwort</em> in das zweite Feld von <em>verbinde</em>.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Hallo – wer? <span class="chip">5 Minuten</span></h2>
+    <p>Jonas hat auch einen Begrüßungs-Bot gebaut. Klick auf ⚑ Start und tipp einen Namen ein.</p>
+    <div id="b4"></div>
+    <ol class="howto">
+      <li>Was <strong>soll</strong> passieren?</li>
+      <li>Was passiert <strong>wirklich</strong>? Was sagt Robo, bevor du überhaupt etwas eingetippt hast?</li>
+      <li>Welche zwei Blöcke stehen in der <strong>falschen Reihenfolge</strong>?</li>
+    </ol>
+    <div id="hints4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Zwei Fragen">
+    <h2><span class="step-no">5</span> Zwei Fragen, eine Antwort? <span class="chip">7 Minuten</span></h2>
+    <p>Robo fragt jetzt <strong>zweimal</strong>:</p>
+    <div data-script='["flag",["ask","Wie heißt du?"],["ask","Was isst du gern?"],["say",["join",["answer"],["join"," isst gern ",["answer"]]],3]]' data-small></div>
+    <p><strong>Überleg:</strong> Mia tippt „Mia“ und dann „Pizza“. Was sagt Robo?</p>
+    <div class="choices" id="pred5">
+      <button type="button" class="choice">Mia isst gern Pizza</button>
+      <button type="button" class="choice">Pizza isst gern Pizza</button>
+      <button type="button" class="choice">Mia isst gern Mia</button>
+    </div>
+    <p class="fb" id="fb5"></p>
+    <div id="teil5" hidden>
+      <p><em>Antwort</em> merkt sich nur die <strong>letzte</strong> Eingabe. Damit der Name nicht verloren geht, speichert Robo ihn in einer <strong>Variable</strong>.
+        Zieh <span data-script='[["setvar","Name",["answer"]]]' data-small class="sb-inline"></span> an die richtige Stelle. Dann klick auf ⚑ und probier es aus.</p>
+      <div id="b5"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="So arbeitet ein Programm">
+    <h2><span class="step-no">6</span> So arbeitet ein Programm <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Erst die <strong>Eingabe</strong>, dann die <strong>Verarbeitung</strong>, dann die <strong>Ausgabe</strong>.<br>
+      <em>frage … und warte</em> wartet, bis etwas eingetippt ist. Der runde Block <em>Antwort</em> liefert die <strong>letzte</strong> Eingabe.<br>
+      Brauchst du eine Antwort später noch, speichere sie in einer Variable.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Der Verdoppler" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Der Verdoppler <span class="chip">für Schnelle</span></h3>
+    <p>Robo fragt nach einer Zahl und sagt das Doppelte. Bau das Skript ohne Hilfe. Tipp eine Zahl ein, z. B. 21.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Der Steckbrief" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Der Steckbrief</h3>
+    <p>Robo fragt nach deinem <strong>Namen</strong> und deiner <strong>Lieblingsfarbe</strong>. Am Ende sagt er beides in einem Satz, z. B. „Kai mag Grün“. Du brauchst eine Variable.</p>
+    <div id="bsteck"></div>
+    </section>
+
+    <section id="ueb-3" data-tab="★ Gar nichts eintippen?" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Gar nichts eintippen?</h3>
+    <p><strong>Überleg:</strong> Du drückst sofort auf ✓, ohne etwas einzutippen. Was sagt Robo im Begrüßungs-Bot?</p>
+    <div class="choices" id="predExp"><button type="button" class="choice">Robo fragt noch einmal.</button><button type="button" class="choice">nur „Hallo“</button><button type="button" class="choice">„Hallo Antwort“</button></div>
+    <p class="fb" id="fbExp"></p>
+    <div id="bexp"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Zieh <em>Wenn ⚑ angeklickt wird</em> (Ereignisse) und darunter <em>frage (Wie heißt du?) und warte</em> (Fühlen).</li>
+      <li>Darunter kommt <em>sage (Hallo!) für 2 Sekunden</em> (Aussehen). Zieh <em>verbinde (Apfel) und (Banane)</em> (Operatoren) in das Feld mit „Hallo!“.</li>
+      <li>Schreib „Hallo “ (mit Leerzeichen) in das erste Feld und zieh <em>Antwort</em> (Fühlen) in das zweite. Klick auf ⚑ und tipp deinen Namen ein.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li><strong>EVA</strong>: Eingabe → Verarbeitung → Ausgabe.</li>
+      <li><em>frage … und warte</em> ist eine Eingabe. Das Programm wartet, bis etwas eingetippt ist.</li>
+      <li><em>Antwort</em> liefert immer nur die <strong>letzte</strong> Eingabe.</li>
+      <li>Eine Antwort, die du später noch brauchst, speicherst du in einer <strong>Variable</strong>.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Robo kann jetzt Antworten speichern. Nächste Stunde rechnet er damit – zum Beispiel an der Kino-Kasse: <a href="03-wertzuweisung.html">Lektion 3: Wertzuweisung</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  const pos = (tr, op) => tr.script.findIndex((n) => n.op === op);
+  const isNum = (v) => String(v).trim() !== "" && !Number.isNaN(Number(String(v).replace(",", ".")));
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Was sagt Robo?", html: sm([["say", ["join", "Robo", 7], 2]]), options: ["Robo7", "Robo 7", "14"], right: 0,
+      miss: [null, "<em>verbinde</em> fügt kein Leerzeichen ein.", "Mit Text kann man nicht rechnen – hier wird nur angehängt."],
+      why: "<em>verbinde</em> hängt direkt an: Robo7." },
+    { q: "Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", 4], ["setvar", "Punkte", 9]]), options: ["9", "13", "4"], right: 0,
+      miss: [null, "<em>setze</em> rechnet nicht dazu – es überschreibt.", "Der zweite Block überschreibt die 4."],
+      why: "<em>setze</em> überschreibt: Punkte = 9." },
+  ]);
+
+  /* 1 · Robo fragt */
+  const b1 = B.create($("b1"), { mode: "lesen", start: S0, script: ["flag", ["ask", "Wie heißt du?"], ["say", ["join", "Hallo ", ["answer"]], 2]] });
+  pick($("pred1"), { right: 2, fb: $("fb1"),
+    miss: ["<em>Antwort</em> ist ein runder Block – wie eine Variable. Er liefert, was Elif eingetippt hat.", "Das ist die Frage. Robo sagt danach etwas anderes.", null],
+    why: "<em>Antwort</em> liefert „Elif“. <em>verbinde</em> hängt es an „Hallo “ an.",
+    onDone: () => { $("probe1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
+
+  /* 2 · EVA zuordnen */
+  pick($("eva1"), { right: 0, fb: $("fbeva1"), miss: [null, "Hier wird noch nichts gerechnet. Robo holt sich erst etwas.", "Robo zeigt hier nichts an – er wartet auf dich."], why: "Robo holt sich etwas von dir: eine <strong>Eingabe</strong>." });
+  pick($("eva2"), { right: 1, fb: $("fbeva2"), miss: ["Die Eingabe ist schon passiert. Hier wird mit ihr gearbeitet.", null, "Der Block allein zeigt nichts an. Er rechnet nur."], why: "Antwort mal 2 wird gerechnet: <strong>Verarbeitung</strong>." });
+  pick($("eva3"), { right: 2, fb: $("fbeva3"), miss: ["<em>sage</em> holt nichts ab – es zeigt etwas.", "<em>sage</em> rechnet nicht. Es zeigt das Ergebnis.", null], why: "<em>sage</em> zeigt das Ergebnis: <strong>Ausgabe</strong>." });
+
+  /* 3 · Begrüßungs-Bot */
+  function bot(tr) {
+    if (!tr.fragen.length) return "Robo fragt gar nicht. Es fehlt <em>frage … und warte</em>.";
+    if (pos(tr, "say") >= 0 && pos(tr, "say") < pos(tr, "ask")) return "Robo grüßt, bevor er gefragt hat. Erst die Eingabe, dann die Ausgabe!";
+    if (!tr.antwort.trim()) return "Du hast nichts eingetippt. Probier es noch einmal mit deinem Namen.";
+    const s = tr.says[0];
+    if (s === "Hallo " + tr.antwort) return true;
+    if (s === "Hallo ") return "Robo sagt nur „Hallo“. Zieh <em>Antwort</em> in das zweite Feld von <em>verbinde</em>.";
+    if (s === tr.antwort) return "Robo sagt nur deinen Namen. Zuerst gehört <em>verbinde</em> in das Feld von <em>sage</em>, dann <em>Antwort</em> in <em>verbinde</em>.";
+    return null;
+  }
+  B.create($("b3"), { mode: "puzzle", start: S0, script: ["!flag"],
+    palette: [["say", "", 2], ["answer"], ["ask", "Wie heißt du?"], ["join", "Hallo ", ""]],
+    check: bot, ok: "✔ Dein erster Bot! Eingabe: frage. Verarbeitung: verbinde. Ausgabe: sage." });
+
+  /* 4 · Detektiv: Ausgabe vor Eingabe */
+  B.create($("b4"), { mode: "frei", edit: false, start: S0,
+    script: ["!flag", ["say", ["!join", "Hallo ", ["!answer"]], 2], ["ask", "Wie heißt du?"]],
+    check: (tr) => (bot(tr) === true ? true : pos(tr, "say") < pos(tr, "ask")
+      ? "Robo sagt „Hallo“ ohne Namen – und fragt erst danach. Die Antwort kommt zu spät." : bot(tr)),
+    ok: "✔ Fall gelöst! Erst die Eingabe (frage), dann die Ausgabe (sage)." });
+  hints($("hints4"), [
+    "Schau mit 👣 zu: Welcher Block läuft zuerst? Was liefert <em>Antwort</em>, solange noch niemand etwas eingetippt hat?",
+    "Lösung: Zieh <em>frage … und warte</em> nach oben, direkt unter die Flagge. <em>sage</em> kommt darunter.",
+  ]);
+
+  /* 5 · Zwei Fragen: Name speichern */
+  const b5 = B.create($("b5"), { mode: "frei", variablen: { Name: "" }, start: S0,
+    script: ["!flag", ["!ask", "Wie heißt du?"], ["!ask", "Was isst du gern?"], ["!say", ["!join", ["!var", "Name"], ["!join", " isst gern ", ["!answer"]]], 3]],
+    palette: [["setvar", "Name", ["answer"]]],
+    check(tr) {
+      const i = pos(tr, "setvar"), asks = tr.script.map((n, k) => (n.op === "ask" ? k : -1)).filter((k) => k >= 0);
+      if (i < 0) return "Robo kennt deinen Namen nicht – die Variable <em>Name</em> ist leer. Zieh den <em>setze</em>-Block ins Skript.";
+      if (i > asks[1]) return "<em>Name</em> hat jetzt die <strong>zweite</strong> Antwort gespeichert. Speichere direkt nach der ersten Frage.";
+      if (i < asks[0]) return "<em>setze</em> steht vor der ersten Frage. Da gibt es noch keine Antwort.";
+      if (tr.eingaben.length < 2) return null;
+      return tr.says[0] === `${tr.eingaben[0]} isst gern ${tr.eingaben[1]}` ? true : null;
+    }, ok: "✔ Der Name steckt sicher in der Variable – Antwort darf sich ändern." });
+  pick($("pred5"), { right: 1, fb: $("fb5"),
+    miss: ["Das wäre schön. Aber was liefert <em>Antwort</em> nach der zweiten Frage?", null, "„Mia“ war die <strong>erste</strong> Eingabe. Danach kommt noch „Pizza“."],
+    why: "Nach der zweiten Frage liefert <em>Antwort</em> nur noch „Pizza“ – zweimal.",
+    onDone: () => { $("teil5").hidden = false; b5.el.dispatchEvent(new Event("resize")); } });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Welcher Block ist eine <strong>Eingabe</strong>?", options: [sm([["ask", "Wie alt bist du?"]]), sm([["say", "Hallo!", 2]]), sm([["join", "Hallo ", "Kai"]])], right: 0,
+      miss: [null, "<em>sage</em> zeigt etwas – das ist eine Ausgabe.", "<em>verbinde</em> verarbeitet Texte."],
+      why: "<em>frage … und warte</em> holt etwas von dir: Eingabe." },
+    { q: "Robo fragt zweimal. Du tippst 3, dann 7. Was liefert <em>Antwort</em> danach?", options: ["7", "3", "10"], right: 0,
+      miss: [null, "3 war die erste Eingabe – sie ist überschrieben.", "<em>Antwort</em> rechnet nicht zusammen."],
+      why: "<em>Antwort</em> liefert immer die letzte Eingabe: 7." },
+    { q: "Ein Taschenrechner: Du tippst 4 + 5, er zeigt 9. Was ist das Ausrechnen?", options: ["Verarbeitung", "Eingabe", "Ausgabe"], right: 0,
+      miss: [null, "Die Eingabe ist das Tippen von 4 + 5.", "Die Ausgabe ist das Zeigen der 9."],
+      why: "Rechnen ist Verarbeitung – zwischen Eingabe und Ausgabe." },
+    { q: "Was ist hier falsch?", html: sm(["flag", ["say", ["join", "Hi ", ["answer"]], 2], ["ask", "Wie heißt du?"]]),
+      options: ["Robo grüßt, bevor er fragt.", "<em>verbinde</em> fehlt.", "<em>Antwort</em> gehört in die Frage."], right: 0,
+      miss: [null, "<em>verbinde</em> ist da – im Feld von <em>sage</em>.", "Die Frage ist ein Text. <em>Antwort</em> gehört in die Ausgabe."],
+      why: "Die Ausgabe steht vor der Eingabe. Erst fragen, dann antworten!" },
+  ]);
+
+  /* Plus · Verdoppler */
+  B.create($("bplus"), { mode: "frei", start: S0, script: ["!flag"],
+    palette: [["ask", "Gib eine Zahl ein."], ["say", "", 2], ["answer"], ["mul", "", 2], ["add", "", ""], ["join", "", ""]],
+    check(tr) {
+      if (!tr.fragen.length) return "Robo fragt nicht. Es fehlt die Eingabe.";
+      if (pos(tr, "say") < pos(tr, "ask")) return "Erst fragen, dann sagen.";
+      if (!isNum(tr.antwort)) return "Tipp eine <strong>Zahl</strong> ein.";
+      const soll = 2 * Number(tr.antwort.replace(",", "."));
+      if (Number(tr.says[0]) === soll) return true;
+      if (tr.says[0] === tr.antwort) return "Robo sagt nur deine Zahl. Wo wird gerechnet?";
+      if (tr.says[0] === tr.antwort + tr.antwort) return "Robo hängt die Zahl an sich selbst an – <em>verbinde</em> rechnet nicht.";
+      return `Robo sagt ${tr.says[0] || "nichts"}. Das Doppelte von ${tr.antwort} ist ${soll}.`;
+    }, ok: "✔ Eingabe, Verarbeitung (mal 2), Ausgabe – fertig ist der Verdoppler." });
+
+  /* Freiwillig · Steckbrief */
+  B.create($("bsteck"), { mode: "frei", variablen: { Name: "" }, start: S0, script: ["!flag"],
+    palette: [["ask", "Wie heißt du?"], ["ask", "Was ist deine Lieblingsfarbe?"], ["setvar", "Name", ["answer"]], ["say", "", 3], ["join", "", ""], ["join", " mag ", ""], ["var", "Name"], ["answer"]],
+    check(tr) {
+      if (tr.eingaben.length < 2) return tr.fragen.length < 2 ? "Robo soll zwei Fragen stellen." : null;
+      return tr.says.includes(`${tr.eingaben[0]} mag ${tr.eingaben[1]}`) ? true
+        : `Robo soll „${tr.eingaben[0]} mag ${tr.eingaben[1]}“ sagen. Tipp: <em>verbinde</em> in <em>verbinde</em>.`;
+    }, ok: "✔ Steckbrief fertig – mit zwei Eingaben und einer Variable." });
+
+  /* Expedition · leere Eingabe */
+  pick($("predExp"), { right: 1, fb: $("fbExp"),
+    miss: ["<em>frage … und warte</em> ist mit jedem ✓ zufrieden – auch ohne Text.", null, "<em>Antwort</em> ist ein Block, kein Text. Er liefert dann einfach nichts."],
+    why: "Die Antwort ist leer. Robo sagt nur „Hallo “. Gute Programme prüfen darum ihre Eingaben – das geht mit <em>falls</em>." });
+  B.create($("bexp"), { mode: "lesen", start: S0, script: ["flag", ["ask", "Wie heißt du?"], ["say", ["join", "Hallo ", ["answer"]], 2]] });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-02", after: "ueben", nr: "8.2" });
+  window.Register.frei(document.getElementById("ueben"));
+
+});
+</script>
+</body>
+</html>

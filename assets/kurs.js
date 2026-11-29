@@ -49,6 +49,13 @@
    * Quiz: questions = [{ q, options:[...], right: index, why, miss:[...] }]
    * miss (optional): pro Antwort ein Satz zum typischen Denkfehler dahinter (null bei der richtigen).
    */
+  /** Zufällige Reihenfolge 0 … n-1 – damit die richtige Antwort nicht immer an derselben Stelle steht */
+  function mischen(n) {
+    const a = [...Array(n).keys()];
+    for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+
   function quiz(el, questions) {
     let answered = 0, correct = 0;
     el.classList.add("quiz");
@@ -71,15 +78,17 @@
       box.className = "choices";
       const why = document.createElement("p");
       why.className = "fb quiz-why";
-      item.options.forEach((opt) => {
+      const order = mischen(item.options.length);       // Antworten gemischt; data-i = Nummer in der Liste der Seite
+      order.forEach((oi) => {
         const b = document.createElement("button");
         b.type = "button";
         b.className = "choice";
-        b.innerHTML = opt;
+        b.dataset.i = oi;
+        b.innerHTML = item.options[oi];
         box.appendChild(b);
       });
       pick(box, {
-        right: item.right, why: item.why, miss: item.miss, fb: why,
+        right: order.indexOf(item.right), why: item.why, miss: item.miss && order.map((oi) => item.miss[oi]), fb: why,
         onDone(ok) {
           answered++; if (ok) correct++;
           if (answered === questions.length) {
@@ -237,13 +246,14 @@
       const box = document.createElement("div");
       box.className = "choices";
       let answered = null;
-      it.options.forEach((opt, oi) => {
+      mischen(it.options.length).forEach((oi) => {         // Antworten gemischt, oi = Nummer in der Liste der Seite
+        const opt = it.options[oi];
         const b = document.createElement("button");
-        b.type = "button"; b.className = "choice"; b.innerHTML = opt;
+        b.type = "button"; b.className = "choice"; b.innerHTML = opt; b.dataset.i = oi;
         b.addEventListener("click", () => {
           if (answered !== null) return;
           answered = oi === it.right;
-          box.querySelectorAll("button").forEach((x, xi) => { x.disabled = true; if (xi === it.right) x.classList.add("right"); });
+          box.querySelectorAll("button").forEach((x) => { x.disabled = true; if (+x.dataset.i === it.right) x.classList.add("right"); });
           if (!answered) b.classList.add("wrong");
           const miss = !answered && it.miss && it.miss[oi] ? T(it.miss[oi]) + " " : "";
           feedback(fb, T(answered ? "✔ Richtig!" : "✘ Nicht ganz.") + " " + miss + T(it.why || ""), answered ? "ok" : "hint");
