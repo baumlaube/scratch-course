@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projekt: Tic-Tac-Toe · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 8 im Scratch-Lernpfad Klasse 8: Projekt Tic-Tac-Toe, Teil 1. Kostüme leer, X und O zeichnen, ein Feld programmieren und neunmal verwenden – eine Variable merkt sich, wer dran ist.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/08-tictactoe.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/08-tictactoe.html">
+<meta property="og:title" content="Projekt: Tic-Tac-Toe · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 8 im Scratch-Lernpfad Klasse 8: Projekt Tic-Tac-Toe, Teil 1. Kostüme leer, X und O zeichnen, ein Feld programmieren und neunmal verwenden – eine Variable merkt sich, wer dran ist.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=494c6f5018">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-08-tictactoe" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=ddedc0929b"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="done"><a href="05-raetsel.html" title="5 · Rätselspiel">5</a></li>
+      <li class="done"><a href="06-kulisse.html" title="6 · Die Kulisse als Spielfeld">6</a></li>
+      <li class="done"><a href="07-eigener-block.html" title="7 · Quiz und der erste eigene Block">7</a></li>
+      <li class="now"><span title="8 · Projekt: Tic-Tac-Toe" aria-current="step">8</span></li>
+      <li class="done"><a href="09-tictactoe.html" title="9 · Projekt: Tic-Tac-Toe, Teil 2">9</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Projekt Tic-Tac-Toe (1): Das Spielbrett</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 8</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">In den nächsten zwei Stunden baust du ein Spiel für zwei: Tic-Tac-Toe. Heute geht es um ein einziges Feld. Du zeichnest seine Kostüme – leer, X und O – und programmierst, was beim Antippen passiert. Dann kopierst du das Feld achtmal, und das Brett ist fertig. Eine Variable merkt sich, wer gerade dran ist.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">das Feld <small>die Felder</small></th><td>Ein Kästchen auf dem Spielbrett. In Scratch ist jedes Feld eine Figur.</td></tr>
+      <tr><th class="wort">duplizieren <small>ich dupliziere</small></th><td>Eine Figur kopieren – mit Kostümen und Skripten.</td></tr>
+      <tr><th class="wort">der Spieler <small>die Spieler</small></th><td>Hier eine Variable: X oder O – wer gerade dran ist.</td></tr>
+      <tr><th class="wort">„für alle Figuren“</th><td>Eine Variable, die alle Figuren kennen und ändern können.</td></tr>
+      <tr><th class="wort">der Zug <small>die Züge</small></th><td>Ein Mal setzen: ein X oder ein O.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Der Plan">
+    <h2><span class="step-no">1</span> Der Plan <span class="chip">3 Minuten</span></h2>
+    <p><strong>Spielregeln:</strong> Zwei spielen an einem Gerät. Wer dran ist, tippt auf ein leeres Feld: Dort erscheint sein Zeichen, X oder O. Dann ist der andere dran. Wer zuerst drei in einer Reihe hat, gewinnt.</p>
+    <div class="brett klein" id="vorschau" aria-label="Beispiel: ein Tic-Tac-Toe-Brett"></div>
+    <p><strong>Überleg:</strong> Jedes Feld ist in Scratch eine eigene Figur. Wie viele Figuren hat das Spiel?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">3 – für leer, X und O</button>
+      <button type="button" class="choice">9</button>
+      <button type="button" class="choice">2 – eine für jeden Spieler</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <p class="note">💡 Heute arbeitest du abwechselnd auf dieser Seite und in Scratch. Speichere am Ende dein Projekt – nächste Stunde baust du weiter.</p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Kostüme zeichnen" data-wait="Zeichne die drei Kostüme in Scratch, dann tipp auf „Fertig“.">
+    <h2><span class="step-no">2</span> Drei Kostüme zeichnen <span class="chip">8 Minuten</span></h2>
+    <p>Das Feld braucht drei Kostüme. Die Namen müssen <strong>genau</strong> so heißen: <strong>leer</strong>, <strong>X</strong> und <strong>O</strong> (große Buchstaben).</p>
+    <div class="brett klein" id="kostueme" aria-label="Die drei Kostüme: leer, X, O"></div>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Lösch die Katze (Rechtsklick → <em>Löschen</em>). Unten rechts bei <em>Figur wählen</em> auf den Pinsel: <em>Malen</em>.</li>
+      <li>Kostüm <strong>leer</strong>: Mit dem <em>Rechteck</em> ein Quadrat ziehen, etwa so groß wie eine Streichholzschachtel, helle Füllfarbe, dunkler Umriss. Oben das Kostüm „leer“ nennen.</li>
+      <li>Links beim Kostüm: Rechtsklick → <em>duplizieren</em>. Das neue heißt <strong>X</strong>: Mit der <em>Linie</em> zwei Striche über Kreuz.</li>
+      <li>Noch einmal <em>leer</em> duplizieren, Name <strong>O</strong>: Mit dem <em>Kreis</em> einen Ring ohne Füllung. Zum Schluss das Kostüm <em>leer</em> anklicken.</li>
+    </ol>
+    <p><button type="button" class="btn" id="fertig2">✓ Fertig: Meine drei Kostüme heißen leer, X und O</button></p>
+    <p class="fb" id="fb2"></p>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Ein Feld programmieren">
+    <h2><span class="step-no">3</span> Ein Feld programmieren <span class="chip">7 Minuten</span></h2>
+    <p>Tippt man das Feld an, zeigt es das Zeichen von dem, der dran ist: <em>wechsle zu Kostüm (Spieler)</em>. Das klappt, weil die Kostüme so heißen wie die Werte von <em>Spieler</em>: X und O.
+      Danach wechselt der Spieler: Aus X wird O, aus O wird X.</p>
+    <p>Bau das Skript. Dann tipp auf der Bühne auf das Feld – <strong>zweimal</strong>.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Neun Felder">
+    <h2><span class="step-no">4</span> Neun Felder, ein Skript <span class="chip">6 Minuten</span></h2>
+    <p>In Scratch duplizierst du das Feld achtmal. Jede Kopie hat <strong>dasselbe Skript</strong> – aber ihr eigenes Kostüm. Hier laufen alle neun Felder mit <strong>deinem Skript</strong> aus Schritt 3. Spiel eine Runde zu zweit!</p>
+    <div id="brett4"></div>
+    <p><strong>Überleg:</strong> Was passiert, wenn du auf ein Feld tippst, auf dem schon ein X steht?</p>
+    <div class="choices" id="pred4">
+      <button type="button" class="choice">Nichts – besetzt ist besetzt.</button>
+      <button type="button" class="choice">Das Spiel ist vorbei.</button>
+      <button type="button" class="choice">Das X kann zu einem O werden.</button>
+    </div>
+    <p class="fb" id="fb4"></p>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Neues Spiel">
+    <h2><span class="step-no">5</span> Neues Spiel mit ⚑ <span class="chip">5 Minuten</span></h2>
+    <p>Bei ⚑ soll alles auf Anfang: Jedes Feld wird leer, und X fängt an. Füll die gelben Felder aus und teste: erst das Feld antippen, dann ⚑.</p>
+    <div id="b5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="So funktioniert das Brett">
+    <h2><span class="step-no">6</span> So funktioniert das Brett <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Jedes Feld ist eine <strong>Figur</strong> mit drei Kostümen. Die Kopien haben dasselbe Skript, aber jede ihr eigenes Kostüm.<br>
+      <em>Spieler</em> ist eine Variable <strong>für alle Figuren</strong>: Alle neun Felder lesen und ändern dieselbe.<br>
+      Heißen die Kostüme wie die Werte (X, O), reicht ein Block: <em>wechsle zu Kostüm (Spieler)</em>.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">2 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Pflicht · Dein Brett in Scratch" data-stufe="pflicht">
+    <h3><span class="badge basis">Pflicht</span> Dein Brett in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Unter <em>Variablen</em>: <em>Neue Variable</em> → Name „Spieler“, <strong>Für alle Figuren</strong> → <em>OK</em>.</li>
+      <li>Bau in deinem Feld die zwei Skripte aus Schritt 3 und 5. Teste mit ⚑ und Antippen.</li>
+      <li>Erst wenn das eine Feld klappt: Rechtsklick auf die Figur → <em>duplizieren</em>, achtmal. Schieb die Felder auf der Bühne zu einem 3 × 3-Brett zusammen.</li>
+      <li>💾 Speichern: <em>Datei → Auf deinem Computer speichern</em>. Nächste Stunde baust du weiter.</li>
+    </ol>
+    <p class="note">💡 Gefehlt oder Datei weg? Hier ist der Stand nach dieser Stunde zum Weiterbauen: <a href="../downloads/TicTacToe-Teil1.sb3" download>⬇ TicTacToe-Teil1.sb3</a> (in Scratch: <em>Datei → Von deinem Computer hochladen</em>).</p>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Wer ist dran?" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Wer ist dran? <span class="chip">für Schnelle</span></h3>
+    <p>Nach jedem Zug soll das Feld kurz sagen, wer jetzt dran ist: „O ist dran“ oder „X ist dran“. Bau ans Ende des Skripts einen <em>sage</em>-Block mit <em>verbinde</em>.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Eigene Zeichen" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Eigene Zeichen</h3>
+    <p>Lea will statt X und O eine Katze und einen Hund zeichnen. <strong>Überleg:</strong> Was muss gleich bleiben, damit das Spiel weiter funktioniert?</p>
+    <div class="choices" id="predZ"><button type="button" class="choice">die Farben der Zeichen</button><button type="button" class="choice">die Namen der Kostüme: X und O</button><button type="button" class="choice">die Größe der Zeichen</button></div>
+    <p class="fb" id="fbZ"></p>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Ein Feld = eine Figur mit den Kostümen <strong>leer</strong>, <strong>X</strong> und <strong>O</strong>. Für das Brett wird sie achtmal dupliziert.</li>
+      <li><em>Spieler</em> ist eine Variable <strong>für alle Figuren</strong>. Nach jedem Zug wechselt sie: X → O → X …</li>
+      <li><em>wechsle zu Kostüm (Spieler)</em>: Der Wert der Variable ist der Name des Kostüms.</li>
+      <li>Bei ⚑ wird alles zurückgesetzt: Kostüm <em>leer</em>, <em>Spieler</em> auf X.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Noch kann man ein besetztes Feld überschreiben, und das Spiel merkt nicht, wann es vorbei ist. Das reparierst du nächste Stunde: <a href="09-tictactoe.html"><strong>Lektion 9: Tic-Tac-Toe, Teil 2</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Zwischenstand nach dieser Stunde (neun Felder mit den Skripten aus Schritt 3 und 5, Variable „Spieler“ für alle Figuren): <a href="../downloads/TicTacToe-Teil1.sb3" download>TicTacToe-Teil1.sb3</a>. Damit steigen Kinder, die gefehlt haben oder deren Datei fehlt, in Lektion 9 ein.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  /* Tic-Tac-Toe: Kostüme und Spielbrett (9 Felder, jedes läuft mit demselben Skript – wie neun duplizierte Figuren in Scratch) */
+  const FELDK = [{ name: "leer", art: "feld", zeichen: "" }, { name: "X", art: "feld", zeichen: "X" }, { name: "O", art: "feld", zeichen: "O" }];
+  const kNr = (name) => Math.max(0, FELDK.findIndex((c) => c.name === name));
+  function zeigeBrett(el, zeichen) {                  // nur ansehen: zeichen = "XO X…" (9 Zeichen, Leerzeichen = leer)
+    el.innerHTML = zeichen.split("").map((z) => `<button type="button" tabindex="-1" aria-label="${z.trim() || "leer"}">${B.feld(z.trim())}</button>`).join("");
+  }
+  /** Spielbrett: skripte() liefert die Skripte des Feldes. opt: {vars, onZug(k, vars, says)} */
+  function brett(el, skripte, opt) {
+    let k = Array(9).fill(0), vars = { ...opt.vars };
+    el.innerHTML = `<div class="brett-kopf"><span class="brett-dran"></span><button type="button" class="btn secondary">↺ Neues Spiel</button></div>`
+      + `<div class="brett" aria-label="Spielbrett mit 9 Feldern"></div><p class="fb brett-fb" aria-live="polite"></p>`;
+    const g = el.querySelector(".brett"), fb = el.querySelector(".brett-fb");
+    const zeichne = () => {
+      g.innerHTML = k.map((n, i) => `<button type="button" data-i="${i}" aria-label="Feld ${i + 1}: ${FELDK[n].name}">${B.feld(FELDK[n].zeichen)}</button>`).join("");
+      el.querySelector(".brett-dran").textContent = Object.keys(vars).map((v) => v + ": " + vars[v]).join(" · ");
+    };
+    g.addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      const i = +b.dataset.i;
+      const tr = B.simulateAll(skripte(), { x: 0, y: 0, dir: 90, costume: k[i] }, { klick: true, flagge: false, kostueme: FELDK, variablen: { ...vars } });
+      k[i] = kNr(tr.kostuem); vars = tr.vars;
+      fb.className = "fb brett-fb" + (tr.says.length ? " show ok" : "");
+      fb.textContent = tr.says.length ? `Feld ${i + 1} sagt: „${tr.says.join(" ")}“` : "";
+      zeichne();
+      if (opt.onZug) opt.onZug(k, vars, tr.says);
+    });
+    el.querySelector(".brett-kopf button").addEventListener("click", () => { k = Array(9).fill(0); vars = { ...opt.vars }; fb.className = "fb brett-fb"; fb.textContent = ""; zeichne(); });
+    zeichne();
+    return { get k() { return k; }, get vars() { return vars; } };
+  }
+  const klick = (sk, k, sp) => B.simulateAll(sk, { x: 0, y: 0, dir: 90, costume: k }, { klick: true, kostueme: FELDK, variablen: { Spieler: sp } });
+  const WECHSEL = ["!ifelse", ["!eq", ["!var", "Spieler"], "X"], [["!setvar", "Spieler", "O"]], [["!setvar", "Spieler", "X"]]];
+  const FELD_SKRIPT = ["!click", ["!costumeto", ["!var", "Spieler"]], WECHSEL];
+  const feldOk = (sk) => { const a = klick(sk, 0, "X"), b = klick(sk, 0, "O"); return a.kostuem === "X" && a.vars.Spieler === "O" && b.kostuem === "O" && b.vars.Spieler === "X"; };
+  const BUEHNE = { kostueme: FELDK, variablen: { Spieler: "X" }, figurName: "das Feld", start: S0 };
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Welcher Block startet ein Skript, wenn man die Figur antippt?", options: [sm([["click"]]), sm([["flag"]]), sm([["key", "leertaste"]])], right: 0,
+      miss: [null, "Der startet beim Klick auf die grüne Flagge.", "Der startet mit einer Taste."],
+      why: "<em>Wenn diese Figur angeklickt wird</em> – auch Antippen mit dem Finger zählt." },
+    { q: "<em>Spieler</em> ist X. Welchen Wert hat <em>Spieler</em> danach?", html: sm([["ifelse", ["eq", ["var", "Spieler"], "X"], [["setvar", "Spieler", "O"]], [["setvar", "Spieler", "X"]]]]), options: ["O", "X", "XO"], right: 0,
+      miss: [null, "X = X ist wahr – also läuft der obere Teil: <em>setze Spieler auf O</em>.", "<em>setze</em> hängt nichts an, es ersetzt."],
+      why: "Die Bedingung ist wahr, also wird <em>Spieler</em> auf O gesetzt." },
+  ]);
+
+  /* 1 · Plan */
+  zeigeBrett($("vorschau"), "XOX XOO X");
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Leer, X und O sind <strong>Kostüme</strong> einer Figur – nicht drei Figuren.", null, "Die Spieler sind keine Figuren. Sie tippen nur auf die Felder."],
+    why: "Neun Felder, neun Figuren. Zum Glück baust du nur eine – die anderen acht sind Kopien." });
+
+  /* 2 · Kostüme (in Scratch) */
+  zeigeBrett($("kostueme"), " XO");
+  $("fertig2").addEventListener("click", () => {
+    $("fb2").className = "fb show ok"; $("fb2").innerHTML = "✔ Super! Lass Scratch offen – gleich programmierst du das Feld.";
+    window.Register.done("lern-3");
+  });
+
+  /* 3 · Ein Feld */
+  const b3 = B.create($("b3"), Object.assign({ mode: "puzzle", script: ["!click"],
+    palette: [["setvar", "Spieler", "X"], ["costumeto", ["var", "Spieler"]], ["setvar", "Spieler", "O"], ["ifelse", ["eq", ["var", "Spieler"], "X"]]],
+    check(tr) {
+      if (feldOk(tr.skripte)) return true;
+      const sk = tr.script, ops = sk.map((n) => n.op), wenn = sk.find((n) => n.op === "ifelse");
+      if (!ops.includes("costumeto")) return "Das Feld soll das Zeichen zeigen: <em>wechsle zu Kostüm (Spieler)</em>.";
+      if (wenn && ops.indexOf("ifelse") < ops.indexOf("costumeto")) return "Beim ersten Antippen erscheint O – aber X fängt an! Erst das Zeichen setzen, <strong>dann</strong> den Spieler wechseln.";
+      if (!wenn) return "Jetzt muss der Spieler wechseln: <em>falls Spieler = X, dann … sonst …</em>.";
+      return "War X dran, ist danach O dran: Im <em>dann</em>-Teil steht <em>setze Spieler auf O</em>, im <em>sonst</em>-Teil <em>setze Spieler auf X</em>.";
+    }, ok: "✔ Das Feld zeigt X – und jetzt ist O dran. Tipp noch einmal!" }, BUEHNE));
+
+  /* 4 · Neun Felder */
+  brett($("brett4"), () => b3.scripts, { vars: { Spieler: "X" } });
+  pick($("pred4"), { right: 2, fb: $("fb4"),
+    miss: ["Probier es aus: Tipp auf ein X, wenn O dran ist.", "Das Spiel weiß noch gar nicht, wann es vorbei ist."],
+    why: "Das Skript fragt nicht, ob das Feld schon besetzt ist. So kann man schummeln! Das reparierst du nächste Stunde." });
+
+  /* 5 · Neues Spiel */
+  B.create($("b5"), Object.assign({ mode: "frei", edit: "gaps",
+    scripts: [["!flag", ["!costumeto", "?"], ["!setvar", "Spieler", "?"]], FELD_SKRIPT],
+    check(tr) {
+      const t = B.simulateAll(tr.skripte, { x: 0, y: 0, dir: 90, costume: 2 }, { kostueme: FELDK, variablen: { Spieler: "O" } });
+      if (t.kostuem === "leer" && t.vars.Spieler === "X") return true;
+      if (t.kostuem !== "leer") return "Bei ⚑ soll jedes Feld <strong>leer</strong> werden.";
+      if (String(t.vars.Spieler).trim().toUpperCase() === "X") return "Schreib ein <strong>großes X</strong> – genau wie der Kostümname. Sonst findet <em>wechsle zu Kostüm</em> das Kostüm nicht.";
+      return "Wer fängt an? Trag bei <em>setze Spieler auf</em> ein X ein.";
+    }, ok: "✔ ⚑ räumt das Feld auf – und X fängt an." }, BUEHNE));
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Warum heißen die Kostüme genau X und O?", options: ["Damit <em>wechsle zu Kostüm (Spieler)</em> das richtige Kostüm findet.", "Weil Scratch keine anderen Namen erlaubt.", "Damit sie schöner aussehen."], right: 0,
+      miss: [null, "Scratch erlaubt fast jeden Namen – aber das Skript braucht genau diese.", "Wie sie aussehen, bestimmt die Zeichnung, nicht der Name."],
+      why: "Der Wert von <em>Spieler</em> (X oder O) ist der Name des Kostüms." },
+    { q: "Was hat eine duplizierte Figur?", options: ["dieselben Kostüme und dasselbe Skript", "nur die Kostüme", "nichts – sie ist leer"], right: 0,
+      miss: [null, "Auch die Skripte werden mitkopiert.", "Duplizieren kopiert alles."],
+      why: "Darum baust du erst ein Feld fertig und kopierst es dann." },
+    { q: "Welche Einstellung braucht die Variable <em>Spieler</em>?", options: ["Für alle Figuren", "Nur für diese Figur", "Das ist egal."], right: 0,
+      miss: [null, "Dann hätte jedes Feld seinen eigenen Spieler – der Wechsel käme bei den anderen nicht an.", "Nicht egal: Alle Felder müssen wissen, wer dran ist."],
+      why: "Alle neun Felder lesen und ändern dieselbe Variable." },
+    { q: "Was passiert beim ersten Antippen eines leeren Feldes, wenn X dran ist?", html: sm([["click"], ["costumeto", ["var", "Spieler"]], ["ifelse", ["eq", ["var", "Spieler"], "X"], [["setvar", "Spieler", "O"]], [["setvar", "Spieler", "X"]]]]),
+      options: ["Das Feld zeigt X, dann ist O dran.", "Das Feld zeigt O, dann ist X dran.", "Das Feld bleibt leer."], right: 0,
+      miss: [null, "Erst wird das Kostüm gewechselt – da ist <em>Spieler</em> noch X.", "<em>wechsle zu Kostüm (Spieler)</em> setzt das Zeichen."],
+      why: "Erst das Zeichen, dann der Wechsel." },
+  ]);
+
+  /* Plus · Wer ist dran? */
+  B.create($("bplus"), Object.assign({ mode: "frei", scripts: [FELD_SKRIPT],
+    palette: [["say", "Hallo!", 1], ["join", "Apfel", "Banane"], ["var", "Spieler"]],
+    check(tr) {
+      const t = klick(tr.skripte, 0, "X"), s = (t.says[0] || "").replace(/\s+/g, " ").trim();
+      if (s === "O ist dran" || s === "O ist dran!") return true;
+      if (/^Oist/.test(s)) return "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.";
+      if (/^X/.test(s)) return "Robo nennt den, der gerade gesetzt hat. Steht der <em>sage</em>-Block ganz am Ende – nach dem Wechsel?";
+      return "Bau <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> ans Ende des Skripts.";
+    }, ok: "✔ Jetzt weiß jeder, wer dran ist!" }, BUEHNE));
+
+  /* Freiwillig */
+  pick($("predZ"), { right: 1, fb: $("fbZ"),
+    miss: ["Farben darf Lea frei wählen.", null, "Die Größe ist egal, solange es aufs Feld passt."],
+    why: "Das Skript sucht die Kostüme über ihre Namen. Die Zeichnung darf sich ändern – die Namen X und O nicht." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-08", after: "ueben", nr: "8.8" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

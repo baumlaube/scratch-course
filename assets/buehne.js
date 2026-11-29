@@ -79,6 +79,10 @@
     div:      { cat: "operators", rep: true, parts: [{ k: "a", d: "" }, "/", { k: "b", d: "" }] },
     random:   { cat: "operators", rep: true, parts: ["Zufallszahl von", { k: "a", d: 1 }, "bis", { k: "b", d: 10 }] },
     join:     { cat: "operators", rep: true, parts: ["verbinde", { k: "a", d: "Apfel", t: "text" }, "und", { k: "b", d: "Banane", t: "text" }] },
+    // Klasse 8/9: Attribut einer anderen Figur, eigene Blöcke („Meine Blöcke“)
+    von:      { cat: "sensing", rep: true, parts: [{ k: "a", d: "Kostümname", t: "dd", opts: "vonattr" }, "von", { k: "o", d: "Feld1", t: "dd", opts: "figuren" }] },
+    define:   { cat: "myblocks", hat: true, parts: ["Definiere", { k: "p", d: "prüfe Antwort", t: "proto" }] },
+    call:     { cat: "myblocks", parts: [{ k: "p", d: "prüfe Antwort", t: "name" }] },
   };
   const KOSTUEME = [{ name: "Robo-a", pose: 0 }, { name: "Robo-b", pose: 1 }];
   const fieldsOf = (op) => DEF[op].parts.filter((p) => p && p.k);
@@ -96,6 +100,8 @@
     if (f.opts === "kostueme") return ((welt && welt.kostueme) || KOSTUEME).map((c) => [c.name, c.name]);
     if (f.opts === "gehezu") return [["zufall", "Zufallsposition"], ["maus", "Mauszeiger"]];
     if (f.opts === "nrname") return [["nummer", "Nummer"], ["name", "Name"]];
+    if (f.opts === "vonattr") return [["Kostümnummer", "Kostümnummer"], ["Kostümname", "Kostümname"]];
+    if (f.opts === "figuren") return Object.keys((welt && welt.figuren) || {}).map((n) => [n, n]);
     if (f.opts === "ziele") return [["maus", "Mauszeiger"], ["rand", "Rand"]].concat([...new Set(((welt && welt.objekte) || []).map((o) => o.name))].map((n) => [n, n]));
     if (f.t === "color") return Object.keys(FARBEN).map((c) => [c, c === "gruen" ? "grün" : c]);
     return [];
@@ -214,6 +220,7 @@
       }
       if (isNode(v)) return blockHTML(v, opt);                       // Werte-Block im runden Feld
       if (p.t === "name") return `<span class="sb-name">${esc(v)}</span>`;
+      if (p.t === "proto") return `<span class="sb-proto">${esc(v)}</span>`;
       if (p.t === "dd" || p.t === "color") {
         const isC = p.t === "color";
         const sw = isC && FARBEN[v] ? ` style="background:${FARBEN[v]}"` : "";
@@ -265,7 +272,7 @@
 
   function newState(start, welt) {
     welt = welt || {};
-    return { x: start.x, y: start.y, dir: start.dir, pen: false, costume: 0, wechsel: 0, segs: [], says: [], steps: 0, errors: [],
+    return { x: start.x, y: start.y, dir: start.dir, pen: false, costume: start.costume || 0, wechsel: 0, segs: [], says: [], steps: 0, errors: [],
       bubble: null, welt, obj: (welt.objekte || []).map((o) => ({ r: 18, ...o, hit: 0, weg: false })), gefangen: 0,
       size: 100, visible: true, vars: { ...(welt.variablen || {}) }, nKost: (welt.kostueme || KOSTUEME).length,
       keys: new Set(), maus: welt.maus || null, tasten: 0, conds: { wahr: 0, falsch: 0 }, randBeruehrt: 0, seed: 7,
@@ -296,6 +303,11 @@
         return a1 + rnd(s) * (b1 - a1);
       }
       case "join": return fmt(A()) + fmt(Bv());
+      case "von": {                                       // (Kostümname ▾) von (Feld1 ▾): welt.figuren = {Feld1: {kostuem: "X", nr: 2}}
+        const f = (s.welt.figuren || {})[a.o];
+        if (!f) return 0;
+        return a.a === "Kostümnummer" ? f.nr : f.kostuem;
+      }
       default: return DEF[v.op].bool ? test(s, v) : 0;
     }
   }
@@ -464,6 +476,16 @@
           else { s.answer = s.antworten.length ? String(s.antworten.shift()) : ""; s.eingaben.push(s.answer); }
           continue;
         }
+        case "call": {                                   // eigener Block: springt in sein „Definiere …“-Skript
+          yield { t: "hat", n };
+          const def = s.defs && s.defs[n.args.p];
+          if (!def || (s.tiefe || 0) > 40) continue;
+          s.tiefe = (s.tiefe || 0) + 1;
+          yield* exec(def.slice(1), s, th);
+          s.tiefe--;
+          if (s.halt || th.end) return;
+          continue;
+        }
         case "stop":
           if (n.args.w === "dieses Skript") th.end = true; else s.halt = "stop";
           yield { t: "stop", n };
@@ -525,15 +547,23 @@
   const hatOf = (st) => (st[0] && DEF[st[0].op].hat ? st[0] : null);
   function keyMatch(st, k) { const h = hatOf(st); return !!h && h.op === "key" && (h.args.k === k || h.args.k === "beliebig"); }
   function newThread(st, s) { const th = { stack: st }; th.gen = exec(st, s, th); return th; }
+  /** Eigene Blöcke: Name → Skript „Definiere …“ */
+  function setDefs(s, stacks) {
+    s.defs = {};
+    stacks.forEach((st) => { const h = hatOf(st); if (h && h.op === "define") s.defs[h.args.p] = st; });
+  }
 
   /** Ganzes Programm sofort durchrechnen (für Ziele und Prüfungen).
-      welt: {felder, objekte, tasten: ["rechts", …] (nacheinander gedrückt), gedrueckt: [...] (gehalten), maus: {x, y}} */
+      welt: {felder, objekte, tasten: ["rechts", …] (nacheinander gedrückt), gedrueckt: [...] (gehalten), maus: {x, y},
+             klick: true (danach Figur antippen), flagge: false (⚑-Skripte nicht starten, z. B. nur antippen), seed, figuren} */
   function simulateAll(stacks, start, welt) {
     welt = welt || {};
     const nodes = stacks.map(parseList);
     const s = newState(start || { x: 0, y: 0, dir: 90 }, welt);
     s.keys = new Set(welt.gedrueckt || []);
-    runSync(s, nodes.filter((st) => hatOf(st) && hatOf(st).op === "flag").map((st) => newThread(st, s)));
+    if (welt.seed !== undefined) s.seed = welt.seed;
+    setDefs(s, nodes);
+    if (welt.flagge !== false) runSync(s, nodes.filter((st) => hatOf(st) && hatOf(st).op === "flag").map((st) => newThread(st, s)));
     (welt.tasten || []).forEach((k) => {
       if (s.halt) return;
       s.tasten++;
@@ -612,12 +642,19 @@
       <circle cx="27" cy="66" r="7" fill="#5a6b8c" stroke="#2b3a55" stroke-width="3"/><circle cx="49" cy="66" r="7" fill="#5a6b8c" stroke="#2b3a55" stroke-width="3"/>
     </svg>`;
   }
+  /** Spielfeld (Tic-Tac-Toe): Kästchen, leer oder mit X / O */
+  function feldSVG(zeichen) {
+    const z = zeichen === "X"
+      ? '<path d="M24 24 L56 56 M56 24 L24 56" stroke="#e5484d" stroke-width="8" stroke-linecap="round"/>'
+      : zeichen === "O" ? '<circle cx="40" cy="40" r="17" fill="none" stroke="#3d7cf5" stroke-width="8"/>' : "";
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="10" fill="#fffbea" stroke="#2b3a55" stroke-width="4"/>${z}</svg>`;
+  }
   const roboImgs = {};
-  function roboImg(k) {                                   // k: {pose, farbe} – Bilder werden einmal erzeugt
-    const key = (k.pose || 0) + "|" + (k.farbe || "");
+  function roboImg(k) {                                   // k: {pose, farbe} oder {art: "feld", zeichen} – Bilder werden einmal erzeugt
+    const key = k.art === "feld" ? "feld|" + (k.zeichen || "") : (k.pose || 0) + "|" + (k.farbe || "");
     if (!roboImgs[key]) {
       const img = new Image();
-      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(roboSVG(k.pose || 0, k.farbe));
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(k.art === "feld" ? feldSVG(k.zeichen) : roboSVG(k.pose || 0, k.farbe));
       roboImgs[key] = img;
     }
     return roboImgs[key];
@@ -638,7 +675,7 @@
   function create(el, cfg) {
     cfg = Object.assign({ mode: "frei", edit: true, start: { x: 0, y: 0, dir: 90 }, palette: [], script: [] }, cfg);
     const pointer = { x: null, y: null };                 // Mauszeiger / Finger auf der Bühne
-    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [] };
+    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [], figuren: cfg.figuren || {} };
     const startStacks = () => { const st = cfg.scripts ? cfg.scripts.map(parseList) : [parseList(cfg.script)]; return st.length ? st : [[]]; };
     let stacks = startStacks();
     // Puzzle: die Ablage enthält genau die Blöcke, die verbaut werden sollen (jeder nur einmal)
@@ -647,7 +684,7 @@
     const editable = cfg.mode !== "lesen";
     const hasPalette = editable && (cfg.mode === "puzzle" || (cfg.palette && cfg.palette.length > 0));
     const editMode = cfg.mode === "puzzle" ? false : cfg.edit;
-    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten }) : null;
+    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, seed: cfg.seed }) : null;
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
@@ -1297,6 +1334,7 @@
       const tok = Symbol("lauf");
       run = { token: tok, threads: new Set(), anlass, interaktiv: interaktiv(), forever: stacks.some((st) => { let f = false; walk(st, (n) => { if (n.op === "forever") f = true; }); return f; }) };
       if (cfg.seed === undefined) S.seed = 1 + Math.floor(Math.random() * 2147483645);
+      setDefs(S, stacks);
       S.halt = false; S.live = true; S.steps = 0; S.limit = run.forever || run.interaktiv || anlass !== "flag" ? Infinity : cfg.limit || MAX_STEPS;
       el.classList.add("running");
       $(".stop").disabled = false;
@@ -1342,7 +1380,7 @@
         const keyHat = stacks.find((st) => hatOf(st) && hatOf(st).op !== "flag");
         finish(tok, keyHat
           ? (hatOf(keyHat).op === "key" ? "Dein Skript startet nicht mit der Flagge, sondern mit einer <b>Taste</b>. Drück die Taste – oder tipp unter der Bühne auf den Knopf."
-            : "Dein Skript startet, wenn du <b>Robo antippst</b> (oder anklickst).")
+            : `Dein Skript startet, wenn du <b>${cfg.figurName || "Robo"} antippst</b> (oder anklickst).`)
           : stacks.some((st) => st.length) ? "Es passiert nichts. Dein Skript braucht ganz oben den Block <b>Wenn ⚑ angeklickt wird</b> – sonst weiß Scratch nicht, wann es losgehen soll."
             : "Das Skript ist noch leer.", "hint");
         return;
@@ -1426,7 +1464,7 @@
       /** alles auf Anfang: Variablen, Attribute, Werte-Tabelle */
       reset: () => { stop(); resetStage(true); werteLeer(); },
       run: () => { stepMode = false; return start(); },
-      stop, simulate: () => simulateAll(stacks, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten }),
+      stop, simulate: () => simulateAll(stacks, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, seed: cfg.seed }),
       count: () => stacks.reduce((k, st) => k + count(st), 0),
       feedback: (msg, kind) => say(msg, kind),
       /** Taste drücken (wie Knopf oder Tastatur): taste("rechts") drückt kurz, taste("rechts", true/false) hält / lässt los */
@@ -1461,5 +1499,5 @@
     });
   });
 
-  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, parse, count, DEF, FARBEN, robo: roboSVG };
+  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG };
 })();

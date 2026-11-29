@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projekt: Tic-Tac-Toe, Teil 2 · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 9 im Scratch-Lernpfad Klasse 8: Projekt Tic-Tac-Toe, Teil 2. Spielregeln als Bedingungen – nur leere Felder, Züge zählen, das Spielende erkennen und Gewinnreihen prüfen.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/09-tictactoe.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/09-tictactoe.html">
+<meta property="og:title" content="Projekt: Tic-Tac-Toe, Teil 2 · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 9 im Scratch-Lernpfad Klasse 8: Projekt Tic-Tac-Toe, Teil 2. Spielregeln als Bedingungen – nur leere Felder, Züge zählen, das Spielende erkennen und Gewinnreihen prüfen.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=494c6f5018">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-09-tictactoe" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=ddedc0929b"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="done"><a href="05-raetsel.html" title="5 · Rätselspiel">5</a></li>
+      <li class="done"><a href="06-kulisse.html" title="6 · Die Kulisse als Spielfeld">6</a></li>
+      <li class="done"><a href="07-eigener-block.html" title="7 · Quiz und der erste eigene Block">7</a></li>
+      <li class="done"><a href="08-tictactoe.html" title="8 · Projekt: Tic-Tac-Toe">8</a></li>
+      <li class="now"><span title="9 · Projekt: Tic-Tac-Toe, Teil 2" aria-current="step">9</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Projekt Tic-Tac-Toe (2): Die Spielregeln</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 9</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Dein Spielbrett läuft – aber es lässt sich noch austricksen: Ein besetztes Feld kann man überschreiben, und niemand merkt, wann das Spiel vorbei ist. Heute bringst du dem Spiel die Regeln bei. Jede Regel ist eine <strong>Bedingung</strong>. Dafür brauchst du fast alles aus Klasse 8: Vergleiche, Variablen und einen Zähler.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Regel <small>die Regeln</small></th><td>Was im Spiel erlaubt ist und was nicht.</td></tr>
+      <tr><th class="wort">besetzt</th><td>Auf dem Feld steht schon ein Zeichen.</td></tr>
+      <tr><th class="wort">das Unentschieden</th><td>Alle Felder sind voll, und niemand hat gewonnen.</td></tr>
+      <tr><th class="wort">die Reihe <small>die Reihen</small></th><td>Drei Felder nebeneinander, untereinander oder schräg.</td></tr>
+      <tr><th class="wort">(Kostümname von Feld1)</th><td>Ein Block unter <em>Fühlen</em>: Er liest ein Attribut einer anderen Figur.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Schummeln verboten">
+    <h2><span class="step-no">1</span> Schummeln verboten <span class="chip">5 Minuten</span></h2>
+    <p>Das ist dein Brett aus der letzten Stunde. Setz ein X. Dann ist O dran – tipp mit O auf das X. Das X ist weg!</p>
+    <div id="brett1"></div>
+    <p><strong>Überleg:</strong> Welche Frage muss das Feld stellen, bevor es ein Zeichen setzt?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Ist X dran?</button>
+      <button type="button" class="choice">Ist mein Kostüm noch leer?</button>
+      <button type="button" class="choice">Hat schon jemand gewonnen?</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Besetzt ist besetzt">
+    <h2><span class="step-no">2</span> Besetzt ist besetzt <span class="chip">7 Minuten</span></h2>
+    <p>Das <em>falls</em> umschließt jetzt den ganzen Zug. Zieh die richtige Bedingung in das gelbe Feld. Teste: Tipp das Feld zweimal an – beim zweiten Mal darf sich nichts ändern.</p>
+    <div id="b2"></div>
+    <p>Klappt es? Dann probier es auf dem ganzen Brett:</p>
+    <div id="brett2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Züge zählen">
+    <h2><span class="step-no">3</span> Züge zählen <span class="chip">6 Minuten</span></h2>
+    <p>Wann ist das Spiel vorbei, wenn niemand gewinnt? Nach <strong>9 Zügen</strong> – dann sind alle Felder voll. Dafür zählt die Variable <em>Züge</em> mit. Bei ⚑ steht sie auf 0.</p>
+    <p>Bau die drei Blöcke ein: Bei jedem echten Zug zählt <em>Züge</em> um 1 weiter. Sind es 9, sagt das Feld: „Alle Felder voll – Spielende!“</p>
+    <div id="b3"></div>
+    <div id="brett3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Drei in einer Reihe">
+    <h2><span class="step-no">4</span> Drei in einer Reihe <span class="chip">5 Minuten</span></h2>
+    <p>Gewonnen hat, wer drei gleiche Zeichen in einer Reihe hat – waagrecht, senkrecht oder schräg. Die Felder heißen in Scratch Feld1 bis Feld9:</p>
+    <div class="brett klein" id="nummern" aria-label="Die Felder 1 bis 9"></div>
+    <p><strong>Überleg:</strong> Wie viele Reihen gibt es, mit denen man gewinnen kann?</p>
+    <div class="choices" id="pred4">
+      <button type="button" class="choice">3</button>
+      <button type="button" class="choice">9</button>
+      <button type="button" class="choice">8</button>
+    </div>
+    <p class="fb" id="fb4"></p>
+    <div id="teil4" hidden>
+      <p>Ein Feld kann bei einem anderen nachsehen: <em>(Kostümname von Feld1)</em> aus <em>Fühlen</em>. So prüft Scratch eine Reihe:</p>
+      <div id="reihe4"></div>
+      <p><strong>Überleg:</strong> Welche Reihe prüft diese Bedingung?</p>
+      <div class="choices" id="pred4b">
+        <button type="button" class="choice">die obere Reihe</button>
+        <button type="button" class="choice">die linke Spalte</button>
+        <button type="button" class="choice">schräg von links oben nach rechts unten</button>
+      </div>
+      <p class="fb" id="fb4b"></p>
+    </div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Zu früh vorbei <span class="chip">5 Minuten</span></h2>
+    <p>Bei Jonas ist das Spiel manchmal schon nach vier Zeichen „vorbei“. Probier es: Setz ein X und tipp dann ein paarmal auf dieses X.</p>
+    <div id="brett5"></div>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Was passiert mit <em>Züge</em>, wenn du auf ein besetztes Feld tippst?</li>
+      <li>Welcher Block läuft auch dann, wenn kein Zeichen gesetzt wird?</li>
+      <li>Wohin gehört er? Verschieb ihn im Skript unter dem Brett und tipp dort auf das Feld. Das Brett benutzt sofort dein neues Skript.</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Regeln sind Bedingungen">
+    <h2><span class="step-no">6</span> Regeln sind Bedingungen <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Jede Spielregel wird zu einer <strong>Bedingung</strong>:<br>
+      Nur leere Felder: <em>falls (Kostüm Name) = leer</em> – um den ganzen Zug.<br>
+      Spielende: Ein <strong>Zähler</strong> <em>Züge</em> – bei ⚑ auf 0, bei jedem <strong>echten</strong> Zug um 1. Bei 9 ist das Brett voll.<br>
+      Gewinnen: Drei Felder einer Reihe haben denselben Kostümnamen. Es gibt 8 Reihen.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Pflicht · Fertig bauen in Scratch" data-stufe="pflicht">
+    <h3><span class="badge basis">Pflicht</span> Fertig bauen in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Öffne dein Projekt: <em>Datei → Von deinem Computer hochladen</em>. Datei weg? Nimm <a href="../downloads/TicTacToe-Teil1.sb3" download>⬇ TicTacToe-Teil1.sb3</a>.</li>
+      <li>Bau die Regeln nur in <strong>Feld1</strong> ein: das <em>falls (Kostüm Name) = leer</em> und den Zähler <em>Züge</em> (Variable <strong>für alle Figuren</strong>, bei ⚑ auf 0).</li>
+      <li>Lösch Feld2 bis Feld9 (Rechtsklick → <em>Löschen</em>) und dupliziere Feld1 wieder achtmal. So hat jedes Feld das neue Skript – du änderst nur an einer Stelle.</li>
+      <li>Spiel eine Runde zu zweit. 💾 <em>Datei → Auf deinem Computer speichern</em>.</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Wer hat gewonnen?" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Wer hat gewonnen? <span class="chip">für Schnelle</span></h3>
+    <p>Robo ist Schiedsrichter. Bau die Bedingung für die <strong>obere Reihe</strong>: Haben Feld1, Feld2 und Feld3 alle den Kostümnamen X, sagt Robo „X gewinnt!“.
+      Die Bühne testet dein Skript mit verschiedenen Brettern.</p>
+    <div class="brett klein" id="plusbrett" aria-label="Brett: obere Reihe X X X"></div>
+    <div id="bplus"></div>
+    <p class="note">💡 In Scratch steckt der Schiedsrichter in einer eigenen Figur, in <em>wiederhole fortlaufend</em>. Für alle 8 Reihen und beide Spieler hilft ein eigener Block wie <em>prüfe Reihe</em> – in Klasse 9 lernst du Blöcke mit Eingaben.</p>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Wer fängt an?" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Wer fängt an?</h3>
+    <p>Immer fängt X an – das ist unfair. Bei ⚑ soll der <strong>Zufall</strong> entscheiden: Ist die Zufallszahl von 1 bis 2 gleich 1, fängt X an, sonst O. Klick mehrmals auf ⚑.</p>
+    <div id="bzufall"></div>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Spielregeln sind <strong>Bedingungen</strong>: <em>falls (Kostüm Name) = leer</em> lässt nur leere Felder zu.</li>
+      <li>Ein Zähler zählt nur, was wirklich passiert: <em>ändere Züge um 1</em> gehört <strong>in</strong> das <em>falls</em>.</li>
+      <li>Mit <em>(Kostümname von Feld1)</em> sieht eine Figur nach, was eine andere zeigt.</li>
+      <li>Alle Kopien sollen dasselbe Skript haben: ein Feld fertig machen, dann neu duplizieren.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">🎓</span> Klasse 8 geschafft! Wie geht es weiter?</h2>
+    <p>Deine Programme fragen jetzt, rechnen mit Antworten, vergleichen, zählen – und du hast deinen ersten eigenen Block gebaut. Tic-Tac-Toe steckt voller Klasse 8.</p>
+    <p><strong>In Klasse 9</strong> fliegt Robo durch eine Höhle: Du baust ein größeres Spiel aus eigenen Blöcken – erst benutzt du sie, dann änderst du sie, dann baust du selbst welche, auch mit Eingaben. (In Arbeit.)</p>
+    <p><a class="btn secondary" href="../index.html#k8">Übersicht Klasse 8</a></p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Zwischenstand nach Lektion 8 zum Einsteigen: <a href="../downloads/TicTacToe-Teil1.sb3" download>TicTacToe-Teil1.sb3</a> (neun Felder, Variable „Spieler“ für alle Figuren). Die Gewinnprüfung ist bewusst Plus: In Klasse 8 genügen Bedingungen mit <em>und</em> für eine Reihe; alle Reihen sauber zu prüfen gelingt erst mit eigenen Blöcken mit Eingaben (Klasse 9).</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  /* Tic-Tac-Toe: Kostüme und Spielbrett (9 Felder, jedes läuft mit demselben Skript – wie neun duplizierte Figuren in Scratch) */
+  const FELDK = [{ name: "leer", art: "feld", zeichen: "" }, { name: "X", art: "feld", zeichen: "X" }, { name: "O", art: "feld", zeichen: "O" }];
+  const kNr = (name) => Math.max(0, FELDK.findIndex((c) => c.name === name));
+  function zeigeBrett(el, zeichen) {                  // nur ansehen: zeichen = "XO X…" (9 Zeichen, Leerzeichen = leer)
+    el.innerHTML = zeichen.split("").map((z) => `<button type="button" tabindex="-1" aria-label="${z.trim() || "leer"}">${B.feld(z.trim())}</button>`).join("");
+  }
+  /** Spielbrett: skripte() liefert die Skripte des Feldes. opt: {vars, onZug(k, vars, says)} */
+  function brett(el, skripte, opt) {
+    let k = Array(9).fill(0), vars = { ...opt.vars };
+    el.innerHTML = `<div class="brett-kopf"><span class="brett-dran"></span><button type="button" class="btn secondary">↺ Neues Spiel</button></div>`
+      + `<div class="brett" aria-label="Spielbrett mit 9 Feldern"></div><p class="fb brett-fb" aria-live="polite"></p>`;
+    const g = el.querySelector(".brett"), fb = el.querySelector(".brett-fb");
+    const zeichne = () => {
+      g.innerHTML = k.map((n, i) => `<button type="button" data-i="${i}" aria-label="Feld ${i + 1}: ${FELDK[n].name}">${B.feld(FELDK[n].zeichen)}</button>`).join("");
+      el.querySelector(".brett-dran").textContent = Object.keys(vars).map((v) => v + ": " + vars[v]).join(" · ");
+    };
+    g.addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      const i = +b.dataset.i;
+      const tr = B.simulateAll(skripte(), { x: 0, y: 0, dir: 90, costume: k[i] }, { klick: true, flagge: false, kostueme: FELDK, variablen: { ...vars } });
+      k[i] = kNr(tr.kostuem); vars = tr.vars;
+      fb.className = "fb brett-fb" + (tr.says.length ? " show ok" : "");
+      fb.textContent = tr.says.length ? `Feld ${i + 1} sagt: „${tr.says.join(" ")}“` : "";
+      zeichne();
+      if (opt.onZug) opt.onZug(k, vars, tr.says);
+    });
+    el.querySelector(".brett-kopf button").addEventListener("click", () => { k = Array(9).fill(0); vars = { ...opt.vars }; fb.className = "fb brett-fb"; fb.textContent = ""; zeichne(); });
+    zeichne();
+    return { get k() { return k; }, get vars() { return vars; } };
+  }
+  const BUEHNE = { kostueme: FELDK, figurName: "das Feld", start: S0 };
+  const WECHSEL = ["!ifelse", ["!eq", ["!var", "Spieler"], "X"], [["!setvar", "Spieler", "O"]], [["!setvar", "Spieler", "X"]]];
+  const ZUG = [["!costumeto", ["!var", "Spieler"]], WECHSEL];
+  const LEER = ["!eq", ["!kostuemnr", "name"], "leer"];
+  const MELDUNG = "Alle Felder voll – Spielende!";
+  const ENDE9 = ["!if", ["!eq", ["!var", "Züge"], 9], [["!say", MELDUNG, 2]]];
+  const START = ["!flag", ["!costumeto", "leer"], ["!setvar", "Spieler", "X"], ["!setvar", "Züge", 0]];
+  const zug = (sk, k, vars) => B.simulateAll(sk, { x: 0, y: 0, dir: 90, costume: k }, { klick: true, flagge: false, kostueme: FELDK, variablen: vars });
+  const leerOk = (sk) => { const a = zug(sk, 0, { Spieler: "X" }), b = zug(sk, 1, { Spieler: "O" }); return a.kostuem === "X" && a.vars.Spieler === "O" && b.kostuem === "X" && b.vars.Spieler === "O"; };
+  const zuegeOk = (sk) => {
+    const a = zug(sk, 0, { Spieler: "X", "Züge": 8 }), b = zug(sk, 1, { Spieler: "O", "Züge": 8 }), c = zug(sk, 0, { Spieler: "X", "Züge": 3 });
+    return a.vars["Züge"] === 9 && a.says.includes(MELDUNG) && b.vars["Züge"] === 8 && !b.says.length && c.vars["Züge"] === 4 && !c.says.length;
+  };
+  const alle = (list) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); w(list); return out; };
+  function zuegeHinweis(tr) {
+    const st = tr.skripte.find((s) => s[0] && s[0].op === "click") || [];
+    const wenn = st.find((n) => n.op === "if"), innen = wenn ? alle(wenn.body) : [];
+    const aend = alle(st).find((n) => n.op === "changevar");
+    if (!aend) return "Jeder Zug soll zählen: <em>ändere Züge um 1</em>.";
+    if (!innen.includes(aend)) return "<em>ändere Züge um 1</em> steht außerhalb des <em>falls</em> – so zählt auch Tippen auf ein besetztes Feld. Zieh ihn <strong>in</strong> das <em>falls</em>.";
+    if (!innen.some((n) => n.op === "if" && n.args.b && n.args.b.op === "eq")) return "Fehlt noch <em>falls Züge = 9</em> mit der Meldung? Es gehört auch in das große <em>falls</em>.";
+    return "Steht <em>ändere Züge um 1</em> <strong>vor</strong> <em>falls Züge = 9</em>? Sonst kommt die Meldung einen Zug zu spät.";
+  }
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Wann setzt du einen Zähler auf 0?", options: ["einmal beim Start (⚑)", "bei jedem Zug", "am Ende des Spiels"], right: 0,
+      miss: [null, "Dann käme er nie über 1 hinaus.", "Dann hätte er vorher von irgendwo weitergezählt."],
+      why: "Einmal am Anfang auf 0, dann bei jedem Ereignis um 1 weiter." },
+    { q: "Welcher Block ist wahr, wenn <em>Punkte</em> genau 9 ist?", options: [sm([["eq", ["var", "Punkte"], 9]]), sm([["gt", ["var", "Punkte"], 9]]), sm([["lt", ["var", "Punkte"], 9]])], right: 0,
+      miss: [null, "9 &gt; 9 ist falsch.", "9 &lt; 9 ist auch falsch."],
+      why: "Genau 9: <em>Punkte = 9</em>." },
+  ]);
+
+  /* 1 · Schummeln */
+  brett($("brett1"), () => [["!click", ...ZUG]], { vars: { Spieler: "X" } });
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Dann dürfte nur X setzen – und X dürfte sogar überschreiben.", null, "Das ist eine andere Regel. Das Überschreiben bleibt damit erlaubt."],
+    why: "Nur ein <strong>leeres</strong> Feld darf ein Zeichen bekommen. Das Feld fragt: Ist mein Kostümname „leer“?" });
+
+  /* 2 · Besetzt ist besetzt */
+  const b2 = B.create($("b2"), Object.assign({ mode: "frei", edit: "gaps", variablen: { Spieler: "X" },
+    scripts: [["!click", ["!if", "?", ZUG]]],
+    palette: [["eq", ["kostuemnr", "nummer"], "leer"], ["eq", ["kostuemnr", "name"], "leer"], ["eq", ["var", "Spieler"], "X"]],
+    check(tr) {
+      if (leerOk(tr.skripte)) return true;
+      const b = tr.script[1] && tr.script[1].args.b, a = b && b.args.a;
+      if (a && a.op === "kostuemnr" && a.args.w === "nummer") return "Die Kostüm-Nummer ist 1, 2 oder 3 – nie „leer“. Nimm den Block mit <strong>Name</strong>.";
+      if (a && a.op === "var") return "Dann dürfte nur X setzen – und X dürfte sogar überschreiben. Frag nach dem Kostüm.";
+      return "Das Feld soll fragen: Ist mein Kostümname „leer“?";
+    }, ok: "✔ Besetzt ist besetzt – Schummeln geht nicht mehr." }, BUEHNE));
+  brett($("brett2"), () => b2.scripts, { vars: { Spieler: "X" } });
+
+  /* 3 · Züge zählen */
+  const b3 = B.create($("b3"), Object.assign({ mode: "puzzle", variablen: { Spieler: "X", "Züge": 0 },
+    scripts: [START, ["!click", ["!if", LEER, ZUG]]],
+    palette: [["say", MELDUNG, 2], ["changevar", "Züge", 1], ["if", ["eq", ["var", "Züge"], 9]]],
+    check: (tr) => (zuegeOk(tr.skripte) ? true : zuegeHinweis(tr)),
+    ok: "✔ Nach dem 9. Zug ist Schluss. Spiel eine Runde auf dem Brett!" }, BUEHNE));
+  brett($("brett3"), () => b3.scripts, { vars: { Spieler: "X", "Züge": 0 } });
+
+  /* 4 · Reihen */
+  $("nummern").innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button type="button" tabindex="-1" style="font:800 20px system-ui,sans-serif;background:#fffbea;color:#2b3a55;border:3px solid #2b3a55">${n}</button>`).join("");
+  const von = (n) => ["eq", ["von", "Kostümname", "Feld" + n], "X"];
+  $("reihe4").innerHTML = sm([["if", ["and", ["and", von(1), von(5)], von(9)], [["say", "X gewinnt!", 2]]]]);
+  pick($("pred4"), { right: 2, fb: $("fb4"),
+    miss: ["Waagrecht sind es schon drei – dazu kommen senkrecht und schräg.", "Es gibt 9 Felder, aber nicht 9 Reihen. Zähl: waagrecht, senkrecht, schräg."],
+    why: "3 waagrecht + 3 senkrecht + 2 schräg = <strong>8 Reihen</strong>.",
+    onDone: () => { $("teil4").hidden = false; } });
+  pick($("pred4b"), { right: 2, fb: $("fb4b"),
+    miss: ["Die obere Reihe wäre Feld1, Feld2, Feld3.", "Die linke Spalte wäre Feld1, Feld4, Feld7."],
+    why: "Feld1, Feld5, Feld9: schräg von links oben nach rechts unten. Für alle 8 Reihen und beide Spieler wären das 16 solche Bedingungen – darum ist die Gewinnprüfung heute Plus." });
+
+  /* 5 · Detektiv: Züge zählen zu viel */
+  const b5 = B.create($("b5"), Object.assign({ mode: "frei", edit: false, variablen: { Spieler: "X", "Züge": 0 },
+    scripts: [START, ["!click", ["changevar", "Züge", 1], ["!if", LEER, [...ZUG, ENDE9]]]],
+    check: (tr) => (zuegeOk(tr.skripte) ? true : zuegeHinweis(tr)),
+    ok: "✔ Fall gelöst! Jetzt zählt nur ein echter Zug." }, BUEHNE));
+  brett($("brett5"), () => b5.scripts, { vars: { Spieler: "X", "Züge": 0 } });
+  hints($("hints5"), [
+    "Tipp dreimal auf dasselbe X: <em>Züge</em> wird jedes Mal größer – obwohl kein neues Zeichen dazukommt.",
+    "<em>ändere Züge um 1</em> steht ganz oben, <strong>vor</strong> dem <em>falls</em>. Er läuft bei jedem Antippen.",
+    "Lösung: Zieh <em>ändere Züge um 1</em> in das <em>falls (Kostüm Name) = leer</em>, direkt über <em>falls Züge = 9</em>.",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Auf dem Feld steht ein O. Was liefert der Block?", html: sm([["kostuemnr", "name"]]), options: ["O", "3", "leer"], right: 0,
+      miss: [null, "3 wäre die Kostüm-<strong>Nummer</strong>.", "Leer ist das Feld nicht mehr."],
+      why: "Mit <em>Name</em> liefert der Block den Namen des Kostüms: O." },
+    { q: "Wohin gehört <em>ändere Züge um 1</em>?", options: ["in das <em>falls (Kostüm Name) = leer</em>", "vor das <em>falls</em>", "in das Skript mit ⚑"], right: 0,
+      miss: [null, "Dann zählt auch Tippen auf besetzte Felder.", "Dann zählt es nur einmal beim Start."],
+      why: "Gezählt wird nur ein echter Zug – also im <em>falls</em>." },
+    { q: "Wie viele Züge hat ein Spiel höchstens?", options: ["9", "8", "18"], right: 0,
+      miss: [null, "8 ist die Zahl der Gewinnreihen.", "Jeder Zug füllt ein Feld – und es gibt nur 9."],
+      why: "9 Felder, 9 Züge – dann ist das Brett voll." },
+    { q: "Du hast Feld1 verbessert. Wie bekommen die anderen acht Felder das neue Skript am einfachsten?", options: ["Feld2 bis Feld9 löschen und Feld1 neu duplizieren", "Sie bekommen es von selbst.", "Die Variable auf „für alle Figuren“ stellen"], right: 0,
+      miss: [null, "Kopien sind selbstständig – sie ändern sich nicht mit.", "Das betrifft die Variable, nicht die Skripte."],
+      why: "Ein Feld fertig machen, dann neu kopieren – so änderst du nur an einer Stelle." },
+  ]);
+
+  /* Plus · Gewinn erkennen */
+  const FIG = (s) => Object.fromEntries(s.split("").map((z, i) => ["Feld" + (i + 1), { kostuem: z.trim() || "leer", nr: z === "X" ? 2 : z === "O" ? 3 : 1 }]));
+  zeigeBrett($("plusbrett"), "XXXOO    ");
+  B.create($("bplus"), { mode: "puzzle", start: S0, figuren: FIG("XXXOO    "), script: ["!flag"],
+    palette: [["eq", ["von", "Kostümname", "Feld2"], "X"], ["and"], ["say", "X gewinnt!", 2], ["eq", ["von", "Kostümname", "Feld1"], "X"], ["if"], ["and"], ["eq", ["von", "Kostümname", "Feld3"], "X"]],
+    check(tr) {
+      const sagt = (s) => B.simulateAll(tr.skripte, S0, { figuren: FIG(s) }).says.includes("X gewinnt!");
+      if (sagt("XXXOO    ") && sagt("XXXOOO   ") && !sagt("XXOOO    ") && !sagt("X XOO    ") && !sagt(" XXOO  O ")) return true;
+      if (!sagt("XXXOO    ")) return "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im <em>falls</em>?";
+      return "Robo jubelt zu früh: <strong>alle drei</strong> Felder müssen X sein. Verbinde die drei Vergleiche mit zwei <em>und</em>.";
+    }, ok: "✔ Robo erkennt die obere Reihe! Sieben Reihen fehlen noch – in Scratch kannst du sie nach demselben Muster bauen." });
+
+  /* Freiwillig · Wer fängt an? */
+  B.create($("bzufall"), Object.assign({ mode: "puzzle", variablen: { Spieler: "" },
+    scripts: [["!flag", ["!costumeto", "leer"]]],
+    palette: [["setvar", "Spieler", "O"], ["ifelse", ["eq", ["random", 1, 2], 1]], ["setvar", "Spieler", "X"]],
+    check(tr) {
+      const werte = new Set(Array.from({ length: 30 }, (_, i) => B.simulateAll(tr.skripte, S0, { kostueme: FELDK, variablen: { Spieler: "" }, seed: i * 7919 + 1 }).vars.Spieler));
+      if (werte.size === 2 && werte.has("X") && werte.has("O")) return true;
+      return "Mal muss X, mal O anfangen: <em>setze Spieler auf X</em> in den <em>dann</em>-Teil, <em>setze Spieler auf O</em> in den <em>sonst</em>-Teil.";
+    }, ok: "✔ Der Zufall entscheidet – mal fängt X an, mal O." }, BUEHNE));
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-09", after: "ueben", nr: "8.9" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

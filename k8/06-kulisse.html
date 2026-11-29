@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Kulisse als Spielfeld · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 6 im Scratch-Lernpfad Klasse 8: Du malst ein Labyrinth als Bühnenbild – Wände in einer Farbe, das Ziel in einer anderen – und Robo erkennt die Farben mit „wird Farbe … berührt?“.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/06-kulisse.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/06-kulisse.html">
+<meta property="og:title" content="Die Kulisse als Spielfeld · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 6 im Scratch-Lernpfad Klasse 8: Du malst ein Labyrinth als Bühnenbild – Wände in einer Farbe, das Ziel in einer anderen – und Robo erkennt die Farben mit „wird Farbe … berührt?“.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=494c6f5018">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-06-kulisse" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=ddedc0929b"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="done"><a href="05-raetsel.html" title="5 · Rätselspiel">5</a></li>
+      <li class="now"><span title="6 · Die Kulisse als Spielfeld" aria-current="step">6</span></li>
+      <li class="done"><a href="07-eigener-block.html" title="7 · Quiz und der erste eigene Block">7</a></li>
+      <li class="done"><a href="08-tictactoe.html" title="8 · Projekt: Tic-Tac-Toe">8</a></li>
+      <li class="done"><a href="09-tictactoe.html" title="9 · Projekt: Tic-Tac-Toe, Teil 2">9</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Robo im Labyrinth</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 6</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Heute wird das Bild auf der Bühne Teil des Spiels. Du malst ein Labyrinth: die Wände in <strong>einer</strong> Farbe, das Ziel in einer <strong>anderen</strong>. Robo sieht keine Wände – er erkennt nur Farben, mit <em>wird Farbe … berührt?</em>. Darum muss das Bild genau zum Programm passen. Gestalten und Programmieren gehören hier zusammen.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">das Bühnenbild <small>die Bühnenbilder</small></th><td>Das Bild im Hintergrund der Bühne. Man sagt auch Kulisse.</td></tr>
+      <tr><th class="wort">das Labyrinth <small>die Labyrinthe</small></th><td>Ein Irrgarten mit Gängen und Wänden.</td></tr>
+      <tr><th class="wort">die Wand <small>die Wände</small></th><td>Hier darf Robo nicht durch.</td></tr>
+      <tr><th class="wort">das Ziel <small>die Ziele</small></th><td>Wer es erreicht, hat gewonnen.</td></tr>
+      <tr><th class="wort">die Füllfarbe <small>die Füllfarben</small></th><td>Die Farbe, mit der eine Fläche im Malprogramm gefüllt wird.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Mal dein Labyrinth" data-wait="Mal mindestens 8 Wand-Kästchen und ein Ziel.">
+    <h2><span class="step-no">1</span> Mal dein Labyrinth <span class="chip">8 Minuten</span></h2>
+    <p>Das ist deine Bühne – 12 Kästchen breit, 9 hoch. Robo startet links im gelben Feld <strong>S</strong>.</p>
+    <ul>
+      <li>Mal die <strong>Wände</strong> schwarz. Lass Gänge frei, die ein Kästchen breit sind.</li>
+      <li>Mal das <strong>Ziel</strong> grün – am besten weit weg vom Start.</li>
+    </ul>
+    <p class="note">💡 Tippen färbt ein Kästchen, Ziehen färbt viele. Keine Idee? Lade den Vorschlag und ändere ihn.</p>
+    <div id="maler1"></div>
+    <p class="fb" id="fbm1"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Robo läuft los">
+    <h2><span class="step-no">2</span> Robo läuft los <span class="chip">4 Minuten</span></h2>
+    <p>Mit diesem Skript steuerst du Robo mit den Pfeiltasten. Das <em>wiederhole fortlaufend</em> fragt immer wieder: Welche Taste ist gerade gedrückt?</p>
+    <p><strong>Überleg:</strong> Robo läuft auf eine schwarze Wand zu. Was passiert?</p>
+    <div class="choices" id="pred2">
+      <button type="button" class="choice">Er bleibt vor der Wand stehen.</button>
+      <button type="button" class="choice">Er prallt ab.</button>
+      <button type="button" class="choice">Er läuft einfach hindurch.</button>
+    </div>
+    <p class="fb" id="fb2"></p>
+    <div id="teil2" hidden>
+      <p><strong>Probier es:</strong> Start, dann die Pfeile unter der Bühne gedrückt halten (oder die Pfeiltasten).</p>
+      <div id="b2"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Wände erkennen">
+    <h2><span class="step-no">3</span> Wände erkennen <span class="chip">6 Minuten</span></h2>
+    <p>Berührt Robo Schwarz, soll er zurück zum Start: <em>gehe zu x: -220 y: 0</em>. Bau das <em>falls</em> in die Schleife – dann sieht Robo bei jedem Schritt nach.</p>
+    <div id="b3"></div>
+    <p class="note">💡 Gelöst ist die Aufgabe, wenn du einmal gegen eine Wand läufst und Robo zurück zum Start springt.</p>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Das Ziel">
+    <h2><span class="step-no">4</span> Das Ziel <span class="chip">5 Minuten</span></h2>
+    <p>Jetzt fehlt nur noch das Ziel. Wähl im gelben Feld die richtige Farbe aus. Dann spiel dein Labyrinth bis zum Ende!</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv" data-wait="Mal alle Wände in einer Farbe.">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Abkürzung <span class="chip">5 Minuten</span></h2>
+    <p>Mia hat ein Labyrinth gemalt. Ihr Bruder schafft es in drei Sekunden – er läuft einfach geradeaus. Probier es aus.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Durch welche Wände läuft Robo hindurch?</li>
+      <li>Welche Farbe prüft das Skript? Welche Farbe haben diese Wände?</li>
+      <li>Repariere das <strong>Bild</strong>: Mal die falschen Wände in Mias Bühnenbild schwarz.</li>
+    </ol>
+    <div id="maler5"></div>
+    <p class="fb" id="fbm5"></p>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Bild und Programm">
+    <h2><span class="step-no">6</span> Bild und Programm passen zusammen <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Robo erkennt keine Wände, nur <strong>Farben</strong>. Darum:<br>
+      Alle Wände in <strong>einer</strong> Farbe. Das Ziel in einer <strong>anderen</strong> Farbe, die sonst nirgends vorkommt.<br>
+      Robo muss <strong>klein genug</strong> für die Gänge sein.<br>
+      Das <em>falls</em> steht in <em>wiederhole fortlaufend</em> – so prüft Robo bei jedem Schritt.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Lava und Leben" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Lava und drei Leben <span class="chip">für Schnelle</span></h3>
+    <p>In diesem Labyrinth gibt es rote <strong>Lava</strong>. Wer sie berührt, verliert ein Leben und muss zurück zum Start. Ohne Leben: „Game over!“.
+      Bau die Blöcke ein: <em>setze Leben auf 3</em> vor die Schleife, das Lava-<em>falls</em> in die Schleife.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Warum so klein?" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Warum ist Robo so klein?</h3>
+    <p>In allen Skripten heute steht <em>setze Größe auf 50 %</em>. <strong>Überleg:</strong> Was passiert mit <em>setze Größe auf 100 %</em>?</p>
+    <div class="choices" id="predG"><button type="button" class="choice">Nichts – die Größe ist egal.</button><button type="button" class="choice">Robo wird schneller.</button><button type="button" class="choice">Robo berührt in den Gängen dauernd die Wand.</button></div>
+    <p class="fb" id="fbG"></p>
+    <div id="bgross" hidden></div>
+    </section>
+
+    <section id="ueb-3" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Tipp rechts unten auf die <em>Bühne</em>, dann oben auf <em>Bühnenbilder</em>. Wähl das <em>Rechteck</em>, als <em>Füllfarbe</em> Schwarz, und zieh die Wände. Das Ziel malst du grün.</li>
+      <li>Zurück bei der Figur: Bau das Skript aus dieser Lektion. In <em>wird Farbe ◼ berührt?</em> tippst du auf das Farbfeld, dann auf die <strong>Pipette</strong> und dann auf eine Wand im Bild – so stimmt die Farbe genau.</li>
+      <li>Setz die Figur mit <em>setze Größe auf … %</em> so klein, dass sie durch die Gänge passt. Teste jeden Gang!</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Das Bühnenbild gehört zum Spiel: Robo erkennt Wände und Ziel nur an der <strong>Farbe</strong>.</li>
+      <li>Alle Wände in <strong>einer</strong> Farbe, das Ziel in einer <strong>anderen</strong>.</li>
+      <li><em>falls wird Farbe … berührt?</em> steht in <em>wiederhole fortlaufend</em> – so prüft Robo immer wieder.</li>
+      <li>Die Figur muss klein genug für die Gänge sein.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Nächste Stunde baust du ein Quiz – und deinen ersten <strong>eigenen Block</strong>: <a href="07-eigener-block.html"><strong>Lektion 7: Quiz und der erste eigene Block</strong></a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const START = { x: -220, y: 0, dir: 90 };
+  const ZEICHEN = { "#": "schwarz", Z: "gruen", b: "blau", r: "rot", S: "S" };
+  const VORSCHLAG = ["############", "#....#.....#", "#.##.#.###.#", "#.#..#...#.#", "S.#.###.#..Z", "#.#.....#.##", "#.####.##..#", "#......#...#", "############"];
+  const MIA = ["############", "#..........#", "#.########.#", "#.########.#", "S..b.....b.Z", "############", "............", "............", "............"];
+  const LAVA = ["############", "#......rr..#", "#.####.##..#", "#.#r.....#.#", "S.#.####.#.Z", "#...#..r.#.#", "###.#.##.#.#", "#r....#....#", "############"];
+  const LEER = Array(9).fill("............").map((r, i) => (i === 4 ? "S" + r.slice(1) : r));
+  const alsFelder = (cells) => cells.flatMap((row, r) => row.map((f, c) => (f && f !== "S" ? [-240 + 40 * c, 180 - 40 * r, -200 + 40 * c, 140 - 40 * r, f] : null))).filter(Boolean);
+  const raster = (grid) => grid.map((row) => row.split("").map((ch) => ZEICHEN[ch] || null));
+
+  /** Malfeld: 12 × 9 Kästchen wie die Bühne. Tippen färbt eins, Ziehen färbt viele. */
+  function maler(box, grid, tools, opt) {
+    let cells = raster(grid), farbe = tools[0][0], malt = false;
+    const knopf = (f, lab, i) => `<button type="button" class="btn secondary${i ? "" : " on"}" data-f="${f || ""}"><i${f ? ` style="background:${B.FARBEN[f]}"` : ""}></i>${lab}</button>`;
+    box.innerHTML = `<div class="maler-tools" role="group" aria-label="Malfarbe">${tools.map(([f, lab], i) => knopf(f, lab, i)).join("")}`
+      + (opt.vorschlag ? `<button type="button" class="btn secondary" data-x="vorschlag">Vorschlag laden</button><button type="button" class="btn secondary" data-x="leer">Alles löschen</button>` : "")
+      + `</div><div class="maler" aria-label="Bühnenbild zum Malen, 12 mal 9 Kästchen"></div>`;
+    const g = box.querySelector(".maler");
+    const zeichne = () => { g.innerHTML = cells.flat().map((f, i) => `<span data-i="${i}" class="${f === "S" ? "start" : f ? "f-" + f : ""}">${f === "S" ? "S" : ""}</span>`).join(""); };
+    const api = {
+      get felder() { return alsFelder(cells); },
+      zaehle: (f) => cells.flat().filter((x) => x === f).length,
+      an: (r, c) => cells[r][c],
+      laden(gr) { cells = raster(gr); zeichne(); opt.onChange(api); },
+    };
+    function setz(i) {
+      const r = Math.floor(i / 12), c = i % 12;
+      if (cells[r][c] === "S" || cells[r][c] === farbe) return;
+      cells[r][c] = farbe; g.children[i].className = farbe ? "f-" + farbe : "";
+      opt.onChange(api);
+    }
+    const treffer = (e) => { const t = document.elementFromPoint(e.clientX, e.clientY); if (t && t.parentNode === g) setz(+t.dataset.i); };
+    g.addEventListener("pointerdown", (e) => { e.preventDefault(); malt = true; treffer(e); });
+    window.addEventListener("pointermove", (e) => { if (malt) treffer(e); });
+    ["pointerup", "pointercancel"].forEach((t) => window.addEventListener(t, () => { malt = false; }));
+    box.querySelector(".maler-tools").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.x) { api.laden(b.dataset.x === "vorschlag" ? VORSCHLAG : LEER); return; }
+      farbe = b.dataset.f || null;
+      box.querySelectorAll("[data-f]").forEach((x) => x.classList.toggle("on", x === b));
+    });
+    zeichne();
+    return api;
+  }
+
+  /* Bausteine der Skripte */
+  const taste = (k, op, n) => ["!if", ["!keypressed", k], [["!" + op, n]]];
+  const BEWEGUNG = [taste("rechts", "changex", 5), taste("links", "changex", -5), taste("oben", "changey", 5), taste("unten", "changey", -5)];
+  const KOPF = (g) => ["!flag", ["!goto", -220, 0], ["!setsize", g || 50]];
+  const WAND = ["!if", ["!color", "schwarz"], [["!goto", -220, 0]]];
+  const ZIEL = ["!if", ["!color", "gruen"], [["!say", "Geschafft!", 2], ["!stop", "alles"]]];
+  const SPIEL = (g) => [KOPF(g), ["!forever", [...BEWEGUNG, WAND, ZIEL]]];
+  const SPALTE = (f) => [[-120, 180, -80, -180, f]];               // Prüf-Wand: eine Spalte quer über die Bühne
+  const rechts = (sk, felder, extra) => B.simulateAll(sk, START, Object.assign({ felder, gedrueckt: ["rechts"] }, extra || {}));
+  const merk = new WeakMap();
+  const einmal = (sk, fn) => { if (!merk.has(sk)) merk.set(sk, {}); const m = merk.get(sk); if (!(fn.name in m)) m[fn.name] = fn(sk); return m[fn.name]; };
+  function wandTest(sk) { return rechts(sk, SPALTE("schwarz")).x < -125 && rechts(sk, []).x > 100; }
+  function zielTest(sk) { const t = rechts(sk, SPALTE("gruen")); return t.gestoppt && t.says.includes("Geschafft!"); }
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Was liefert dieser Block?", html: sm([["color", "schwarz"]]), options: ["wahr oder falsch", "eine Zahl", "die Farbe Schwarz"], right: 0,
+      miss: [null, "Er ist ein Sechseck – rund wären Zahlen.", "Er fragt nach einer Farbe – er liefert sie nicht."],
+      why: "Ein Sechseck fragt: Berührt Robo gerade Schwarz? Antwort: wahr oder falsch." },
+    { q: "Robo geht nach oben. Was ändert sich?", options: ["die y-Position", "die x-Position", "die Größe"], right: 0,
+      miss: [null, "x ändert sich bei rechts und links.", "Beim Gehen bleibt Robo gleich groß."],
+      why: "y ist die Höhe: nach oben wird y größer, nach unten kleiner." },
+  ]);
+
+  /* 1 · Malen */
+  const FELD = [];                                   // Robos Welt für Schritt 2–4: das Bild aus dem Malfeld
+  const buehnen = [];
+  let gespeichert = null;
+  try { gespeichert = JSON.parse(localStorage.getItem("k8-06-maler") || "null"); } catch (e) { /* Schulbrowser */ }
+  let fertig1 = false;
+  const m1 = maler($("maler1"), gespeichert || LEER, [["schwarz", "Wand"], ["gruen", "Ziel"], [null, "Radierer"]], {
+    vorschlag: true,
+    onChange(m) {
+      FELD.length = 0; FELD.push(...m.felder);
+      buehnen.forEach((a) => { if (!a.laeuft) a.reset(); });
+      try { localStorage.setItem("k8-06-maler", JSON.stringify(Array.from({ length: 9 }, (_, r) => Array.from({ length: 12 }, (_, c) => { const f = m.an(r, c); return f === "S" ? "S" : Object.keys(ZEICHEN).find((k) => ZEICHEN[k] === f) || "."; }).join("")))); } catch (e) { /* egal */ }
+      const w = m.zaehle("schwarz"), z = m.zaehle("gruen");
+      if (w >= 8 && z >= 1) {
+        $("fbm1").className = "fb show ok"; $("fbm1").innerHTML = "✔ Dein Labyrinth ist fertig. Im nächsten Schritt läuft Robo los.";
+        if (!fertig1) { fertig1 = true; window.Register.done("lern-2"); }
+      } else { $("fbm1").className = "fb show hint"; $("fbm1").innerHTML = `Wand-Kästchen: ${w} von 8 · Ziel: ${z ? "✔" : "fehlt noch"}`; }
+    } });
+
+  setTimeout(() => m1.laden(gespeichert || LEER), 0);   // nach dem Aufbau der Reiter: Bühnen füllen, ggf. „fertig“ melden
+
+  /* 2 · Robo läuft durch Wände */
+  const b2 = B.create($("b2"), { mode: "lesen", felder: FELD, start: START, script: [KOPF(), ["!forever", BEWEGUNG]] });
+  buehnen.push(b2);
+  pick($("pred2"), { right: 2, fb: $("fb2"),
+    miss: ["Woher soll Robo wissen, dass Schwarz eine Wand ist? Im Skript steht nichts davon.", "Abprallen tut Robo nur am Rand der Bühne – wenn es im Skript steht."],
+    why: "Für den Computer ist das Bild nur Farbe. Dass Schwarz eine <strong>Wand</strong> ist, musst du ihm sagen – mit <em>wird Farbe ◼ berührt?</em>.",
+    onDone: () => { $("teil2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
+
+  /* 3 · Wände erkennen */
+  let weg = false;
+  function wandHinweis(tr) {
+    const kopf = tr.script, schleife = kopf.find((n) => n.op === "forever");
+    const wenn = (schleife ? schleife.body : []).find((n) => n.op === "if" && !(n.args.b && n.args.b.op === "keypressed"));
+    if (kopf.some((n) => n.op === "if")) return "Dein <em>falls</em> steht vor der Schleife – es prüft nur ein einziges Mal. Zieh es <strong>in</strong> die Schleife.";
+    if (!wenn) return "Zieh das <em>falls</em> in die Schleife, unter die Tasten-Blöcke.";
+    if (!wenn.args.b) return "Im <em>falls</em> fehlt die Frage <em>wird Farbe ◼ berührt?</em>.";
+    if (!wenn.body.some((n) => n.op === "goto")) return "Was soll passieren? Zieh <em>gehe zu x: -220 y: 0</em> in das <em>falls</em>.";
+    return "Prüf dein <em>falls</em>: Berührt Robo Schwarz, soll er zum Start springen.";
+  }
+  const b3 = B.create($("b3"), { mode: "puzzle", felder: FELD, start: START, script: [KOPF(), ["!forever", BEWEGUNG]],
+    palette: [["goto", -220, 0], ["color", "schwarz"], ["if"]],
+    check(tr) {
+      const ok = einmal(tr.skripte, wandTest);
+      if (!tr.live) return ok ? true : wandHinweis(tr);
+      if (!ok) return tr.farbe("schwarz") ? wandHinweis(tr) : null;
+      if (Math.hypot(tr.x - START.x, tr.y - START.y) > 30) weg = true;
+      else if (weg) return true;                    // war unterwegs, jetzt wieder am Start: die Wand hat gewirkt
+      return null;
+    }, onRun: () => { weg = false; }, ok: "✔ Wand berührt – zurück zum Start! Robo erkennt die Wände." });
+  buehnen.push(b3);
+
+  /* 4 · Ziel */
+  const b4 = B.create($("b4"), { mode: "frei", edit: "gaps", felder: FELD, start: START,
+    scripts: [[KOPF(), ["!forever", [...BEWEGUNG, WAND, ["!if", ["!color", "?"], [["!say", "Geschafft!", 2], ["!stop", "alles"]]]]]]],
+    check(tr) {
+      if (tr.live) return null;
+      return zielTest(tr.skripte) ? true : "Welche Farbe hat dein Ziel? Genau die muss im gelben Feld stehen.";
+    }, ok: "✔ Geschafft! Dein eigenes Labyrinth-Spiel läuft." });
+  buehnen.push(b4);
+
+  /* 5 · Detektiv: Wände in zwei Farben */
+  const FELD5 = [];
+  const b5 = B.create($("b5"), { mode: "lesen", felder: FELD5, start: START, scripts: [SPIEL()] });
+  const blau5 = [];
+  MIA.forEach((row, r) => row.split("").forEach((ch, c) => { if (ch === "b") blau5.push([r, c]); }));
+  let fertig5 = false;
+  maler($("maler5"), MIA, [["schwarz", "Wand"], [null, "Radierer"]], {
+    onChange(m) {
+      FELD5.length = 0; FELD5.push(...m.felder);
+      if (!b5.laeuft) b5.reset();
+      if (blau5.every(([r, c]) => m.an(r, c) === "schwarz")) {
+        $("fbm5").className = "fb show ok"; $("fbm5").innerHTML = "✔ Alle Wände sind schwarz. Probier noch einmal die Abkürzung – sie ist zu!";
+        if (!fertig5) { fertig5 = true; window.Register.done("lern-6"); }
+      }
+    } }).laden(MIA);
+  hints($("hints5"), [
+    "Zwei Wände sind nicht schwarz, sondern <strong>blau</strong>. Schau genau hin.",
+    "Das Skript fragt nur <em>wird Farbe Schwarz berührt?</em>. Blau ist für Robo keine Wand.",
+    "Lösung: Wähl oben „Wand“ und tipp auf die zwei blauen Kästchen. (Ein zweites <em>falls</em> für Blau ginge auch – aber eine Farbe für alle Wände ist einfacher.)",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Robo soll merken, dass er eine Wand berührt. Welcher Block passt?", options: [sm([["color", "schwarz"]]), sm([["touch", "rand"]]), sm([["keypressed", "rechts"]])], right: 0,
+      miss: [null, "Der Rand ist der Rand der Bühne – nicht die Wände im Bild.", "Der fragt nach einer Taste, nicht nach der Wand."],
+      why: "Die Wände sind schwarz gemalt. Also: <em>wird Farbe Schwarz berührt?</em>" },
+    { q: "Lea malt das Ziel schwarz – wie die Wände. Was passiert, wenn Robo am Ziel ankommt?", options: ["Er muss zurück zum Start.", "Er gewinnt sofort.", "Nichts – Farben sind egal."], right: 0,
+      miss: [null, "Robo sieht nur Schwarz – und bei Schwarz springt er zurück.", "Für Robo sind Farben alles, was er sieht."],
+      why: "Für Robo ist das Ziel dann eine Wand. Das Ziel braucht eine eigene Farbe." },
+    { q: "Warum steht das <em>falls</em> in <em>wiederhole fortlaufend</em>?", options: ["Robo soll bei jedem Schritt neu nachsehen.", "Damit Robo schneller läuft.", "Ein <em>falls</em> geht nur in einer Schleife."], right: 0,
+      miss: [null, "Schneller wird Robo mit größeren Schritten, nicht mit einer Schleife.", "Ein <em>falls</em> geht auch allein – aber dann prüft es nur einmal."],
+      why: "Ohne Schleife prüft Robo nur einmal ganz am Anfang. Dann ist er noch am Start." },
+    { q: "Robo ist so groß, dass er in jedem Gang die Wand berührt. Was hilft?", options: ["<em>setze Größe auf 50 %</em>", "die Wände grün malen", "<em>ändere x um 50</em>"], right: 0,
+      miss: [null, "Dann sind es keine Wände mehr – Robo läuft durch.", "Größere Schritte machen Robo nicht schmaler."],
+      why: "Eine kleinere Figur passt durch die Gänge." },
+  ]);
+
+  /* Plus · Lava */
+  function lavaTest(sk) {
+    const t = rechts(sk, SPALTE("rot"), { variablen: { Leben: 0 } });
+    return t.gestoppt && t.says.includes("Game over!") && t.vars.Leben === 0 && zielTest(sk);
+  }
+  function lavaHinweis(tr) {
+    const kopf = tr.script, schleife = kopf.find((n) => n.op === "forever");
+    const lava = schleife && schleife.body.find((n) => n.op === "if" && n.args.b && n.args.b.op === "color" && n.args.b.args.f === "rot");
+    if (!kopf.some((n) => n.op === "setvar")) return "<em>setze Leben auf 3</em> gehört vor die Schleife – oben zum Start. In der Schleife würden die Leben immer wieder aufgefüllt.";
+    if (!lava) return "Das Lava-<em>falls</em> (<em>wird Farbe Rot berührt?</em>) gehört in die Schleife.";
+    if (!lava.body.some((n) => n.op === "changevar")) return "Bei Lava soll Robo ein Leben verlieren: <em>ändere Leben um -1</em>.";
+    if (!lava.body.some((n) => n.op === "goto")) return "Nach der Lava soll Robo zurück zum Start: <em>gehe zu x: -220 y: 0</em>.";
+    return "Fehlt noch <em>falls Leben = 0</em> mit „Game over!“ und <em>stoppe alles</em>? Es passt in das Lava-<em>falls</em>.";
+  }
+  B.create($("bplus"), { mode: "puzzle", felder: alsFelder(raster(LAVA)), variablen: { Leben: 3 }, start: START,
+    script: [KOPF(), ["!forever", [...BEWEGUNG, WAND, ZIEL]]],
+    palette: [["changevar", "Leben", -1], ["if", ["eq", ["var", "Leben"], 0]], ["setvar", "Leben", 3], ["stop", "alles"], ["goto", -220, 0], ["say", "Game over!", 2], ["if", ["color", "rot"]]],
+    check(tr) {
+      const ok = einmal(tr.skripte, lavaTest);
+      if (tr.live) return !ok && tr.tasten > 0 ? lavaHinweis(tr) : null;   // Hinweis, sobald gespielt wird – das Spiel läuft weiter
+      return ok ? true : lavaHinweis(tr);
+    }, ok: "✔ Lava, Leben, Game over – ein echtes Spiel!" });
+
+  /* Freiwillig · Größe */
+  const bG = B.create($("bgross"), { mode: "lesen", felder: alsFelder(raster(VORSCHLAG)), start: START, scripts: [SPIEL(100)] });
+  pick($("predG"), { right: 2, fb: $("fbG"),
+    miss: ["Probier es aus – die Größe ist nicht egal.", "Die Größe ändert nicht das Tempo. Das machen die Schritte (5)."],
+    why: "Mit 100 % ist Robo breiter als ein Gang. Er berührt immer eine Wand und springt dauernd zurück. Probier es:",
+    onDone: () => { $("bgross").hidden = false; bG.el.dispatchEvent(new Event("resize")); } });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-06", after: "ueben", nr: "8.6" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rätselspiel · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 5 im Scratch-Lernpfad Klasse 8: Zahlenraten. Robo denkt sich eine Zufallszahl aus, eine Schleife fragt, bis du triffst, und eine Variable zählt deine Versuche.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/05-raetsel.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/05-raetsel.html">
+<meta property="og:title" content="Rätselspiel · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 5 im Scratch-Lernpfad Klasse 8: Zahlenraten. Robo denkt sich eine Zufallszahl aus, eine Schleife fragt, bis du triffst, und eine Variable zählt deine Versuche.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=494c6f5018">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-05-raetsel" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=ddedc0929b"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="now"><span title="5 · Rätselspiel" aria-current="step">5</span></li>
+      <li class="done"><a href="06-kulisse.html" title="6 · Die Kulisse als Spielfeld">6</a></li>
+      <li class="done"><a href="07-eigener-block.html" title="7 · Quiz und der erste eigene Block">7</a></li>
+      <li class="done"><a href="08-tictactoe.html" title="8 · Projekt: Tic-Tac-Toe">8</a></li>
+      <li class="done"><a href="09-tictactoe.html" title="9 · Projekt: Tic-Tac-Toe, Teil 2">9</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Robo denkt sich eine Zahl aus</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 5</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Heute baust du ein Spiel, bei dem der Computer mitspielt: Robo denkt sich eine geheime Zahl aus, und du rätst. Dafür brauchst du drei Dinge. Eine <strong>Zufallszahl</strong>, damit das Spiel jedes Mal anders ist. Eine <strong>Schleife</strong>, die so lange fragt, bis du triffst. Und eine Variable, die deine <strong>Versuche zählt</strong>. Am Ende hast du ein Spiel, das du mit deiner Familie spielen kannst.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Zufallszahl <small>die Zufallszahlen</small></th><td>Eine Zahl, die der Computer selbst auswählt. Du weißt vorher nicht, welche.</td></tr>
+      <tr><th class="wort">raten <small>ich rate, du rätst</small></th><td>Eine Antwort versuchen, ohne sie zu wissen.</td></tr>
+      <tr><th class="wort">der Versuch <small>die Versuche</small></th><td>Ein Mal raten.</td></tr>
+      <tr><th class="wort">der Zähler <small>die Zähler</small></th><td>Eine Variable, die mitzählt: am Anfang 0, dann jedes Mal um 1 mehr.</td></tr>
+      <tr><th class="wort">die Bedingung <small>die Bedingungen</small></th><td>Eine Frage mit wahr oder falsch, z. B. <em>Antwort = Zahl</em>.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Die Zufallszahl">
+    <h2><span class="step-no">1</span> Die Zufallszahl <span class="chip">5 Minuten</span></h2>
+    <p>Bisher hat Robo sich die Zahl 50 gedacht – nach einem Spiel kennt jeder sie. Mit diesem Block denkt Robo sich jedes Mal eine neue aus:</p>
+    <div data-script='[["random",1,10]]' data-small></div>
+    <p>Im Skript speichert Robo die Zahl in der Variable <em>Zahl</em> und sagt sie:</p>
+    <div data-script='["flag",["setvar","Zahl",["random",1,10]],["say",["var","Zahl"],2]]' data-small></div>
+    <p><strong>Überleg:</strong> Du klickst dreimal auf ⚑. Was sagt Robo?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">1, dann 2, dann 3</button>
+      <button type="button" class="choice">Jedes Mal eine Zahl von 1 bis 10 – oft eine andere</button>
+      <button type="button" class="choice">Dreimal dieselbe Zahl</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="teil1" hidden>
+      <p><strong>Probier es:</strong> Klick mehrmals auf ⚑ Start.</p>
+      <div id="b1"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Ein Rateversuch">
+    <h2><span class="step-no">2</span> Ein Rateversuch <span class="chip">6 Minuten</span></h2>
+    <p>Jetzt sagt Robo die Zahl nicht mehr – sie bleibt geheim. Bau das Rätsel: Robo <strong>fragt</strong>, dann prüft er: <em>Ist die Antwort gleich der Zahl?</em></p>
+    <p class="note">💡 Zum Testen kannst du die Zahlen unter der Bühne antippen. Die Variable <em>Zahl</em> ist versteckt – sonst wäre es ja zu leicht.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="So lange, bis es stimmt">
+    <h2><span class="step-no">3</span> So lange, bis es stimmt <span class="chip">6 Minuten</span></h2>
+    <p>Ein Versuch ist kein gutes Spiel. Robo soll so lange fragen, bis du die Zahl triffst.</p>
+    <p><strong>Überleg:</strong> Welche Schleife passt?</p>
+    <div class="choices" id="pred3">
+      <button type="button" class="choice"><span data-script='[["repeat",3]]' data-small></span></button>
+      <button type="button" class="choice"><span data-script='[["until",["eq",["answer"],["var","Zahl"]]]]' data-small></span></button>
+      <button type="button" class="choice"><span data-script='[["forever"]]' data-small></span></button>
+    </div>
+    <p class="fb" id="fb3"></p>
+    <div id="teil3" hidden>
+      <p>Zieh die passende Bedingung in das gelbe Feld. Dann spiel eine Runde!</p>
+      <div id="b3"></div>
+      <p class="note">💡 <em>Antwort</em> ist am Anfang leer. Darum ist die Bedingung vor der ersten Runde falsch – und Robo fragt mindestens einmal.</p>
+    </div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Versuche zählen">
+    <h2><span class="step-no">4</span> Versuche zählen <span class="chip">6 Minuten</span></h2>
+    <p>Wie gut warst du? Robo soll am Ende sagen, wie viele <strong>Versuche</strong> du gebraucht hast. Dafür brauchst du einen Zähler:</p>
+    <ul>
+      <li>Vor dem Spiel: <em>Versuche</em> auf 0 setzen.</li>
+      <li>Bei jedem Rateversuch: <em>Versuche</em> um 1 ändern.</li>
+    </ul>
+    <p>Bau die zwei Blöcke an die richtige Stelle. Die Anzeige oben links auf der Bühne zeigt dir, wie gezählt wird.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Immer nur ein Versuch? <span class="chip">5 Minuten</span></h2>
+    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Robo sagt immer „Versuche: 1“. Spiel eine Runde und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle verrät sogar die geheime Zahl – heute darfst du spicken, du bist ja Detektiv.)</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Schau in die Werte-Tabelle: Was passiert mit <em>Versuche</em> in jeder Runde?</li>
+      <li>Welcher Block setzt den Zähler immer wieder zurück?</li>
+      <li>Wohin gehört er? Verschieb ihn und teste noch einmal.</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Das Spiel als Plan">
+    <h2><span class="step-no">6</span> Das Spiel als Plan <span class="chip">2 Minuten</span></h2>
+    <p class="rule"><em>Zufallszahl von 1 bis 10</em> liefert bei jedem Start eine neue Zahl.<br>
+      <em>wiederhole bis</em> prüft <strong>vor</strong> jeder Runde. Ist die Bedingung wahr, ist die Schleife fertig.<br>
+      Ein <strong>Zähler</strong> wird <strong>vor</strong> der Schleife auf 0 gesetzt und <strong>in</strong> der Schleife um 1 geändert.</p>
+    <p>So sieht dein Spiel als Struktogramm aus:</p>
+    <div id="nsd6"></div>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Tipps geben" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Robo gibt Tipps <span class="chip">für Schnelle</span></h3>
+    <p>Jetzt ist die Zahl zwischen 1 und <strong>100</strong>. Ohne Tipps dauert das ewig! Robo soll nach jedem Versuch „Zu groß!“ oder „Zu klein!“ sagen.
+      Bau dafür ein <em>falls</em> in die Schleife – wie in Lektion 4.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Die schlaue Strategie" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Die schlaue Strategie</h3>
+    <p>Spiel das Rätsel mit Tipps (1 bis 100). Fang mit 50 an. Ist das zu groß, nimm die Mitte der unteren Hälfte (25), sonst die Mitte der oberen (75) – und so weiter.</p>
+    <p><strong>Überleg:</strong> Wie viele Versuche brauchst du mit dieser Strategie <strong>höchstens</strong>?</p>
+    <div class="choices" id="predS"><button type="button" class="choice">50</button><button type="button" class="choice">7</button><button type="button" class="choice">100</button></div>
+    <p class="fb" id="fbS"></p>
+    <p>Probier die Strategie aus, sobald dein Spiel mit Tipps läuft: <a href="#ueb-1">Plus · Tipps geben</a>.</p>
+    </section>
+
+    <section id="ueb-3" data-tab="★ Nur 5 Versuche" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Nur 5 Versuche</h3>
+    <p>Spannender wird es mit einem Limit: Nach 5 Versuchen ist Schluss. Die Schleife endet, wenn du triffst <strong>oder</strong> wenn du 5 Versuche hattest.
+      Zieh die richtige Bedingung in das gelbe Feld. Rate absichtlich falsch: Hört Robo nach genau 5 Versuchen auf?</p>
+    <div id="blimit"></div>
+    </section>
+
+    <section id="ueb-4" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Unter <em>Variablen</em>: <em>Neue Variable</em> → „Zahl“, dann noch eine: „Versuche“. Den Haken vor „Zahl“ wegklicken – dann ist sie geheim.</li>
+      <li><em>Zufallszahl von 1 bis 10</em> findest du bei den <em>Operatoren</em>. Zieh sie in <em>setze Zahl auf</em>.</li>
+      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Spiel gegen jemanden aus deiner Familie!</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li><em>Zufallszahl von 1 bis 10</em> wählt bei jedem Start eine neue Zahl aus.</li>
+      <li><em>wiederhole bis Antwort = Zahl</em> fragt so lange, bis die Bedingung wahr ist.</li>
+      <li>Zähler: <strong>vor</strong> der Schleife auf 0 setzen, <strong>in</strong> der Schleife um 1 ändern.</li>
+      <li>Steht <em>setze … auf 0</em> in der Schleife, fängt der Zähler jede Runde von vorn an.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Bisher war die Bühne weiß. Nächste Stunde malst du ein Labyrinth – und die Farben der Wände werden Teil des Spiels: <a href="06-kulisse.html"><strong>Lektion 6: Die Kulisse als Spielfeld</strong></a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  const bis = (n) => Array.from({ length: n }, (_, i) => String(i + 1));
+  const AUF = bis(10), AB = bis(10).reverse();
+  const V = () => ({ Zahl: 0, Versuche: 0 });
+  const sim = (sk, antworten, seed) => B.simulateAll(sk, S0, { antworten, variablen: V(), seed: seed || 5 });
+  const ZUFALL = ["!setvar", "Zahl", ["!random", 1, 10]];
+  const ALLE = (list, fn) => { const out = []; const w = (l) => l.forEach((n) => { if (fn(n)) out.push(n); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); w(list); return out; };
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Wann hört <em>wiederhole bis</em> auf?", html: sm([["until", ["touch", "rand"], [["move", 10]]]]), options: ["wenn die Bedingung wahr ist", "wenn die Bedingung falsch ist", "nach 10 Runden"], right: 0,
+      miss: [null, "Solange die Bedingung falsch ist, läuft die Schleife weiter.", "Die 10 gehört zu <em>gehe</em>, nicht zur Schleife."],
+      why: "<em>wiederhole bis</em> läuft, <strong>bis</strong> die Bedingung wahr ist." },
+    { q: "Robo fragt zweimal. Du antwortest „Mia“, dann „12“. Was steckt danach in <em>Antwort</em>?", options: ["12", "Mia", "Mia12"], right: 0,
+      miss: [null, "„Mia“ war die erste Antwort – sie wurde überschrieben.", "<em>Antwort</em> sammelt nicht, sie merkt sich nur eine."],
+      why: "<em>Antwort</em> merkt sich nur die <strong>letzte</strong> Eingabe." },
+  ]);
+
+  /* 1 · Zufallszahl */
+  const b1 = B.create($("b1"), { mode: "lesen", variablen: { Zahl: 0 }, start: S0, script: ["flag", ["setvar", "Zahl", ["random", 1, 10]], ["say", ["var", "Zahl"], 2]] });
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Zufall zählt nicht der Reihe nach – Robo wählt jedes Mal irgendeine Zahl von 1 bis 10.", null, "Dann wäre es keine Zufallszahl. Bei jedem Start wählt Robo neu."],
+    why: "Bei jedem Start wählt Robo eine neue Zahl von 1 bis 10. Manchmal kommt dieselbe zweimal – das ist eben Zufall.",
+    onDone: () => { $("teil1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
+
+  /* 2 · Ein Rateversuch */
+  B.create($("b2"), { mode: "puzzle", variablen: V(), anzeige: [], antwortKnoepfe: AUF, start: S0,
+    script: ["!flag", ZUFALL],
+    palette: [["say", "Leider falsch.", 2], ["ask", "Rate meine Zahl von 1 bis 10!"], ["eq", ["answer"], ["var", "Zahl"]], ["say", "Richtig!", 2], ["ifelse"]],
+    check(tr) {
+      const ok = AUF.every((a) => { const t = sim(tr.skripte, [a], 3); return t.says.join(" ") === (String(t.vars.Zahl) === a ? "Richtig!" : "Leider falsch."); });
+      if (ok) return true;
+      const ops = tr.script.map((n) => n.op), wenn = tr.script.find((n) => n.op === "ifelse");
+      if (!ops.includes("ask")) return "Robo muss zuerst <strong>fragen</strong>.";
+      if (!wenn) return "Zieh <em>falls … dann … sonst</em> unter die Frage.";
+      if (ops.indexOf("ask") > ops.indexOf("ifelse")) return "Erst fragen, dann prüfen – sonst ist die Antwort noch leer.";
+      if (!wenn.args.b) return "Im <em>falls</em> fehlt die Bedingung <em>Antwort = Zahl</em>.";
+      return "Stehen „Richtig!“ und „Leider falsch.“ am richtigen Platz? Richtig ist es, wenn die Bedingung <strong>wahr</strong> ist.";
+    }, ok: "✔ Das Rätsel funktioniert! Aber: Nach einem Versuch ist das Spiel schon vorbei …" });
+
+  /* 3 · wiederhole bis */
+  const b3 = B.create($("b3"), { mode: "frei", edit: "gaps", variablen: V(), anzeige: [], antwortKnoepfe: AUF, start: S0,
+    script: ["!flag", ZUFALL, ["!until", "?", [["!ask", "Rate meine Zahl!"]]], ["!say", "Richtig!", 2]],
+    palette: [["gt", ["answer"], ["var", "Zahl"]], ["eq", ["answer"], ["var", "Zahl"]], ["lt", ["answer"], ["var", "Zahl"]]],
+    check(tr) {
+      const a = sim(tr.skripte, AUF, 3), b = sim(tr.skripte, AB, 3), z = a.vars.Zahl;
+      if (a.eingaben.length === z && b.eingaben.length === 11 - z && a.says.join() === "Richtig!") return true;
+      const c = tr.script[2] && tr.script[2].args.b;
+      if (c && c.op === "gt") return "Mit &gt; hört Robo erst auf, wenn deine Zahl <strong>größer</strong> ist – auch wenn du schon getroffen hast.";
+      if (c && c.op === "lt") return "Mit &lt; hört Robo auf, sobald deine Zahl <strong>kleiner</strong> ist. Er soll aber aufhören, wenn sie <strong>gleich</strong> ist.";
+      return "Die Schleife soll enden, wenn <em>Antwort = Zahl</em> ist.";
+    }, ok: "✔ Robo fragt so lange, bis du triffst!" });
+  pick($("pred3"), { right: 1, fb: $("fb3"),
+    miss: ["Nach drei Versuchen wäre Schluss – auch wenn du die Zahl noch nicht hast.", null, "Fortlaufend heißt: nie aufhören – auch nicht, wenn du getroffen hast."],
+    why: "<em>wiederhole bis Antwort = Zahl</em>: Robo fragt, bis du triffst – egal, ob beim 1. oder beim 9. Versuch.",
+    onDone: () => { $("teil3").hidden = false; b3.el.dispatchEvent(new Event("resize")); } });
+
+  /* 4 · Versuche zählen – und 5 · Detektiv (gleiche Prüfung) */
+  function zaehlerCheck(tr) {
+    const a = sim(tr.skripte, AUF, 3), z = a.vars.Zahl;
+    if (a.vars.Versuche === z && sim(tr.skripte, AB, 3).vars.Versuche === 11 - z) return true;
+    const top = tr.script, schleife = top.find((n) => n.op === "until");
+    const setz = ALLE(top, (n) => n.op === "setvar" && n.args.v === "Versuche")[0], aend = ALLE(top, (n) => n.op === "changevar")[0];
+    if (setz && schleife && schleife.body.includes(setz)) return "<em>setze Versuche auf 0</em> steht in der Schleife – so fängt der Zähler jede Runde wieder bei 0 an. Er gehört <strong>vor</strong> die Schleife.";
+    if (setz && top.indexOf(setz) > top.indexOf(schleife)) return "<em>setze Versuche auf 0</em> steht hinter der Schleife. Er gehört <strong>vor</strong> die Schleife – vor dem Spiel.";
+    if (!aend || (schleife && !schleife.body.includes(aend))) return "Jeder Rateversuch soll zählen: <em>ändere Versuche um 1</em> gehört <strong>in</strong> die Schleife.";
+    return "Spiel eine Runde und schau auf <em>Versuche</em>: Zählt der Zähler bei jedem Versuch um 1 weiter?";
+  }
+  const ENDE = ["!say", ["!join", "Geschafft! Versuche: ", ["!var", "Versuche"]], 3];
+  B.create($("b4"), { mode: "puzzle", variablen: V(), anzeige: ["Versuche"], antwortKnoepfe: AUF, start: S0,
+    script: ["!flag", ZUFALL, ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["!ask", "Rate meine Zahl!"]]], ENDE],
+    palette: [["changevar", "Versuche", 1], ["setvar", "Versuche", 0]],
+    check: zaehlerCheck, ok: "✔ Robo zählt mit! Wie wenige Versuche schaffst du?" });
+
+  B.create($("b5"), { mode: "frei", edit: false, variablen: V(), anzeige: ["Versuche"], wertetabelle: true, antwortKnoepfe: AUF, start: S0,
+    script: ["!flag", ZUFALL, ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["setvar", "Versuche", 0], ["!ask", "Rate meine Zahl!"], ["!changevar", "Versuche", 1]]], ENDE],
+    check: zaehlerCheck, ok: "✔ Fall gelöst! Der Zähler startet einmal – vor der Schleife." });
+  hints($("hints5"), [
+    "In der Werte-Tabelle steht <em>Versuche</em> abwechselnd auf 0 und 1. Er kommt nie über 1 hinaus.",
+    "Der Block <em>setze Versuche auf 0</em> läuft in <strong>jeder</strong> Runde der Schleife.",
+    "Lösung: Zieh <em>setze Versuche auf 0</em> aus der Schleife und häng ihn direkt unter <em>setze Zahl auf …</em> – also vor die Schleife.",
+  ]);
+
+  /* 6 · Struktogramm */
+  $("nsd6").innerHTML = `<div class="nsd" aria-label="Struktogramm: Zahl wird Zufallszahl von 1 bis 10. Versuche wird 0. Wiederhole bis Antwort gleich Zahl: frage Rate meine Zahl, Versuche wird Versuche plus 1. Danach sage Geschafft und die Versuche.">`
+    + `<div class="nsd-row">Zahl ← Zufallszahl von 1 bis 10</div><div class="nsd-row">Versuche ← 0</div>`
+    + `<div class="nsd-loop"><div class="nsd-head">wiederhole bis Antwort = Zahl</div><div class="nsd-body"><div class="nsd-row">frage „Rate meine Zahl!“</div><div class="nsd-row">Versuche ← Versuche + 1</div></div></div>`
+    + `<div class="nsd-row">sage „Geschafft! Versuche: …“</div></div>`;
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Wohin gehört <em>setze Versuche auf 0</em>?", options: ["vor die Schleife", "in die Schleife", "hinter die Schleife"], right: 0,
+      miss: [null, "Dann fängt der Zähler jede Runde wieder bei 0 an.", "Dann ist der Zähler am Ende wieder 0 – die Versuche sind weg."],
+      why: "Einmal vor dem Spiel auf 0 – dann zählt die Schleife hoch." },
+    { q: "Was liefert dieser Block?", html: sm([["random", 1, 6]]), options: ["eine Zahl von 1 bis 6, bei jedem Mal neu ausgewählt", "immer die 1", "immer 3,5 – die Mitte"], right: 0,
+      miss: [null, "Die 1 ist nur die kleinste mögliche Zahl.", "Bei ganzen Zahlen wie 1 und 6 kommt auch eine ganze Zahl heraus."],
+      why: "Wie ein Würfel: jedes Mal eine ganze Zahl von 1 bis 6." },
+    { q: "Du tippst 3, dann 9, dann 7. Wie oft fragt Robo?", html: sm([["until", ["eq", ["answer"], 7], [["ask", "Rate!"]]]]), options: ["3-mal", "1-mal", "immer weiter"], right: 0,
+      miss: [null, "Nach der 3 ist <em>Antwort = 7</em> falsch – Robo fragt weiter.", "Bei 7 ist die Bedingung wahr. Dann ist Schluss."],
+      why: "3 → falsch, 9 → falsch, 7 → wahr: Nach drei Fragen ist die Schleife fertig." },
+    { q: "Am Ende sagt Robo immer „Versuche: 0“. Was fehlt?", options: ["<em>ändere Versuche um 1</em> in der Schleife", "eine größere Zufallszahl", "ein zweites <em>frage … und warte</em>"], right: 0,
+      miss: [null, "Die Zufallszahl hat mit dem Zählen nichts zu tun.", "Gefragt wird schon – aber nicht gezählt."],
+      why: "Ohne <em>ändere … um 1</em> bleibt der Zähler auf 0." },
+  ]);
+
+  /* Plus · Tipps */
+  const V100 = bis(100), V100AB = bis(100).reverse();
+  B.create($("bplus"), { mode: "frei", variablen: V(), anzeige: ["Versuche"], start: S0,
+    script: ["!flag", ["!setvar", "Zahl", ["!random", 1, 100]], ["!setvar", "Versuche", 0],
+      ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["!ask", "Rate meine Zahl (1 bis 100)!"], ["!changevar", "Versuche", 1]]], ENDE],
+    palette: [["if"], ["ifelse"], ["gt", ["answer"], ["var", "Zahl"]], ["lt", ["answer"], ["var", "Zahl"]], ["say", "Zu groß!", 1], ["say", "Zu klein!", 1]],
+    check(tr) {
+      const a = sim(tr.skripte, V100, 9), b = sim(tr.skripte, V100AB, 9), z = a.vars.Zahl;
+      const n = (t, w) => t.says.filter((x) => x === w).length;
+      if (n(a, "Zu klein!") === z - 1 && !n(a, "Zu groß!") && n(b, "Zu groß!") === 100 - z && !n(b, "Zu klein!")) return true;
+      if (!a.says.some((x) => /Zu/.test(x))) return "Robo gibt noch keine Tipps. Bau ein <em>falls</em> mit <em>Antwort &gt; Zahl</em> in die Schleife, unter die Frage.";
+      if (n(a, "Zu klein!") === z || n(b, "Zu groß!") === 101 - z) return "Beim Treffer sagt Robo noch einen Tipp. Mit <em>falls … sonst</em> landet der Treffer im sonst – nimm zwei einzelne <em>falls</em>.";
+      return "Prüf die Tipps: Bei einer zu großen Zahl soll Robo „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.";
+    }, ok: "✔ Mit Tipps ist es fair – jetzt kannst du schlau raten!" });
+
+  /* Freiwillig */
+  pick($("predS"), { right: 1, fb: $("fbS"),
+    miss: ["So viele brauchst du, wenn du nur der Reihe nach rätst. Mit der Mitte geht es viel schneller.", null, "Das wäre der schlimmste Fall ohne Tipps."],
+    why: "Jeder Versuch halbiert die Zahlen, die noch übrig sind: 100 → 50 → 25 → 13 → 7 → 4 → 2 → 1. Nach höchstens <strong>7</strong> Versuchen hast du sie." });
+  B.create($("blimit"), { mode: "frei", edit: "gaps", variablen: V(), anzeige: ["Versuche"], antwortKnoepfe: AUF, start: S0,
+    script: ["!flag", ZUFALL, ["!setvar", "Versuche", 0],
+      ["!until", ["!or", ["!eq", ["!answer"], ["!var", "Zahl"]], "?"], [["!ask", "Rate! (1 bis 10)"], ["!changevar", "Versuche", 1]]],
+      ["!ifelse", ["!eq", ["!answer"], ["!var", "Zahl"]], [["!say", "Gewonnen!", 2]], [["!say", ["!join", "Verloren! Die Zahl war ", ["!var", "Zahl"]], 3]]]],
+    palette: [["gt", ["var", "Versuche"], 5], ["eq", ["var", "Versuche"], 5]],
+    check(tr) {
+      const los = sim(tr.skripte, Array(12).fill("0"), 3), a = sim(tr.skripte, AUF, 3), z = a.vars.Zahl;
+      if (los.eingaben.length === 5 && /^Verloren/.test(los.says.join()) && a.eingaben.length === Math.min(z, 5)) return true;
+      if (los.eingaben.length === 6) return "Mit <em>Versuche &gt; 5</em> darfst du sechsmal raten. Bei 5 soll Schluss sein.";
+      return "Die Schleife soll enden, wenn <em>Versuche = 5</em> ist.";
+    }, ok: "✔ Nach 5 Versuchen ist Schluss – jetzt wird es spannend!" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-05", after: "ueben", nr: "8.5" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

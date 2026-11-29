@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz und der erste eigene Block · Scratch-Kurs Klasse 8</title>
+<meta name="description" content="Lektion 7 im Scratch-Lernpfad Klasse 8: Ein Rechenquiz mit Punkten – und dein erster eigener Block „prüfe Antwort“, der denselben Code einmal statt fünfmal enthält.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k8/07-eigener-block.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k8/07-eigener-block.html">
+<meta property="og:title" content="Quiz und der erste eigene Block · Scratch-Kurs Klasse 8">
+<meta property="og:description" content="Lektion 7 im Scratch-Lernpfad Klasse 8: Ein Rechenquiz mit Punkten – und dein erster eigener Block „prüfe Antwort“, der denselben Code einmal statt fünfmal enthält.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=494c6f5018">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-07-eigener-block" data-langs="de"></script>
+<script src="../assets/kurs.js?v=efa64ed53e"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=ddedc0929b"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
+      <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
+      <li class="done"><a href="05-raetsel.html" title="5 · Rätselspiel">5</a></li>
+      <li class="done"><a href="06-kulisse.html" title="6 · Die Kulisse als Spielfeld">6</a></li>
+      <li class="now"><span title="7 · Quiz und der erste eigene Block" aria-current="step">7</span></li>
+      <li class="done"><a href="08-tictactoe.html" title="8 · Projekt: Tic-Tac-Toe">8</a></li>
+      <li class="done"><a href="09-tictactoe.html" title="9 · Projekt: Tic-Tac-Toe, Teil 2">9</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Robos Quiz – und dein erster eigener Block</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Lektion 7</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Heute baust du ein Rechenquiz mit Punkten. Bei jeder Frage prüft Robo die Antwort – immer mit denselben Blöcken. Statt sie für jede Frage zu kopieren, baust du daraus einen <strong>eigenen Block</strong>: <em>prüfe Antwort</em>. Einmal gebaut, beliebig oft benutzt. So arbeiten auch Profis: Große Programme bestehen aus vielen kleinen Teilen mit eigenem Namen.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">der eigene Block <small>die eigenen Blöcke</small></th><td>Ein Block, den du selbst baust. In Scratch unter <em>Meine Blöcke</em> (rosa).</td></tr>
+      <tr><th class="wort">definieren <small>ich definiere</small></th><td>Festlegen, was ein Block tun soll. Das steht unter <em>Definiere …</em>.</td></tr>
+      <tr><th class="wort">die Teilmethode <small>die Teilmethoden</small></th><td>Ein Teil des Programms mit eigenem Namen. Ein eigener Block ist eine Teilmethode.</td></tr>
+      <tr><th class="wort">der Aufruf <small>die Aufrufe</small></th><td>Der rosa Block im Skript. Er startet die Teilmethode.</td></tr>
+      <tr><th class="wort">die Lösung <small>die Lösungen</small></th><td>Das richtige Ergebnis einer Aufgabe.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Dreimal dasselbe">
+    <h2><span class="step-no">1</span> Dreimal dasselbe <span class="chip">5 Minuten</span></h2>
+    <p>Kai hat ein Rechenquiz mit drei Fragen gebaut. Spiel es einmal durch – und schau dir das Skript genau an.</p>
+    <div id="b1"></div>
+    <p><strong>Überleg:</strong> Robo soll bei einer richtigen Antwort „Super!“ sagen statt „Richtig!“. An wie vielen Stellen muss Kai etwas ändern?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">an 1 Stelle</button>
+      <button type="button" class="choice">an 6 Stellen</button>
+      <button type="button" class="choice">an 3 Stellen</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Der eigene Block">
+    <h2><span class="step-no">2</span> Der eigene Block <span class="chip">5 Minuten</span></h2>
+    <p>Elif hat das Quiz anders gebaut. Das Prüfen steht nur <strong>einmal</strong> da – unter dem rosa Hut <em>Definiere prüfe Antwort</em>. Im Quiz steht nur noch der kurze rosa Block <em>prüfe Antwort</em>.</p>
+    <p><strong>Überleg:</strong> Was macht Robo, wenn er zum Block <em>prüfe Antwort</em> kommt?</p>
+    <div class="choices" id="pred2">
+      <button type="button" class="choice">Nichts – der Block ist nur ein Name.</button>
+      <button type="button" class="choice">Er macht die Blöcke unter <em>Definiere prüfe Antwort</em> – dann geht es im Quiz weiter.</button>
+      <button type="button" class="choice">Er startet das Quiz von vorn.</button>
+    </div>
+    <p class="fb" id="fb2"></p>
+    <div id="teil2" hidden>
+      <p><strong>Schau zu:</strong> Klick auf 👣 Schritt und tipp eine Antwort an. Wohin springt das Leuchten bei <em>prüfe Antwort</em>?</p>
+      <div id="b2"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Bau den Block">
+    <h2><span class="step-no">3</span> Bau den Block <span class="chip">6 Minuten</span></h2>
+    <p>Jetzt baust du die Teilmethode selbst. Häng unter <em>Definiere prüfe Antwort</em>, was Robo bei jeder Frage tun soll: Ist die Antwort gleich der Lösung? Dann einen Punkt dazu und „Richtig!“ – sonst „Leider falsch.“.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Den Block benutzen">
+    <h2><span class="step-no">4</span> Den Block benutzen <span class="chip">6 Minuten</span></h2>
+    <p>Mia baut ein Quiz mit drei Fragen. Die Teilmethode ist schon fertig.</p>
+    <ul>
+      <li>Trag in die gelben Felder die richtigen <strong>Lösungen</strong> ein.</li>
+      <li>Setz nach jeder Frage den rosa Block <em>prüfe Antwort</em> ein.</li>
+    </ul>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Falsch, obwohl richtig? <span class="chip">5 Minuten</span></h2>
+    <p>Jonas spielt Elifs neues Quiz und rechnet alles richtig. Trotzdem sagt Robo einmal „Leider falsch.“. Spiel es durch und tipp jedes Mal die richtige Antwort an.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Bei welcher Frage sagt Robo „Leider falsch.“?</li>
+      <li>Schau in die Werte-Tabelle: Welchen Wert hat <em>Lösung</em> bei dieser Frage?</li>
+      <li>Welcher Block fehlt? Zieh ihn an die richtige Stelle und trag die Lösung ein.</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Eigene Blöcke">
+    <h2><span class="step-no">6</span> Eigene Blöcke <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Ein <strong>eigener Block</strong> ist eine Teilmethode: ein Stück Programm mit eigenem Namen.<br>
+      Unter <em>Definiere …</em> steht <strong>einmal</strong>, was er tut. Den rosa Block kannst du <strong>beliebig oft</strong> benutzen.<br>
+      Willst du etwas ändern, änderst du es an <strong>einer</strong> Stelle.<br>
+      Ein guter Name sagt, was der Block tut: <em>prüfe Antwort</em>, nicht <em>Block 1</em>.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Zweiter eigener Block" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Ein zweiter eigener Block <span class="chip">für Schnelle</span></h3>
+    <p>Am Ende soll Robo das Ergebnis verkünden: Bei 3 Punkten „Alles richtig!“, sonst „Punkte: …“. Bau dafür die Teilmethode <em>sage Ergebnis</em> und ruf sie am Ende des Quiz auf.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Ändern an einer Stelle" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Ändern an einer Stelle</h3>
+    <p>Dieses Quiz hat vier Fragen. Ab jetzt gibt es für jede richtige Antwort <strong>2 Punkte</strong>, und Robo sagt „Super!“. Ändere nur die Teilmethode – sonst nichts.</p>
+    <div id="bstelle"></div>
+    </section>
+
+    <section id="ueb-3" data-tab="★ Blöcke mit Eingabe" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Blöcke mit Eingabe</h3>
+    <p>In Scratch kann ein eigener Block auch eine <strong>Eingabe</strong> haben, wie <em>gehe (10) er Schritt</em>. Dann könnte man schreiben: <em>prüfe Antwort (12)</em>.</p>
+    <p><strong>Überleg:</strong> Welcher Block im Quiz wäre dann überflüssig?</p>
+    <div class="choices" id="predE"><button type="button" class="choice"><em>frage … und warte</em></button><button type="button" class="choice"><em>setze Punkte auf 0</em></button><button type="button" class="choice"><em>setze Lösung auf (12)</em></button></div>
+    <p class="fb" id="fbE"></p>
+    </section>
+
+    <section id="ueb-4" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Leg die Variablen „Punkte“ und „Lösung“ an. Dann ganz unten bei den Kategorien: <em>Meine Blöcke</em> → <em>Neuer Block</em>.</li>
+      <li>Schreib als Namen „prüfe Antwort“ und tipp auf <em>OK</em>. Auf der Skriptfläche erscheint der Hut <em>Definiere prüfe Antwort</em> – häng darunter das <em>falls … sonst</em>.</li>
+      <li>Bau das Quiz: Für jede Frage <em>setze Lösung auf …</em>, <em>frage … und warte</em> und der rosa Block <em>prüfe Antwort</em>.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Ein eigener Block (Teilmethode) hat einen Namen. Was er tut, steht unter <em>Definiere …</em>.</li>
+      <li>Der Code steht <strong>einmal</strong> da, der rosa Block kann <strong>oft</strong> benutzt werden.</li>
+      <li>Ändern musst du nur an einer Stelle – unter <em>Definiere</em>.</li>
+      <li>Vor jedem <em>prüfe Antwort</em> muss die passende <em>Lösung</em> gesetzt sein.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>In den nächsten zwei Stunden baust du ein ganzes Spiel – mit allem, was du in Klasse 8 gelernt hast: <a href="08-tictactoe.html"><strong>Lektion 8: Projekt Tic-Tac-Toe</strong></a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  const V = () => ({ Punkte: 0, "Lösung": 0 });
+  const sim = (sk, antworten, v) => B.simulateAll(sk, S0, { antworten, variablen: v || V() });
+  const PRUEF = (a, b) => ["!ifelse", ["!eq", ["!answer"], ["!var", "Lösung"]], [["!changevar", "Punkte", a || 1], ["!say", b || "Richtig!", 1]], [["!say", "Leider falsch.", 1]]];
+  const DEFINIERE = [["!define", "prüfe Antwort"], PRUEF()];
+  const FRAGE = (l, f) => [["!setvar", "Lösung", l], ["!ask", f], ["!call", "prüfe Antwort"]];
+  const ENDE = ["!say", ["!join", "Punkte: ", ["!var", "Punkte"]], 2];
+  const zahl = (v) => Number(v);
+  const alles = (sk) => { const out = []; sk.forEach((st) => { const w = (l) => l.forEach((n) => { out.push(n); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); w(st); }); return out; };
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "<em>Punkte</em> ist 0. Du tippst 12. Welchen Wert hat <em>Punkte</em> danach?", html: sm([["ask", "3 · 4 = ?"], ["if", ["eq", ["answer"], 12], [["changevar", "Punkte", 1]]]]), options: ["1", "12", "0"], right: 0,
+      miss: [null, "12 ist deine Antwort. <em>Punkte</em> ändert sich nur um 1.", "12 = 12 ist wahr – also läuft <em>ändere Punkte um 1</em>."],
+      why: "Die Bedingung ist wahr, Punkte wird um 1 größer: 0 + 1 = 1." },
+    { q: "Welchen Wert hat <em>Lösung</em> danach?", html: sm([["setvar", "Lösung", 12], ["setvar", "Lösung", 20]]), options: ["20", "12", "32"], right: 0,
+      miss: [null, "Der zweite Block überschreibt die 12.", "<em>setze</em> rechnet nicht zusammen – es ersetzt den alten Wert."],
+      why: "Eine Variable merkt sich nur den letzten Wert: 20." },
+  ]);
+
+  /* 1 · Dreimal derselbe Code */
+  const LANG = ["!flag", ["!setvar", "Punkte", 0],
+    ["!setvar", "Lösung", 12], ["!ask", "3 · 4 = ?"], PRUEF(),
+    ["!setvar", "Lösung", 20], ["!ask", "4 · 5 = ?"], PRUEF(),
+    ["!setvar", "Lösung", 30], ["!ask", "5 · 6 = ?"], PRUEF(), ENDE];
+  B.create($("b1"), { mode: "lesen", variablen: V(), antwortKnoepfe: ["12", "20", "30", "25"], start: S0, script: LANG });
+  pick($("pred1"), { right: 2, fb: $("fb1"),
+    miss: ["„Richtig!“ steht nicht einmal, sondern bei jeder Frage.", "„Leider falsch.“ bleibt gleich. Zähl nur die „Richtig!“."],
+    why: "Dreimal derselbe Code heißt: dreimal ändern. Bei 10 Fragen zehnmal – und wer eine Stelle vergisst, hat ein Quiz, das mal „Super!“ und mal „Richtig!“ sagt." });
+
+  /* 2 · Zuschauen */
+  const b2 = B.create($("b2"), { mode: "lesen", variablen: V(), antwortKnoepfe: ["12", "20", "25"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ...FRAGE(12, "3 · 4 = ?"), ...FRAGE(20, "4 · 5 = ?"), ENDE], DEFINIERE] });
+  pick($("pred2"), { right: 1, fb: $("fb2"),
+    miss: ["Der Name steht für alle Blöcke unter <em>Definiere prüfe Antwort</em> – die werden ausgeführt.", null, "Robo springt nur kurz in die Teilmethode und macht danach im Quiz weiter."],
+    why: "Robo springt zur Definition, macht alle Blöcke darunter und kehrt dann zurück – zur nächsten Frage.",
+    onDone: () => { $("teil2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
+
+  /* 3 · Definition bauen */
+  B.create($("b3"), { mode: "puzzle", variablen: V(), antwortKnoepfe: ["12", "20", "7"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ...FRAGE(12, "3 · 4 = ?"), ...FRAGE(20, "4 · 5 = ?"), ENDE], [["!define", "prüfe Antwort"]]],
+    palette: [["say", "Leider falsch.", 1], ["changevar", "Punkte", 1], ["eq", ["answer"], ["var", "Lösung"]], ["ifelse"], ["say", "Richtig!", 1]],
+    check(tr) {
+      const a = sim(tr.skripte, ["12", "20"]), b = sim(tr.skripte, ["12", "7"]);
+      if (a.vars.Punkte === 2 && a.says.join("|") === "Richtig!|Richtig!|Punkte: 2" && b.vars.Punkte === 1 && b.says.join("|") === "Richtig!|Leider falsch.|Punkte: 1") return true;
+      const def = tr.skripte.find((st) => st[0] && st[0].op === "define") || [];
+      const wenn = def.find((n) => n.op === "ifelse");
+      if (!wenn) return "Häng <em>falls … sonst</em> direkt unter <em>Definiere prüfe Antwort</em>.";
+      if (!wenn.args.b) return "Im <em>falls</em> fehlt die Frage <em>Antwort = Lösung</em>.";
+      if (!(wenn.body || []).some((n) => n.op === "changevar")) return "Bei einer richtigen Antwort gibt es einen Punkt: <em>ändere Punkte um 1</em> gehört in den <em>dann</em>-Teil.";
+      return "Stehen „Richtig!“ und „Leider falsch.“ am richtigen Platz?";
+    }, ok: "✔ Deine erste Teilmethode funktioniert – zweimal benutzt, einmal gebaut!" });
+
+  /* 4 · Block benutzen */
+  const FR4 = (f) => [["!setvar", "Lösung", "?"], ["!ask", f]];
+  B.create($("b4"), { mode: "frei", edit: "gaps", variablen: V(), antwortKnoepfe: ["56", "54", "60", "50"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ...FR4("7 · 8 = ?"), ...FR4("9 · 6 = ?"), ...FR4("12 · 5 = ?"), ENDE], DEFINIERE],
+    palette: [["call", "prüfe Antwort"]],
+    check(tr) {
+      const ok = sim(tr.skripte, ["56", "54", "60"]), mix = sim(tr.skripte, ["56", "50", "60"]);
+      if (ok.vars.Punkte === 3 && mix.vars.Punkte === 2 && mix.says.includes("Leider falsch.")) return true;
+      const haupt = tr.skripte.find((st) => st[0] && st[0].op === "flag") || [];
+      const loes = haupt.filter((n) => n.op === "setvar" && n.args.v === "Lösung").map((n) => zahl(n.args.n));
+      const soll = [56, 54, 60];
+      const i = loes.findIndex((l, k) => l !== soll[k]);
+      if (i >= 0) return `Prüf die ${i + 1}. Lösung: ${["7 · 8", "9 · 6", "12 · 5"][i]} = ?`;
+      const n = haupt.filter((x) => x.op === "call").length;
+      if (n < 3) return `Robo prüft erst ${n}-mal. Nach <strong>jeder</strong> Frage gehört ein <em>prüfe Antwort</em> hin.`;
+      return "Steht jedes <em>prüfe Antwort</em> direkt <strong>nach</strong> seiner Frage?";
+    }, ok: "✔ Drei Fragen, dreimal <em>prüfe Antwort</em> – und das Prüfen steht nur einmal da." });
+
+  /* 5 · Detektiv: Lösung nicht gesetzt */
+  B.create($("b5"), { mode: "frei", variablen: V(), wertetabelle: true, antwortKnoepfe: ["12", "20", "30"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ...FRAGE(12, "3 · 4 = ?"), ["!ask", "4 · 5 = ?"], ["!call", "prüfe Antwort"], ...FRAGE(30, "5 · 6 = ?"), ENDE], DEFINIERE],
+    palette: [["setvar", "Lösung", 0]],
+    check(tr) {
+      const t = sim(tr.skripte, ["12", "20", "30"]);
+      if (t.vars.Punkte === 3) return true;
+      const haupt = tr.skripte.find((st) => st[0] && st[0].op === "flag") || [];
+      const k = haupt.findIndex((n) => n.op === "ask" && n.args.t === "4 · 5 = ?"), davor = haupt[k - 1];
+      if (davor && davor.op === "setvar" && davor.args.v === "Lösung" && zahl(davor.args.n) !== 20) return "Der Block steht richtig. Welche Zahl ist die Lösung von 4 · 5?";
+      if (haupt.some((n) => n.op === "setvar" && n.args.v === "Lösung" && zahl(n.args.n) === 20)) return "<em>setze Lösung auf 20</em> muss <strong>vor</strong> der Frage 4 · 5 stehen – und vor ihrem <em>prüfe Antwort</em>.";
+      return "Spiel noch einmal und schau in die Werte-Tabelle: Welche Lösung gilt bei der zweiten Frage?";
+    }, ok: "✔ Fall gelöst! Vor jedem <em>prüfe Antwort</em> braucht Robo die passende Lösung." });
+  hints($("hints5"), [
+    "Bei der zweiten Frage (4 · 5) sagt Robo „Leider falsch.“ – obwohl 20 stimmt.",
+    "In der Werte-Tabelle steht bei <em>Lösung</em> noch die 12 von der ersten Frage. Robo vergleicht 20 mit 12.",
+    "Lösung: Zieh <em>setze Lösung auf</em> über <em>frage (4 · 5 = ?) und warte</em> und trag 20 ein.",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Wofür baust du einen eigenen Block?", options: ["Damit derselbe Code nur einmal dasteht.", "Damit das Programm bunter aussieht.", "Weil das Programm sonst nicht startet."], right: 0,
+      miss: [null, "Rosa ist nur die Farbe – der Nutzen ist ein anderer.", "Das Quiz läuft auch ohne eigenen Block – nur ist der Code dann viel länger."],
+      why: "Einmal definieren, oft benutzen, an einer Stelle ändern." },
+    { q: "Was passiert bei diesem Block?", html: sm([["call", "prüfe Antwort"]]), options: ["Robo macht die Blöcke unter <em>Definiere prüfe Antwort</em>.", "Robo fragt nach einer Antwort.", "Nichts, es fehlt <em>Wenn ⚑ angeklickt wird</em>."], right: 0,
+      miss: [null, "Fragen tut <em>frage … und warte</em>. Dieser Block prüft nur.", "Er steht ja in einem Skript mit ⚑ – und springt dann in die Definition."],
+      why: "Der rosa Block ruft die Teilmethode auf." },
+    { q: "Ein Quiz hat 10 Fragen und den Block <em>prüfe Antwort</em>. Robo soll „Super!“ statt „Richtig!“ sagen. An wie vielen Stellen änderst du etwas?", options: ["an 1 Stelle", "an 10 Stellen", "an 11 Stellen"], right: 0,
+      miss: [null, "Das wäre ohne eigenen Block so.", "Die Aufrufe bleiben gleich – nur die Definition ändert sich."],
+      why: "Nur unter <em>Definiere prüfe Antwort</em>." },
+    { q: "Robo sagt bei „4 · 5 = 20“ „Leider falsch.“. Was fehlt wahrscheinlich?", options: ["<em>setze Lösung auf 20</em> vor der Frage", "ein zweiter Hut <em>Definiere prüfe Antwort</em>", "<em>ändere Punkte um 1</em>"], right: 0,
+      miss: [null, "Ein Block braucht nur eine Definition.", "Die Punkte erklären nicht, warum „falsch“ kommt."],
+      why: "Ohne neue Lösung vergleicht Robo mit der alten." },
+  ]);
+
+  /* Plus · sage Ergebnis */
+  B.create($("bplus"), { mode: "puzzle", variablen: V(), antwortKnoepfe: ["12", "20", "30", "7"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ...FRAGE(12, "3 · 4 = ?"), ...FRAGE(20, "4 · 5 = ?"), ...FRAGE(30, "5 · 6 = ?")], DEFINIERE, [["!define", "sage Ergebnis"]]],
+    palette: [["say", ["join", "Punkte: ", ["var", "Punkte"]], 2], ["ifelse", ["eq", ["var", "Punkte"], 3]], ["call", "sage Ergebnis"], ["say", "Alles richtig!", 2]],
+    check(tr) {
+      const a = sim(tr.skripte, ["12", "20", "30"]), b = sim(tr.skripte, ["12", "7", "30"]);
+      if (a.says[a.says.length - 1] === "Alles richtig!" && b.says[b.says.length - 1] === "Punkte: 2") return true;
+      if (!alles(tr.skripte).some((n) => n.op === "call" && n.args.p === "sage Ergebnis")) return "Die Teilmethode muss auch aufgerufen werden: <em>sage Ergebnis</em> ans Ende des Quiz.";
+      return "Prüf die Definition: falls <em>Punkte = 3</em> → „Alles richtig!“, sonst → „Punkte: …“.";
+    }, ok: "✔ Zwei Teilmethoden – das Hauptskript liest sich fast wie ein Plan!" });
+
+  /* Freiwillig · Ändern an einer Stelle */
+  B.create($("bstelle"), { mode: "frei", variablen: V(), antwortKnoepfe: ["12", "20", "30", "42"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ...FRAGE(12, "3 · 4 = ?"), ...FRAGE(20, "4 · 5 = ?"), ...FRAGE(30, "5 · 6 = ?"), ...FRAGE(42, "6 · 7 = ?"), ENDE],
+      [["!define", "prüfe Antwort"], ["!ifelse", ["!eq", ["!answer"], ["!var", "Lösung"]], [["changevar", "Punkte", 1], ["say", "Richtig!", 1]], [["!say", "Leider falsch.", 1]]]]],
+    check(tr) {
+      const t = sim(tr.skripte, ["12", "20", "30", "42"]);
+      if (t.vars.Punkte === 8 && t.says.filter((x) => x === "Super!").length === 4) return true;
+      if (t.vars.Punkte !== 8) return "Für jede richtige Antwort 2 Punkte: Ändere in der Definition die Zahl bei <em>ändere Punkte um</em>.";
+      return "Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.";
+    }, ok: "✔ Zwei kleine Änderungen – und alle vier Fragen sind neu. Das ist der Vorteil eines eigenen Blocks." });
+  pick($("predE"), { right: 2, fb: $("fbE"),
+    miss: ["Gefragt werden muss trotzdem – sonst gibt es keine Antwort.", "Die Punkte müssen trotzdem am Anfang auf 0."],
+    why: "Die Lösung käme direkt in den Block: <em>prüfe Antwort (12)</em>. Solche Blöcke mit Eingabe baust du in Klasse 9." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k8-07", after: "ueben", nr: "8.7" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>
