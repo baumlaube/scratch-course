@@ -51,6 +51,8 @@
    */
   function quiz(el, questions) {
     let answered = 0, correct = 0;
+    el.classList.add("quiz");
+    el.classList.remove("alle-richtig");
     const score = document.createElement("p");
     score.className = "quiz-score";
     score.setAttribute("aria-live", "polite");
@@ -84,6 +86,15 @@
             score.innerHTML = T(correct === questions.length
               ? `🏆 ${correct} von ${questions.length} – stark!`
               : `${correct} von ${questions.length} richtig. Lies dir die Erklärungen noch einmal durch.`);
+            if (correct === questions.length) el.classList.add("alle-richtig");
+            else {   // noch einmal – bis alles sitzt (der Lernblock wartet im Kurz-Check darauf)
+              const again = document.createElement("button");
+              again.type = "button";
+              again.className = "btn secondary quiz-again";
+              again.textContent = T("↺ Noch einmal");
+              again.addEventListener("click", () => { el.innerHTML = ""; quiz(el, questions); el.scrollIntoView({ block: "start" }); });
+              score.after(again);
+            }
           }
         },
       });

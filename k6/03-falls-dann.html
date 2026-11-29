@@ -22,10 +22,11 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=a6cd486b38">
+<link rel="stylesheet" href="../assets/kurs.css?v=ba2e30c91b">
 <link rel="stylesheet" href="../assets/buehne.css?v=811a9f4f75">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-03-falls-dann" data-langs="de"></script>
-<script src="../assets/kurs.js?v=91a1c1edca"></script>
+<script src="../assets/kurs.js?v=36b4dd2819"></script>
+<script src="../assets/register.js?v=f830400bd1"></script>
 <script src="../assets/buehne.js?v=a89a39db39"></script>
 </head>
 <body>
@@ -75,23 +76,15 @@
     </table></div>
   </details>
 
-  <section class="card">
-    <h2><span class="step-no">ℹ</span> So arbeitest du heute</h2>
-    <p class="lead">Du übst mit der <strong>Übungsbühne</strong> direkt hier im Browser. Sie funktioniert mit Maus und mit Finger.</p>
-    <ul class="tasks">
-      <li><span class="badge basis">Sechseck</span><span>Bedingungen sind <strong>sechseckige</strong> Blöcke. Sie passen nur in sechseckige Felder. Zieh sie hinein, bis das Feld weiß leuchtet.</span></li>
-      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> lässt Robo laufen. 👣 geht Block für Block – dann siehst du, ob die Bedingung <span class="sb-val wahr">wahr</span> oder <span class="sb-val falsch">falsch</span> ist.</span></li>
-      <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
-    </ul>
-  </section>
-
-  <section class="card wdh">
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="s0" data-tab="Weißt du noch?">
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
     <div id="wdh"></div>
   </section>
 
   <!-- 1 · Überleg -->
-  <section class="card">
+  <section class="card" id="s1" data-tab="Ja oder nein?">
     <h2><span class="step-no">1</span> Überleg: Ja oder nein? <span class="chip">4 Minuten</span></h2>
     <p>Du triffst jeden Tag Entscheidungen: <em>Falls es regnet, dann nehme ich den Schirm.</em><br>
       „Regnet es?“ ist eine <strong>Bedingung</strong>. Die Antwort ist immer <strong>wahr</strong> (ja) oder <strong>falsch</strong> (nein).</p>
@@ -106,7 +99,7 @@
   </section>
 
   <!-- 2 · Zuschauen -->
-  <section class="card">
+  <section class="card" id="s2" data-tab="Zuschauen">
     <h2><span class="step-no">2</span> Robo schaut bei jedem Schritt nach <span class="chip">6 Minuten</span></h2>
     <div class="script-row">
       <figure><div data-script='["flag",["repeat",50,[["move",10],["if",["touch","rand"],[["right",180]]]]]]' data-small></div></figure>
@@ -138,7 +131,7 @@
   </section>
 
   <!-- 3 · Wahr oder falsch -->
-  <section class="card">
+  <section class="card" id="s3" data-tab="Wahr oder falsch?">
     <h2><span class="step-no">3</span> Wahr oder falsch? <span class="chip">4 Minuten</span></h2>
     <p>Der Rand ist bei x = 240 und x = −240. Robo ist etwa 50 Schritte breit.</p>
     <div class="wf">
@@ -155,20 +148,20 @@
   </section>
 
   <!-- 4 · Puzzle -->
-  <section class="card">
-    <h2><span class="step-no">4</span> Robo kehrt an der roten Wand um <span class="badge basis">Basis</span> <span class="chip">7 Minuten</span></h2>
+  <section class="card" id="s4" data-tab="Rote Wand">
+    <h2><span class="step-no">4</span> Robo kehrt an der roten Wand um <span class="chip">7 Minuten</span></h2>
     <p>Robo soll an der roten Wand umdrehen – nicht durch sie hindurchlaufen. Bau die Entscheidung in die Schleife.</p>
     <div id="b4"></div>
     <ol class="howto">
       <li>Zieh <em>falls … , dann</em> in die Schleife, unter <em>gehe 10 er Schritt</em>.</li>
-      <li>Zieh die Bedingung (Sechseck) in das Feld von <em>falls</em>.</li>
+      <li>Zieh die Bedingung in das Feld von <em>falls</em>. Bedingungen sind <strong>Sechsecke</strong> – sie passen nur in sechseckige Felder. Zieh, bis das Feld weiß leuchtet.</li>
       <li>Zieh <em>drehe dich</em> <strong>in</strong> das falls.</li>
     </ol>
   </section>
 
   <!-- 5 · Fehlerdetektiv -->
-  <section class="card">
-    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="badge basis">Basis</span> <span class="chip">5 Minuten</span></h2>
+  <section class="card" id="s5" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Mia wollte, dass Robo an der blauen Wand umdreht. Klick auf ⚑ Start: Robo zappelt aber auf der Stelle.</p>
     <div id="b5"></div>
     <ol class="howto">
@@ -181,7 +174,7 @@
   </section>
 
   <!-- 6 · Merksatz und Struktogramm -->
-  <section class="card">
+  <section class="card" id="s6" data-tab="Merksatz">
     <h2><span class="step-no">6</span> So funktioniert falls … dann <span class="chip">3 Minuten</span></h2>
     <p class="rule">Robo prüft die <strong>Bedingung</strong>.<br>Ist sie <strong>wahr</strong>, laufen die Blöcke im falls. Ist sie <strong>falsch</strong>, überspringt Robo sie.</p>
     <h3 class="sub">Das Struktogramm</h3>
@@ -206,16 +199,48 @@
     </div>
   </section>
 
-  <!-- Plus -->
-  <section class="card">
-    <h2><span class="step-no">+</span> Pendeln zwischen zwei Wänden <span class="badge plus">Plus</span> <span class="chip">für Schnelle</span></h2>
-    <p>Jetzt gibt es zwei Wände: rot und blau. Robo soll an <strong>beiden</strong> umdrehen und hin und her pendeln.</p>
-    <div id="bplus"></div>
-  </section>
-
-  <section class="card">
+  <section class="card" id="s7" data-tab="Kurz-Check" data-richtig>
     <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">4 Minuten</span></h2>
     <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben</h2>
+    <p class="lead">Hier darfst du jederzeit üben – auch ohne den Lernteil oben, auch zu Hause. Wähl eine Übung.</p>
+
+    <section id="u1" data-tab="Plus · Pendeln" data-stufe="plus">
+      <h3><span class="badge plus">Plus</span> Pendeln zwischen zwei Wänden <span class="chip">für Schnelle</span></h3>
+    <p>Jetzt gibt es zwei Wände: rot und blau. Robo soll an <strong>beiden</strong> umdrehen und hin und her pendeln.</p>
+    <div id="bplus"></div>
+    </section>
+
+    <section id="u2" data-tab="★ Stern melden" data-stufe="frei">
+      <h3><span class="badge expedition">★ Freiwillig</span> Robo meldet den Stern <span class="chip">wenn du noch Zeit hast</span></h3>
+    <p>Robo läuft über die Bühne. Wenn er den Stern berührt, soll er „Stern!“ sagen. Wähl im gelben Feld, was Robo berühren soll.</p>
+    <div id="bstern"></div>
+
+    </section>
+
+    <section id="u3" data-tab="★ Steuern" data-stufe="frei">
+      <h3><span class="badge expedition">★ Expedition</span> Steuern mit falls <span class="chip">für Neugierige</span></h3>
+    <p>Hier läuft eine Schleife <strong>immer weiter</strong> (<em>wiederhole fortlaufend</em>). In jeder Runde fragt Robo: <em>Ist die Taste gedrückt?</em>
+      Bau für ▶ und ◀ je ein falls. Klick auf ⚑ Start. Halte dann die Taste gedrückt – oder den Knopf unter der Bühne – und bring Robo zum Stern.</p>
+    <div id="bexp"></div>
+    <p class="note">So steuert man Figuren in vielen Spielen. Das brauchst du später für das Fangspiel.</p>
+    </section>
+
+    <section id="u4" data-tab="⚑ In Scratch" data-stufe="echt">
+      <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole 100 mal</em> → darin <em>gehe 10 er Schritt</em>.</li>
+      <li>Hol <em>falls … , dann</em> bei <strong>Steuerung</strong> und setz es unter <em>gehe</em>. Darin: <em>drehe dich ↻ um 180 Grad</em>.</li>
+      <li>Bei <strong>Fühlen</strong> den Block <em>wird Mauszeiger berührt?</em> holen, ins Sechseck-Feld ziehen und im Feld <strong>Rand</strong> wählen. Dann ⚑.</li>
+    </ol>
+    <p class="note">🎨 <strong>Farben in Scratch:</strong> Bei <em>wird Farbe … berührt?</em> klickst du auf das Farbfeld und dann auf die <strong>Pipette</strong>. Jetzt kannst du die Farbe direkt auf der Bühne antippen.</p>
+    </section>
   </section>
 
   <section class="card merke">
@@ -227,37 +252,6 @@
       <li>Steht das falls in einer <strong>Schleife</strong>, prüft Robo die Bedingung in jeder Runde neu.</li>
     </ul>
   </section>
-
-  <section class="card">
-    <h2><span class="step-no">⚑</span> Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h2>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <ol class="howto">
-      <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole 100 mal</em> → darin <em>gehe 10 er Schritt</em>.</li>
-      <li>Hol <em>falls … , dann</em> bei <strong>Steuerung</strong> und setz es unter <em>gehe</em>. Darin: <em>drehe dich ↻ um 180 Grad</em>.</li>
-      <li>Bei <strong>Fühlen</strong> den Block <em>wird Mauszeiger berührt?</em> holen, ins Sechseck-Feld ziehen und im Feld <strong>Rand</strong> wählen. Dann ⚑.</li>
-    </ol>
-    <p class="note">🎨 <strong>Farben in Scratch:</strong> Bei <em>wird Farbe … berührt?</em> klickst du auf das Farbfeld und dann auf die <strong>Pipette</strong>. Jetzt kannst du die Farbe direkt auf der Bühne antippen.</p>
-  </section>
-
-  <section class="card frei">
-    <h2><span class="step-no">★</span> Freiwillig</h2>
-    <p class="lead">Für alle, die schon fertig sind.</p>
-
-    <h3 class="sub"><span class="badge ueben">Üben</span> Robo meldet den Stern</h3>
-    <p>Robo läuft über die Bühne. Wenn er den Stern berührt, soll er „Stern!“ sagen. Wähl im gelben Feld, was Robo berühren soll.</p>
-    <div id="bstern"></div>
-
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Steuern mit falls</h3>
-    <p>Hier läuft eine Schleife <strong>immer weiter</strong> (<em>wiederhole fortlaufend</em>). In jeder Runde fragt Robo: <em>Ist die Taste gedrückt?</em>
-      Bau für ▶ und ◀ je ein falls. Klick auf ⚑ Start. Halte dann die Taste gedrückt – oder den Knopf unter der Bühne – und bring Robo zum Stern.</p>
-    <div id="bexp"></div>
-    <p class="note">So steuert man Figuren in vielen Spielen. Das brauchst du später für das Fangspiel.</p>
-  </section>
-
-  <nav class="pager">
-    <a href="02-steuern.html">← Lektion 2: Steuern mit Tasten und Finger</a>
-    <a href="04-falls-sonst.html">Lektion 4: Zwei Wege: falls … sonst →</a>
-  </nav>
 </main>
 
 <footer>
@@ -410,6 +404,10 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!forever", []]], palette: [["if"], ["keypressed", "rechts"], ["keypressed", "links"], ["changex", 5], ["changex", -5]],
     check(tr) { return tr.beruehrt("Stern") ? true : null; },
     ok: "✔ Am Stern! Die Schleife fragt 30-mal pro Sekunde: Ist die Taste gedrückt?" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register($("lernen"), { key: "k6-03", after: "ueben", nr: "6.3" });
+  window.Register.frei($("ueben"));
 });
 </script>
 </body>
