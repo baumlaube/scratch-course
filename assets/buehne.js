@@ -1154,11 +1154,29 @@
         beginMove();
       }
       ev.preventDefault();
-      const gx = ev.clientX - drag.dx, gy = ev.clientY - drag.dy;
+      drag.px = ev.clientX; drag.py = ev.clientY;
+      zeigeZiel();
+      // Am oberen/unteren Fensterrand scrollt die Seite von selbst weiter (lange Skripte, Definition weit unten; auch am iPad)
+      const rand = 50, v = drag.py > window.innerHeight - rand ? 1 : drag.py < rand ? -1 : 0;
+      if (v && !drag.auto) {
+        drag.auto = setInterval(() => {
+          if (!drag || !drag.moved) return;
+          const w = drag.py > window.innerHeight - rand ? 1 : drag.py < rand ? -1 : 0;
+          if (!w) { clearInterval(drag.auto); drag.auto = null; return; }
+          window.scrollBy(0, 14 * w);
+          zeigeZiel();
+        }, 30);
+      }
+    }
+    /** Geist und Einfügemarke zeichnen. Die Einfügestellen werden jedes Mal neu gemessen –
+        sonst stimmen sie nicht mehr, sobald die Seite während des Ziehens scrollt. */
+    function zeigeZiel() {
+      const gx = drag.px - drag.dx, gy = drag.py - drag.dy;
       drag.ghost.style.transform = `translate(${gx}px, ${gy}px)`;
-      const isBool = DEF[drag.node.op].bool || DEF[drag.node.op].rep;
-      const s = isBool ? nearest(gx + 4, gy + drag.ghost.offsetHeight / 2, ev.clientX, ev.clientY) : nearest(gx + 8, gy + 6, ev.clientX, ev.clientY);
       if (drag.slot && drag.slot.el) drag.slot.el.classList.remove("sb-slot-hi");
+      drag.slots = slots(drag.node);
+      const isBool = DEF[drag.node.op].bool || DEF[drag.node.op].rep;
+      const s = isBool ? nearest(gx + 4, gy + drag.ghost.offsetHeight / 2, drag.px, drag.py) : nearest(gx + 8, gy + 6, drag.px, drag.py);
       drag.slot = s;
       if (s && s.bool) { s.el.classList.add("sb-slot-hi"); drag.mark.style.display = "none"; }
       else if (s) {
@@ -1167,6 +1185,7 @@
         drag.mark.style.position = "absolute";
       } else drag.mark.style.display = "none";
     }
+    window.addEventListener("scroll", () => { if (drag && drag.moved) zeigeZiel(); }, { passive: true });
     function dropInSlot(id, k, node) {
       const h = findAll(id);
       if (!h || isNode(h.node.args[k])) return false;
@@ -1184,6 +1203,7 @@
       if (!drag || ev.pointerId !== drag.pid) return;
       const d = drag;
       drag = null;
+      if (d.auto) clearInterval(d.auto);
       document.documentElement.classList.remove("buehne-dragging");
       if (!d.moved) {
         // Antippen eines Palettenblocks = ans Skript anhängen (hilft am Tablet)
