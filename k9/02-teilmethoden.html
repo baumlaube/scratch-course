@@ -84,18 +84,16 @@
 
   <section class="card" id="lern-2" data-tab="Ein langes Skript">
     <h2><span class="step-no">1</span> Ein langes Skript <span class="chip">4 Minuten</span></h2>
-    <p>Leon baut den Hintergrund für ein Level: eine Skyline. Sein Skript ist lang – lies es von oben nach unten.</p>
-    <p><strong>Überleg:</strong> Was zeichnet die Drohne?</p>
+    <p>Leon baut den Hintergrund für ein Level: eine Skyline. Sein Skript ist lang – lies es von oben nach unten. Oben über dem Skript steht, wie viele Blöcke es sind.</p>
+    <div id="b1"></div>
+    <p><strong>Überleg:</strong> Was zeichnet die Drohne? Antworte erst, dann starte.</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice">ein Hochhaus mit drei Stockwerken</button>
       <button type="button" class="choice">eine Treppe mit drei Stufen</button>
       <button type="button" class="choice">drei gleiche Hochhäuser nebeneinander</button>
     </div>
     <p class="fb" id="fb1"></p>
-    <div id="teil1" hidden>
-      <p>Prüf es: Klick auf ⚑ Start. Oben über dem Skript steht, wie viele Blöcke es sind.</p>
-      <div id="b1"></div>
-    </div>
+    <p id="teil1" hidden>Prüf es: Klick oben auf ⚑ Start.</p>
   </section>
 
   <section class="card" id="lern-3" data-tab="Zerlegen">
@@ -232,7 +230,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: ["Nach jedem Rechteck verschiebt <em>ändere x um 80</em> die Drohne zur Seite – die Rechtecke stehen nebeneinander.",
       "Alle drei Rechtecke sind gleich hoch (120). Eine Treppe hätte verschiedene Höhen."],
     why: "Drei gleiche Hochhäuser. Dafür stehen dieselben 7 Blöcke dreimal untereinander. Das Muster sieht man erst, wenn man genau hinschaut.",
-    onDone: () => { $("teil1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
+    onDone: () => { $("teil1").hidden = false; } });
 
   /* 2 · Zerlegen */
   B.create($("b2"), { mode: "puzzle", ...DR, start: S0, ziel: LANG,
