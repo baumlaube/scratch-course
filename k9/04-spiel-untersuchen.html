@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k9-04-spiel-untersuchen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=39bb33a293"></script>
+<script src="../assets/buehne.js?v=0013d6ed05"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -277,7 +277,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 5 · Detektiv: zurück zum Start fehlt */
   const WAENDE_KAPUTT = [["!def:hf_waende"],
-    ["!if", ["!color", "lila"], [["!changevar", "Energie", -1],
+    ["!if", ["!color", "lila"], [["changevar", "Energie", -1],
       ["!if", ["!eq", ["!var", "Energie"], 0], [["!say", "Game over", 2], ["!stop", "alles"]]]]]];
   B.create($("b5"), H.config({ mode: "frei",
     scripts: [H.HAUPT(true), D.start, D.steuere, D.ziel, WAENDE_KAPUTT],

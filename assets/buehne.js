@@ -1222,8 +1222,14 @@
             if (free) free.unshift(n); else stacks.push([n]);
           } else {
             // Aufruf eines eigenen Blocks gehört ins Hauptskript (mit ⚑), alles andere ans letzte Skript
+            // Fertige, ganz festgenagelte Definitionen werden übersprungen (dort soll nichts dazu)
+            const festeDef = (st) => {
+              const h = hatOf(st);
+              if (!h || !(h.op === "define" || DEF[h.op].define) || st.length < 2) return false;
+              let fest = true; walk(st, (x) => { if (!x.lock) fest = false; }); return fest;
+            };
             const haupt = (n.op === "call" || dd.call) ? stacks.find(isFlagStack) : null;
-            (haupt || stacks[stacks.length - 1]).push(n);
+            (haupt || [...stacks].reverse().find((st) => !festeDef(st)) || stacks[stacks.length - 1]).push(n);
           }
           if (tray) tray = tray.filter((x) => x.id !== n.id);
           renderCode(); changed();

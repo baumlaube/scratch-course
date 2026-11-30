@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k9-02-teilmethoden" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=39bb33a293"></script>
+<script src="../assets/buehne.js?v=0013d6ed05"></script>
 </head>
 <body>
 
@@ -106,6 +106,7 @@
   <section class="card" id="lern-4" data-tab="Hauptskript als Plan">
     <h2><span class="step-no">3</span> Das Hauptskript als Plan <span class="chip">5 Minuten</span></h2>
     <p>Jetzt sind die Teilmethoden fertig. Bau das Hauptskript für eine Skyline mit <strong>vier</strong> Hochhäusern. Tipp die rosa Blöcke an – sie hängen sich unten an.</p>
+    <p class="note">💡 Geht es noch kürzer? Mit <em>wiederhole</em> aus Klasse 5 werden Teilmethoden noch mächtiger. (Ein <em>rücke weiter</em> nach dem letzten Hochhaus stört nicht – es zeichnet ja nichts.)</p>
     <div id="b3"></div>
   </section>
 
@@ -245,17 +246,19 @@ document.addEventListener("DOMContentLoaded", () => {
       return null;
     }, ok: "✔ Gleiche Skyline – und das Hauptskript sagt jetzt in Worten, was passiert." });
 
-  /* 3 · Hauptskript als Plan */
+  /* 3 · Hauptskript als Plan (auch mit wiederhole 4 mal) */
+  const Z3 = B.simulate(skyline(4), S0);
   B.create($("b3"), { mode: "frei", ...DR, start: S0, ziel: skyline(4),
     scripts: [[...ANFANG], DEF_HAUS, DEF_WEITER],
-    palette: [["call", "zeichne Hochhaus"], ["call", "rücke weiter"]],
+    palette: [["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["repeat", 4]],
     check(tr) {
-      const h = tr.skripte[0].filter((n) => n.op === "call");
-      const nH = h.filter((n) => n.args.p === "zeichne Hochhaus").length, nW = h.length - nH;
-      if (nH === 4 && nW === 3) return null;
+      if (B.sameDrawing(tr.segs, Z3.segs)) return true;
+      const n = (p) => { let k = 0; const w = (l, f) => l.forEach((x) => { if (x.op === "call" && x.args.p === p) k += f; if (x.body) w(x.body, f * (x.op === "repeat" ? Number(x.args.n) || 0 : 1)); }); w(tr.skripte[0], 1); return k; };
+      const nH = n("zeichne Hochhaus"), nW = n("rücke weiter");
       if (nH === 4 && nW < 3) return "Hochhäuser liegen übereinander: Zwischen zwei Hochhäusern gehört ein <em>rücke weiter</em>.";
-      return `Bisher: ${nH}-mal <em>zeichne Hochhaus</em>, ${nW}-mal <em>rücke weiter</em>. Gesucht sind 4 Hochhäuser.`;
-    }, ok: "✔ Vier Hochhäuser mit 7 Aufrufen. Ohne Teilmethoden wären es über 30 Blöcke." });
+      if (nH !== 4) return `Bisher wird <em>zeichne Hochhaus</em> ${nH}-mal ausgeführt. Gesucht sind 4 Hochhäuser.`;
+      return "Vergleich mit der grauen Vorlage: Stehen die Hochhäuser an der richtigen Stelle?";
+    }, ok: "✔ Vier Hochhäuser – das Hauptskript liest sich wie ein Plan. Ohne Teilmethoden wären es über 30 Blöcke." });
 
   /* 4 · Detektiv: ein Fehler, drei falsche Hochhäuser */
   B.create($("b4"), { mode: "frei", ...DR, start: S0, ziel: LANG,
