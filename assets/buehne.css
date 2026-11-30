@@ -37,6 +37,7 @@
 .sb-myblocks { --c: var(--sb-myblocks); --b: var(--sb-myblocks-b); }
 /* „Definiere …“: der Name steht als eigener rosa Block im Hut (wie Scratch) */
 .sb-proto { display: inline-block; padding: 4px 10px; border-radius: 4px; background: #ff4d6a; border: 1px solid var(--sb-myblocks-b); }
+.sb-proto .sb-arg { display: inline-block; padding: 1px 9px; border-radius: 999px; background: var(--sb-myblocks); border: 1px solid var(--sb-myblocks-b); }
 /* Nase unten (greift in den nächsten Block) und Kerbe oben */
 .sb::after, .sb-c-foot::after, .sb-c-head::after {
   content: ""; position: absolute; left: 14px; bottom: -7px; width: 24px; height: 7px; z-index: 1;
@@ -200,6 +201,10 @@ html.buehne-dragging, html.buehne-dragging * { cursor: grabbing !important; }
 /* ---------- Struktogramm (nur zum Ansehen) ---------- */
 .nsd { display: inline-block; min-width: 220px; border: 2px solid var(--text); font-size: 15px; background: var(--surface); margin: 8px 0; }
 .nsd-row { padding: 6px 12px; border-top: 2px solid var(--text); }
+/* Aufruf einer Teilmethode: Kasten mit senkrechten Doppellinien */
+.nsd-row.nsd-call { position: relative; padding-left: 24px; padding-right: 24px; }
+.nsd-row.nsd-call::before, .nsd-row.nsd-call::after { content: ""; position: absolute; top: 0; bottom: 0; border-left: 2px solid var(--text); }
+.nsd-row.nsd-call::before { left: 10px; } .nsd-row.nsd-call::after { right: 10px; }
 .nsd > .nsd-row:first-child, .nsd-loop > .nsd-row:first-child { border-top: 0; }
 .nsd-loop { border-top: 2px solid var(--text); }
 .nsd-loop > .nsd-head { padding: 6px 12px; font-weight: 700; }

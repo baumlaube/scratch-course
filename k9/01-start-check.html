@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start-Check · Scratch-Kurs Klasse 9</title>
+<meta name="description" content="Lektion 1 im Scratch-Lernpfad Klasse 9: Der Start-Check zeigt, was aus Klasse 8 sitzt – Eingabe und Ausgabe, Wertzuweisung, Vergleich, Farbe erkennen, eigene Blöcke. Danach gezielt üben.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k9/01-start-check.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k9/01-start-check.html">
+<meta property="og:title" content="Start-Check · Scratch-Kurs Klasse 9">
+<meta property="og:description" content="Lektion 1 im Scratch-Lernpfad Klasse 9: Der Start-Check zeigt, was aus Klasse 8 sitzt – Eingabe und Ausgabe, Wertzuweisung, Vergleich, Farbe erkennen, eigene Blöcke. Danach gezielt üben.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=0f5e72c409">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-01-start-check" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=d4b891c201"></script>
+<script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 9">
+    <strong class="t">Klasse 9:</strong>
+    <ol>
+      <li class="now"><span title="1 · Start-Check" aria-current="step">1</span></li>
+      <li class="done"><a href="02-teilmethoden.html" title="2 · Ordnung im Code">2</a></li>
+      <li class="done"><a href="03-eingaben.html" title="3 · Blöcke mit Eingaben">3</a></li>
+      <li class="done"><a href="04-spiel-untersuchen.html" title="4 · Das fertige Spiel untersuchen">4</a></li>
+      <li class="soon"><span title="5 · Meine Höhle, meine Drohne – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Energie und Wände – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Zellen, Tor, Spielende – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Testen und verbessern – in Arbeit">8</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Start-Check: Was sitzt aus Klasse 8?</h1>
+    <div class="meta">
+      <span class="chip">Klasse 9 · Lektion 1</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">In diesem Jahr baust du ein komplettes Spiel. Es entsteht so wie in einem Game-Studio: aus vielen kleinen Bausteinen, von denen jeder genau eine Aufgabe hat. Dafür brauchst du fast alles aus Klasse 8: Eingaben, Variablen, Vergleiche, Farben und den ersten eigenen Block. Der Start-Check zeigt dir, was davon sitzt. Danach übst du gezielt das, was noch wackelt.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Scratch-Wörter aus Klasse 8</summary>
+    <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Eingabe <small>die Eingaben</small></th><td>Was der Mensch eintippt. In Scratch: <em>frage … und warte</em>, der Wert steht dann in <em>Antwort</em>.</td></tr>
+      <tr><th class="wort">die Ausgabe <small>die Ausgaben</small></th><td>Was das Programm zeigt, z. B. mit <em>sage</em>.</td></tr>
+      <tr><th class="wort">die Wertzuweisung <small>die Wertzuweisungen</small></th><td><em>setze … auf …</em>: Erst wird rechts gerechnet, dann wird das Ergebnis gespeichert.</td></tr>
+      <tr><th class="wort">der Grenzfall <small>die Grenzfälle</small></th><td>Der Wert genau an der Grenze, z. B. 16 bei „ab 16“. Hier stecken die meisten Fehler.</td></tr>
+      <tr><th class="wort">die Teilmethode <small>die Teilmethoden</small></th><td>Ein eigener Block: ein Stück Programm mit Namen, definiert unter <em>Definiere …</em>.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card" id="lern-info" data-tab="So geht's">
+    <h2><span class="step-no">ℹ</span> So geht's</h2>
+    <ul class="tasks">
+      <li><span class="badge basis">Allein</span><span>Den Start-Check machst du <strong>allein</strong>. Nur dann zeigt der Bericht, was <em>du</em> kannst.</span></li>
+      <li><span class="badge basis">Ein Versuch</span><span>Bei jeder Frage zählt die <strong>erste</strong> Antwort. Auf der Bühne darfst du so oft probieren, wie du willst.</span></li>
+      <li><span class="badge basis">Keine Note</span><span>Fehler sind hier nützlich: Sie zeigen dir, was du üben solltest.</span></li>
+      <li><span class="badge basis">Danach</span><span>Nach dem Bericht kommt ein kurzer Ausblick auf das Spiel. Unten bei <strong>Üben</strong> gibt es zu jedem Thema eine Station.</span></li>
+    </ul>
+    <p class="note">💡 Die Figur in Klasse 9 ist eine <strong>Drohne</strong>. Sie fliegt mit den Pfeiltasten – am iPad mit den Knöpfen unter der Bühne.</p>
+  </section>
+
+  <section class="card wdh" id="check" data-tab="Start-Check">
+    <h2><span class="step-no">↺</span> Der Start-Check <span class="chip">15 Minuten</span></h2>
+    <p class="lead">10 Aufgaben aus Klasse 8: Eingabe und Ausgabe, Wertzuweisung, Vergleich, Farbe erkennen, eigene Blöcke.</p>
+    <div id="diag"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Ausblick: Höhlenflug">
+    <h2><span class="step-no">👀</span> Ausblick: Höhlenflug <span class="chip">5 Minuten</span></h2>
+    <p>Das ist das Spiel, das du in diesem Jahr baust. Die Drohne fliegt durch eine Höhle. Jede Berührung mit der Wand kostet Energie. Erst wenn alle drei Energiezellen eingesammelt sind, öffnet sich das grüne Tor.</p>
+    <p>Klick auf ⚑ Start und flieg mit den Pfeiltasten (am iPad: Knöpfe unter der Bühne).</p>
+    <div id="bAus"></div>
+    <p>Schau dir das erste Skript an: Das ganze Spiel läuft über vier rosa Blöcke. Jeder ist eine <strong>Teilmethode</strong> mit eigener Aufgabe.</p>
+    <p><strong>Überleg:</strong> Was macht wohl die Teilmethode <em>prüfe Wände</em>?</p>
+    <div class="choices" id="predAus">
+      <button type="button" class="choice">Sie zeichnet die Wände der Höhle.</button>
+      <button type="button" class="choice">Sie bewegt die Drohne mit den Pfeiltasten.</button>
+      <button type="button" class="choice">Sie schaut, ob die Drohne eine Wand berührt, und zieht dann Energie ab.</button>
+    </div>
+    <p class="fb" id="fbAus"></p>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+    <p class="lead">Fang mit den Stationen an, die <span class="badge plus">für dich</span> markiert sind. Sitzt alles? Dann nimm dir die Stationen trotzdem vor – und danach die Plus-Aufgabe.</p>
+
+    <section class="station" id="st-eva" data-tab="A · Eingabe und Rechnen" data-stufe="pflicht">
+    <h3>Eine Kassen-App <span class="chip">4 Minuten</span></h3>
+    <p>Die App fragt nach zwei Preisen und zeigt die Summe. Bring die Blöcke in die richtige Reihenfolge. Zum Testen tippst du unter der Bühne die Preise an.</p>
+    <div id="bA"></div>
+    <p class="note">Nachlesen: <a href="../k8/02-eva.html">Klasse 8 · Lektion 2: Robo fragt, du antwortest</a> und <a href="../k8/03-wertzuweisung.html">Lektion 3: Wertzuweisung</a></p>
+  </section>
+
+    <section class="station" id="st-vergleich" data-tab="B · Vergleich" data-stufe="pflicht">
+    <h3>Freigegeben ab 16 <span class="chip">4 Minuten</span></h3>
+    <p>Ein Spiel ist <strong>ab 16</strong> freigegeben. Trag die richtige Zahl ein. Teste danach alle drei Fälle: 15, 16 und 17.</p>
+    <div id="bB"></div>
+    <div class="tbl-scroll"><table class="plain tt" id="ttB"></table></div>
+    <p class="note">Nachlesen: <a href="../k8/04-vergleich.html">Klasse 8 · Lektion 4: Größer, kleiner, gleich</a></p>
+  </section>
+
+    <section class="station" id="st-farbe" data-tab="C · Farbe erkennen" data-stufe="pflicht">
+    <h3>Fehlerdetektiv: Die Drohne fliegt durch die Wand <span class="chip">4 Minuten</span></h3>
+    <p>Die Drohne soll vor der lila Wand anhalten. Klick auf ⚑ Start: Sie fliegt einfach durch.</p>
+    <div id="bC"></div>
+    <div id="hintsC"></div>
+    <p class="note">Nachlesen: <a href="../k8/06-kulisse.html">Klasse 8 · Lektion 6: Die Kulisse als Spielfeld</a></p>
+  </section>
+
+    <section class="station" id="st-block" data-tab="D · Eigener Block" data-stufe="pflicht">
+    <h3>Ein Block fürs Prüfen <span class="chip">5 Minuten</span></h3>
+    <p>Ein Technik-Quiz mit zwei Fragen. Bau die Teilmethode <em>prüfe Antwort</em>: Stimmt die Antwort mit der Lösung überein, gibt es einen Punkt und „Richtig“, sonst „Falsch“.</p>
+    <div id="bD"></div>
+    <p class="note">Nachlesen: <a href="../k8/07-eigener-block.html">Klasse 8 · Lektion 7: Quiz und der erste eigene Block</a></p>
+  </section>
+
+    <section id="ueb-5" data-tab="Plus · Code-Sperre" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Code-Sperre mit drei Versuchen <span class="chip">für Schnelle</span></h3>
+    <p>Wie beim Handy: Wer den richtigen Code <strong>2580</strong> eingibt, sieht „Entsperrt“. Nach <strong>drei</strong> falschen Versuchen kommt „Gesperrt“ und es geht nicht weiter. Bau das Skript.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-6" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Klick links ganz unten auf die Kategorie <strong>Meine Blöcke</strong> und dann auf <em>Neuer Block</em>.</li>
+      <li>Schau dir das Fenster an: Unter dem Blocknamen gibt es <em>Eingabefeld hinzufügen</em> und <em>Beschriftung hinzufügen</em>. Darum geht es in Lektion 3.</li>
+      <li>Schreib „melde Status“ als Namen, tipp auf <em>OK</em> und häng unter <em>Definiere melde Status</em> ein <em>sage (Online) für (2) Sekunden</em>. Klick auf den rosa Block in der Blockliste.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke aus Klasse 8</h2>
+    <ul>
+      <li><em>Antwort</em> enthält nur die <strong>letzte</strong> Eingabe. Wer sie später noch braucht, speichert sie in einer Variable.</li>
+      <li><em>setze Summe auf (Summe + Antwort)</em>: erst rechts rechnen, dann speichern.</li>
+      <li>Bei „ab 16“ immer den Grenzfall 16 testen: <em>Alter &gt; 16</em> lässt 16-Jährige nicht durch.</li>
+      <li>Eine Teilmethode steht einmal unter <em>Definiere …</em> und kann beliebig oft aufgerufen werden.</li>
+    </ul>
+  </section>
+
+  <details class="card">
+    <summary><strong>Für Lehrkräfte</strong></summary>
+    <p>Das Ergebnis des Start-Checks bleibt nur im Browser des Geräts (localStorage) und wird nirgends hingeschickt. Die Stationen A–D passen zu den Themen im Bericht.
+      Ab Klasse 9 ist die Figur eine Drohne statt Robo und die Sprache etwas sachlicher – passend zum Alter.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, hints, diagnose } = window.Kurs;
+  const B = window.Buehne, H = window.Hoehlenflug;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const sm = (s) => B.render(s, { small: true });
+  const S0 = { x: 0, y: 0, dir: 90 };
+  const DR = { kostueme: H.KOSTUEME, figurName: "Drohne" };          // Figur in Klasse 9: die Drohne
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+
+  /** Testtabelle: faelle = [{ ein: ["16"], soll: "…" }] – wie in Klasse 8, Lektion 4 */
+  function testtabelle(id, faelle, kopf) {
+    const t = $(id), ist = faelle.map(() => null);
+    function zeichne() {
+      t.innerHTML = `<tr><th>${kopf || "Eingabe"}</th><th>erwartet</th><th>tatsächlich</th></tr>`
+        + faelle.map((f, i) => `<tr><td><strong>${esc(f.ein.join(", "))}</strong></td><td>${esc(f.soll)}</td>`
+          + (ist[i] === null ? `<td class="tt-leer">–</td>` : `<td class="${ist[i] === f.soll ? "tt-ok" : "tt-no"}">${esc(ist[i] || "(nichts)")} ${ist[i] === f.soll ? "✔" : "✘"}</td>`) + "</tr>").join("");
+    }
+    zeichne();
+    return {
+      eintragen(ein, wert) { const i = faelle.findIndex((f) => f.ein.join("|") === ein.join("|")); if (i >= 0) { ist[i] = wert; zeichne(); } },
+      pruefe(skripte) {
+        faelle.forEach((f, i) => { ist[i] = B.simulateAll(skripte, S0, { antworten: f.ein }).says.join(" ") || ""; });
+        zeichne();
+        return faelle.every((f, i) => ist[i] === f.soll);
+      },
+    };
+  }
+
+  /* ---------- Start-Check ---------- */
+  const THEMEN = {
+    "Eingabe und Ausgabe": { href: "../k8/02-eva.html", titel: "Klasse 8 · Lektion 2", station: "st-eva", stationTitel: "Station A" },
+    "Wertzuweisung": { href: "../k8/03-wertzuweisung.html", titel: "Klasse 8 · Lektion 3", station: "st-eva", stationTitel: "Station A" },
+    "Vergleich": { href: "../k8/04-vergleich.html", titel: "Klasse 8 · Lektion 4", station: "st-vergleich", stationTitel: "Station B" },
+    "Farbe erkennen": { href: "../k8/06-kulisse.html", titel: "Klasse 8 · Lektion 6", station: "st-farbe", stationTitel: "Station C" },
+    "Eigener Block": { href: "../k8/07-eigener-block.html", titel: "Klasse 8 · Lektion 7", station: "st-block", stationTitel: "Station D" },
+  };
+  const WAND = [[-20, -180, 20, 180, "lila"]];
+  diagnose($("diag"), [
+    { thema: "Eingabe und Ausgabe", q: "Du tippst <strong>Nova</strong> ein. Was zeigt das Programm?", html: sm(["flag", ["ask", "Dein Gamertag?"], ["say", ["join", "Willkommen, ", ["answer"]], 2]]),
+      options: ["Willkommen, Nova", "Willkommen, Antwort", "Dein Gamertag?"], right: 0,
+      miss: [null, "<em>Antwort</em> ist ein runder Block, kein Text: Er liefert, was du eingetippt hast.", "Das ist die Frage. Ausgegeben wird danach die Begrüßung."],
+      why: "<em>verbinde</em> hängt deine Eingabe an „Willkommen, “ an." },
+    { thema: "Eingabe und Ausgabe", q: "Du tippst erst <strong>Lena</strong>, dann <strong>Kaya</strong>. Was zeigt das Programm?", html: sm(["flag", ["ask", "Vorname?"], ["ask", "Nachname?"], ["say", ["join", "Hallo ", ["answer"]], 2]]),
+      options: ["Hallo Kaya", "Hallo Lena", "Hallo Lena Kaya"], right: 0,
+      miss: [null, "<em>Antwort</em> wird bei jeder Frage überschrieben. Lena ist schon weg.", "<em>Antwort</em> merkt sich nicht beide Eingaben."],
+      why: "<em>Antwort</em> enthält nur die letzte Eingabe. Den Vornamen hätte man vorher in einer Variable speichern müssen." },
+    { thema: "Wertzuweisung", q: "Welchen Wert hat <em>Punkte</em> am Ende?", html: sm([["setvar", "Punkte", 10], ["setvar", "Punkte", ["mul", ["var", "Punkte"], 2]], ["changevar", "Punkte", 5]]),
+      options: ["25", "15", "2"], right: 0,
+      miss: [null, "Die Zeile in der Mitte verdoppelt: Punkte · 2 = 20.", "<em>setze</em> rechnet erst rechts: 10 · 2 – und speichert dann das Ergebnis."],
+      why: "10, dann 10 · 2 = 20, dann 20 + 5 = 25." },
+    { thema: "Wertzuweisung", q: "Die App soll zwei Preise addieren. Zieh den richtigen Block an beide gelben Stellen. Teste mit 4 und 6.",
+      buehne: { mode: "frei", ...DR, variablen: { Summe: 0 }, antwortKnoepfe: ["4", "6"], start: S0,
+        script: ["!flag", ["!setvar", "Summe", 0], ["!ask", "Preis 1?"], ["!ask", "Preis 2?"], ["!say", ["!join", "Summe: ", ["!var", "Summe"]], 2]],
+        palette: [["changevar", "Summe", ["answer"]], ["setvar", "Summe", ["answer"]]],
+        check(tr) {
+          const t = B.simulateAll(tr.skripte, S0, { variablen: { Summe: 0 }, antworten: ["4", "6"] });
+          if (t.says.join() === "Summe: 10") return true;
+          if (alles(tr.skripte).some((n) => n.op === "setvar" && n.args.n && n.args.n.op === "answer")) return "<em>setze Summe auf Antwort</em> überschreibt den ersten Preis. Zum Addieren brauchst du <em>ändere</em>.";
+          return `Das Programm sagt „${t.says.join() || "nichts"}“. Nach jeder Frage gehört der Preis in die Summe.`;
+        }, ok: "✔ Summe: 10." } },
+    { thema: "Vergleich", q: "Ein Spiel ist ab 16 freigegeben. <strong>Jonas ist 16.</strong> Was zeigt dieses Programm?", html: sm(["flag", ["ask", "Alter?"], ["ifelse", ["gt", ["answer"], 16], [["say", "Freigegeben", 2]], [["say", "Zu jung", 2]]]]),
+      options: ["Zu jung", "Freigegeben", "nichts"], right: 0,
+      miss: [null, "Rechne genau: Ist 16 &gt; 16? Nein, beide sind gleich groß.", "<em>falls … sonst</em> zeigt immer eins von beiden."],
+      why: "16 &gt; 16 ist falsch – Jonas landet im sonst-Teil. Ein Fehler genau an der Grenze." },
+    { thema: "Vergleich", q: "Welche Eingaben solltest du bei „ab 16“ unbedingt testen?",
+      options: ["15, 16 und 17", "10, 20 und 30", "nur 16"], right: 0,
+      miss: [null, "Diese Werte liegen weit weg von der Grenze. Ein Fehler bei 16 fällt so nicht auf.", "Ein Test reicht nicht: Auch knapp darunter und darüber muss es stimmen."],
+      why: "Grenze, eins darunter, eins darüber – dort stecken die Fehler." },
+    { thema: "Farbe erkennen", q: "Die Wand in der Kulisse ist <strong>blau</strong> gemalt. Was macht die Drohne bei diesem Skript?", html: sm(["flag", ["forever", [["changex", 5], ["if", ["color", "lila"], [["goto", -200, 0]]]]]]),
+      options: ["Sie fliegt durch die Wand.", "Sie springt an der Wand zurück zum Start.", "Scratch meldet einen Fehler."], right: 0,
+      miss: [null, "Das Skript fragt nach <strong>lila</strong>. Blau ist eine andere Farbe.", "Scratch meldet nichts – die Bedingung ist einfach nie wahr."],
+      why: "<em>wird Farbe … berührt?</em> prüft genau eine Farbe. Kulisse und Skript müssen zusammenpassen." },
+    { thema: "Farbe erkennen", q: "Die Drohne soll fliegen, <strong>bis</strong> sie die lila Wand berührt. Bau das Skript.",
+      buehne: { mode: "frei", ...DR, felder: WAND, start: { x: -200, y: 0, dir: 90 }, script: ["!flag", ["!goto", -200, 0]],
+        palette: [["until"], ["color", "lila"], ["color", "gruen"], ["changex", 5]],
+        check(tr) {
+          const bis = alles(tr.skripte).find((n) => n.op === "until");
+          if (!bis) return "Die Drohne braucht eine Schleife, die von selbst aufhört: <em>wiederhole bis</em>.";
+          if (!bis.args.b) return "In <em>wiederhole bis</em> fehlt noch die Bedingung: Wann soll die Drohne aufhören?";
+          if (bis.args.b && bis.args.b.op === "color" && bis.args.b.args.f !== "lila") return "Die Wand ist lila – nicht grün.";
+          return tr.farbe("lila") && !tr.endlos ? true : "Fliegt die Drohne in der Schleife? <em>ändere x um 5</em> gehört hinein.";
+        }, ok: "✔ Die Drohne hält an der Wand." } },
+    { thema: "Eigener Block", q: "Ein Quiz ruft <em>prüfe Antwort</em> 10-mal auf. Du änderst einen Block unter <em>Definiere prüfe Antwort</em>. Wo wirkt die Änderung?",
+      options: ["bei allen 10 Fragen", "nur bei der ersten Frage", "nur bei der letzten Frage"], right: 0,
+      miss: [null, "Jeder Aufruf springt in dieselbe Definition.", "Jeder Aufruf springt in dieselbe Definition."],
+      why: "Einmal definiert, überall benutzt: Eine Änderung wirkt bei jedem Aufruf." },
+    { thema: "Eigener Block", q: "Wie oft zeigt das Programm „Online“?",
+      html: sm(["flag", ["call", "melde Status"], ["repeat", 3, [["call", "melde Status"]]]]) + sm([["define", "melde Status"], ["say", "Online", 1]]),
+      options: ["4-mal", "1-mal", "3-mal"], right: 0,
+      miss: [null, "Die Definition steht nur einmal da – aber sie wird bei jedem Aufruf ausgeführt.", "Vor der Schleife steht noch ein Aufruf."],
+      why: "Ein Aufruf vor der Schleife, drei in der Schleife: 4-mal." },
+  ], {
+    key: "k9-01", themen: THEMEN,
+    onReport(r) {
+      document.querySelectorAll(".station").forEach((s) => s.classList.remove("ist-empfohlen"));
+      if (!r) return;
+      r.luecken.forEach((t) => { const st = THEMEN[t] && $(THEMEN[t].station); if (st) st.classList.add("ist-empfohlen"); });
+    },
+  });
+
+  /* ---------- Stationen ---------- */
+  /* A · Kassen-App */
+  B.create($("bA"), { mode: "puzzle", ...DR, variablen: { Summe: 0 }, antwortKnoepfe: ["4", "6", "2.5"], start: S0, script: ["!flag"],
+    palette: [["ask", "Preis 2?"], ["say", ["join", "Gesamt: ", ["var", "Summe"]], 2], ["setvar", "Summe", 0], ["changevar", "Summe", ["answer"]], ["ask", "Preis 1?"], ["changevar", "Summe", ["answer"]]],
+    check(tr) {
+      const t = B.simulateAll(tr.skripte, S0, { variablen: { Summe: 0 }, antworten: ["4", "6"] });
+      if (t.says.join() === "Gesamt: 10" && t.fragen.join() === "Preis 1?,Preis 2?") return true;
+      const h = tr.skripte[0];
+      const iSet = h.findIndex((n) => n.op === "setvar"), iAsk = h.findIndex((n) => n.op === "ask");
+      if (iSet > iAsk) return "<em>setze Summe auf 0</em> gehört an den Anfang – vor die erste Frage.";
+      if (t.says.join() === "Gesamt: 12") return "Ein <em>ändere</em> steht vor seiner Frage – dann wird eine Antwort doppelt gezählt.";
+      return `Die App zeigt „${t.says.join() || "nichts"}“. Reihenfolge: Startwert, Frage 1, addieren, Frage 2, addieren, Ausgabe.`;
+    }, ok: "✔ Gesamt: 10. Eingabe – Verarbeitung – Ausgabe." });
+
+  /* B · ab 16 */
+  const AB16 = [{ ein: ["15"], soll: "Zu jung" }, { ein: ["16"], soll: "Freigegeben" }, { ein: ["17"], soll: "Freigegeben" }];
+  const ttB = testtabelle("ttB", AB16, "Alter");
+  B.create($("bB"), { mode: "frei", edit: "gaps", ...DR, antwortKnoepfe: ["15", "16", "17"], start: S0,
+    script: ["!flag", ["!ask", "Alter?"], ["!ifelse", ["!gt", ["!answer"], "?"], [["!say", "Freigegeben", 2]], [["!say", "Zu jung", 2]]]],
+    onRun: (tr) => { if (tr.eingaben.length) ttB.eintragen([tr.eingaben[0].trim()], tr.says.join(" ")); },
+    check(tr) {
+      if (!tr.eingaben.length) return null;
+      const ok = ttB.pruefe(tr.skripte);
+      if (ok) return true;
+      const g = Number(tr.skripte[0][2].args.b.args.b);
+      if (g === 16) return "16 &gt; 16 ist falsch. Welche Zahl musst du nehmen, damit 16 noch durchkommt?";
+      return "Schau in die Testtabelle: In welcher Zeile passt <em>tatsächlich</em> nicht zu <em>erwartet</em>?";
+    }, ok: "✔ Alle drei Fälle stimmen – auch der Grenzfall 16." });
+
+  /* C · Farbe */
+  B.create($("bC"), { mode: "frei", ...DR, felder: [[60, -180, 100, 180, "lila"], [200, -60, 240, 60, "gruen"]], start: { x: -200, y: 0, dir: 90 }, echtzeit: false,
+    script: ["!flag", ["!goto", -200, 0], ["!until", ["color", "gruen"], [["!changex", 10]]]],
+    check(tr) {
+      const bis = alles(tr.skripte).find((n) => n.op === "until");
+      if (tr.farbe("lila") && bis.args.b && bis.args.b.args.f === "lila") return true;
+      return "Die Drohne fliegt weiter, bis sie <strong>grün</strong> berührt. Welche Farbe hat die Wand?";
+    }, ok: "✔ Fall gelöst: Skript und Kulisse passen jetzt zusammen." });
+  hints($("hintsC"), [
+    "Lies die Bedingung von <em>wiederhole bis</em> genau: Welche Farbe steht im Sechseck?",
+    "Die Schleife endet erst beim grünen Tor. An der lila Wand ist die Bedingung falsch – also fliegt die Drohne weiter.",
+    "Lösung: Tipp im Sechseck auf das Farbfeld und wähl <strong>lila</strong>.",
+  ]);
+
+  /* D · Eigener Block */
+  const V = () => ({ Punkte: 0, "Lösung": 0 });
+  B.create($("bD"), { mode: "puzzle", ...DR, variablen: V(), antwortKnoepfe: ["8", "1024", "10"], start: S0,
+    scripts: [["!flag", ["!setvar", "Punkte", 0], ["!setvar", "Lösung", 8], ["!ask", "Wie viele Bit hat ein Byte?"], ["!call", "prüfe Antwort"],
+      ["!setvar", "Lösung", 1024], ["!ask", "Wie viele Byte hat ein Kilobyte (binär)?"], ["!call", "prüfe Antwort"]], [["!define", "prüfe Antwort"]]],
+    palette: [["say", "Falsch", 1], ["changevar", "Punkte", 1], ["eq", ["answer"], ["var", "Lösung"]], ["ifelse"], ["say", "Richtig", 1]],
+    check(tr) {
+      const a = B.simulateAll(tr.skripte, S0, { variablen: V(), antworten: ["8", "1024"] }), b = B.simulateAll(tr.skripte, S0, { variablen: V(), antworten: ["8", "1000"] });
+      if (a.vars.Punkte === 2 && a.says.join() === "Richtig,Richtig" && b.vars.Punkte === 1 && b.says.join() === "Richtig,Falsch") return true;
+      const def = tr.skripte.find((st) => st[0] && st[0].op === "define") || [];
+      const wenn = def.find((n) => n.op === "ifelse");
+      if (!wenn) return "Häng <em>falls … sonst</em> unter <em>Definiere prüfe Antwort</em>.";
+      if (!wenn.args.b) return "Im <em>falls</em> fehlt die Bedingung <em>Antwort = Lösung</em>.";
+      return "Prüf, ob Punkt und „Richtig“ im <em>dann</em>-Teil stehen und „Falsch“ im <em>sonst</em>-Teil.";
+    }, ok: "✔ Die Teilmethode läuft – zweimal aufgerufen, einmal gebaut." });
+
+  /* Plus · Code-Sperre */
+  const CODE = (a) => B.simulateAll(tmpSk, S0, { variablen: { Versuche: 0 }, antworten: a });
+  let tmpSk = null;
+  B.create($("bplus"), { mode: "puzzle", ...DR, variablen: { Versuche: 0 }, antwortKnoepfe: ["1234", "0000", "2580"], start: S0,
+    script: ["!flag", ["!setvar", "Versuche", 0]],
+    palette: [["ifelse", ["eq", ["answer"], 2580]], ["changevar", "Versuche", 1], ["or"], ["say", "Gesperrt", 2], ["eq", ["var", "Versuche"], 3], ["until"],
+      ["ask", "Code?"], ["eq", ["answer"], 2580], ["say", "Entsperrt", 2]],
+    check(tr) {
+      tmpSk = tr.skripte;
+      const a = CODE(["1234", "2580"]), b = CODE(["1", "2", "3", "2580"]), c = CODE(["2580"]);
+      if (a.says.join() === "Entsperrt" && a.eingaben.length === 2 && b.says.join() === "Gesperrt" && b.eingaben.length === 3 && c.says.join() === "Entsperrt") return true;
+      if (b.eingaben.length > 3) return "Nach drei falschen Versuchen muss Schluss sein. Die Schleife braucht eine zweite Bedingung: <em>oder Versuche = 3</em>.";
+      if (a.eingaben.length > 2 || c.eingaben.length > 1) return "Mit dem richtigen Code soll die Schleife sofort enden: <em>Antwort = 2580</em> gehört in die Bedingung von <em>wiederhole bis</em>.";
+      return "Nach der Schleife entscheidet <em>falls … sonst</em>: richtiger Code → „Entsperrt“, sonst „Gesperrt“.";
+    }, ok: "✔ Die Sperre hält: höchstens drei Versuche." });
+
+  /* ---------- Ausblick: Höhlenflug ---------- */
+  B.create($("bAus"), H.config());
+  pick($("predAus"), { right: 2, fb: $("fbAus"),
+    miss: ["Die Wände sind schon da – sie sind in die Kulisse gemalt. Kein Skript zeichnet sie.", "Das macht <em>steuere Drohne</em>. Der Name sagt es."],
+    why: "Genau: Der Name sagt, was der Baustein tut. Deshalb liest sich das Hauptskript wie ein Plan. Wie man solche Bausteine baut, lernst du in den nächsten Stunden." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k9-01", after: "ueben", nr: "9.1" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

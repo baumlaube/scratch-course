@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Das fertige Spiel untersuchen · Scratch-Kurs Klasse 9</title>
+<meta name="description" content="Lektion 4 im Scratch-Lernpfad Klasse 9: Höhlenflug spielen und lesen. Das Hauptskript ruft vier Teilmethoden auf – welche macht was, wo ändert man etwas, wo sucht man einen Fehler?">
+<link rel="canonical" href="https://scratch.herrseibert.de/k9/04-spiel-untersuchen.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k9/04-spiel-untersuchen.html">
+<meta property="og:title" content="Das fertige Spiel untersuchen · Scratch-Kurs Klasse 9">
+<meta property="og:description" content="Lektion 4 im Scratch-Lernpfad Klasse 9: Höhlenflug spielen und lesen. Das Hauptskript ruft vier Teilmethoden auf – welche macht was, wo ändert man etwas, wo sucht man einen Fehler?">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=0f5e72c409">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-04-spiel-untersuchen" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=d4b891c201"></script>
+<script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 9">
+    <strong class="t">Klasse 9:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-teilmethoden.html" title="2 · Ordnung im Code">2</a></li>
+      <li class="done"><a href="03-eingaben.html" title="3 · Blöcke mit Eingaben">3</a></li>
+      <li class="now"><span title="4 · Das fertige Spiel untersuchen" aria-current="step">4</span></li>
+      <li class="soon"><span title="5 · Meine Höhle, meine Drohne – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Energie und Wände – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Zellen, Tor, Spielende – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Testen und verbessern – in Arbeit">8</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Das fertige Spiel untersuchen</h1>
+    <div class="meta">
+      <span class="chip">Klasse 9 · Lektion 4</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Bevor du dein eigenes Spiel baust, nimmst du ein fertiges auseinander: <strong>Höhlenflug</strong>. So arbeiten auch Entwicklerinnen und Entwickler, wenn sie neu in ein Projekt kommen. Sie lesen zuerst das Hauptskript und öffnen dann nur die Teilmethode, um die es gerade geht. Heute findest du heraus, welcher Baustein was macht, änderst gezielt eine Sache und reparierst einen Fehler.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Spielschleife <small>die Spielschleifen</small></th><td><em>wiederhole fortlaufend</em> im Hauptskript: Sie ruft die Teilmethoden etwa 30-mal pro Sekunde auf.</td></tr>
+      <tr><th class="wort">die Energie <small>–</small></th><td>Variable im Spiel. Jede Berührung mit der Wand kostet 1, bei 0 ist das Spiel vorbei.</td></tr>
+      <tr><th class="wort">die Energiezelle <small>die Energiezellen</small></th><td>Wird beim Berühren eingesammelt. Die Variable <em>Zellen</em> zählt mit.</td></tr>
+      <tr><th class="wort">zuständig <small>–</small></th><td>Die Teilmethode, die eine bestimmte Aufgabe erledigt. Dort sucht man zuerst.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Spielen">
+    <h2><span class="step-no">1</span> Spielen <span class="chip">5 Minuten</span></h2>
+    <p>Klick auf ⚑ Start und flieg mit den Pfeiltasten (am iPad: Knöpfe unter der Bühne). Sammle alle drei Energiezellen und flieg dann ins grüne Tor. Berühr ruhig auch einmal eine Wand.</p>
+    <div id="b1"></div>
+    <p><strong>Beobachte:</strong> Was passiert, wenn die Drohne eine Wand berührt?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Das Spiel ist sofort vorbei.</button>
+      <button type="button" class="choice">Nichts – die Drohne fliegt durch.</button>
+      <button type="button" class="choice">Die Energie sinkt um 1, und die Drohne springt zurück zum Start.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Der Bauplan">
+    <h2><span class="step-no">2</span> Der Bauplan <span class="chip">5 Minuten</span></h2>
+    <p>Das ist das Hauptskript. Mehr steht dort nicht. Lies es wie einen Plan.</p>
+    <div id="haupt"></div>
+    <p><strong>Welche Teilmethode ist zuständig?</strong></p>
+    <p>a) Die Drohne fliegt nach links, wenn du ◀ drückst.</p>
+    <div class="choices" id="z1"><button type="button" class="choice">prüfe Ziel</button><button type="button" class="choice">steuere Drohne</button><button type="button" class="choice">starte Spiel</button></div>
+    <p class="fb" id="fbz1"></p>
+    <p>b) Am Anfang hat die Drohne 3 Energie.</p>
+    <div class="choices" id="z2"><button type="button" class="choice">starte Spiel</button><button type="button" class="choice">prüfe Wände</button><button type="button" class="choice">steuere Drohne</button></div>
+    <p class="fb" id="fbz2"></p>
+    <p>c) Mit allen drei Zellen erscheint „Geschafft!“.</p>
+    <div class="choices" id="z3"><button type="button" class="choice">prüfe Wände</button><button type="button" class="choice">starte Spiel</button><button type="button" class="choice">prüfe Ziel</button></div>
+    <p class="fb" id="fbz3"></p>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Ein Blick hinein">
+    <h2><span class="step-no">3</span> Ein Blick hinein <span class="chip">4 Minuten</span></h2>
+    <p>Zu jeder Teilmethode gibt es ein eigenes Struktogramm.</p>
+    <div id="nsd3"></div>
+    <p><strong>Überleg:</strong> Zu welcher Teilmethode gehört dieses Struktogramm?</p>
+    <div class="choices" id="pred3"><button type="button" class="choice">prüfe Ziel</button><button type="button" class="choice">steuere Drohne</button><button type="button" class="choice">prüfe Wände</button></div>
+    <p class="fb" id="fb3"></p>
+    <p><strong>Überleg:</strong> Im Hauptskript steht <em>steuere Drohne (4)</em>. Was bedeutet die 4?</p>
+    <div class="choices" id="pred3b"><button type="button" class="choice">Die Drohne fliegt 4 Schritte pro Bild – das Tempo.</button><button type="button" class="choice">Die Drohne hat 4 Leben.</button><button type="button" class="choice">Es gibt 4 Pfeiltasten.</button></div>
+    <p class="fb" id="fb3b"></p>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Ändere eine Sache">
+    <h2><span class="step-no">4</span> Ändere genau eine Sache <span class="chip">5 Minuten</span></h2>
+    <p>Testspieler finden das Spiel zu schwer. Die Drohne soll mit <strong>5 Energie</strong> starten statt mit 3. Finde die zuständige Teilmethode, ändere genau eine Zahl und starte das Spiel.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Game over in einer Sekunde <span class="chip">6 Minuten</span></h2>
+    <p>Jonas hat am Spiel gearbeitet. Jetzt ist nach einer einzigen Wandberührung alles vorbei. Spiel es und flieg gegen eine Wand.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Schau auf die Anzeige <em>Energie</em>: Wie schnell fällt sie auf 0?</li>
+      <li>Welche Teilmethode ist zuständig? Vergleich sie mit dem Original aus Schritt 1.</li>
+      <li>Was fehlt? Zieh den Block an die richtige Stelle.</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Code lesen">
+    <h2><span class="step-no">6</span> Fremden Code lesen <span class="chip">2 Minuten</span></h2>
+    <p class="rule">Lies zuerst das <strong>Hauptskript</strong>: Es zeigt den Plan.<br>
+      Frag dich dann: Welche Teilmethode ist <strong>zuständig</strong>? Nur die öffnest du.<br>
+      Ändern: genau eine Sache, dann testen.<br>
+      Fehler suchen: erst beobachten, dann die zuständige Teilmethode Block für Block durchgehen.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Tempo sinkt" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Jede Wand macht langsamer <span class="chip">für Schnelle</span></h3>
+    <p>Die Drohne soll mit Tempo 6 starten und bei jeder Wandberührung um 1 langsamer werden. Dafür gibt es die Variable <em>Tempo</em>.</p>
+    <ul>
+      <li><em>starte Spiel</em>: Tempo auf 6 setzen.</li>
+      <li><em>prüfe Wände</em>: bei jeder Berührung Tempo um -1 ändern.</li>
+      <li>Hauptskript: Statt der festen 4 bekommt <em>steuere Drohne</em> die Variable <em>Tempo</em> übergeben.</li>
+    </ul>
+    <p>Wenn alles eingebaut ist: Spiel und berühr eine Wand.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Struktogramm" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Das Struktogramm des Hauptskripts</h3>
+    <p>Welches Struktogramm passt zum Hauptskript von Höhlenflug?</p>
+    <div class="choices" id="predS"><button type="button" class="choice"></button><button type="button" class="choice"></button><button type="button" class="choice"></button></div>
+    <p class="fb" id="fbS"></p>
+    </section>
+
+    <section id="ueb-3" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Leg die vier Teilmethoden als <em>Neuer Block</em> an: <em>starte Spiel</em>, <em>steuere Drohne</em> (mit Eingabefeld „Tempo“), <em>prüfe Wände</em>, <em>prüfe Ziel</em>. Die Definitionen bleiben vorerst leer.</li>
+      <li>Bau das Hauptskript genau wie in Schritt 2.</li>
+      <li>Füll <em>steuere Drohne</em> mit den vier <em>falls Taste … gedrückt?</em>-Blöcken. Ab nächster Stunde kommen deine eigene Höhle und die anderen Bausteine dazu.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Das Hauptskript ist der Plan: Startwerte einmal, dann die Spielschleife mit den Teilmethoden.</li>
+      <li>Jede Teilmethode ist für eine Aufgabe zuständig – dort ändert man und dort sucht man Fehler.</li>
+      <li>Ändere genau eine Sache und teste sofort.</li>
+      <li>Eingaben machen einen Baustein einstellbar, z. B. das Tempo der Drohne.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Ab der nächsten Lektion baust du Höhlenflug in Scratch – mit deiner eigenen Höhle und deiner eigenen Drohne. (In Arbeit.)</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne, H = window.Hoehlenflug;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+  const defOf = (sk, op) => sk.find((st) => st[0] && st[0].op === "def:" + op) || [];
+  const D = H.defs(true);
+
+  /* Struktogramm-Bausteine */
+  const row = (t, call) => `<div class="nsd-row${call ? " nsd-call" : ""}">${t}</div>`;
+  const loop = (kopf, inner) => `<div class="nsd-loop"><div class="nsd-head">${kopf}</div><div class="nsd-body">${inner}</div></div>`;
+  const wenn = (q, w, f) => `<div class="nsd-if"><div class="nsd-cond"><span class="nsd-q">${q}</span><span class="nsd-w">wahr</span><span class="nsd-f">falsch</span></div>`
+    + `<div class="nsd-cols"><div class="nsd-col">${w}</div><div class="nsd-col">${f}</div></div></div>`;
+  const leer = `<div class="nsd-row nsd-leer">–</div>`;
+  const nsd = (label, inner) => `<div class="nsd" aria-label="${label}">${inner}</div>`;
+
+  /* Weißt du noch? */
+  B.eigenerBlock("hh", "zeichne Hochhaus (Höhe)", { "Höhe": 120 });
+  quiz($("wdh"), [
+    { q: "Welchen Wert hat <em>Höhe</em> beim zweiten Aufruf?", html: sm(["flag", ["hh", 80], ["hh", 140]]), options: ["140", "80", "220"], right: 0,
+      miss: [null, "80 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert."],
+      why: "Jeder Aufruf übergibt seinen eigenen Wert." },
+    { q: "Wo steht der rosa Block <em>Höhe</em>?", options: ["in der Definition, wo der Wert gebraucht wird", "im Hauptskript", "in der Variablen-Liste"], right: 0,
+      miss: [null, "Im Hauptskript steht der Wert, z. B. 80 – nicht der rosa Block.", "Eine Eingabe ist keine Variable."],
+      why: "Die Definition benutzt den übergebenen Wert über den rosa Block." },
+  ]);
+
+  /* 1 · Spielen */
+  B.create($("b1"), H.config());
+  pick($("pred1"), { right: 2, fb: $("fb1"),
+    miss: ["Erst bei Energie 0 ist das Spiel vorbei. Schau auf die Anzeige oben links.", "Die Wand ist lila – und das Spiel fragt genau diese Farbe ab."],
+    why: "Energie −1, zurück zum Start. Bei 0 Energie: Game over. Welche Teilmethode das macht, findest du gleich heraus." });
+
+  /* 2 · Bauplan */
+  $("haupt").innerHTML = sm(H.HAUPT(false));
+  pick($("z1"), { right: 1, fb: $("fbz1"), miss: ["<em>prüfe Ziel</em> schaut nur aufs Tor.", null, "<em>starte Spiel</em> läuft nur einmal am Anfang."], why: "<em>steuere Drohne</em> fragt die Pfeiltasten ab." });
+  pick($("z2"), { right: 0, fb: $("fbz2"), miss: [null, "<em>prüfe Wände</em> zieht Energie ab – setzt sie aber nicht am Anfang.", "Steuern hat mit Energie nichts zu tun."], why: "Startwerte setzt <em>starte Spiel</em> – einmal, vor der Spielschleife." });
+  pick($("z3"), { right: 2, fb: $("fbz3"), miss: ["Die Wände kosten Energie, über den Sieg entscheiden sie nicht.", "<em>starte Spiel</em> läuft nur einmal am Anfang."], why: "<em>prüfe Ziel</em>: Tor berührt und alle Zellen? Dann „Geschafft!“." });
+
+  /* 3 · Blick hinein */
+  $("nsd3").innerHTML = nsd("Struktogramm: falls Farbe lila berührt, dann: ändere Energie um minus 1, gehe zu x minus 200 y 0, falls Energie gleich 0 dann sage Game over und stoppe alles.",
+    wenn("Farbe lila berührt?",
+      row("ändere Energie um -1") + row("gehe zu x: -200 y: 0") + wenn("Energie = 0?", row("sage Game over") + row("stoppe alles"), leer), leer));
+  pick($("pred3"), { right: 2, fb: $("fb3"),
+    miss: ["<em>prüfe Ziel</em> fragt nach Grün und nach den Zellen.", "<em>steuere Drohne</em> fragt Tasten ab, keine Farben."],
+    why: "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: <em>prüfe Wände</em>." });
+  pick($("pred3b"), { right: 0, fb: $("fb3b"),
+    miss: [null, "Leben heißen hier Energie – und die werden in <em>starte Spiel</em> gesetzt.", "Die Eingabe heißt <em>Tempo</em>, nicht Tasten."],
+    why: "Die 4 wird an die Eingabe <em>Tempo</em> übergeben: In der Definition steht <em>ändere x um (Tempo)</em>." });
+
+  /* 4 · Ändere eine Sache */
+  B.create($("b4"), H.config({ mode: "frei", edit: true,
+    check(tr) {
+      const st = defOf(tr.skripte, "hf_start").find((n) => n.op === "setvar" && n.args.v === "Energie");
+      const w = st && Number(st.args.n);
+      if (w === 5) return tr.live ? true : null;
+      const ruf = alles([tr.skripte[0]]).find((n) => n.op === "hf_steuere");
+      if (ruf && Number(ruf.args.Tempo) !== 4) return "Das ist das Tempo. Gesucht ist die Energie am Anfang – welche Teilmethode setzt die Startwerte?";
+      return null;
+    }, ok: "✔ Eine Zahl in <em>starte Spiel</em> geändert – die Drohne startet mit 5 Energie." }));
+
+  /* 5 · Detektiv: zurück zum Start fehlt */
+  const WAENDE_KAPUTT = [["!def:hf_waende"],
+    ["!if", ["!color", "lila"], [["!changevar", "Energie", -1],
+      ["!if", ["!eq", ["!var", "Energie"], 0], [["!say", "Game over", 2], ["!stop", "alles"]]]]]];
+  B.create($("b5"), H.config({ mode: "frei",
+    scripts: [H.HAUPT(true), D.start, D.steuere, D.ziel, WAENDE_KAPUTT],
+    palette: [["goto", -200, 0]],
+    check(tr) {
+      const w = defOf(tr.skripte, "hf_waende");
+      const wenn = w.find((n) => n.op === "if");
+      const drin = wenn && wenn.body.some((n) => n.op === "goto");
+      if (!drin) {
+        if (alles([w]).some((n) => n.op === "goto")) return "Der Block steht in <em>prüfe Wände</em> – aber nicht direkt im ersten <em>falls</em>. Er gehört unter <em>ändere Energie um -1</em>.";
+        return tr.gestoppt && tr.vars.Energie === 0 ? "Game over nach einer Berührung. Die Drohne bleibt in der Wand stecken – und jedes Bild kostet wieder 1 Energie." : null;
+      }
+      return tr.vars.Energie > 0 && tr.vars.Energie < 3 ? true : null;
+    }, ok: "✔ Fall gelöst: Nach jeder Berührung geht es zurück zum Start – die Wand kostet genau 1 Energie." }));
+  hints($("hints5"), [
+    "Die Energie fällt in einem Augenblick von 3 auf 0. Die Spielschleife läuft 30-mal pro Sekunde – und jedes Mal ist die Wand noch berührt.",
+    "Im Original kommt die Drohne nach der Berührung zurück zum Start. Welcher Block macht das – und wo fehlt er?",
+    "Lösung: Zieh <em>gehe zu x: -200 y: 0</em> in <em>prüfe Wände</em>, direkt unter <em>ändere Energie um -1</em>.",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Die Drohne reagiert nicht mehr auf ▶. Wo suchst du zuerst?", options: ["in <em>steuere Drohne</em>", "in <em>prüfe Ziel</em>", "in <em>starte Spiel</em>"], right: 0,
+      miss: [null, "<em>prüfe Ziel</em> ist fürs Tor zuständig.", "<em>starte Spiel</em> setzt nur die Startwerte."],
+      why: "Die Tasten fragt <em>steuere Drohne</em> ab – dort ist der Fehler." },
+    { q: "Warum steht <em>starte Spiel</em> <strong>vor</strong> der Spielschleife?", options: ["Die Startwerte sollen nur einmal gesetzt werden.", "Weil Scratch es sonst nicht startet.", "Damit die Drohne schneller fliegt."], right: 0,
+      miss: [null, "Scratch würde es auch in der Schleife ausführen – mit schlimmen Folgen.", "Mit dem Tempo hat das nichts zu tun."],
+      why: "In der Schleife würde die Energie 30-mal pro Sekunde wieder auf 3 gesetzt – man könnte nie verlieren." },
+    { q: "Was macht <em>wiederhole fortlaufend</em> im Hauptskript?", options: ["Es ruft die drei Teilmethoden immer wieder auf, bis das Spiel stoppt.", "Es startet das Spiel dreimal.", "Es wiederholt nur <em>steuere Drohne</em>."], right: 0,
+      miss: [null, "Gestartet wird einmal. Die Schleife läuft danach ohne Ende.", "In der Schleife stehen alle drei Aufrufe."],
+      why: "Die Spielschleife: steuern, Wände prüfen, Ziel prüfen – etwa 30-mal pro Sekunde." },
+    { q: "Das Tor lässt dich nie durch, auch mit drei Zellen. Welche Teilmethode öffnest du?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>steuere Drohne</em>"], right: 0,
+      miss: [null, "<em>prüfe Wände</em> ist für die lila Wände zuständig.", "Steuern funktioniert ja – du kommst bis zum Tor."],
+      why: "Ob das Tor zählt, entscheidet <em>prüfe Ziel</em>." },
+  ]);
+
+  /* Plus · Tempo sinkt */
+  const V = { Energie: 3, Zellen: 0, Tempo: 6 };
+  B.create($("bplus"), H.config({ mode: "frei", variablen: V,
+    scripts: [H.HAUPT(true), D.start, D.steuere, D.waende, D.ziel],
+    palette: [["var", "Tempo"], ["setvar", "Tempo", 6], ["changevar", "Tempo", -1]],
+    check(tr) {
+      const sk = tr.skripte;
+      const ruf = alles([sk[0]]).find((n) => n.op === "hf_steuere");
+      const a = ruf && ruf.args.Tempo && ruf.args.Tempo.op === "var" && ruf.args.Tempo.args.v === "Tempo";
+      const b = defOf(sk, "hf_start").some((n) => n.op === "setvar" && n.args.v === "Tempo");
+      const wenn = defOf(sk, "hf_waende").find((n) => n.op === "if");
+      const c = wenn && wenn.body.some((n) => n.op === "changevar" && n.args.v === "Tempo");
+      if (!b) return alles(sk).some((n) => n.op === "setvar" && n.args.v === "Tempo") ? "<em>setze Tempo auf 6</em> gehört in <em>starte Spiel</em> – nur einmal am Anfang." : null;
+      if (!c) return alles(sk).some((n) => n.op === "changevar" && n.args.v === "Tempo") ? "<em>ändere Tempo um -1</em> gehört in das <em>falls</em> von <em>prüfe Wände</em>." : null;
+      if (!a) return "Die Drohne fliegt noch mit der festen 4. Zieh die Variable <em>Tempo</em> in das weiße Feld von <em>steuere Drohne</em>.";
+      return tr.vars.Tempo < 6 ? true : null;
+    }, ok: "✔ Jede Wand macht langsamer. Die Eingabe bekommt jetzt den Wert einer Variable." }));
+
+  /* Freiwillig · Struktogramm des Hauptskripts */
+  const sA = nsd("Struktogramm: starte Spiel, dann wiederhole fortlaufend: steuere Drohne 4, prüfe Wände, prüfe Ziel.",
+    row("starte Spiel", 1) + loop("wiederhole fortlaufend", row("steuere Drohne (4)", 1) + row("prüfe Wände", 1) + row("prüfe Ziel", 1)));
+  const sB = nsd("Struktogramm: wiederhole fortlaufend: starte Spiel, steuere Drohne 4, prüfe Wände, prüfe Ziel.",
+    loop("wiederhole fortlaufend", row("starte Spiel", 1) + row("steuere Drohne (4)", 1) + row("prüfe Wände", 1) + row("prüfe Ziel", 1)));
+  const sC = nsd("Struktogramm: starte Spiel, steuere Drohne 4, prüfe Wände, prüfe Ziel, ohne Schleife.",
+    row("starte Spiel", 1) + row("steuere Drohne (4)", 1) + row("prüfe Wände", 1) + row("prüfe Ziel", 1));
+  const btn = $("predS").querySelectorAll(".choice");
+  [sB, sA, sC].forEach((h, i) => { btn[i].innerHTML = h; });
+  pick($("predS"), { right: 1, fb: $("fbS"),
+    miss: ["Hier steht <em>starte Spiel</em> in der Schleife – die Startwerte würden ständig neu gesetzt.", null, "Ohne Schleife läuft jede Teilmethode nur einmal – die Drohne würde sich kaum bewegen."],
+    why: "<em>starte Spiel</em> einmal, dann die Spielschleife mit drei Aufrufen." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k9-04", after: "ueben", nr: "9.4" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

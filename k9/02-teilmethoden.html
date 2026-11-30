@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordnung im Code: Teilmethoden · Scratch-Kurs Klasse 9</title>
+<meta name="description" content="Lektion 2 im Scratch-Lernpfad Klasse 9: Ein langes Skript wird in Teilmethoden zerlegt. Das Hauptskript liest sich danach wie ein Plan – und ein Fehler wird an einer Stelle repariert.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k9/02-teilmethoden.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k9/02-teilmethoden.html">
+<meta property="og:title" content="Ordnung im Code: Teilmethoden · Scratch-Kurs Klasse 9">
+<meta property="og:description" content="Lektion 2 im Scratch-Lernpfad Klasse 9: Ein langes Skript wird in Teilmethoden zerlegt. Das Hauptskript liest sich danach wie ein Plan – und ein Fehler wird an einer Stelle repariert.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=0f5e72c409">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-02-teilmethoden" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=d4b891c201"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 9">
+    <strong class="t">Klasse 9:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="now"><span title="2 · Ordnung im Code" aria-current="step">2</span></li>
+      <li class="done"><a href="03-eingaben.html" title="3 · Blöcke mit Eingaben">3</a></li>
+      <li class="done"><a href="04-spiel-untersuchen.html" title="4 · Das fertige Spiel untersuchen">4</a></li>
+      <li class="soon"><span title="5 · Meine Höhle, meine Drohne – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Energie und Wände – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Zellen, Tor, Spielende – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Testen und verbessern – in Arbeit">8</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Ordnung im Code: Teilmethoden</h1>
+    <div class="meta">
+      <span class="chip">Klasse 9 · Lektion 2</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Ein echtes Spiel hat schnell Hunderte Blöcke. Wer alles untereinander schreibt, findet später nichts mehr – auch nicht die eigenen Fehler. Darum zerlegen Profis ein Programm in <strong>Teilmethoden</strong>: kleine Bausteine mit einem Namen, der sagt, was sie tun. Heute zerlegst du ein langes Skript, das eine Skyline für ein Level zeichnet. Danach liest sich das Hauptskript wie ein Plan.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">zerlegen <small>ich zerlege</small></th><td>Ein großes Problem in kleine Teile aufteilen, die man einzeln lösen kann.</td></tr>
+      <tr><th class="wort">die Teilmethode <small>die Teilmethoden</small></th><td>Ein eigener Block: ein Teil des Programms mit eigenem Namen und genau einer Aufgabe.</td></tr>
+      <tr><th class="wort">die Definition <small>die Definitionen</small></th><td>Was unter <em>Definiere …</em> steht: die Blöcke, die die Teilmethode ausführt.</td></tr>
+      <tr><th class="wort">der Aufruf <small>die Aufrufe</small></th><td>Der rosa Block im Skript. Er startet die Teilmethode.</td></tr>
+      <tr><th class="wort">das Hauptskript <small>die Hauptskripte</small></th><td>Das Skript mit dem Startblock. Es ruft die Teilmethoden der Reihe nach auf.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Ein langes Skript">
+    <h2><span class="step-no">1</span> Ein langes Skript <span class="chip">4 Minuten</span></h2>
+    <p>Leon baut den Hintergrund für ein Level: eine Skyline. Sein Skript ist lang – lies es von oben nach unten.</p>
+    <p><strong>Überleg:</strong> Was zeichnet die Drohne?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">ein Hochhaus mit drei Stockwerken</button>
+      <button type="button" class="choice">eine Treppe mit drei Stufen</button>
+      <button type="button" class="choice">drei gleiche Hochhäuser nebeneinander</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="teil1" hidden>
+      <p>Prüf es: Klick auf ⚑ Start. Oben über dem Skript steht, wie viele Blöcke es sind.</p>
+      <div id="b1"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Zerlegen">
+    <h2><span class="step-no">2</span> Zerlegen <span class="chip">7 Minuten</span></h2>
+    <p>Elif zerlegt Leons Skript in zwei Teilmethoden. Das Hauptskript ist schon fertig, ebenso <em>rücke weiter</em>.</p>
+    <p>Bau die Definition von <em>zeichne Hochhaus</em>: Stift ein, das Rechteck (40 breit, 120 hoch), Stift aus. Die graue Vorlage zeigt das Ziel.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Hauptskript als Plan">
+    <h2><span class="step-no">3</span> Das Hauptskript als Plan <span class="chip">5 Minuten</span></h2>
+    <p>Jetzt sind die Teilmethoden fertig. Bau das Hauptskript für eine Skyline mit <strong>vier</strong> Hochhäusern. Tipp die rosa Blöcke an – sie hängen sich unten an.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Alles schief <span class="chip">6 Minuten</span></h2>
+    <p>Mia hat dieselbe Skyline gebaut. Klick auf ⚑ Start: Kein einziges Hochhaus stimmt.</p>
+    <div id="b4"></div>
+    <ol class="howto">
+      <li>Wie viele Hochhäuser sind falsch – und wie oft steht der Code für ein Hochhaus da?</li>
+      <li>Geh die Definition von <em>zeichne Hochhaus</em> Block für Block durch. Welcher Block passt nicht zu einem Rechteck?</li>
+      <li>Repariere ihn. Zum Löschen ziehst du einen Block zurück zu den Blöcken.</li>
+    </ol>
+    <div id="hints4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Teilmethoden">
+    <h2><span class="step-no">5</span> Teilmethoden <span class="chip">3 Minuten</span></h2>
+    <p class="rule"><strong>Zerlegen:</strong> Ein großes Programm wird in Teilmethoden aufgeteilt. Jede hat <strong>eine</strong> Aufgabe.<br>
+      Der Name sagt, was sie tut: ein Verb und was dazu gehört – <em>zeichne Hochhaus</em>, <em>prüfe Wände</em>.<br>
+      Das <strong>Hauptskript</strong> ruft die Teilmethoden auf und liest sich wie ein Plan.<br>
+      Ein Fehler in einer Teilmethode wirkt bei <strong>jedem</strong> Aufruf – die Reparatur auch.</p>
+    <p>Im Struktogramm ist ein Aufruf ein Kasten mit doppeltem Rand links und rechts. Die Teilmethode hat ihr eigenes Struktogramm.</p>
+    <div id="nsd5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Ein Turm dazu" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Ein Turm dazu <span class="chip">für Schnelle</span></h3>
+    <p>Leon will in der Mitte einen höheren Turm: 40 breit, <strong>200</strong> hoch. Bau die Teilmethode <em>zeichne Turm</em> und setz sie im Hauptskript an die richtige Stelle.</p>
+    <div id="bplus"></div>
+    <p class="note">💡 Fällt dir etwas auf? <em>zeichne Hochhaus</em> und <em>zeichne Turm</em> unterscheiden sich nur in einer Zahl. Wie man daraus <strong>einen</strong> Block macht, lernst du in der nächsten Lektion.</p>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Gute Namen" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Gute Namen</h3>
+    <p>Ein Block enthält <em>wird Farbe (lila) berührt?</em>, <em>ändere Energie um -1</em> und <em>gehe zu x: -200 y: 0</em>. Welcher Name passt am besten?</p>
+    <div class="choices" id="predN1"><button type="button" class="choice">Block 1</button><button type="button" class="choice">Energie</button><button type="button" class="choice">prüfe Wände</button></div>
+    <p class="fb" id="fbN1"></p>
+    <p>Und dieser: <em>setze Punkte auf 0</em>, <em>setze Energie auf 3</em>, <em>gehe zu x: -200 y: 0</em>?</p>
+    <div class="choices" id="predN2"><button type="button" class="choice">starte Spiel</button><button type="button" class="choice">setze Punkte</button><button type="button" class="choice">Anfang Teil 2</button></div>
+    <p class="fb" id="fbN2"></p>
+    </section>
+
+    <section id="ueb-3" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Unten links: <em>Erweiterung hinzufügen</em> → <strong>Malstift</strong>. Dann <em>Meine Blöcke</em> → <em>Neuer Block</em>, Name „zeichne Hochhaus“, <em>OK</em>.</li>
+      <li>Häng unter <em>Definiere zeichne Hochhaus</em>: <em>schalte Stift ein</em>, <em>wiederhole 2 mal</em> (gehe 120, drehe ↻ 90, gehe 40, drehe ↻ 90), <em>schalte Stift aus</em>. Leg genauso <em>rücke weiter</em> an (<em>ändere x um 80</em>).</li>
+      <li>Hauptskript: <em>Wenn ⚑ angeklickt wird</em>, <em>lösche alles</em>, <em>gehe zu x: -200 y: -140</em>, <em>setze Richtung auf 0</em> – dann nur noch rosa Blöcke.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Große Programme zerlegt man in <strong>Teilmethoden</strong> mit je einer Aufgabe.</li>
+      <li>Ein guter Name sagt, was die Teilmethode tut: Verb + was dazugehört.</li>
+      <li>Das Hauptskript ruft die Teilmethoden auf und liest sich wie ein Plan.</li>
+      <li>Ein Fehler in der Definition wirkt bei jedem Aufruf – repariert wird an einer Stelle.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p><em>zeichne Hochhaus</em> kann nur eine Höhe. Nächste Stunde bekommt der Block ein Eingabefeld: <a href="03-eingaben.html"><strong>Lektion 3: Blöcke mit Eingaben</strong></a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const DR = { kostueme: [{ name: "Drohne-a", art: "drohne", pose: 0 }, { name: "Drohne-b", art: "drohne", pose: 1 }], figurName: "Drohne" };
+  const S0 = { x: -200, y: -140, dir: 0 };
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+
+  // Bausteine der Skyline
+  const RECHTECK = (h, L) => [(L || "") + "repeat", 2, [[(L || "") + "move", h], [(L || "") + "right", 90], [(L || "") + "move", 40], [(L || "") + "right", 90]]];
+  const HAUS = (h) => [["pendown"], RECHTECK(h || 120), ["penup"]];
+  const ANFANG = ["!flag", ["!clear"], ["!goto", -200, -140], ["!dir", 0]];
+  const LANG = [...ANFANG, ...HAUS(), ["changex", 80], ...HAUS(), ["changex", 80], ...HAUS()];
+  const skyline = (n, extra) => { const s = [...ANFANG]; for (let i = 0; i < n; i++) { if (i) s.push(["changex", 80]); s.push(...HAUS(extra && extra[i])); } return s; };
+  const DEF_HAUS = [["!define", "zeichne Hochhaus"], ["!pendown"], RECHTECK(120, "!"), ["!penup"]];
+  const DEF_WEITER = [["!define", "rücke weiter"], ["!changex", 80]];
+  const AUFRUFE = (n) => { const s = [...ANFANG]; for (let i = 0; i < n; i++) { if (i) s.push(["!call", "rücke weiter"]); s.push(["!call", "zeichne Hochhaus"]); } return s; };
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Wie oft sagt die Drohne „Bereit“?", html: sm(["flag", ["call", "melde Status"], ["call", "melde Status"]]) + sm([["define", "melde Status"], ["say", "Bereit", 1]]),
+      options: ["2-mal", "1-mal", "3-mal"], right: 0,
+      miss: [null, "Die Definition steht einmal da, wird aber bei jedem Aufruf ausgeführt.", "Die Definition selbst läuft nicht von allein – nur über die Aufrufe."],
+      why: "Zwei Aufrufe, also zweimal „Bereit“." },
+    { q: "Wo änderst du, was <em>melde Status</em> sagt?",
+      options: ["unter <em>Definiere melde Status</em>", "in jedem rosa Aufruf-Block", "beim Startblock"], right: 0,
+      miss: [null, "Die Aufrufe enthalten nur den Namen.", "Der Startblock startet das Hauptskript."],
+      why: "Was eine Teilmethode tut, steht nur in ihrer Definition." },
+  ]);
+
+  /* 1 · Ein langes Skript */
+  const b1 = B.create($("b1"), { mode: "lesen", ...DR, start: S0, script: LANG });
+  pick($("pred1"), { right: 2, fb: $("fb1"),
+    miss: ["Nach jedem Rechteck verschiebt <em>ändere x um 80</em> die Drohne zur Seite – die Rechtecke stehen nebeneinander.",
+      "Alle drei Rechtecke sind gleich hoch (120). Eine Treppe hätte verschiedene Höhen."],
+    why: "Drei gleiche Hochhäuser. Dafür stehen dieselben 7 Blöcke dreimal untereinander. Das Muster sieht man erst, wenn man genau hinschaut.",
+    onDone: () => { $("teil1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
+
+  /* 2 · Zerlegen */
+  B.create($("b2"), { mode: "puzzle", ...DR, start: S0, ziel: LANG,
+    scripts: [AUFRUFE(3), DEF_WEITER, [["!define", "zeichne Hochhaus"]]],
+    palette: [["right", 90], ["pendown"], ["move", 40], ["repeat", 2], ["penup"], ["move", 120], ["right", 90]],
+    check(tr) {
+      const def = tr.skripte.find((st) => st[0] && st[0].op === "define" && st[0].args.p === "zeichne Hochhaus") || [];
+      if (!def.some((n) => n.op === "repeat")) return "Das Rechteck kommt in die Schleife <em>wiederhole 2 mal</em> – unter <em>Definiere zeichne Hochhaus</em>.";
+      if (!alles([def]).some((n) => n.op === "pendown")) return "Die Drohne zeichnet nichts. Was muss vor dem Rechteck kommen?";
+      const i = def.findIndex((n) => n.op === "penup");
+      if (i < 0 || i < def.findIndex((n) => n.op === "repeat")) return "Zwischen den Hochhäusern ist eine Linie. Der Stift muss <strong>nach</strong> dem Rechteck aus.";
+      return null;
+    }, ok: "✔ Gleiche Skyline – und das Hauptskript sagt jetzt in Worten, was passiert." });
+
+  /* 3 · Hauptskript als Plan */
+  B.create($("b3"), { mode: "frei", ...DR, start: S0, ziel: skyline(4),
+    scripts: [[...ANFANG], DEF_HAUS, DEF_WEITER],
+    palette: [["call", "zeichne Hochhaus"], ["call", "rücke weiter"]],
+    check(tr) {
+      const h = tr.skripte[0].filter((n) => n.op === "call");
+      const nH = h.filter((n) => n.args.p === "zeichne Hochhaus").length, nW = h.length - nH;
+      if (nH === 4 && nW === 3) return null;
+      if (nH === 4 && nW < 3) return "Hochhäuser liegen übereinander: Zwischen zwei Hochhäusern gehört ein <em>rücke weiter</em>.";
+      return `Bisher: ${nH}-mal <em>zeichne Hochhaus</em>, ${nW}-mal <em>rücke weiter</em>. Gesucht sind 4 Hochhäuser.`;
+    }, ok: "✔ Vier Hochhäuser mit 7 Aufrufen. Ohne Teilmethoden wären es über 30 Blöcke." });
+
+  /* 4 · Detektiv: ein Fehler, drei falsche Hochhäuser */
+  B.create($("b4"), { mode: "frei", ...DR, start: S0, ziel: LANG,
+    scripts: [AUFRUFE(3), DEF_WEITER, [["!define", "zeichne Hochhaus"], ["pendown"], ["repeat", 2, [["move", 120], ["right", 90], ["move", 40], ["left", 90]]], ["penup"]]],
+    palette: [["right", 90], ["left", 90]],
+    check(tr) {
+      const def = tr.skripte.find((st) => st[0] && st[0].args.p === "zeichne Hochhaus") || [];
+      if (alles([def]).some((n) => n.op === "left")) return "In der Definition steht noch ein <em>drehe dich ↺</em>. Ein Rechteck dreht immer in dieselbe Richtung.";
+      return null;
+    }, ok: "✔ Eine Stelle repariert – alle drei Hochhäuser stimmen." });
+  hints($("hints4"), [
+    "Alle drei Hochhäuser sehen gleich falsch aus. Der Fehler steckt also dort, wo alle drei herkommen: in der Definition.",
+    "Für ein Rechteck dreht die Drohne viermal in dieselbe Richtung. Schau dir die Pfeile bei <em>drehe dich</em> an.",
+    "Lösung: Zieh <em>drehe dich ↺ um 90 Grad</em> aus der Schleife zu den Blöcken und setz <em>drehe dich ↻ um 90 Grad</em> an seine Stelle.",
+  ]);
+
+  /* 5 · Struktogramm mit Aufrufen */
+  const row = (t, call) => `<div class="nsd-row${call ? " nsd-call" : ""}">${t}</div>`;
+  $("nsd5").innerHTML = `<div class="nsd" aria-label="Struktogramm Hauptskript: gehe zu x minus 200 y minus 140, setze Richtung auf 0, dann Aufrufe: zeichne Hochhaus, rücke weiter, zeichne Hochhaus, rücke weiter, zeichne Hochhaus.">`
+    + row("gehe zu x: -200 y: -140") + row("setze Richtung auf 0")
+    + row("zeichne Hochhaus", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus", 1) + "</div>";
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Warum zerlegt man ein Programm in Teilmethoden?", options: ["Damit man es besser lesen und ändern kann.", "Damit es schneller läuft.", "Weil Scratch lange Skripte nicht ausführt."], right: 0,
+      miss: [null, "Schneller wird es dadurch nicht – Scratch führt dieselben Blöcke aus.", "Scratch führt auch sehr lange Skripte aus. Nur Menschen verlieren dabei den Überblick."],
+      why: "Teilmethoden sind für Menschen: lesen, Fehler finden, ändern." },
+    { q: "Wie viele Hochhäuser zeichnet dieses Hauptskript?", html: sm(["flag", ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["call", "zeichne Hochhaus"]]),
+      options: ["2", "3", "1"], right: 0,
+      miss: [null, "<em>rücke weiter</em> zeichnet nichts – es verschiebt nur.", "<em>zeichne Hochhaus</em> wird zweimal aufgerufen."],
+      why: "Zwei Aufrufe von <em>zeichne Hochhaus</em>: zwei Hochhäuser." },
+    { q: "In der Definition von <em>zeichne Hochhaus</em> ist ein Fehler. Das Hauptskript ruft sie 5-mal auf. Wie viele Hochhäuser sind falsch?",
+      options: ["alle 5", "nur das erste", "keins – das Hauptskript ist richtig"], right: 0,
+      miss: [null, "Jeder Aufruf führt dieselbe Definition aus – mit demselben Fehler.", "Das Hauptskript ruft die fehlerhafte Definition auf."],
+      why: "Ein Fehler in der Definition wirkt bei jedem Aufruf. Repariert wird auch nur an einer Stelle." },
+    { q: "Was bedeutet im Struktogramm ein Kasten mit doppeltem Rand links und rechts?",
+      options: ["der Aufruf einer Teilmethode", "eine Schleife", "eine Bedingung"], right: 0,
+      miss: [null, "Eine Schleife hat einen eingerückten Teil.", "Eine Bedingung ist ein Kasten mit Dreieck und wahr/falsch."],
+      why: "Der Doppelrand zeigt: Hier wird eine Teilmethode aufgerufen. Ihr Inhalt steht in einem eigenen Struktogramm." },
+  ]);
+
+  /* Plus · Turm */
+  const zielPlus = [...ANFANG, ...HAUS(), ["changex", 80], ...HAUS(200), ["changex", 80], ...HAUS()];
+  B.create($("bplus"), { mode: "frei", ...DR, start: S0, ziel: zielPlus,
+    scripts: [[...ANFANG, ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["call", "zeichne Hochhaus"]], DEF_HAUS, DEF_WEITER, [["!define", "zeichne Turm"]]],
+    palette: [["call", "zeichne Turm"], ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["pendown"], ["penup"], ["repeat", 2], ["move", 200], ["move", 40], ["right", 90]],
+    check(tr) {
+      const def = tr.skripte.find((st) => st[0] && st[0].args.p === "zeichne Turm") || [];
+      if (def.length < 2) return "Bau zuerst die Definition von <em>zeichne Turm</em>: wie <em>zeichne Hochhaus</em>, nur 200 hoch.";
+      if (!alles([tr.skripte[0]]).some((n) => n.op === "call" && n.args.p === "zeichne Turm")) return "Die Definition ist da – aber das Hauptskript ruft <em>zeichne Turm</em> noch nicht auf.";
+      return null;
+    }, ok: "✔ Skyline mit Turm. Zwei fast gleiche Teilmethoden – das geht noch besser." });
+
+  /* Freiwillig · Namen */
+  pick($("predN1"), { right: 2, fb: $("fbN1"), miss: ["„Block 1“ sagt nichts darüber, was der Block tut.", "Energie ist nur ein Teil davon. Der Block prüft, ob eine Wand berührt wird."], why: "<em>prüfe Wände</em>: Verb + was. Man versteht das Hauptskript, ohne in die Definition zu schauen." });
+  pick($("predN2"), { right: 0, fb: $("fbN2"), miss: [null, "Der Block setzt mehr als nur die Punkte.", "„Teil 2“ sagt nicht, was passiert."], why: "<em>starte Spiel</em> beschreibt die Aufgabe als Ganzes: alles auf Anfang." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k9-02", after: "ueben", nr: "9.2" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

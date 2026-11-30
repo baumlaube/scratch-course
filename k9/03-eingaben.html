@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blöcke mit Eingaben · Scratch-Kurs Klasse 9</title>
+<meta name="description" content="Lektion 3 im Scratch-Lernpfad Klasse 9: Ein eigener Block bekommt ein Eingabefeld. zeichne Hochhaus (Höhe) zeichnet jede Höhe – ein Block statt vieler fast gleicher.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k9/03-eingaben.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k9/03-eingaben.html">
+<meta property="og:title" content="Blöcke mit Eingaben · Scratch-Kurs Klasse 9">
+<meta property="og:description" content="Lektion 3 im Scratch-Lernpfad Klasse 9: Ein eigener Block bekommt ein Eingabefeld. zeichne Hochhaus (Höhe) zeichnet jede Höhe – ein Block statt vieler fast gleicher.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=0f5e72c409">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-03-eingaben" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=d4b891c201"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 9">
+    <strong class="t">Klasse 9:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-teilmethoden.html" title="2 · Ordnung im Code">2</a></li>
+      <li class="now"><span title="3 · Blöcke mit Eingaben" aria-current="step">3</span></li>
+      <li class="done"><a href="04-spiel-untersuchen.html" title="4 · Das fertige Spiel untersuchen">4</a></li>
+      <li class="soon"><span title="5 · Meine Höhle, meine Drohne – in Arbeit">5</span></li>
+      <li class="soon"><span title="6 · Energie und Wände – in Arbeit">6</span></li>
+      <li class="soon"><span title="7 · Zellen, Tor, Spielende – in Arbeit">7</span></li>
+      <li class="soon"><span title="8 · Testen und verbessern – in Arbeit">8</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Blöcke mit Eingaben</h1>
+    <div class="meta">
+      <span class="chip">Klasse 9 · Lektion 3</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Eine echte Skyline hat Häuser in vielen Höhen. Für jede Höhe eine eigene Teilmethode zu bauen, wäre Unsinn – die Blöcke wären bis auf eine Zahl gleich. Darum bekommt der eigene Block ein <strong>Eingabefeld</strong>, so wie <em>gehe (10) er Schritt</em>. Beim Aufruf trägst du die Höhe ein, und die Teilmethode rechnet mit diesem Wert. Mit dieser Technik baust du später auch die Steuerung deines Spiels.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">das Eingabefeld <small>die Eingabefelder</small></th><td>Das weiße Feld im eigenen Block, in das du beim Aufruf einen Wert schreibst.</td></tr>
+      <tr><th class="wort">der Parameter <small>die Parameter</small></th><td>Das Fachwort für die Eingabe eines Blocks. Hier: <em>Höhe</em>.</td></tr>
+      <tr><th class="wort">übergeben <small>ich übergebe</small></th><td>Beim Aufruf einen Wert mitgeben, z. B. 80 an <em>zeichne Hochhaus</em>.</td></tr>
+      <tr><th class="wort">senkrecht <small>–</small></th><td>Von unten nach oben. Die Höhe eines Hochhauses ist senkrecht.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Das Problem">
+    <h2><span class="step-no">1</span> Das Problem <span class="chip">3 Minuten</span></h2>
+    <p>Leon hat jetzt <em>zeichne Hochhaus</em> (120 hoch) und <em>zeichne Turm</em> (200 hoch). Die beiden Definitionen unterscheiden sich nur in einer Zahl.</p>
+    <div class="script-row" id="zwei"></div>
+    <p><strong>Überleg:</strong> Sein Level braucht Häuser in <strong>10</strong> verschiedenen Höhen. Wie viele Teilmethoden bräuchte er mit dieser Technik?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">1</button>
+      <button type="button" class="choice">10</button>
+      <button type="button" class="choice">2</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Block mit Eingabe">
+    <h2><span class="step-no">2</span> Ein Block mit Eingabe <span class="chip">6 Minuten</span></h2>
+    <p>Elif baut <strong>einen</strong> Block mit Eingabefeld: <em>zeichne Hochhaus (Höhe)</em>. Im Hut steht die Eingabe als rosa runder Block <em>Höhe</em>. Sie steckt überall dort, wo vorher die feste Höhe stand. Elif schreibt das Rechteck ohne Schleife aus – so sieht man jede Seite.</p>
+    <div id="def2"></div>
+    <p><strong>Überleg:</strong> Was zeichnet der Aufruf <em>zeichne Hochhaus (60)</em>?</p>
+    <div class="choices" id="pred2">
+      <button type="button" class="choice">ein Hochhaus, das 60 breit ist</button>
+      <button type="button" class="choice">ein Hochhaus, das 60 hoch ist</button>
+      <button type="button" class="choice">60 Hochhäuser</button>
+    </div>
+    <p class="fb" id="fb2"></p>
+    <div id="teil2" hidden>
+      <p><strong>Schau zu:</strong> Das Hauptskript ruft den Block dreimal auf, mit 120, 60 und 160. Klick auf 👣 Schritt und verfolg, wie die Drohne bei jedem Aufruf in die Definition springt.</p>
+      <div id="b2"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Werte übergeben">
+    <h2><span class="step-no">3</span> Werte übergeben <span class="chip">4 Minuten</span></h2>
+    <p>Trag in die gelben Felder die Höhen ein, damit die Skyline genau auf der grauen Vorlage liegt. Ein Kästchen ist 40 hoch.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Eingabe benutzen">
+    <h2><span class="step-no">4</span> Die Eingabe benutzen <span class="chip">6 Minuten</span></h2>
+    <p>Jetzt baust du die Definition fertig. Noch stehen in den Blöcken feste Zahlen – darum sind alle Hochhäuser gleich hoch. Zieh den rosa Block <em>Höhe</em> in die richtigen weißen Felder.</p>
+    <p class="note">💡 Den rosa Block bekommst du links bei den Blöcken. In Scratch ziehst du ihn direkt aus dem Hut <em>Definiere …</em>.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Offene Hochhäuser <span class="chip">5 Minuten</span></h2>
+    <p>Bei Jonas schließen sich die Hochhäuser nicht – nur das mittlere stimmt. Klick auf ⚑ Start.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Welche Höhen übergibt das Hauptskript? Welches Hochhaus ist richtig?</li>
+      <li>Geh die Definition Seite für Seite durch: Welche Seite ist immer gleich lang – egal, welche Höhe übergeben wird?</li>
+      <li>Repariere die Definition.</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Eingaben">
+    <h2><span class="step-no">6</span> Eingaben <span class="chip">3 Minuten</span></h2>
+    <p class="rule">Ein eigener Block kann <strong>Eingabefelder</strong> haben (Fachwort: Parameter).<br>
+      Beim <strong>Aufruf</strong> steht der Wert im weißen Feld: <em>zeichne Hochhaus (80)</em>.<br>
+      In der <strong>Definition</strong> steht statt der Zahl der rosa Block <em>Höhe</em>. Er hat bei jedem Aufruf den übergebenen Wert.<br>
+      So ersetzt <strong>ein</strong> Block viele fast gleiche Blöcke.</p>
+    <p>In Scratch: <em>Meine Blöcke</em> → <em>Neuer Block</em> → Name eingeben → <em>Eingabefeld hinzufügen</em> (Zahl oder Text) → die Eingabe benennen → <em>OK</em>.</p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Plus · Zwei Eingaben" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Zwei Eingaben: Höhe und Breite <span class="chip">für Schnelle</span></h3>
+    <p>Der Block hat jetzt zwei Eingabefelder: <em>zeichne Hochhaus (Höhe) (Breite)</em>. Die Höhe ist schon eingebaut. Bau die Breite ein, sodass die Skyline auf der Vorlage liegt.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-2" data-tab="★ Ein Block für alle Vielecke" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Ein Block für alle Vielecke</h3>
+    <p>In Klasse 5 hast du für jedes Vieleck ein eigenes Skript gebaut. Jetzt wird daraus <strong>ein</strong> Block: <em>zeichne Vieleck (Ecken) (Länge)</em>. Die Drohne dreht sich bei jeder Ecke um <em>360 / Ecken</em> Grad. Zieh <em>Ecken</em> und <em>Länge</em> an die richtigen Stellen – drei Stück.</p>
+    <div id="bviel"></div>
+    </section>
+
+    <section id="ueb-3" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Erweiterung <strong>Malstift</strong> hinzufügen. <em>Meine Blöcke</em> → <em>Neuer Block</em>, Name „zeichne Hochhaus“.</li>
+      <li>Klick auf <em>Eingabefeld hinzufügen</em> (Zahl oder Text), schreib „Höhe“ in das neue Feld und tipp auf <em>OK</em>.</li>
+      <li>Bau das Rechteck unter <em>Definiere zeichne Hochhaus (Höhe)</em>. Zieh das rosa <em>Höhe</em> aus dem Hut in die beiden senkrechten <em>gehe</em>-Blöcke. Ruf den Block mit drei verschiedenen Höhen auf.</li>
+    </ol>
+  </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Ein eigener Block kann Eingabefelder haben (Parameter).</li>
+      <li>Beim Aufruf wird ein Wert übergeben: <em>zeichne Hochhaus (80)</em>.</li>
+      <li>In der Definition steht der rosa Block <em>Höhe</em> überall dort, wo der Wert gebraucht wird.</li>
+      <li>Ein Block mit Eingabe ersetzt viele fast gleiche Blöcke.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Jetzt kennst du alle Werkzeuge. Nächste Stunde schaust du dir ein ganzes Spiel an, das nur aus solchen Bausteinen besteht: <a href="04-spiel-untersuchen.html"><strong>Lektion 4: Das fertige Spiel untersuchen</strong></a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const DR = { kostueme: [{ name: "Drohne-a", art: "drohne", pose: 0 }, { name: "Drohne-b", art: "drohne", pose: 1 }], figurName: "Drohne" };
+  const S0 = { x: -200, y: -140, dir: 0 };
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+
+  B.eigenerBlock("hh", "zeichne Hochhaus (Höhe)", { "Höhe": 120 });
+  B.eigenerBlock("hh2", "zeichne Hochhaus (Höhe) (Breite)", { "Höhe": 120, Breite: 40 });
+  B.eigenerBlock("vieleck", "zeichne Vieleck (Ecken) (Länge)", { Ecken: 4, "Länge": 50 });
+
+  const H = ["param", "Höhe"], Hl = ["!param", "Höhe"];
+  /** Rechteck ausgeschrieben: senkrecht, waagrecht, senkrecht, waagrecht. a/b = Werte der beiden senkrechten Seiten, w = Breite */
+  const SEITEN = (a, b, w, L) => [[(L || "") + "pendown"], [(L || "") + "move", a], [(L || "") + "right", 90], [(L || "") + "move", w || 40], [(L || "") + "right", 90],
+    [(L || "") + "move", b], [(L || "") + "right", 90], [(L || "") + "move", w || 40], [(L || "") + "right", 90], [(L || "") + "penup"]];
+  const DEF_HH = [["!def:hh"], ...SEITEN(Hl, Hl, 40, "!")];
+  const WEITER = (d) => [["!define", "rücke weiter"], ["!changex", d || 80]];
+  const ANFANG = ["!flag", ["!clear"], ["!goto", -200, -140], ["!dir", 0]];
+  const HAUPT = (hs, op) => { const s = [...ANFANG]; hs.forEach((h, i) => { if (i) s.push(["!call", "rücke weiter"]); s.push([(op || "!hh"), ...[].concat(h)]); }); return s; };
+  /** Vorlage ohne eigene Blöcke: Rechtecke mit Höhe (und Breite) nebeneinander */
+  const VORLAGE = (hs, d) => { const s = [...ANFANG]; hs.forEach((h, i) => { const [a, w] = [].concat(h); if (i) s.push(["changex", d || 80]); s.push(...SEITEN(a, a, w || 40)); }); return s; };
+  const defOf = (tr, op) => tr.skripte.find((st) => st[0] && st[0].op === "def:" + op) || [];
+  const moves = (def) => def.filter((n) => n.op === "move");
+  const istParam = (v, name) => v && v.op === "param" && v.args.v === name;
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Wie viele Hochhäuser zeichnet dieses Hauptskript?", html: sm(["flag", ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["call", "zeichne Hochhaus"]]),
+      options: ["3", "5", "2"], right: 0,
+      miss: [null, "<em>rücke weiter</em> zeichnet nichts, es verschiebt nur.", "Zähl die Aufrufe von <em>zeichne Hochhaus</em>."],
+      why: "Drei Aufrufe von <em>zeichne Hochhaus</em>." },
+    { q: "Alle Hochhäuser einer Skyline sind schief. Wo suchst du den Fehler zuerst?",
+      options: ["in der Definition von <em>zeichne Hochhaus</em>", "im Startblock", "bei <em>rücke weiter</em>"], right: 0,
+      miss: [null, "Der Startblock zeichnet nichts.", "<em>rücke weiter</em> verschiebt nur – die Form der Häuser kommt aus ihrer Definition."],
+      why: "Alle Hochhäuser kommen aus derselben Definition – also steckt der Fehler dort." },
+  ]);
+
+  /* 1 · Das Problem */
+  const RECHTECK = (h) => ["repeat", 2, [["move", h], ["right", 90], ["move", 40], ["right", 90]]];
+  $("zwei").innerHTML = sm([["define", "zeichne Hochhaus"], ["pendown"], RECHTECK(120), ["penup"]]) + sm([["define", "zeichne Turm"], ["pendown"], RECHTECK(200), ["penup"]]);
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Ohne Eingabe kann ein Block nur <strong>eine</strong> Höhe – die feste Zahl in seiner Definition.", "Zwei reichen nur für zwei Höhen."],
+    why: "10 Höhen, 10 fast gleiche Teilmethoden. Wer dann etwas ändern will, muss es zehnmal tun – genau das sollten Teilmethoden verhindern." });
+
+  /* 2 · Block mit Eingabe */
+  $("def2").innerHTML = sm([["def:hh"], ...SEITEN(H, H, 40)]);
+  const b2 = B.create($("b2"), { mode: "lesen", ...DR, start: S0, scripts: [HAUPT([120, 60, 160]), DEF_HH, WEITER()] });
+  pick($("pred2"), { right: 1, fb: $("fb2"),
+    miss: ["<em>Höhe</em> steckt in den senkrechten Seiten. Die Breite bleibt 40.", null, "Der Block wird einmal aufgerufen – er zeichnet ein Hochhaus."],
+    why: "Beim Aufruf bekommt <em>Höhe</em> den Wert 60. Überall, wo in der Definition <em>Höhe</em> steht, gilt dann 60.",
+    onDone: () => { $("teil2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
+
+  /* 3 · Werte übergeben */
+  const SOLL3 = [80, 160, 120];
+  B.create($("b3"), { mode: "frei", edit: "gaps", ...DR, start: S0, ziel: VORLAGE(SOLL3),
+    scripts: [HAUPT(["?", "?", "?"]), DEF_HH, WEITER()],
+    check(tr) {
+      const ist = tr.skripte[0].filter((n) => n.op === "hh").map((n) => Number(n.args["Höhe"]));
+      const i = ist.findIndex((h, k) => h !== SOLL3[k]);
+      if (i < 0) return null;
+      return `Das ${["erste", "zweite", "dritte"][i]} Hochhaus ist ${ist[i]} hoch. Zähl die Kästchen der Vorlage: Ein Kästchen ist 40.`;
+    }, ok: "✔ Ein Block, drei Höhen – die Werte stehen im Aufruf." });
+
+  /* 4 · Eingabe benutzen */
+  B.create($("b4"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE([60, 140, 100]),
+    scripts: [HAUPT([60, 140, 100]), [["!def:hh"], ...SEITEN(120, 120, 40, "!")], WEITER()],
+    palette: [["param", "Höhe"]],
+    check(tr) {
+      const m = moves(defOf(tr, "hh"));
+      if (m[1] && istParam(m[1].args.n, "Höhe") || m[3] && istParam(m[3].args.n, "Höhe")) return "<em>Höhe</em> steckt in einer waagrechten Seite – dann ändert sich die Breite. Die Höhe gehört in die senkrechten Seiten: das 1. und das 3. <em>gehe</em>.";
+      const n = m.filter((x) => istParam(x.args.n, "Höhe")).length;
+      if (n === 1) return "Eine senkrechte Seite benutzt die Höhe, die andere hat noch die feste 120. Darum schließen sich die Häuser nicht.";
+      if (n === 0) return "Noch sind alle Häuser 120 hoch. Zieh <em>Höhe</em> in die weißen Felder der senkrechten Seiten.";
+      return null;
+    }, ok: "✔ Die Definition rechnet jetzt mit der übergebenen Höhe." });
+
+  /* 5 · Detektiv */
+  B.create($("b5"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE([80, 120, 160]),
+    scripts: [HAUPT([80, 120, 160]), [["!def:hh"], ...SEITEN(H, 120, 40).map((b, i) => (i === 1 ? ["!move", Hl] : b))], WEITER()],
+    palette: [["param", "Höhe"]],
+    check(tr) {
+      const m = moves(defOf(tr, "hh"));
+      if (m[2] && !istParam(m[2].args.n, "Höhe")) return "Die zweite senkrechte Seite ist immer 120 lang – egal, was übergeben wird.";
+      return null;
+    }, ok: "✔ Fall gelöst: Beide senkrechten Seiten benutzen die Höhe." });
+  hints($("hints5"), [
+    "Das Hauptskript übergibt 80, 120 und 160. Richtig ist nur das Hochhaus mit 120.",
+    "Die Drohne fährt hoch (Höhe), nach rechts (40), wieder runter – aber wie weit? Schau ins zweite senkrechte <em>gehe</em>.",
+    "Lösung: Zieh <em>Höhe</em> in das dritte <em>gehe</em> der Definition, statt der festen 120.",
+  ]);
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Wie hoch wird dieses Hochhaus?", html: sm([["hh", 200]]) + sm([["def:hh"], ...SEITEN(H, H, 40)]), options: ["200", "40", "120"], right: 0,
+      miss: [null, "40 ist die Breite – sie steht fest in der Definition.", "120 war die alte feste Höhe. Jetzt zählt der übergebene Wert."],
+      why: "<em>Höhe</em> bekommt beim Aufruf den Wert 200." },
+    { q: "Welchen Wert hat <em>Höhe</em> beim <strong>zweiten</strong> Aufruf?", html: sm(["flag", ["hh", 50], ["call", "rücke weiter"], ["hh", 90]]), options: ["90", "50", "140"], right: 0,
+      miss: [null, "50 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert – jeder Aufruf hat seinen eigenen."],
+      why: "Jeder Aufruf übergibt seinen eigenen Wert: beim zweiten 90." },
+    { q: "Wo steht der Wert, mit dem die Teilmethode rechnen soll?", options: ["im weißen Feld des Aufrufs", "im Hut <em>Definiere …</em>", "in einer Variable mit dem Namen des Blocks"], right: 0,
+      miss: [null, "Im Hut steht nur der Name der Eingabe (<em>Höhe</em>), nicht der Wert.", "Eingaben sind keine Variablen. Der Wert kommt direkt aus dem Aufruf."],
+      why: "Der Aufruf übergibt den Wert, die Definition benutzt ihn über den rosa Block." },
+    { q: "In der Definition steht <em>gehe (120) er Schritt</em> statt <em>gehe (Höhe) er Schritt</em>. Was passiert bei <em>zeichne Hochhaus (60)</em>?",
+      options: ["Die Seite wird trotzdem 120 lang.", "Die Seite wird 60 lang.", "Scratch meldet einen Fehler."], right: 0,
+      miss: [null, "Die 60 kommt nur dort an, wo der rosa Block <em>Höhe</em> steht.", "Scratch meldet nichts – es benutzt einfach die feste Zahl."],
+      why: "Ohne den rosa Block in der Definition wird der übergebene Wert nicht benutzt." },
+  ]);
+
+  /* Plus · Breite */
+  const SOLLP = [[120, 40], [80, 80], [160, 60]];
+  B.create($("bplus"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE(SOLLP, 100),
+    scripts: [HAUPT(SOLLP, "!hh2"), [["!def:hh2"], ...SEITEN(Hl, Hl, 40, "!").map((b) => (b[0] === "!move" && b[1] === 40 ? ["move", 40] : b))], WEITER(100)],
+    palette: [["param", "Breite"]],
+    check(tr) {
+      const m = moves(defOf(tr, "hh2"));
+      const n = [m[1], m[3]].filter((x) => x && istParam(x.args.n, "Breite")).length;
+      if (n === 2) return null;
+      if (n === 1) return "Eine waagrechte Seite benutzt die Breite, die andere ist noch 40 lang.";
+      return "Die Breite gehört in die waagrechten Seiten: das 2. und das 4. <em>gehe</em>.";
+    }, ok: "✔ Zwei Eingaben, beliebig viele Häuser." });
+
+  /* Freiwillig · Vieleck */
+  const V0 = { x: -30, y: 120, dir: 90 };
+  const VIEL = (e, l) => [["pendown"], ["repeat", e, [["move", l], ["right", 360 / e]]]];
+  B.create($("bviel"), { mode: "frei", edit: false, ...DR, start: V0,
+    ziel: ["flag", ["clear"], ["goto", -30, 120], ["dir", 90], ...VIEL(6, 60), ...VIEL(3, 60), ...VIEL(4, 40)],
+    scripts: [["!flag", ["!clear"], ["!goto", -30, 120], ["!dir", 90], ["!vieleck", 6, 60], ["!vieleck", 3, 60], ["!vieleck", 4, 40]],
+      [["!def:vieleck"], ["!pendown"], ["!repeat", 4, [["!move", 50], ["!right", ["!div", 360, 4]]]]]],
+    palette: [["param", "Ecken"], ["param", "Länge"]],
+    check(tr) {
+      const d = alles([defOf(tr, "vieleck")]);
+      const rep = d.find((n) => n.op === "repeat"), mv = d.find((n) => n.op === "move"), dv = d.find((n) => n.op === "div");
+      if (!istParam(rep && rep.args.n, "Ecken")) return "Wie oft wiederholt die Schleife? So oft, wie das Vieleck Ecken hat.";
+      if (!istParam(mv && mv.args.n, "Länge")) return "Wie lang ist jede Seite? Das sagt die Eingabe <em>Länge</em>.";
+      if (!istParam(dv && dv.args.b, "Ecken")) return "Der Winkel: 360 geteilt durch die Zahl der Ecken.";
+      return null;
+    }, ok: "✔ Sechseck, Dreieck, Quadrat – ein einziger Block." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k9-03", after: "ueben", nr: "9.3" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

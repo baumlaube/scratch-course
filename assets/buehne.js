@@ -83,7 +83,23 @@
     von:      { cat: "sensing", rep: true, parts: [{ k: "a", d: "Kostümname", t: "dd", opts: "vonattr" }, "von", { k: "o", d: "Feld1", t: "dd", opts: "figuren" }] },
     define:   { cat: "myblocks", hat: true, parts: ["Definiere", { k: "p", d: "prüfe Antwort", t: "proto" }] },
     call:     { cat: "myblocks", parts: [{ k: "p", d: "prüfe Antwort", t: "name" }] },
+    // Klasse 9: Eingabe eines eigenen Blocks (rosa, rund) – nur in der Definition sinnvoll. Blöcke mit Eingaben: eigenerBlock()
+    param:    { cat: "myblocks", rep: true, parts: [{ k: "v", d: "", t: "name" }] },
   };
+  /** Eigener Block mit Eingaben (Klasse 9): eigenerBlock("hochhaus", "zeichne Hochhaus (Höhe)", {Höhe: 100})
+      → Aufruf ["hochhaus", 80] und Hut ["def:hochhaus"] („Definiere zeichne Hochhaus (Höhe)“). Eingaben in der Definition: ["param", "Höhe"]. */
+  function eigenerBlock(op, label, werte) {
+    const parts = [], params = [];
+    label.split(/(\([^)]*\))/).forEach((t) => {
+      if (!t.trim()) return;
+      const m = t.match(/^\((.*)\)$/);
+      if (m) { params.push(m[1]); parts.push({ k: m[1], d: werte && m[1] in werte ? werte[m[1]] : "" }); }
+      else parts.push(t.trim());
+    });
+    DEF[op] = { cat: "myblocks", call: op, params, parts };
+    DEF["def:" + op] = { cat: "myblocks", hat: true, define: op, parts: ["Definiere", { proto: parts }] };
+    return op;
+  }
   const KOSTUEME = [{ name: "Robo-a", pose: 0 }, { name: "Robo-b", pose: 1 }];
   const fieldsOf = (op) => DEF[op].parts.filter((p) => p && p.k);
 
@@ -211,6 +227,7 @@
       if (typeof p === "string") return `<span>${esc(p)}</span>`;
       if (p.flag) return FLAG;
       if (p.icon) return `<span class="sb-ico">${p.icon}</span>`;
+      if (p.proto) return `<span class="sb-proto">${p.proto.map((q) => (typeof q === "string" ? esc(q) : `<span class="sb-arg">${esc(q.k)}</span>`)).join(" ")}</span>`;
       const v = n.args[p.k];
       const gap = n.gaps && n.gaps[p.k];
       const editable = opt.edit === true || (opt.edit === "gaps" && gap);
@@ -287,6 +304,7 @@
     const a = v.args, A = () => val(s, a.a), Bv = () => val(s, a.b);
     switch (v.op) {
       case "var": return a.v in s.vars ? s.vars[a.v] : 0;
+      case "param": return s.frame && a.v in s.frame ? s.frame[a.v] : 0;
       case "xpos": return Math.round(s.x * 1e6) / 1e6;
       case "ypos": return Math.round(s.y * 1e6) / 1e6;
       case "richtung": return s.dir;
@@ -425,6 +443,23 @@
       if (++s.steps > s.limit) { s.halt = "limit"; return; }
       const d = DEF[n.op];
       if (d.hat) { yield { t: "hat", n }; continue; }
+      if (d.call) {                                     // eigener Block mit Eingaben: Werte ausrechnen, dann in die Definition
+        yield { t: "hat", n };
+        const def = s.defs && s.defs[d.call];
+        if (!def || (s.tiefe || 0) > 40) continue;
+        const frame = {};
+        d.params.forEach((k) => { frame[k] = val(s, n.args[k]); });
+        s.tiefe = (s.tiefe || 0) + 1;
+        const inner = exec(def.slice(1), s, th), outer = s.frame;
+        for (;;) {                                      // jede Ausführung sieht ihre eigenen Eingaben (auch bei mehreren Skripten)
+          s.frame = frame; const r = inner.next(); s.frame = outer;
+          if (r.done) break;
+          yield r.value;
+        }
+        s.tiefe--;
+        if (s.halt || th.end) return;
+        continue;
+      }
       switch (n.op) {
         case "repeat": {
           const k = Math.floor(isNode(n.args.n) ? zahl(val(s, n.args.n)) : num(n.args.n));
@@ -492,7 +527,7 @@
           return;
         default: {
           const from = { x: s.x, y: s.y, dir: s.dir };
-          if (n.op === "right" || n.op === "left") from.turn = (n.op === "right" ? 1 : -1) * (num(n.args.g) || 0);
+          if ((n.op === "right" || n.op === "left") && !isNode(n.args.g)) from.turn = (n.op === "right" ? 1 : -1) * (num(n.args.g) || 0);
           const wait = apply(s, n);
           yield { t: "block", n, from, wait };
         }
@@ -515,6 +550,7 @@
       if (Math.hypot(o.x - s.x, o.y - s.y) < R + o.r) {
         if (++o.hit >= 6) {            // kurz berührt lassen (6 Bilder = 0,2 s), dann ist er gefangen
           o.hit = 0; s.gefangen++;
+          if (s.welt.zaehler) s.vars[s.welt.zaehler] = zahl(s.vars[s.welt.zaehler]) + 1;   // wie das Skript der Zellen-Figur in Scratch
           if (o.fangen === "weg") o.weg = true;
           else {                         // springt an eine neue Stelle, nicht zu nah an Robo
             for (let i = 0; i < 20; i++) {
@@ -550,7 +586,11 @@
   /** Eigene Blöcke: Name → Skript „Definiere …“ */
   function setDefs(s, stacks) {
     s.defs = {};
-    stacks.forEach((st) => { const h = hatOf(st); if (h && h.op === "define") s.defs[h.args.p] = st; });
+    stacks.forEach((st) => {
+      const h = hatOf(st);
+      if (h && h.op === "define") s.defs[h.args.p] = st;
+      else if (h && DEF[h.op].define) s.defs[DEF[h.op].define] = st;
+    });
   }
 
   /** Ganzes Programm sofort durchrechnen (für Ziele und Prüfungen).
@@ -649,12 +689,26 @@
       : zeichen === "O" ? '<circle cx="40" cy="40" r="17" fill="none" stroke="#3d7cf5" stroke-width="8"/>' : "";
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="10" fill="#fffbea" stroke="#2b3a55" stroke-width="4"/>${z}</svg>`;
   }
+  /** Drohne (Klasse 9): Seitenansicht, Pose 0/1 = Rotoren in zwei Stellungen */
+  function drohneSVG(pose) {
+    const rotor = (cx) => pose
+      ? `<ellipse cx="${cx}" cy="18" rx="7" ry="3" fill="#7fe3ff"/><ellipse cx="${cx}" cy="18" rx="17" ry="3" fill="#7fe3ff" opacity=".35"/>`
+      : `<ellipse cx="${cx}" cy="18" rx="17" ry="2.8" fill="#7fe3ff" stroke="#1d6f8a" stroke-width="1"/>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+      <path d="M21 20 V31 M59 20 V31" stroke="#9aa8bd" stroke-width="4" stroke-linecap="round"/>${rotor(21)}${rotor(59)}
+      <circle cx="21" cy="19" r="3" fill="#2b3a55"/><circle cx="59" cy="19" r="3" fill="#2b3a55"/>
+      <rect x="9" y="29" width="62" height="24" rx="12" fill="#e4eaf3" stroke="#2b3a55" stroke-width="3"/>
+      <path d="M18 41 H50" stroke="#00b8d9" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="62" cy="41" r="6.5" fill="#2b3a55"/><circle cx="63.5" cy="39.5" r="2.4" fill="#7fe3ff"/>
+      <path d="M24 53 L19 63 M56 53 L61 63 M10 63 H30 M50 63 H70" stroke="#9aa8bd" stroke-width="4" stroke-linecap="round"/>
+    </svg>`;
+  }
   const roboImgs = {};
   function roboImg(k) {                                   // k: {pose, farbe} oder {art: "feld", zeichen} – Bilder werden einmal erzeugt
-    const key = k.art === "feld" ? "feld|" + (k.zeichen || "") : (k.pose || 0) + "|" + (k.farbe || "");
+    const key = k.art === "feld" ? "feld|" + (k.zeichen || "") : k.art === "drohne" ? "drohne|" + (k.pose || 0) : (k.pose || 0) + "|" + (k.farbe || "");
     if (!roboImgs[key]) {
       const img = new Image();
-      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(k.art === "feld" ? feldSVG(k.zeichen) : roboSVG(k.pose || 0, k.farbe));
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(k.art === "feld" ? feldSVG(k.zeichen) : k.art === "drohne" ? drohneSVG(k.pose || 0) : roboSVG(k.pose || 0, k.farbe));
       roboImgs[key] = img;
     }
     return roboImgs[key];
@@ -675,7 +729,7 @@
   function create(el, cfg) {
     cfg = Object.assign({ mode: "frei", edit: true, start: { x: 0, y: 0, dir: 90 }, palette: [], script: [] }, cfg);
     const pointer = { x: null, y: null };                 // Mauszeiger / Finger auf der Bühne
-    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [], figuren: cfg.figuren || {} };
+    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [], figuren: cfg.figuren || {}, zaehler: cfg.zaehler };
     const startStacks = () => { const st = cfg.scripts ? cfg.scripts.map(parseList) : [parseList(cfg.script)]; return st.length ? st : [[]]; };
     let stacks = startStacks();
     // Puzzle: die Ablage enthält genau die Blöcke, die verbaut werden sollen (jeder nur einmal)
@@ -684,7 +738,7 @@
     const editable = cfg.mode !== "lesen";
     const hasPalette = editable && (cfg.mode === "puzzle" || (cfg.palette && cfg.palette.length > 0));
     const editMode = cfg.mode === "puzzle" ? false : cfg.edit;
-    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, seed: cfg.seed }) : null;
+    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, zaehler: welt.zaehler, seed: cfg.seed }) : null;
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
@@ -730,12 +784,12 @@
       const dpr = Math.min(3, (window.devicePixelRatio || 1) * css / W);
       if (canvas.width !== Math.round(W * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = cfg.hintergrund || "#fff"; ctx.fillRect(0, 0, W, H);
       welt.felder.forEach(([x1, y1, x2, y2, c]) => {
         const [a, b] = P(Math.min(x1, x2), Math.max(y1, y2));
         ctx.fillStyle = FARBEN[c] || c; ctx.fillRect(a, b, Math.abs(x2 - x1), Math.abs(y2 - y1));
       });
-      ctx.strokeStyle = welt.felder.length ? "rgba(120,140,170,.16)" : "#eef1f5"; ctx.lineWidth = 1;
+      ctx.strokeStyle = cfg.hintergrund ? "rgba(255,255,255,.05)" : welt.felder.length ? "rgba(120,140,170,.16)" : "#eef1f5"; ctx.lineWidth = 1;
       for (let x = 0; x <= W; x += 40) { ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke(); }
       for (let y = 0; y <= H; y += 40) { ctx.beginPath(); ctx.moveTo(0, y + .5); ctx.lineTo(W, y + .5); ctx.stroke(); }
       if (cfg.koordinaten) {                                // x- und y-Achse mit Beschriftung
@@ -769,7 +823,8 @@
         ctx.restore();
       }
       // Variablen-Anzeige oben links (wie in Scratch)
-      let my = S.obj.some((o) => o.fangen) ? 46 : 8;
+      const zeigFang = S.obj.some((o) => o.fangen) && !welt.zaehler;   // mit Zähler-Variable zeigt die Variable den Stand
+      let my = zeigFang ? 46 : 8;
       Object.keys(S.vars).forEach((name) => {
         if (cfg.anzeige && !cfg.anzeige.includes(name)) return;
         const w0 = fmt(S.vars[name]);
@@ -785,11 +840,11 @@
       });
       if (figurEl) {
         const kn = kost.name;
-        figurEl.innerHTML = `<span><b>${T("Figur")}</b> Robo</span><span><b>x</b> ${Math.round(vis.x)}</span><span><b>y</b> ${Math.round(vis.y)}</span>`
+        figurEl.innerHTML = `<span><b>${T("Figur")}</b> ${esc(cfg.figurName || "Robo")}</span><span><b>x</b> ${Math.round(vis.x)}</span><span><b>y</b> ${Math.round(vis.y)}</span>`
           + `<span><b>${T("Richtung")}</b> ${Math.round(vis.dir)}</span><span><b>${T("Größe")}</b> ${Math.round(S.size)} %</span>`
           + `<span><b>${T("Kostüm")}</b> ${esc(kn)} (${vis.costume + 1})</span><span><b>${T("sichtbar")}</b> ${T(S.visible ? "ja" : "nein")}</span>`;
       }
-      if (S.obj.some((o) => o.fangen)) {
+      if (zeigFang) {
         const icon = S.obj.find((o) => o.fangen).art === "zelle" ? "⚡" : "★";
         const txt = `${icon} ${S.gefangen}`;
         ctx.font = "800 18px system-ui, sans-serif";
@@ -1141,7 +1196,11 @@
             if (n.op === "flag" && stacks.some(isFlagStack)) return;
             const free = stacks.find((st) => !hatOf(st));
             if (free) free.unshift(n); else stacks.push([n]);
-          } else stacks[stacks.length - 1].push(n);
+          } else {
+            // Aufruf eines eigenen Blocks gehört ins Hauptskript (mit ⚑), alles andere ans letzte Skript
+            const haupt = (n.op === "call" || dd.call) ? stacks.find(isFlagStack) : null;
+            (haupt || stacks[stacks.length - 1]).push(n);
+          }
           if (tray) tray = tray.filter((x) => x.id !== n.id);
           renderCode(); changed();
         }
@@ -1377,7 +1436,7 @@
       const flagStacks = stacks.filter(isFlagStack);
       if (!flagStacks.length) {
         await sleep(200, tok);
-        const keyHat = stacks.find((st) => hatOf(st) && hatOf(st).op !== "flag");
+        const keyHat = stacks.find((st) => hatOf(st) && ["key", "click"].includes(hatOf(st).op));
         finish(tok, keyHat
           ? (hatOf(keyHat).op === "key" ? "Dein Skript startet nicht mit der Flagge, sondern mit einer <b>Taste</b>. Drück die Taste – oder tipp unter der Bühne auf den Knopf."
             : `Dein Skript startet, wenn du <b>${cfg.figurName || "Robo"} antippst</b> (oder anklickst).`)
@@ -1417,7 +1476,7 @@
       api.last = tr;
       let res = S.errors.length ? "In einem Feld steht keine Zahl." : cfg.check ? cfg.check(tr, api) : null;
       if ((res === null || res === undefined) && S.halt === "limit") {
-        res = "Robo hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)";
+        res = `${cfg.figurName || "Robo"} hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)`;
       }
       if ((res === null || res === undefined) && target && run.anlass === "flag") {
         res = sameDrawing(tr.segs, target.segs) ? true : "Noch nicht ganz. Vergleich deine Linien mit der grauen Vorlage.";
@@ -1464,7 +1523,7 @@
       /** alles auf Anfang: Variablen, Attribute, Werte-Tabelle */
       reset: () => { stop(); resetStage(true); werteLeer(); },
       run: () => { stepMode = false; return start(); },
-      stop, simulate: () => simulateAll(stacks, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, seed: cfg.seed }),
+      stop, simulate: () => simulateAll(stacks, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, zaehler: welt.zaehler, seed: cfg.seed }),
       count: () => stacks.reduce((k, st) => k + count(st), 0),
       feedback: (msg, kind) => say(msg, kind),
       /** Taste drücken (wie Knopf oder Tastatur): taste("rechts") drückt kurz, taste("rechts", true/false) hält / lässt los */
@@ -1499,5 +1558,5 @@
     });
   });
 
-  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG };
+  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, eigenerBlock };
 })();
