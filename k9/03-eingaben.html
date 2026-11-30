@@ -280,15 +280,19 @@ document.addEventListener("DOMContentLoaded", () => {
       return null;
     }, ok: "✔ Die Definition rechnet jetzt mit der übergebenen Höhe." });
 
+  /** Fingerabdruck eines Skripts – zum Erkennen „noch nichts geändert“ (Detektiv: beim ersten Start nichts verraten) */
+  const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
   /* 5 · Detektiv */
-  B.create($("b5"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE([80, 120, 160]),
+  const b5 = B.create($("b5"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE([80, 120, 160]),
     scripts: [HAUPT([80, 120, 160]), [["!def:hh"], ...SEITEN(H, 120, 40).map((b, i) => (i === 1 ? ["!move", Hl] : b))], WEITER()],
     palette: [["param", "Höhe"]],
     check(tr) {
+      if (sig(tr.skripte) === sig5) return "Vergleich mit der grauen Vorlage: Welche Hochhäuser schließen sich nicht? Die Fragen unter der Bühne helfen dir beim Suchen.";
       const m = moves(defOf(tr, "hh"));
       if (m[2] && !istParam(m[2].args.n, "Höhe")) return "Die zweite senkrechte Seite ist immer 120 lang – egal, was übergeben wird.";
       return null;
     }, ok: "✔ Fall gelöst: Beide senkrechten Seiten benutzen die Höhe." });
+  const sig5 = sig(b5.scripts);
   hints($("hints5"), [
     "Das Hauptskript übergibt 80, 120 und 160. Richtig ist nur das Hochhaus mit 120.",
     "Die Drohne fährt hoch (Höhe), nach rechts (40), wieder runter – aber wie weit? Schau ins zweite senkrechte <em>gehe</em>.",

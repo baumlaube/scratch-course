@@ -318,14 +318,18 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Schau in die Testtabelle: In welcher Zeile passt <em>tatsächlich</em> nicht zu <em>erwartet</em>?";
     }, ok: "✔ Alle drei Fälle stimmen – auch der Grenzfall 16." });
 
+  /** Fingerabdruck eines Skripts – zum Erkennen „noch nichts geändert“ (Detektiv: beim ersten Start nichts verraten) */
+  const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
   /* C · Farbe */
-  B.create($("bC"), { mode: "frei", ...DR, felder: [[60, -180, 100, 180, "lila"], [200, -60, 240, 60, "gruen"]], start: { x: -200, y: 0, dir: 90 }, echtzeit: false,
+  const bC = B.create($("bC"), { mode: "frei", ...DR, felder: [[60, -180, 100, 180, "lila"], [200, -60, 240, 60, "gruen"]], start: { x: -200, y: 0, dir: 90 }, echtzeit: false,
     script: ["!flag", ["!goto", -200, 0], ["!until", ["color", "gruen"], [["!changex", 10]]]],
     check(tr) {
+      if (sig(tr.skripte) === sigC) return "Die Drohne fliegt durch die Wand. Lies das Skript genau: Warum hält sie nicht an?";
       const bis = alles(tr.skripte).find((n) => n.op === "until");
       if (tr.farbe("lila") && bis.args.b && bis.args.b.args.f === "lila") return true;
       return "Die Drohne fliegt weiter, bis sie <strong>grün</strong> berührt. Welche Farbe hat die Wand?";
     }, ok: "✔ Fall gelöst: Skript und Kulisse passen jetzt zusammen." });
+  const sigC = sig(bC.scripts);
   hints($("hintsC"), [
     "Lies die Bedingung von <em>wiederhole bis</em> genau: Welche Farbe steht im Sechseck?",
     "Die Schleife endet erst beim grünen Tor. An der lila Wand ist die Bedingung falsch – also fliegt die Drohne weiter.",

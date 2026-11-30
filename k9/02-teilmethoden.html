@@ -260,15 +260,19 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Vergleich mit der grauen Vorlage: Stehen die Hochhäuser an der richtigen Stelle?";
     }, ok: "✔ Vier Hochhäuser – das Hauptskript liest sich wie ein Plan. Ohne Teilmethoden wären es über 30 Blöcke." });
 
+  /** Fingerabdruck eines Skripts – zum Erkennen „noch nichts geändert“ (Detektiv: beim ersten Start nichts verraten) */
+  const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
   /* 4 · Detektiv: ein Fehler, drei falsche Hochhäuser */
-  B.create($("b4"), { mode: "frei", ...DR, start: S0, ziel: LANG,
+  const b4 = B.create($("b4"), { mode: "frei", ...DR, start: S0, ziel: LANG,
     scripts: [AUFRUFE(3), DEF_WEITER, [["!define", "zeichne Hochhaus"], ["pendown"], ["repeat", 2, [["move", 120], ["right", 90], ["move", 40], ["left", 90]]], ["penup"]]],
     palette: [["right", 90], ["left", 90]],
     check(tr) {
+      if (sig(tr.skripte) === sig4) return "Vergleich mit der grauen Vorlage: Was ist bei allen drei Hochhäusern falsch? Die Fragen unter der Bühne helfen dir beim Suchen.";
       const def = tr.skripte.find((st) => st[0] && st[0].args.p === "zeichne Hochhaus") || [];
       if (alles([def]).some((n) => n.op === "left")) return "In der Definition steht noch ein <em>drehe dich ↺</em>. Ein Rechteck dreht immer in dieselbe Richtung.";
       return null;
     }, ok: "✔ Eine Stelle repariert – alle drei Hochhäuser stimmen." });
+  const sig4 = sig(b4.scripts);
   hints($("hints4"), [
     "Alle drei Hochhäuser sehen gleich falsch aus. Der Fehler steckt also dort, wo alle drei herkommen: in der Definition.",
     "Für ein Rechteck dreht die Drohne viermal in dieselbe Richtung. Schau dir die Pfeile bei <em>drehe dich</em> an.",

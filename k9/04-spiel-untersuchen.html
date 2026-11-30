@@ -279,10 +279,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const WAENDE_KAPUTT = [["!def:hf_waende"],
     ["!if", ["!color", "lila"], [["changevar", "Energie", -1],
       ["!if", ["!eq", ["!var", "Energie"], 0], [["!say", "Game over", 2], ["!stop", "alles"]]]]]];
-  B.create($("b5"), H.config({ mode: "frei",
+  /** Fingerabdruck eines Skripts – zum Erkennen „noch nichts geändert“ (Detektiv: beim ersten Start nichts verraten) */
+  const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
+  const b5 = B.create($("b5"), H.config({ mode: "frei",
     scripts: [H.HAUPT(true), D.start, D.steuere, D.ziel, WAENDE_KAPUTT],
     palette: [["goto", -200, 0]],
     check(tr) {
+      if (sig(tr.skripte) === sig5) return tr.gestoppt ? "Game over. Wie schnell ist die Energie auf 0 gefallen? Schau auf die Anzeige oben links und spiel noch einmal." : null;
       const w = defOf(tr.skripte, "hf_waende");
       const wenn = w.find((n) => n.op === "if");
       const drin = wenn && wenn.body.some((n) => n.op === "goto");
@@ -292,6 +295,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       return tr.vars.Energie > 0 && tr.vars.Energie < 3 ? true : null;
     }, ok: "✔ Fall gelöst: Nach jeder Berührung geht es zurück zum Start – die Wand kostet genau 1 Energie." }));
+  const sig5 = sig(b5.scripts);
   hints($("hints5"), [
     "Die Energie fällt in einem Augenblick von 3 auf 0. Die Spielschleife läuft 30-mal pro Sekunde – und jedes Mal ist die Wand noch berührt.",
     "Im Original kommt die Drohne nach der Berührung zurück zum Start. Welcher Block macht das – und wo fehlt er?",
