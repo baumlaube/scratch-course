@@ -201,6 +201,9 @@ html.buehne-dragging, html.buehne-dragging * { cursor: grabbing !important; }
 /* ---------- Struktogramm (nur zum Ansehen) ---------- */
 .nsd { display: inline-block; min-width: 220px; border: 2px solid var(--text); font-size: 15px; background: var(--surface); margin: 8px 0; }
 .nsd-row { padding: 6px 12px; border-top: 2px solid var(--text); }
+/* Überschrift eines Struktogramms (Name des Hauptskripts oder der Teilmethode) */
+.nsd-titel { padding: 5px 12px; font-weight: 800; background: var(--surface-2); }
+.nsd > .nsd-titel + .nsd-row, .nsd > .nsd-titel + .nsd-loop { border-top: 2px solid var(--text); }
 /* Aufruf einer Teilmethode: Kasten mit senkrechten Doppellinien */
 .nsd-row.nsd-call { position: relative; padding-left: 24px; padding-right: 24px; }
 .nsd-row.nsd-call::before, .nsd-row.nsd-call::after { content: ""; position: absolute; top: 0; bottom: 0; border-left: 2px solid var(--text); }

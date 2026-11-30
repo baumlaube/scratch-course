@@ -23,7 +23,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
-<link rel="stylesheet" href="../assets/buehne.css?v=0f5e72c409">
+<link rel="stylesheet" href="../assets/buehne.css?v=f32837c64d">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k9-02-teilmethoden" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
@@ -98,7 +98,7 @@
 
   <section class="card" id="lern-3" data-tab="Zerlegen">
     <h2><span class="step-no">2</span> Zerlegen <span class="chip">7 Minuten</span></h2>
-    <p>Elif zerlegt Leons Skript in zwei Teilmethoden. Das Hauptskript ist schon fertig, ebenso <em>rücke weiter</em>.</p>
+    <p>Elif will, dass man Leons Skript auf einen Blick versteht: Jeder Teil bekommt einen Namen, der sagt, was er tut. Dafür zerlegt sie es in zwei Teilmethoden. Das Hauptskript ist schon fertig, ebenso <em>rücke weiter</em>.</p>
     <p>Bau die Definition von <em>zeichne Hochhaus</em>: Stift ein, das Rechteck (40 breit, 120 hoch), Stift aus. Die graue Vorlage zeigt das Ziel.</p>
     <div id="b2"></div>
   </section>
@@ -122,14 +122,31 @@
     <div id="hints4"></div>
   </section>
 
-  <section class="card" id="lern-6" data-tab="Teilmethoden">
-    <h2><span class="step-no">5</span> Teilmethoden <span class="chip">3 Minuten</span></h2>
-    <p class="rule"><strong>Zerlegen:</strong> Ein großes Programm wird in Teilmethoden aufgeteilt. Jede hat <strong>eine</strong> Aufgabe.<br>
-      Der Name sagt, was sie tut: ein Verb und was dazu gehört – <em>zeichne Hochhaus</em>, <em>prüfe Wände</em>.<br>
-      Das <strong>Hauptskript</strong> ruft die Teilmethoden auf und liest sich wie ein Plan.<br>
-      Ein Fehler in einer Teilmethode wirkt bei <strong>jedem</strong> Aufruf – die Reparatur auch.</p>
-    <p>Im Struktogramm ist ein Aufruf ein Kasten mit doppeltem Rand links und rechts. Die Teilmethode hat ihr eigenes Struktogramm.</p>
-    <div id="nsd5"></div>
+  <section class="card" id="lern-6" data-tab="Rückblick und Struktogramm">
+    <h2><span class="step-no">5</span> Rückblick und Struktogramm <span class="chip">5 Minuten</span></h2>
+    <p><strong>Rückblick:</strong> In Schritt 3 hast du vier Hochhäuser mit ein paar rosa Blöcken gebaut. Warum versteht man dein Hauptskript schneller als Leons langes Skript?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Weil es weniger Blöcke ausführt.</button>
+      <button type="button" class="choice">Weil die Namen sagen, was passiert – wie ein Plan.</button>
+      <button type="button" class="choice">Weil rosa Blöcke schneller laufen.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> In Schritt 4 hast du einen einzigen Block repariert – und alle drei Hochhäuser waren richtig. Warum?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Weil alle drei Aufrufe dieselbe Definition ausführen.</button>
+      <button type="button" class="choice">Weil Scratch den Fehler in den anderen Hochhäusern selbst repariert.</button>
+      <button type="button" class="choice">Weil nur das erste Hochhaus falsch war.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – das Struktogramm:</strong> Im Hauptskript ist jeder Aufruf ein Kasten mit <strong>doppeltem Rand</strong> links und rechts. Was darin passiert, steht nicht dort, sondern in einem <strong>eigenen Struktogramm</strong> mit dem Namen der Teilmethode als Überschrift.</p>
+    <div class="script-row" id="nsd5"></div>
+    <p><strong>Überleg:</strong> Leon will die Hochhäuser 160 hoch machen. In welchem Struktogramm ändert er etwas?</p>
+    <div class="choices" id="r3">
+      <button type="button" class="choice">im Hauptskript, bei jedem Kasten <em>zeichne Hochhaus</em></button>
+      <button type="button" class="choice">in beiden Struktogrammen</button>
+      <button type="button" class="choice">nur im Struktogramm <em>zeichne Hochhaus</em></button>
+    </div>
+    <p class="fb" id="fbr3"></p>
   </section>
 
   <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
@@ -177,6 +194,7 @@
       <li>Ein guter Name sagt, was die Teilmethode tut: Verb + was dazugehört.</li>
       <li>Das Hauptskript ruft die Teilmethoden auf und liest sich wie ein Plan.</li>
       <li>Ein Fehler in der Definition wirkt bei jedem Aufruf – repariert wird an einer Stelle.</li>
+      <li>Im Struktogramm ist ein Aufruf ein Kasten mit Doppelrand. Jede Teilmethode hat ein eigenes Struktogramm mit ihrem Namen als Überschrift.</li>
     </ul>
   </section>
 
@@ -279,11 +297,24 @@ document.addEventListener("DOMContentLoaded", () => {
     "Lösung: Zieh <em>drehe dich ↺ um 90 Grad</em> aus der Schleife zu den Blöcken und setz <em>drehe dich ↻ um 90 Grad</em> an seine Stelle.",
   ]);
 
-  /* 5 · Struktogramm mit Aufrufen */
+  /* 5 · Rückblick und Struktogramm */
+  pick($("r1"), { right: 1, fb: $("fbr1"),
+    miss: ["Scratch führt genau dieselben Blöcke aus – sie stehen nur in den Definitionen.", null, "Die Farbe sagt nur „Meine Blöcke“. Schneller wird nichts."],
+    why: "Du hast Leons Skript <strong>zerlegt</strong>: Jeder Teil ist jetzt eine <strong>Teilmethode</strong> mit einem Namen, der sagt, was sie tut. Das <strong>Hauptskript</strong> ruft sie nur noch auf – es liest sich wie ein Plan." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Scratch repariert nichts selbst. Der Fehler stand nur an einer Stelle.", "Alle drei waren schief – du hast es gesehen."],
+    why: "Was eine Teilmethode tut, steht nur einmal da: in ihrer <strong>Definition</strong>. Jeder <strong>Aufruf</strong> führt sie aus – mit dem Fehler, und nach der Reparatur ohne." });
   const row = (t, call) => `<div class="nsd-row${call ? " nsd-call" : ""}">${t}</div>`;
+  const loop = (kopf, inner) => `<div class="nsd-loop"><div class="nsd-head">${kopf}</div><div class="nsd-body">${inner}</div></div>`;
+  const titel = (t) => `<div class="nsd-titel">${t}</div>`;
   $("nsd5").innerHTML = `<div class="nsd" aria-label="Struktogramm Hauptskript: gehe zu x minus 200 y minus 140, setze Richtung auf 0, dann Aufrufe: zeichne Hochhaus, rücke weiter, zeichne Hochhaus, rücke weiter, zeichne Hochhaus.">`
-    + row("gehe zu x: -200 y: -140") + row("setze Richtung auf 0")
-    + row("zeichne Hochhaus", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus", 1) + "</div>";
+    + titel("Hauptskript") + row("gehe zu x: -200 y: -140") + row("setze Richtung auf 0")
+    + row("zeichne Hochhaus", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus", 1) + "</div>"
+    + `<div class="nsd" aria-label="Struktogramm der Teilmethode zeichne Hochhaus: schalte Stift ein, wiederhole 2-mal: gehe 120, drehe 90 Grad, gehe 40, drehe 90 Grad. Danach schalte Stift aus.">`
+    + titel("zeichne Hochhaus") + row("schalte Stift ein") + loop("wiederhole 2-mal", row("gehe 120") + row("drehe dich ↻ um 90") + row("gehe 40") + row("drehe dich ↻ um 90")) + row("schalte Stift aus") + "</div>";
+  pick($("r3"), { right: 2, fb: $("fbr3"),
+    miss: ["Im Hauptskript steht nur der Name. Die Höhe steht in der Teilmethode.", "Der Hauptplan bleibt gleich – es werden ja weiter drei Hochhäuser gezeichnet."],
+    why: "Nur bei <em>gehe 120</em> im Struktogramm der Teilmethode: Der Hauptplan bleibt, wie er ist." });
 
   /* Kurz-Check */
   quiz($("quiz"), [

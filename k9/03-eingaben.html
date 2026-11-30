@@ -23,7 +23,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
-<link rel="stylesheet" href="../assets/buehne.css?v=0f5e72c409">
+<link rel="stylesheet" href="../assets/buehne.css?v=f32837c64d">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k9-03-eingaben" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
@@ -136,13 +136,32 @@
     <div id="hints5"></div>
   </section>
 
-  <section class="card" id="lern-7" data-tab="Eingaben">
-    <h2><span class="step-no">6</span> Eingaben <span class="chip">3 Minuten</span></h2>
-    <p class="rule">Ein eigener Block kann <strong>Eingabefelder</strong> haben (Fachwort: Parameter).<br>
-      Beim <strong>Aufruf</strong> steht der Wert im weißen Feld: <em>zeichne Hochhaus (80)</em>.<br>
-      In der <strong>Definition</strong> steht statt der Zahl der rosa Block <em>Höhe</em>. Er hat bei jedem Aufruf den übergebenen Wert.<br>
-      So ersetzt <strong>ein</strong> Block viele fast gleiche Blöcke.</p>
-    <p>In Scratch: <em>Meine Blöcke</em> → <em>Neuer Block</em> → Name eingeben → <em>Eingabefeld hinzufügen</em> (Zahl oder Text) → die Eingabe benennen → <em>OK</em>.</p>
+  <section class="card" id="lern-7" data-tab="Rückblick und Struktogramm">
+    <h2><span class="step-no">6</span> Rückblick und Struktogramm <span class="chip">5 Minuten</span></h2>
+    <p><strong>Rückblick:</strong> In Schritt 3 hast du nur Zahlen in die Aufrufe geschrieben – an der Definition hast du nichts geändert. Woher wusste die Teilmethode, wie hoch das Hochhaus werden soll?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Sie hat sich die Höhe aus der grauen Vorlage geholt.</button>
+      <button type="button" class="choice">Der Aufruf hat die Zahl übergeben, und in der Definition steht dafür der rosa Block <em>Höhe</em>.</button>
+      <button type="button" class="choice">Scratch hat sich die Zahl vom letzten Mal gemerkt.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> In Schritt 5 war das Hochhaus mit 120 richtig – obwohl die Definition einen Fehler hatte. Warum gerade dieses?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Weil die feste Zahl in der Definition zufällig auch 120 war.</button>
+      <button type="button" class="choice">Weil das mittlere Hochhaus immer richtig ist.</button>
+      <button type="button" class="choice">Weil 120 die größte Höhe war.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – das Struktogramm:</strong> Im Hauptskript steht beim Aufruf der Wert: <em>zeichne Hochhaus (80)</em>. Die Überschrift der Teilmethode nennt die Eingabe: <em>zeichne Hochhaus (Höhe)</em>. Darunter steht <em>Höhe</em> überall dort, wo der Wert gebraucht wird.</p>
+    <div class="script-row" id="nsd6"></div>
+    <p><strong>Überleg:</strong> Leons Skyline hat jetzt Hochhäuser in 10 verschiedenen Höhen. Wie viele Struktogramme braucht er für die Teilmethode?</p>
+    <div class="choices" id="r3">
+      <button type="button" class="choice">10 – eins für jede Höhe</button>
+      <button type="button" class="choice">2 – eins für niedrige, eins für hohe</button>
+      <button type="button" class="choice">1 – die Höhe kommt aus dem Aufruf</button>
+    </div>
+    <p class="fb" id="fbr3"></p>
+    <p class="note">💡 In Scratch legst du die Eingabe so an: <em>Meine Blöcke</em> → <em>Neuer Block</em> → Name eingeben → <em>Eingabefeld hinzufügen</em> (Zahl oder Text) → die Eingabe benennen → <em>OK</em>.</p>
   </section>
 
   <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
@@ -185,6 +204,7 @@
       <li>Beim Aufruf wird ein Wert übergeben: <em>zeichne Hochhaus (80)</em>.</li>
       <li>In der Definition steht der rosa Block <em>Höhe</em> überall dort, wo der Wert gebraucht wird.</li>
       <li>Ein Block mit Eingabe ersetzt viele fast gleiche Blöcke.</li>
+      <li>Im Struktogramm steht der Wert beim Aufruf, die Eingabe in der Überschrift der Teilmethode. Testen mit mehreren Werten!</li>
     </ul>
   </section>
 
@@ -298,6 +318,24 @@ document.addEventListener("DOMContentLoaded", () => {
     "Die Drohne fährt hoch (Höhe), nach rechts (40), wieder runter – aber wie weit? Schau ins zweite senkrechte <em>gehe</em>.",
     "Lösung: Zieh <em>Höhe</em> in das dritte <em>gehe</em> der Definition, statt der festen 120.",
   ]);
+
+  /* 6 · Rückblick und Struktogramm */
+  pick($("r1"), { right: 1, fb: $("fbr1"),
+    miss: ["Die Vorlage ist nur zum Vergleichen da – das Programm kennt sie nicht.", null, "Jeder Aufruf hatte eine andere Höhe – da hilft kein Merken."],
+    why: "Der <strong>Aufruf</strong> übergibt den Wert an das <strong>Eingabefeld</strong> (Fachwort: Parameter). In der Definition steht dafür der rosa Block <em>Höhe</em>. Darum musstest du die Definition nicht anfassen." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Die Reihenfolge spielt keine Rolle – nur der übergebene Wert.", "Groß oder klein spielt keine Rolle."],
+    why: "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit <strong>mehreren</strong> verschiedenen Werten." });
+  const row = (x, call) => `<div class="nsd-row${call ? " nsd-call" : ""}">${x}</div>`;
+  const titel = (x) => `<div class="nsd-titel">${x}</div>`;
+  $("nsd6").innerHTML = `<div class="nsd" aria-label="Struktogramm Hauptskript: Aufrufe zeichne Hochhaus 80, rücke weiter, zeichne Hochhaus 160, rücke weiter, zeichne Hochhaus 120.">`
+    + titel("Hauptskript") + row("gehe zu x: -200 y: -140") + row("zeichne Hochhaus (80)", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus (160)", 1) + row("rücke weiter", 1) + row("zeichne Hochhaus (120)", 1) + "</div>"
+    + `<div class="nsd" aria-label="Struktogramm der Teilmethode zeichne Hochhaus mit Eingabe Höhe: Stift ein, gehe Höhe, drehe 90, gehe 40, drehe 90, gehe Höhe, drehe 90, gehe 40, drehe 90, Stift aus.">`
+    + titel("zeichne Hochhaus (Höhe)") + row("schalte Stift ein") + row("gehe <em>Höhe</em>") + row("drehe dich ↻ um 90") + row("gehe 40") + row("drehe dich ↻ um 90")
+    + row("gehe <em>Höhe</em>") + row("drehe dich ↻ um 90") + row("gehe 40") + row("drehe dich ↻ um 90") + row("schalte Stift aus") + "</div>";
+  pick($("r3"), { right: 2, fb: $("fbr3"),
+    miss: ["Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.", "Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar."],
+    why: "Ein Struktogramm für <em>zeichne Hochhaus (Höhe)</em>. Die 10 Höhen stehen in den Aufrufen im Hauptskript." });
 
   /* Kurz-Check */
   quiz($("quiz"), [
