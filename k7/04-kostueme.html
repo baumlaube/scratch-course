@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-04-kostueme" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -263,7 +263,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Schönes Tempo! Zwischen 0.1 und 0.5 Sekunden wirkt eine Animation flüssig." });
 
   /* 5 · Fehlerdetektiv: ohne warte */
-  B.create($("b5"), { mode: "frei", echtzeit: true, kostueme: K3, figur: true, start: { x: -180, y: 0, dir: 90 },
+  B.create($("b5"), { detektiv: true, mode: "frei", echtzeit: true, kostueme: K3, figur: true, start: { x: -180, y: 0, dir: 90 },
     script: ["!flag", ["!goto", -180, 0], ["!costumeto", "Robo-a"], ["!repeat", 36, [["!move", 10], ["!costume"]]]], palette: [["wait", 0.1]],
     check(tr) {
       const w = where(tr.script, "wait");

@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k8-09-tictactoe" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -335,7 +335,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Feld1, Feld5, Feld9: schräg von links oben nach rechts unten. Für alle 8 Reihen und beide Spieler wären das 16 solche Bedingungen – darum ist die Gewinnprüfung heute Plus." });
 
   /* 5 · Detektiv: Züge zählen zu viel */
-  const b5 = B.create($("b5"), Object.assign({ mode: "frei", edit: false, variablen: { Spieler: "X", "Züge": 0 },
+  const b5 = B.create($("b5"), Object.assign({ detektiv: "Schau genau hin: Was zeigt die Anzeige Züge? Die Fragen und Tipps unter dem Brett helfen dir beim Suchen.", mode: "frei", edit: false, variablen: { Spieler: "X", "Züge": 0 },
     scripts: [START, ["!click", ["changevar", "Züge", 1], ["!if", LEER, [...ZUG, ENDE9]]]],
     check: (tr) => (zuegeOk(tr.skripte) ? true : zuegeHinweis(tr)),
     ok: "✔ Fall gelöst! Jetzt zählt nur ein echter Zug." }, BUEHNE));

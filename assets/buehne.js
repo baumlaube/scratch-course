@@ -732,6 +732,12 @@
     const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [], figuren: cfg.figuren || {}, zaehler: cfg.zaehler };
     const startStacks = () => { const st = cfg.scripts ? cfg.scripts.map(parseList) : [parseList(cfg.script)]; return st.length ? st : [[]]; };
     let stacks = startStacks();
+    // Fehlerdetektiv (cfg.detektiv): Solange das Skript unverändert ist, verrät ein Hinweis nichts – erst beobachten, dann suchen
+    const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
+    const startSig = cfg.detektiv ? sig(stacks) : null;
+    const detektivText = () => (typeof cfg.detektiv === "string" ? cfg.detektiv
+      : `Schau genau hin: Was macht ${cfg.figurName || "Robo"} anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.`);
+    const neutral = (res) => (cfg.detektiv && typeof res === "string" && sig(stacks) === startSig ? detektivText() : res);
     // Puzzle: die Ablage enthält genau die Blöcke, die verbaut werden sollen (jeder nur einmal)
     let tray = cfg.mode === "puzzle" ? parseList(cfg.palette) : null;
     const startTray = () => (cfg.mode === "puzzle" ? parseList(cfg.palette) : null);
@@ -1435,7 +1441,7 @@
         tick(S); draw();
         if (run.forever && cfg.check) {
           const tr = trace(S, stacks); tr.live = true; tr.anlass = run.anlass;
-          const res = cfg.check(tr, api);
+          const res = neutral(cfg.check(tr, api));
           if (res === true) { api.last = tr; finish(tok, cfg.ok || "✔ Geschafft!", "ok", tr); }
           else if (typeof res === "string" && res !== run.hinweis) { run.hinweis = res; say(res, "hint"); }   // Spiel läuft weiter
         }
@@ -1504,7 +1510,7 @@
       if (!alive(tok)) return;
       const tr = trace(S, stacks); tr.anlass = run.anlass;
       api.last = tr;
-      let res = S.errors.length ? "In einem Feld steht keine Zahl." : cfg.check ? cfg.check(tr, api) : null;
+      let res = S.errors.length ? "In einem Feld steht keine Zahl." : cfg.check ? neutral(cfg.check(tr, api)) : null;
       if ((res === null || res === undefined) && S.halt === "limit") {
         res = `${cfg.figurName || "Robo"} hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)`;
       }

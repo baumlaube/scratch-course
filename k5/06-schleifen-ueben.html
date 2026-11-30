@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-06-schleifen-ueben" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -326,7 +326,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: ["Doch! Der Block steht in der Schleife und läuft 10 Runden. Schau mit 🐢 oder 👣 zu.", null,
       "Der Block steht in der Schleife. Er läuft in jeder Runde – also 10-mal."],
     why: "Der Computer ist sehr schnell. Ohne <em>warte</em> sind 10 Wechsel in einem Augenblick vorbei. Mit 🐢 siehst du sie." });
-  B.create($("b4"), { mode: "frei", edit: false, echtzeit: true, start: { x: 0, y: 0, dir: 90 },
+  B.create($("b4"), { detektiv: true, mode: "frei", edit: false, echtzeit: true, start: { x: 0, y: 0, dir: 90 },
     palette: [["wait", 0.5]],
     script: ["!flag", ["!repeat", 10, [["!costume"]]]],
     check(tr) {
@@ -356,7 +356,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 6 · Fehlerdetektiv: falsche Anzahl */
   const ZICK = ["flag", ["pendown"], ["repeat", 5, [["move", 40], ["right", 90], ["move", 40], ["left", 90]]]];
   const zStart = { x: -140, y: -30, dir: 45 };
-  B.create($("b6"), { mode: "frei", edit: true, start: zStart,
+  B.create($("b6"), { detektiv: true, mode: "frei", edit: true, start: zStart,
     script: ["!flag", "!pendown", ["!repeat", 3, [["!move", 40], ["!right", 90], ["!move", 40], ["!left", 90]]]],
     ziel: ZICK,
     check(tr) {

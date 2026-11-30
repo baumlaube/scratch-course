@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k8-05-raetsel" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -305,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["changevar", "Versuche", 1], ["setvar", "Versuche", 0]],
     check: zaehlerCheck, ok: "✔ Robo zählt mit! Wie wenige Versuche schaffst du?" });
 
-  B.create($("b5"), { mode: "frei", edit: false, variablen: V(), anzeige: ["Versuche"], wertetabelle: true, antwortKnoepfe: AUF, start: S0,
+  B.create($("b5"), { detektiv: true, mode: "frei", edit: false, variablen: V(), anzeige: ["Versuche"], wertetabelle: true, antwortKnoepfe: AUF, start: S0,
     script: ["!flag", ZUFALL, ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["setvar", "Versuche", 0], ["!ask", "Rate meine Zahl!"], ["!changevar", "Versuche", 1]]], ENDE],
     check: zaehlerCheck, ok: "✔ Fall gelöst! Der Zähler startet einmal – vor der Schleife." });
   hints($("hints5"), [

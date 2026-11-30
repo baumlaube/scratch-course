@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-07-projekt-fangspiel" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -312,7 +312,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Vier Richtungen! Die Steuerung ist fertig." });
 
   /* 4 · Fehlerdetektiv: falls … sonst als Steuerung */
-  B.create($("b4"), { mode: "frei", start: { x: -200, y: 0, dir: 90 }, objekte: [{ name: "Stern", x: 160, y: 0 }],
+  B.create($("b4"), { detektiv: true, mode: "frei", start: { x: -200, y: 0, dir: 90 }, objekte: [{ name: "Stern", x: 160, y: 0 }],
     script: S0([["ifelse", ["keypressed", "rechts"], [["changex", 5]], [["changex", -5]]]]),
     palette: [["if"], ["keypressed", "links"]],
     check(tr) {

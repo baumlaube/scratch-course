@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k8-02-eva" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -280,7 +280,7 @@ document.addEventListener("DOMContentLoaded", () => {
     check: bot, ok: "✔ Dein erster Bot! Eingabe: frage. Verarbeitung: verbinde. Ausgabe: sage." });
 
   /* 4 · Detektiv: Ausgabe vor Eingabe */
-  B.create($("b4"), { mode: "frei", edit: false, start: S0,
+  B.create($("b4"), { detektiv: true, mode: "frei", edit: false, start: S0,
     script: ["!flag", ["say", ["!join", "Hallo ", ["!answer"]], 2], ["ask", "Wie heißt du?"]],
     check: (tr) => (bot(tr) === true ? true : pos(tr, "say") < pos(tr, "ask")
       ? "Robo sagt „Hallo“ ohne Namen – und fragt erst danach. Die Antwort kommt zu spät." : bot(tr)),

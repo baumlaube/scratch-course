@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-05-wiederhole-bis" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -305,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Gefunden! Robo hat nach jeder Runde gefragt: Berühre ich den Stern?" });
 
   /* 5 · Fehlerdetektiv: nie wahr / sofort wahr */
-  B.create($("b5a"), { mode: "frei", echtzeit: true, limit: 300, start: { x: -200, y: 0, dir: 90 }, felder: [[120, -180, 200, 180, "gruen"]],
+  B.create($("b5a"), { detektiv: true, mode: "frei", echtzeit: true, limit: 300, start: { x: -200, y: 0, dir: 90 }, felder: [[120, -180, 200, 180, "gruen"]],
     script: ["!flag", ["!until", ["!color", "rot"], [["!move", 10]]], ["!say", "Wiese!", 2]],
     check(tr) {
       if (tr.endlos) return "Robo läuft und läuft – die Schleife hört nie auf. Gibt es auf der Bühne überhaupt die Farbe aus dem Sechseck?";
@@ -314,7 +314,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return "Noch nicht. Schau mit 👣 zu.";
     },
     ok: "✔ Fall A gelöst! Rot gab es nicht – die Bedingung war <strong>nie</strong> wahr. Mit Grün hört die Schleife an der Wiese auf." });
-  B.create($("b5b"), { mode: "frei", echtzeit: true, limit: 300, start: { x: -180, y: 0, dir: 90 },
+  B.create($("b5b"), { detektiv: true, mode: "frei", echtzeit: true, limit: 300, start: { x: -180, y: 0, dir: 90 },
     felder: [[-220, -40, -140, 40, "rot"], [120, -180, 240, 180, "blau"]],
     script: ["!flag", ["!until", ["!color", "rot"], [["!move", 10]]], ["!say", "See!", 2]],
     check(tr) {

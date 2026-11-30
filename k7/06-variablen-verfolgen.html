@@ -27,7 +27,7 @@
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k7-06-variablen-verfolgen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=0013d6ed05"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
 </head>
 <body>
 
@@ -309,7 +309,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ „Punkte: 7“ – ein Text und ein Zahlenwert, verbunden zu einem Text." });
 
   /* 5 · Fehlerdetektiv: setze in der Schleife */
-  B.create($("b5"), { mode: "frei", wertetabelle: true, variablen: { Sterne: 0 }, start: { x: 0, y: 0, dir: 90 },
+  B.create($("b5"), { detektiv: true, mode: "frei", wertetabelle: true, variablen: { Sterne: 0 }, start: { x: 0, y: 0, dir: 90 },
     script: ["!flag", ["!repeat", 5, [["setvar", "Sterne", 0], ["!changevar", "Sterne", 1], ["!say", ["!var", "Sterne"], 0.5]]]],
     check(tr) {
       const w = where(tr.script, "setvar");
