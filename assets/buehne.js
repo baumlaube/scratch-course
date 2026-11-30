@@ -1132,12 +1132,16 @@
       document.documentElement.classList.add("buehne-dragging");
       stop(); resetStage();
     }
-    function nearest(x, y) {
+    /** Nächste Einfügestelle. x/y = linke obere Ecke des gezogenen Blocks (wie Scratch), px/py = Zeiger.
+        Ob man über dem Skript ist, entscheidet der Zeiger – sonst zählt bei breiten, rechts gepackten Blöcken die Kante weit links.
+        Bei Stapel-Stellen zählt vor allem die Höhe; der waagrechte Abstand nur begrenzt (fürs Einrücken in Schleifen). */
+    function nearest(x, y, px, py) {
       const r = scr.getBoundingClientRect();
-      if (x < r.left - 30 || x > r.right + 30 || y < r.top - 30 || y > r.bottom + 60) return null;
+      if (px === undefined) { px = x; py = y; }
+      if (px < r.left - 30 || px > r.right + 30 || py < r.top - 30 || py > r.bottom + 60) return null;
       let best = null, bd = Infinity;
       drag.slots.forEach((s) => {
-        const dist = s.bool ? Math.hypot(x - s.x, y - s.y) : Math.hypot((x - s.x) * 0.8, y - s.y);
+        const dist = s.bool ? Math.hypot(x - s.x, y - s.y) : Math.abs(y - s.y) + 0.5 * Math.min(Math.abs(x - s.x), 80);
         if (dist < bd) { bd = dist; best = s; }
       });
       if (best && best.bool && bd > 70) return null;      // Sechseck nur in die Nähe eines Sechseck-Felds
@@ -1153,7 +1157,7 @@
       const gx = ev.clientX - drag.dx, gy = ev.clientY - drag.dy;
       drag.ghost.style.transform = `translate(${gx}px, ${gy}px)`;
       const isBool = DEF[drag.node.op].bool || DEF[drag.node.op].rep;
-      const s = isBool ? nearest(gx + 4, gy + drag.ghost.offsetHeight / 2) : nearest(gx + 8, gy + 6);
+      const s = isBool ? nearest(gx + 4, gy + drag.ghost.offsetHeight / 2, ev.clientX, ev.clientY) : nearest(gx + 8, gy + 6, ev.clientX, ev.clientY);
       if (drag.slot && drag.slot.el) drag.slot.el.classList.remove("sb-slot-hi");
       drag.slot = s;
       if (s && s.bool) { s.el.classList.add("sb-slot-hi"); drag.mark.style.display = "none"; }
