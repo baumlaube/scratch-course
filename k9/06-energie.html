@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energie und Wände · Scratch-Kurs Klasse 9</title>
+<meta name="description" content="Lektion 6 im Scratch-Lernpfad Klasse 9: Die Wände bekommen eine Folge. starte Spiel setzt die Startwerte, prüfe Wände zieht Energie ab und beendet das Spiel bei 0 – dazu der erste Testfall.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k9/06-energie.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k9/06-energie.html">
+<meta property="og:title" content="Energie und Wände · Scratch-Kurs Klasse 9">
+<meta property="og:description" content="Lektion 6 im Scratch-Lernpfad Klasse 9: Die Wände bekommen eine Folge. starte Spiel setzt die Startwerte, prüfe Wände zieht Energie ab und beendet das Spiel bei 0 – dazu der erste Testfall.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=f32837c64d">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-06-energie" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
+<script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 9">
+    <strong class="t">Klasse 9:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-teilmethoden.html" title="2 · Ordnung im Code">2</a></li>
+      <li class="done"><a href="03-eingaben.html" title="3 · Blöcke mit Eingaben">3</a></li>
+      <li class="done"><a href="04-spiel-untersuchen.html" title="4 · Das fertige Spiel untersuchen">4</a></li>
+      <li class="done"><a href="05-meine-hoehle.html" title="5 · Meine Höhle, meine Drohne">5</a></li>
+      <li class="now"><span title="6 · Energie und Wände" aria-current="step">6</span></li>
+      <li class="done"><a href="07-zellen-tor.html" title="7 · Zellen, Tor, Spielende">7</a></li>
+      <li class="done"><a href="08-testen.html" title="8 · Testen und verbessern">8</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Energie und Wände</h1>
+    <div class="meta">
+      <span class="chip">Klasse 9 · Lektion 6</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Noch fliegt deine Drohne durch die Wände, als wären sie Luft. Heute bekommen die Wände eine Folge: Jede Berührung kostet Energie, bei null ist das Spiel vorbei. Dafür füllst du zwei Platzhalter: <em>starte Spiel</em> setzt die Startwerte, <em>prüfe Wände</em> passt auf die Wände auf. Zum Schluss jagst du einen Fehler, der in echten Projekten ständig vorkommt, und schreibst deine ersten Testfälle.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">der Startwert <small>die Startwerte</small></th><td>Der Wert, mit dem eine Variable bei jedem Spielstart beginnt, z. B. Energie 3.</td></tr>
+      <tr><th class="wort">die Kollision <small>die Kollisionen</small></th><td>Wort aus der Spieleentwicklung: Die Figur berührt ein Hindernis. In Scratch: <em>wird Farbe ◼ berührt?</em></td></tr>
+      <tr><th class="wort">die Pipette <small>die Pipetten</small></th><td>Werkzeug im Farbfeld: Du tippst auf eine Stelle im Bild, und genau diese Farbe wird übernommen.</td></tr>
+      <tr><th class="wort">der Testfall <small>die Testfälle</small></th><td>Was du tust – und was dann passieren muss.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Startwerte">
+    <h2><span class="step-no">1</span> Startwerte <span class="chip">5 Minuten</span></h2>
+    <p><strong>Überleg:</strong> Du verlierst, die Energie steht auf 0. Du klickst wieder auf ⚑. Niemand setzt die Energie zurück. Was passiert?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Scratch setzt alle Variablen von selbst auf den Anfang.</button>
+      <button type="button" class="choice">Die Drohne startet automatisch mit 3 Energie.</button>
+      <button type="button" class="choice">Die Energie bleibt 0 – das neue Spiel beginnt kaputt.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="teil1" hidden>
+      <p>Hier steht die Energie noch auf 0 vom letzten Spiel. <em>prüfe Wände</em> ist schon fertig. Füll <em>starte Spiel</em>: Energie auf 3, Drohne an den Start. Dann starte und flieg gegen eine Wand.</p>
+      <div id="b1"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Wand berührt">
+    <h2><span class="step-no">2</span> Wand berührt <span class="chip">5 Minuten</span></h2>
+    <p>Jetzt füllst du <em>prüfe Wände</em>. Bei einer Berührung mit Lila: 1 Energie weg und zurück an den Start. Bau die Teilmethode aus den drei Blöcken und flieg gegen eine Wand.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Game over">
+    <h2><span class="step-no">3</span> Game over <span class="chip">5 Minuten</span></h2>
+    <p>Bei 0 Energie soll das Spiel enden. Der Block dafür ist fertig – aber wohin gehört er? Zieh ihn an die richtige Stelle in <em>prüfe Wände</em> und spiel, bis „Game over“ kommt.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="In Scratch: Energie" data-wait="Bau Energie und Wände in Scratch, dann tipp auf „Fertig“.">
+    <h2><span class="step-no">4</span> In Scratch: Energie und Wände <span class="chip">7 Minuten</span></h2>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a> Dein Projekt: <em>Datei → Von deinem Computer hochladen</em>.</p>
+    <ol class="howto">
+      <li><em>Variablen</em> → <em>Neue Variable</em> → Name „Energie“, <strong>Für alle Figuren</strong> → <em>OK</em>.</li>
+      <li>Füll <em>Definiere starte Spiel</em> wie in Schritt 1.</li>
+      <li>Füll <em>Definiere prüfe Wände</em> wie in Schritt 2 und 3. Bei <em>wird Farbe ◼ berührt?</em> tippst du auf das Farbfeld, dann auf die <strong>Pipette</strong> und dann auf eine Wand deiner Höhle.</li>
+      <li>Test: dreimal gegen eine Wand. Erst beim dritten Mal kommt „Game over“. Dann speichern.</li>
+    </ol>
+    <p><button type="button" class="btn" id="fertig4">✓ Fertig: Bei mir kommt Game over beim dritten Treffer</button></p>
+    <p class="fb" id="fbf4"></p>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Das Tor tut weh <span class="chip">5 Minuten</span></h2>
+    <p>Kai hat die Teilmethoden genauso gebaut wie du. Trotzdem stimmt bei ihm etwas nicht. Spiel sein Spiel und beobachte.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Flieg gegen eine Wand. Was passiert mit der Energie?</li>
+      <li>Flieg ins grüne Tor. Was passiert jetzt mit der Energie?</li>
+      <li>Welche Teilmethode ist zuständig – und nach welcher Farbe fragt sie?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Rückblick und Testfälle">
+    <h2><span class="step-no">6</span> Rückblick und Testfälle <span class="chip">3 Minuten</span></h2>
+    <p><strong>Rückblick:</strong> In Schritt 3 gehört das Game-over-<em>falls</em> <strong>hinter</strong> <em>ändere Energie um -1</em>. Warum?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Erst abziehen, dann prüfen – sonst wird die 0 erst bei der nächsten Berührung bemerkt.</button>
+      <button type="button" class="choice">Scratch führt Blöcke von unten nach oben aus.</button>
+      <button type="button" class="choice">Die Reihenfolge ist egal, Hauptsache, es steht in <em>prüfe Wände</em>.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> In Schritt 1 kam ohne Startwert nie „Game over“, egal wie oft du gegen die Wand geflogen bist. Warum?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Weil die Wand nur einmal zählt.</button>
+      <button type="button" class="choice">Die Energie fing bei 0 an und fiel auf -1, -2 … – die Frage „Energie = 0?“ traf nie zu.</button>
+      <button type="button" class="choice">Weil <em>prüfe Wände</em> noch leer war.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – Testfälle:</strong> Profis testen nicht „irgendwie“, sondern nach Testfällen: Was tue ich – und was muss dann passieren? Kai hatte diese zwei:</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th>Ich tue …</th><th>Erwartet</th></tr>
+      <tr><td>einmal gegen eine Wand fliegen</td><td>Energie 2, Drohne am Start</td></tr>
+      <tr><td>dreimal gegen eine Wand fliegen</td><td>beim dritten Mal „Game over“, alles stoppt</td></tr>
+    </table></div>
+    <p>Mit seinem Fehler aus Schritt 5 wären beide Tests durchgefallen. Aber angenommen, er hätte nur das Tor falsch gemalt – in Lila. Welcher Testfall fehlt in der Liste, damit auch das auffällt?</p>
+    <div class="choices" id="predT">
+      <button type="button" class="choice">viermal gegen eine Wand fliegen – erwartet: Game over</button>
+      <button type="button" class="choice">das Spiel starten – erwartet: Energie 3</button>
+      <button type="button" class="choice">ins Tor fliegen – erwartet: Energie bleibt gleich</button>
+    </div>
+    <p class="fb" id="fbT"></p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Pflicht · Stand nach 9.6" data-stufe="pflicht">
+    <h3><span class="badge basis">Pflicht</span> Dein Spiel nach dieser Stunde</h3>
+    <p>Teste dein Projekt in Scratch mit diesen Testfällen:</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th>Ich tue …</th><th>Erwartet</th></tr>
+      <tr><td>⚑ klicken</td><td>Energie 3, Drohne links am Start</td></tr>
+      <tr><td>einmal gegen eine Wand fliegen</td><td>Energie 2, Drohne am Start</td></tr>
+      <tr><td>dreimal gegen eine Wand fliegen</td><td>beim dritten Mal „Game over“, alles stoppt</td></tr>
+      <tr><td>nach Game over wieder ⚑</td><td>Energie wieder 3</td></tr>
+      <tr><td>ins Tor fliegen</td><td>Energie bleibt gleich</td></tr>
+    </table></div>
+    <p>Alles bestanden? Dann speichern: <em>Datei → Auf deinem Computer speichern</em>.</p>
+    <p class="note">💡 Gefehlt oder Datei weg? Stand nach dieser Stunde: <a href="../downloads/Hoehlenflug-Teil2.sb3" download>⬇ Hoehlenflug-Teil2.sb3</a> (in Scratch: <em>Datei → Von deinem Computer hochladen</em>).</p>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Treffer zeigen" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Treffer sichtbar machen <span class="chip">für Schnelle</span></h3>
+    <p>In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken: verstecken, kurz warten, zeigen, kurz warten. Bau es in <em>prüfe Wände</em> ein und flieg gegen eine Wand.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Lava" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Lava kostet doppelt</h3>
+    <p>Elif malt in ihre Höhle orange Lava. Lava kostet 2 Energie: ein zweites <em>falls</em> mit <em>wird Farbe orange berührt?</em> und <em>ändere Energie um -2</em>. <strong>Überleg:</strong> Die Drohne hat noch 1 Energie und fliegt in die Lava. Was passiert mit „falls Energie = 0“?</p>
+    <div class="choices" id="predL">
+      <button type="button" class="choice">Game over – wie immer.</button>
+      <button type="button" class="choice">Die Energie wird -1. „Energie = 0“ trifft nie zu, das Spiel läuft ewig weiter.</button>
+      <button type="button" class="choice">Scratch hält die Energie automatisch bei 0 an.</button>
+    </div>
+    <p class="fb" id="fbL"></p>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Variablen behalten ihren Wert, auch nach dem Stopp. Darum setzt <em>starte Spiel</em> bei jedem Start die <strong>Startwerte</strong>.</li>
+      <li><em>prüfe Wände</em>: bei Lila 1 Energie weg, zurück zum Start, dann prüfen, ob die Energie 0 ist.</li>
+      <li>Erst ändern, dann prüfen – sonst kommt das Ende eine Runde zu spät.</li>
+      <li>Farben in Scratch mit der Pipette wählen. Ein etwas anderes Lila ist für das Spiel Luft.</li>
+      <li>Ein <strong>Testfall</strong>: was ich tue – und was dann passieren muss. Auch das, was <strong>nicht</strong> passieren darf.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Verlieren geht jetzt – gewinnen noch nicht. Nächste Stunde kommen die Energiezellen und das Tor: <a href="07-zellen-tor.html"><strong>Lektion 7: Zellen, Tor, Spielende</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Stand nach dieser Stunde (Variable Energie, <em>starte Spiel</em> und <em>prüfe Wände</em> gefüllt): <a href="../downloads/Hoehlenflug-Teil2.sb3" download>Hoehlenflug-Teil2.sb3</a>. Wer Lektion 5 verpasst hat, steigt mit <a href="../downloads/Hoehlenflug-Teil1.sb3" download>Hoehlenflug-Teil1.sb3</a> ein. Häufigster Fehler in Scratch: Die Farbe im Block wurde von Hand gewählt statt mit der Pipette – dann reagiert die Wand nicht.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne, H = window.Hoehlenflug;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+  const defOf = (sk, op) => sk.find((st) => st[0] && st[0].op === "def:" + op) || [];
+  const D = H.defs(true);
+  const LEER = (op) => [["!def:" + op]];
+  /** Stand dieser Stunde: Energie, noch keine Zellen */
+  const OHNE_ZELLEN = { objekte: [], zaehler: null, anzeige: ["Energie"] };
+  const START = [["!def:hf_start"], ["!setvar", "Energie", 3], ["!goto", -200, 0]];
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Das Hauptskript ruft <em>prüfe Wände</em> auf, die Definition ist leer. Was passiert an einer Wand?", options: ["Nichts – die Drohne fliegt durch.", "Scratch meldet einen Fehler.", "Das Spiel stoppt."], right: 0,
+      miss: [null, "Eine leere Teilmethode ist erlaubt.", "Gestoppt wird nur mit <em>stoppe alles</em> – und das steht noch nirgends."],
+      why: "Ein Platzhalter tut nichts. Heute füllst du ihn." },
+    { q: "Die Drohne fliegt bei ▼ nach <strong>oben</strong>. Was steht im <em>falls</em> für unten?", options: ["ändere y um (Tempo)", "ändere y um ((Tempo) * (-1))", "ändere x um (Tempo)"], right: 0,
+      miss: [null, "Damit fliegt sie richtig nach unten.", "Dann flöge sie bei ▼ nach rechts."],
+      why: "Nach unten muss y kleiner werden – mit <em>(Tempo) * (-1)</em>." },
+  ]);
+
+  /* 1 · Startwerte */
+  pick($("pred1"), { right: 2, fb: $("fb1"),
+    miss: ["Scratch setzt Variablen nicht zurück. Sie behalten ihren Wert, bis ein Block ihn ändert.", "Woher sollte Scratch die 3 kennen? Das muss ein Block sagen."],
+    why: "Variablen behalten ihren Wert – auch nach dem Stopp. Darum braucht jedes Spiel am Anfang <strong>Startwerte</strong>.",
+    onDone: () => { $("teil1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
+  const b1 = B.create($("b1"), H.config({ mode: "frei", ...OHNE_ZELLEN, variablen: { Energie: 0 },
+    scripts: [H.HAUPT(true), LEER("hf_start"), D.steuere, D.waende, LEER("hf_ziel")],
+    palette: [["setvar", "Energie", 3], ["changevar", "Energie", 3], ["goto", -200, 0]],
+    check(tr) {
+      const st = defOf(tr.skripte, "hf_start");
+      if (st.some((n) => n.op === "changevar")) return "<em>ändere</em> rechnet nur dazu: Aus 0 wird 3, aus 1 aber 4. Startwerte setzt man mit <em>setze</em>.";
+      const andersWo = alles(tr.skripte.filter((s) => s !== st)).some((n) => n.op === "setvar" && n.args.v === "Energie" && !n.lock);
+      if (andersWo) return "<em>setze Energie auf 3</em> gehört in <em>starte Spiel</em> – dort stehen die Startwerte.";
+      const hatSetze = st.some((n) => n.op === "setvar" && n.args.v === "Energie" && Number(n.args.n) === 3);
+      const hatGehe = st.some((n) => n.op === "goto");
+      if (hatSetze && hatGehe) return true;
+      if (hatSetze) return "Die Energie stimmt. Es fehlt noch der Startort: <em>gehe zu x: -200 y: 0</em>. In Scratch bleibt die Drohne nach ⚑ sonst dort, wo sie zuletzt war.";
+      if (tr.vars.Energie < 0) return "Die Energie ist unter 0 gefallen – und kein Game over. Sie hat nie bei 3 angefangen.";
+      return null;
+    }, ok: "✔ Jedes Spiel beginnt jetzt mit 3 Energie am Start." }));
+
+  /* 2 · Wand berührt */
+  const wennLila = (sk) => defOf(sk, "hf_waende").find((n) => n.op === "if" && n.args.b && n.args.b.op === "color");
+  B.create($("b2"), H.config({ mode: "puzzle", ...OHNE_ZELLEN,
+    scripts: [H.HAUPT(true), START, D.steuere, LEER("hf_waende"), LEER("hf_ziel")],
+    palette: [["if", ["color", "lila"], []], ["changevar", "Energie", -1], ["goto", -200, 0]],
+    check(tr) {
+      const w = defOf(tr.skripte, "hf_waende"), f = wennLila(tr.skripte);
+      const drin = f ? f.body.map((n) => n.op) : [];
+      if (w.some((n) => n.op === "changevar")) return "<em>ändere Energie</em> steht außerhalb des <em>falls</em>. Dann kostet jedes Bild Energie – auch ohne Wand.";
+      if (drin.includes("changevar") && !drin.includes("goto") && tr.vars.Energie <= 0) return "Die Energie ist in einem Augenblick weg: Die Drohne bleibt in der Wand stecken, und jedes Bild kostet wieder 1.";
+      if (drin.includes("changevar") && drin.includes("goto")) return tr.vars.Energie < 3 ? true : "Eingebaut. Flieg jetzt gegen eine Wand.";
+      return null;
+    }, ok: "✔ Eine Berührung kostet genau 1 Energie, und die Drohne startet neu." }));
+
+  /* 3 · Game over */
+  const GAME_OVER = ["if", ["eq", ["var", "Energie"], 0], [["say", "Game over", 2], ["stop", "alles"]]];
+  B.create($("b3"), H.config({ mode: "puzzle", ...OHNE_ZELLEN,
+    scripts: [H.HAUPT(true), START, D.steuere, [["!def:hf_waende"], ["!if", ["!color", "lila"], [["!changevar", "Energie", -1], ["!goto", -200, 0]]]], LEER("hf_ziel")],
+    palette: [GAME_OVER],
+    check(tr) {
+      const go = alles(tr.skripte).find((n) => n.op === "if" && n.args.b && n.args.b.op === "eq");
+      if (!go) return null;
+      if (!alles([defOf(tr.skripte, "hf_waende")]).includes(go)) return "Game over hat mit den Wänden zu tun – der Block gehört in <em>prüfe Wände</em>.";
+      const f = wennLila(tr.skripte);
+      if (f) {
+        const i = f.body.indexOf(go), j = f.body.findIndex((n) => n.op === "changevar");
+        if (i >= 0 && i < j) return "Die Frage kommt <strong>vor</strong> dem Abziehen. Bei der dritten Berührung steht dort noch 1 – Game over käme erst bei der vierten. Zieh den Block unter <em>ändere Energie um -1</em>.";
+      }
+      return tr.gestoppt && tr.vars.Energie === 0 ? true : null;
+    }, ok: "✔ Game over genau beim dritten Treffer." }));
+
+  /* 4 · In Scratch */
+  $("fertig4").addEventListener("click", () => {
+    $("fbf4").textContent = "Gut. Gespeichert? Dann weiter zu Kais Spiel.";
+    window.Register.done("lern-5");
+  });
+
+  /* 5 · Detektiv: Farbe vertauscht */
+  B.create($("b5"), H.config({ mode: "frei", ...OHNE_ZELLEN, detektiv: "Schau genau hin: Was passiert an den Wänden, was am Tor? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    scripts: [H.HAUPT(true), START, D.steuere,
+      [["!def:hf_waende"], ["!if", ["color", "gruen"], [["!changevar", "Energie", -1], ["!goto", -200, 0],
+        ["!if", ["!eq", ["!var", "Energie"], 0], [["!say", "Game over", 2], ["!stop", "alles"]]]]]], D.ziel],
+    palette: [["color", "lila"]],
+    check(tr) {
+      const f = defOf(tr.skripte, "hf_waende").find((n) => n.op === "if");
+      const b = f && f.args.b;
+      if (!b) return "Das Sechseck-Feld in <em>prüfe Wände</em> ist leer. Welche Farbe haben die Wände?";
+      if (b.op === "color" && b.args.f === "lila") return tr.vars.Energie < 3 ? true : "Richtige Farbe. Teste: Flieg gegen eine Wand – und dann ins Tor.";
+      if (b.op === "color" && b.args.f === "gruen") return "Die Wände kosten nichts, das Tor kostet Energie. <em>prüfe Wände</em> fragt nach der falschen Farbe.";
+      return "<em>prüfe Wände</em> fragt jetzt nach einer Farbe, die es in der Höhle gar nicht gibt.";
+    }, ok: "✔ Fall gelöst: <em>prüfe Wände</em> fragt jetzt nach Lila. In Scratch passiert so etwas, wenn man die Farbe von Hand einstellt statt mit der Pipette." }));
+  hints($("hints5"), [
+    "Die Wände kosten keine Energie, das Tor schon. Welche Teilmethode zieht Energie ab?",
+    "Schau in <em>prüfe Wände</em> auf das Sechseck: Nach welcher Farbe fragt es – und welche Farbe haben die Wände?",
+    "Lösung: Zieh <em>wird Farbe grün berührt?</em> aus dem <em>falls</em> heraus und setz <em>wird Farbe lila berührt?</em> ein.",
+  ]);
+
+  /* 6 · Rückblick und Testfälle */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Scratch arbeitet von oben nach unten – genau darum zählt die Reihenfolge.", "Probier es aus: Mit der Frage oben kommt Game over erst bei der vierten Berührung."],
+    why: "Bei der dritten Berührung wird aus 1 eine 0 – und die Frage direkt danach sieht die 0 sofort." });
+  pick($("r2"), { right: 1, fb: $("fbr2"),
+    miss: ["Jede Berührung hat gezählt – die Energie wurde ja immer weniger.", null, "<em>prüfe Wände</em> war in Schritt 1 schon fertig."],
+    why: "Ohne Startwert ging es bei 0 los, und „= 0“ prüft nur genau eine Zahl. Startwerte gehören an den Anfang jedes Spiels." });
+  pick($("predT"), { right: 2, fb: $("fbT"),
+    miss: ["Wer beim dritten Mal Game over hat, kommt nicht zum vierten Mal.", "Ein guter Testfall – aber er fliegt nie zum Tor."],
+    why: "Ein Testfall prüft auch, was <strong>nicht</strong> passieren darf: Das Tor darf keine Energie kosten. Kais Fehler wäre damit sofort aufgefallen." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Wohin gehört <em>setze Energie auf 3</em>?", options: ["in <em>starte Spiel</em>", "in <em>prüfe Wände</em>", "ins Hauptskript in die Schleife"], right: 0,
+      miss: [null, "Dann würde die Energie bei jeder Wandberührung wieder 3.", "Dann würde die Energie 30-mal pro Sekunde wieder 3 – man könnte nie verlieren."],
+      why: "Startwerte setzt <em>starte Spiel</em> – einmal vor der Spielschleife." },
+    { q: "Was passiert mit diesem <em>prüfe Wände</em> bei einer Berührung?", html: sm([["def:hf_waende"], ["if", ["color", "lila"], [["changevar", "Energie", -1]]]]),
+      options: ["Die Energie fällt in einem Augenblick auf 0 und weiter.", "Die Energie sinkt genau um 1.", "Nichts – es fehlt ein Block."], right: 0,
+      miss: [null, "Die Drohne bleibt in der Wand – jedes Bild zählt neu.", "Abgezogen wird – nur zu oft."],
+      why: "Ohne <em>gehe zu</em> bleibt die Drohne in der Wand. 30 Bilder pro Sekunde, jedes kostet 1." },
+    { q: "Warum stellst du die Farbe in <em>wird Farbe ◼ berührt?</em> mit der Pipette ein?", options: ["Damit es genau die Farbe der Wand ist.", "Weil man sie anders nicht ändern kann.", "Damit die Wand heller wird."], right: 0,
+      miss: [null, "Man kann sie auch mit Reglern einstellen – aber dann stimmt sie selten genau.", "Die Pipette ändert nichts am Bild."],
+      why: "Schon ein etwas anderes Lila zählt nicht. Die Pipette übernimmt genau die Farbe aus dem Bild." },
+    { q: "In <em>prüfe Wände</em> steht „falls Energie = 0“ <strong>über</strong> „ändere Energie um -1“. Bei welcher Berührung kommt Game over?", options: ["bei der vierten", "bei der dritten", "nie"], right: 0,
+      miss: [null, "Bei der dritten wird zuerst gefragt (Energie ist noch 1), dann erst abgezogen.", "Bei der vierten ist die Energie vor dem Fragen 0 – dann kommt es."],
+      why: "Die Frage sieht die 0 erst bei der nächsten Berührung – eine Runde zu spät." },
+  ]);
+
+  /* Plus · Treffer zeigen */
+  B.create($("bplus"), H.config({ mode: "frei", ...OHNE_ZELLEN,
+    scripts: [H.HAUPT(true), START, D.steuere,
+      [["!def:hf_waende"], ["!if", ["!color", "lila"], [["!changevar", "Energie", -1], ["!goto", -200, 0],
+        ["!if", ["!eq", ["!var", "Energie"], 0], [["!say", "Game over", 2], ["!stop", "alles"]]]]]], LEER("hf_ziel")],
+    palette: [["repeat", 3], ["hide"], ["show"], ["wait", 0.1]],
+    check(tr) {
+      const w = defOf(tr.skripte, "hf_waende"), f = wennLila(tr.skripte);
+      const rep = alles([w]).find((n) => n.op === "repeat");
+      if (!rep) return alles(tr.skripte).some((n) => n.op === "hide") && !tr.visible ? "Die Drohne ist unsichtbar geblieben. Nach <em>verstecke dich</em> muss wieder <em>zeige dich</em> kommen." : null;
+      if (!f || !f.body.includes(rep)) return "Das Blinken steht außerhalb des <em>falls</em> – dann blinkt die Drohne immer, auch ohne Treffer.";
+      const ops = rep.body.map((n) => n.op);
+      if (!ops.includes("hide") || !ops.includes("show")) return "In die Schleife gehören <em>verstecke dich</em> und <em>zeige dich</em>.";
+      if (ops.filter((o) => o === "wait").length < 2) return "Mit nur einem <em>warte</em> sieht man das Blinken kaum. Nach dem Verstecken <strong>und</strong> nach dem Zeigen kurz warten.";
+      return tr.vars.Energie < 3 && tr.visible ? true : null;
+    }, ok: "✔ Treffer sichtbar. Das Spiel gibt jetzt eine Rückmeldung – ein wichtiger Teil von gutem Game-Design." }));
+
+  /* Freiwillig · Lava */
+  pick($("predL"), { right: 1, fb: $("fbL"),
+    miss: ["„= 0“ prüft genau die 0. Aus 1 minus 2 wird aber -1.", null, "Scratch kennt keine Grenze – Variablen können negativ werden."],
+    why: "Sicherer ist <em>falls Energie &lt; 1</em>: Das gilt für 0, -1, -2 … So denkt man an den Grenzfall. Willst du es in Scratch bauen, nimm auch hier die Pipette für das Orange." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k9-06", after: "ueben", nr: "9.6" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testen und verbessern · Scratch-Kurs Klasse 9</title>
+<meta name="description" content="Lektion 8 im Scratch-Lernpfad Klasse 9: Höhlenflug nach Testprotokoll prüfen, einen guten Fehlerbericht schreiben, reparieren und alle Tests wiederholen – dann das Spiel mit Partner testen. Abschluss des Scratch-Kurses.">
+<link rel="canonical" href="https://scratch.herrseibert.de/k9/08-testen.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/k9/08-testen.html">
+<meta property="og:title" content="Testen und verbessern · Scratch-Kurs Klasse 9">
+<meta property="og:description" content="Lektion 8 im Scratch-Lernpfad Klasse 9: Höhlenflug nach Testprotokoll prüfen, einen guten Fehlerbericht schreiben, reparieren und alle Tests wiederholen – dann das Spiel mit Partner testen. Abschluss des Scratch-Kurses.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=813a077fa8">
+<link rel="stylesheet" href="../assets/buehne.css?v=f32837c64d">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-08-testen" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=d58561a0b7"></script>
+<script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Lernpfad Klasse 9">
+    <strong class="t">Klasse 9:</strong>
+    <ol>
+      <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
+      <li class="done"><a href="02-teilmethoden.html" title="2 · Ordnung im Code">2</a></li>
+      <li class="done"><a href="03-eingaben.html" title="3 · Blöcke mit Eingaben">3</a></li>
+      <li class="done"><a href="04-spiel-untersuchen.html" title="4 · Das fertige Spiel untersuchen">4</a></li>
+      <li class="done"><a href="05-meine-hoehle.html" title="5 · Meine Höhle, meine Drohne">5</a></li>
+      <li class="done"><a href="06-energie.html" title="6 · Energie und Wände">6</a></li>
+      <li class="done"><a href="07-zellen-tor.html" title="7 · Zellen, Tor, Spielende">7</a></li>
+      <li class="now"><span title="8 · Testen und verbessern" aria-current="step">8</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Testen und verbessern</h1>
+    <div class="meta">
+      <span class="chip">Klasse 9 · Lektion 8</span>
+      <span class="chip">⏱ ca. 35 Minuten</span>
+    </div>
+    <p class="erklaerung">Dein Spiel läuft – bei dir. Aber läuft es auch, wenn jemand anderes spielt? In Game-Studios spielen Testerinnen und Tester jede neue Version nach einem festen Plan durch und schreiben genau auf, was nicht stimmt. Heute testest du genauso: erst ein fremdes Spiel nach Protokoll, dann tauschst du mit einem Partner. Zum Schluss verbesserst du dein eigenes Spiel – und hast den Scratch-Kurs geschafft.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">das Testprotokoll <small>die Testprotokolle</small></th><td>Liste aller Testfälle mit Ergebnis: bestanden oder durchgefallen.</td></tr>
+      <tr><th class="wort">der Fehlerbericht <small>die Fehlerberichte</small></th><td>Englisch: Bug-Report. Welcher Testfall, was erwartet war, was tatsächlich passiert ist.</td></tr>
+      <tr><th class="wort">der Regressionstest <small>die Regressionstests</small></th><td>Nach einer Änderung alle Tests noch einmal – denn eine Reparatur kann etwas anderes kaputt machen.</td></tr>
+      <tr><th class="wort">die Version <small>die Versionen</small></th><td>Ein gespeicherter Stand des Spiels, z. B. vor und nach einer Reparatur.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Minuten</span></h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Ein guter Testfall">
+    <h2><span class="step-no">1</span> Ein guter Testfall <span class="chip">4 Minuten</span></h2>
+    <p><strong>Überleg:</strong> Welcher Testfall ist brauchbar?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Das Tor muss funktionieren.</button>
+      <button type="button" class="choice">Mit 2 Zellen ins Tor fliegen. Erwartet: Hinweis „Erst alle Zellen einsammeln.“, die Drohne wird zurückgeschoben.</button>
+      <button type="button" class="choice">Das Spiel eine Runde spielen und schauen, ob es geht.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <p><strong>Überleg:</strong> Welcher Testfall prüft einen <strong>Grenzfall</strong> – die Stelle, an der sich etwas ändert?</p>
+    <div class="choices" id="pred1b">
+      <button type="button" class="choice">gar nicht gegen eine Wand fliegen</button>
+      <button type="button" class="choice">einmal gegen eine Wand fliegen</button>
+      <button type="button" class="choice">genau dreimal gegen eine Wand fliegen – erst jetzt „Game over“</button>
+    </div>
+    <p class="fb" id="fb1b"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Testprotokoll">
+    <h2><span class="step-no">2</span> Testprotokoll: Elifs Spiel <span class="chip">7 Minuten</span></h2>
+    <p>Elif gibt dir die neue Version ihres Spiels zum Testen. Geh die Testfälle der Reihe nach durch und trag das Ergebnis ein. Den Code musst du dafür nicht lesen.</p>
+    <div id="b2"></div>
+    <div class="tbl-scroll"><table class="plain" id="protokoll">
+      <tr><th>Nr.</th><th>Ich tue …</th><th>Erwartet</th><th>Ergebnis</th></tr>
+      <tr><td>T1</td><td>⚑ klicken</td><td>Energie 3, Zellen 0, Drohne links am Start</td><td></td></tr>
+      <tr><td>T2</td><td>alle vier Pfeiltasten</td><td>Drohne fliegt in die richtige Richtung</td><td></td></tr>
+      <tr><td>T3</td><td>einmal gegen eine Wand</td><td>Energie 2, Drohne am Start</td><td></td></tr>
+      <tr><td>T4</td><td>dreimal gegen eine Wand</td><td>erst beim dritten Mal „Game over“</td><td></td></tr>
+      <tr><td>T5</td><td>mit weniger als 3 Zellen ins Tor</td><td>Hinweis, Drohne wird zurückgeschoben</td><td></td></tr>
+      <tr><td>T6</td><td>mit allen 3 Zellen ins Tor</td><td>„Geschafft!“, alles stoppt</td><td></td></tr>
+    </table></div>
+    <p><strong>Welcher Testfall ist durchgefallen?</strong></p>
+    <div class="choices" id="pred2">
+      <button type="button" class="choice">T3 – einmal gegen eine Wand</button>
+      <button type="button" class="choice">T5 – mit weniger als 3 Zellen ins Tor</button>
+      <button type="button" class="choice">T4 – dreimal gegen eine Wand</button>
+    </div>
+    <p class="fb" id="fb2"></p>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Fehlerbericht">
+    <h2><span class="step-no">3</span> Der Fehlerbericht <span class="chip">3 Minuten</span></h2>
+    <p>Du schreibst Elif, was du gefunden hast. Welcher Bericht hilft ihr am meisten?</p>
+    <div class="choices" id="pred3">
+      <button type="button" class="choice">„Dein Spiel ist kaputt.“</button>
+      <button type="button" class="choice">„Die Energie ist falsch programmiert, bitte reparieren.“</button>
+      <button type="button" class="choice">„T4: dreimal gegen eine Wand. Erwartet: Game over beim dritten Mal. Tatsächlich: Game over schon beim zweiten Mal, die Anzeige zeigt Energie 1.“</button>
+    </div>
+    <p class="fb" id="fb3"></p>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Reparieren">
+    <h2><span class="step-no">4</span> Reparieren nach Bericht 🔍 <span class="chip">5 Minuten</span></h2>
+    <p>Jetzt bist du Elif. Du hast nur den Fehlerbericht aus Schritt 3. Finde die zuständige Teilmethode, ändere genau eine Zahl und teste T4 noch einmal.</p>
+    <div id="b4"></div>
+    <div id="hints4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="In Scratch: Partnertest" data-wait="Testet eure Spiele gegenseitig, dann tipp auf „Fertig“.">
+    <h2><span class="step-no">5</span> In Scratch: Partnertest <span class="chip">8 Minuten</span></h2>
+    <ol class="howto">
+      <li>Öffne dein Spiel in Scratch. Tausch den Platz mit deinem Partner.</li>
+      <li>Teste sein Spiel mit T1 bis T6 aus Schritt 2. Spiel ehrlich so, wie es im Testfall steht.</li>
+      <li>Für jeden durchgefallenen Test: Schreib einen Fehlerbericht auf einen Zettel – Testfall, erwartet, tatsächlich.</li>
+      <li>Zurück an deinen Platz. Lies die Berichte, repariere, und teste danach <strong>alle</strong> Testfälle noch einmal. Speichern.</li>
+    </ol>
+    <p class="note">💡 Kein Fehler gefunden? Dann probiert, was im Protokoll nicht steht: ganz schnell fliegen, zwei Tasten zugleich, eine Zelle am Rand streifen. Auch das ist Testen.</p>
+    <p><button type="button" class="btn" id="fertig5">✓ Fertig: Wir haben unsere Spiele gegenseitig getestet</button></p>
+    <p class="fb" id="fbf5"></p>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Rückblick und Regressionstest">
+    <h2><span class="step-no">6</span> Rückblick und Regressionstest <span class="chip">3 Minuten</span></h2>
+    <p><strong>Rückblick:</strong> In Schritt 4 wusstest du schnell, wo du suchen musst. Was hat dir geholfen?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Der Bericht nannte T4 – und für Wände und Energie ist genau eine Teilmethode zuständig.</button>
+      <button type="button" class="choice">Ich habe alle Blöcke von oben nach unten gelesen.</button>
+      <button type="button" class="choice">Glück.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Neu – der Regressionstest:</strong> Elif hat <em>prüfe Wände</em> repariert. Welche Tests macht sie jetzt?</p>
+    <div class="choices" id="predR">
+      <button type="button" class="choice">Nur T4 – der war ja kaputt.</button>
+      <button type="button" class="choice">Alle sechs noch einmal.</button>
+      <button type="button" class="choice">Keinen – die Reparatur war ja klein.</button>
+    </div>
+    <p class="fb" id="fbR"></p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check <span class="chip">3 Minuten</span></h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="Pflicht · Mein Spiel ist fertig" data-stufe="pflicht">
+    <h3><span class="badge basis">Pflicht</span> Mein Spiel ist fertig, wenn …</h3>
+    <ul class="checklist" id="fertig">
+      <li><label><input type="checkbox"> Das Hauptskript ruft <em>starte Spiel</em> einmal und in der Spielschleife <em>steuere Drohne</em>, <em>prüfe Wände</em> und <em>prüfe Ziel</em> auf.</label></li>
+      <li><label><input type="checkbox"> Alle Testfälle T1 bis T6 sind bestanden – auch nach der letzten Reparatur.</label></li>
+      <li><label><input type="checkbox"> Nach Spielende und wieder ⚑ beginnt alles gleich: Energie 3, Zellen 0, alle Zellen sichtbar.</label></li>
+      <li><label><input type="checkbox"> Ich kann für jede Teilmethode in einem Satz sagen, wofür sie zuständig ist.</label></li>
+      <li><label><input type="checkbox"> Das Projekt ist gespeichert, z. B. als <em>Hoehlenflug-Vorname.sb3</em>, und abgegeben, wie es deine Lehrkraft sagt.</label></li>
+    </ul>
+    <p class="note">💡 Datei weg? Das ganze Spiel gibt es als <a href="../downloads/Hoehlenflug-Teil3.sb3" download>⬇ Hoehlenflug-Teil3.sb3</a> – darin kannst du deine Höhle neu malen.</p>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Zweiter Spieler" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Zu zweit fliegen <span class="chip">für Schnelle</span></h3>
+    <ol class="howto">
+      <li>Rechtsklick auf die Drohne → <em>duplizieren</em>. Die Kopie heißt <em>Drohne2</em> und hat alle eigenen Blöcke mit.</li>
+      <li>In <em>steuere Drohne</em> von Drohne2: statt der Pfeiltasten <em>w</em>, <em>a</em>, <em>s</em>, <em>d</em> wählen.</li>
+      <li>Gib Drohne2 eine andere Farbe (Kostüme bearbeiten) und einen anderen Start, z. B. x: -200 y: -100.</li>
+      <li>Die Zellen sollen auf beide reagieren: <em>warte bis &lt;&lt;wird Drohne berührt?&gt; oder &lt;wird Drohne2 berührt?&gt;&gt;</em>.</li>
+    </ol>
+    <p><strong>Überleg:</strong> Jede Drohne soll ihre <strong>eigene</strong> Energie haben. Wie legst du <em>Energie</em> an?</p>
+    <div class="choices" id="predP">
+      <button type="button" class="choice">Für alle Figuren – wie bisher.</button>
+      <button type="button" class="choice">Nur für diese Figur – bei jeder Drohne.</button>
+      <button type="button" class="choice">Gar nicht – Energie braucht man zu zweit nicht.</button>
+    </div>
+    <p class="fb" id="fbP"></p>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Eigene Idee" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Deine eigene Idee</h3>
+    <p>Jede neue Idee ist eine neue Teilmethode – und ein neuer Aufruf in der Spielschleife. Ein paar Vorschläge:</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th>Idee</th><th>Neue Teilmethode</th><th>Was darin passiert</th></tr>
+      <tr><td>Zeitlimit</td><td><em>prüfe Zeit</em></td><td>Variable <em>Zeit</em> zählt herunter; bei 0 „Zeit um“, <em>stoppe alles</em>. Startwert in <em>starte Spiel</em>!</td></tr>
+      <tr><td>Zweites Level</td><td><em>nächstes Level</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, Zellen wieder zeigen, zurück zum Start.</td></tr>
+      <tr><td>Bewegliche Wand</td><td>(eigene Figur)</td><td>Ein lila Felsen als Figur, der mit <em>gleite</em> auf und ab fährt – <em>prüfe Wände</em> merkt ihn von selbst.</td></tr>
+      <tr><td>Treffer-Ton</td><td>in <em>prüfe Wände</em></td><td><em>spiele Klang</em> nach der Berührung.</td></tr>
+    </table></div>
+    <p>Bau eine Idee, schreib zwei Testfälle dafür und lass sie von jemandem testen.</p>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Testen nach <strong>Testprotokoll</strong>: jeder Testfall mit erwartetem Ergebnis, Ergebnis eintragen.</li>
+      <li>Ein guter <strong>Fehlerbericht</strong>: Testfall, erwartet, tatsächlich. Keine Vermutung, keine Wertung.</li>
+      <li>Ein durchgefallener Test zeigt auf die zuständige Teilmethode – dort suchen.</li>
+      <li>Nach jeder Reparatur <strong>alle</strong> Tests noch einmal (Regressionstest).</li>
+      <li>Fremde testen besser als man selbst: Sie spielen anders, als du es dir gedacht hast.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">🎓</span> Scratch-Kurs geschafft</h2>
+    <p>Fünf Jahre, ein Weg: In Klasse 5 hast du Robo Schritt für Schritt gesteuert und Schleifen gebaut. In Klasse 6 kamen Bedingungen dazu, in Klasse 7 Variablen, in Klasse 8 Fragen, Vergleiche und dein erster eigener Block. Jetzt hast du ein ganzes Spiel geplant, aus Teilmethoden gebaut, getestet und verbessert.</p>
+    <p>Was du gelernt hast, gilt weit über Scratch hinaus. Teilmethoden heißen in anderen Programmiersprachen Funktionen oder Methoden, Eingaben heißen Parameter – und getestet wird überall so wie heute. Wer eine Ausbildung in der Informatik, im Handwerk mit Steuerungstechnik oder in der Medienbranche beginnt, trifft diese Ideen wieder.</p>
+    <p><a class="btn secondary" href="../index.html#k9">Übersicht Klasse 9</a></p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Alle Stände des Projekts: <a href="../downloads/Hoehlenflug-Start.sb3" download>Start</a> · <a href="../downloads/Hoehlenflug-Teil1.sb3" download>nach Lektion 5</a> · <a href="../downloads/Hoehlenflug-Teil2.sb3" download>nach Lektion 6</a> · <a href="../downloads/Hoehlenflug-Teil3.sb3" download>nach Lektion 7 (ganzes Spiel)</a>. Für den Partnertest genügen T1–T6 aus Schritt 2; die Fehlerberichte auf Papier lassen sich gut einsammeln und zeigen, wie genau beobachtet wurde. Die Kinder geben ihr Projekt als <em>.sb3</em>-Datei ab, wie bei euch üblich.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints, checklist } = window.Kurs;
+  const B = window.Buehne, H = window.Hoehlenflug;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+  const defOf = (sk, op) => sk.find((st) => st[0] && st[0].op === "def:" + op) || [];
+  const D = H.defs(true);
+  /** Elifs Version: Game over schon bei Energie 1 */
+  const WAENDE_ELIF = [["!def:hf_waende"], ["!if", ["!color", "lila"], [["!changevar", "Energie", -1], ["!goto", -200, 0],
+    ["!if", ["!eq", ["!var", "Energie"], 1], [["!say", "Game over", 2], ["!stop", "alles"]]]]]];
+  const ELIF = [H.HAUPT(true), D.start, D.steuere, WAENDE_ELIF, D.ziel];
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Warum wartet die Zelle mit <em>warte bis</em> statt mit <em>falls</em>?", options: ["<em>falls</em> fragt nur einmal, direkt nach dem Start.", "<em>warte bis</em> zählt doppelt.", "Es ist egal."], right: 0,
+      miss: [null, "Gezählt wird genau einmal – danach versteckt sich die Zelle.", "Mit <em>falls</em> würde nie gezählt."],
+      why: "<em>warte bis</em> hält das Skript an, bis die Drohne wirklich kommt." },
+    { q: "Warum ist <em>Zellen</em> eine Variable <strong>für alle Figuren</strong>?", options: ["Die Zellen schreiben hinein, die Drohne liest daraus.", "Weil es drei Zellen gibt.", "Damit sie schneller zählt."], right: 0,
+      miss: [null, "Gerade weil es drei sind, braucht es <strong>eine</strong> gemeinsame Variable – nicht drei.", "Mit Tempo hat das nichts zu tun."],
+      why: "Zwei verschiedene Figuren benutzen sie – also für alle Figuren." },
+  ]);
+
+  /* 1 · Ein guter Testfall */
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Was heißt „funktionieren“? Ohne Handlung und erwartetes Ergebnis weiß niemand, wann der Test bestanden ist.", "So findet man nur Fehler, über die man zufällig stolpert."],
+    why: "Was ich tue + was passieren muss. Dann kann jede und jeder den Test machen – und alle kommen zum selben Ergebnis." });
+  pick($("pred1b"), { right: 2, fb: $("fb1b"),
+    miss: ["Ohne Berührung passiert nichts – da ändert sich auch nichts.", "Einmal ist ein guter Test, aber am Grenzfall – beim Übergang zu Game over – sitzen die meisten Fehler."],
+    why: "Bei 3 Treffern kippt das Spiel von „läuft“ zu „Game over“. Genau dort prüft man: nicht früher, nicht später." });
+
+  /* 2 · Testprotokoll */
+  B.create($("b2"), H.config({ scripts: ELIF }));
+  $("protokoll").querySelectorAll("tr").forEach((tr, i) => {
+    if (!i) return;
+    tr.lastElementChild.innerHTML = `<select aria-label="Ergebnis ${tr.firstElementChild.textContent}"><option value="">–</option><option>✔ ok</option><option>✘ Fehler</option></select>`;
+  });
+  pick($("pred2"), { right: 2, fb: $("fb2"),
+    miss: ["Nach einer Berührung zeigt die Anzeige 2 – wie erwartet. Weiter mit T4.", "Das Tor schiebt dich zurück und gibt den Hinweis – bestanden."],
+    why: "Bei Elif kommt „Game over“ schon beim zweiten Treffer. Die anderen Tests sind bestanden – auch das gehört ins Protokoll." });
+
+  /* 3 · Fehlerbericht */
+  pick($("pred3"), { right: 2, fb: $("fb3"),
+    miss: ["Damit weiß Elif nicht, wo sie anfangen soll – und wie sie den Fehler selbst sieht.", "Das ist eine Vermutung. Vielleicht stimmt sie, vielleicht nicht – Elif braucht, was du gesehen hast."],
+    why: "Testfall, erwartet, tatsächlich – und eine Beobachtung wie „Energie 1“. Damit kann Elif den Fehler selbst nachspielen." });
+
+  /* 4 · Reparieren */
+  B.create($("b4"), H.config({ mode: "frei", edit: true, scripts: ELIF,
+    detektiv: "Spiel zuerst T4: dreimal gegen eine Wand. Zähl die Treffer bis Game over. Die Tipps unter der Bühne helfen dir beim Suchen.",
+    check(tr) {
+      const sk = tr.skripte;
+      const start = defOf(sk, "hf_start").find((n) => n.op === "setvar" && n.args.v === "Energie");
+      if (start && Number(start.args.n) !== 3) return "So würde T4 vielleicht bestehen – aber T1 fällt durch: Das Spiel soll mit 3 Energie starten. Die Ursache liegt woanders.";
+      const ab = alles([defOf(sk, "hf_waende")]).find((n) => n.op === "changevar");
+      if (ab && Number(ab.args.n) !== -1) return "Jetzt kostet ein Treffer mehr oder weniger als 1 – dann fällt T3 durch. Lass <em>ändere Energie um -1</em> so.";
+      const eq = alles([defOf(sk, "hf_waende")]).find((n) => n.op === "eq");
+      const w = eq && Number(eq.args.b);
+      if (w === 1) return tr.gestoppt ? "Game over nach dem zweiten Treffer – die Anzeige zeigt 1. Bei welchem Wert soll das Spiel enden?" : null;
+      if (w === 0) return tr.gestoppt && tr.vars.Energie === 0 ? true : "Repariert? Dann teste T4: dreimal gegen eine Wand.";
+      return "Mit „Energie = " + w + "“ kommt Game over nie genau beim dritten Treffer. Nach drei Treffern ist die Energie 0.";
+    }, ok: "✔ T4 bestanden: Game over genau beim dritten Treffer. Jetzt bräuchte es noch den Regressionstest – alle anderen Testfälle." }));
+  hints($("hints4"), [
+    "T4 handelt von Wänden und Energie. Welche Teilmethode ist dafür zuständig?",
+    "In <em>prüfe Wände</em> wird erst abgezogen, dann verglichen. Mit welcher Zahl wird verglichen – und wie viel Energie ist nach drei Treffern noch da?",
+    "Lösung: In <em>prüfe Wände</em> aus <em>Energie = 1</em> eine 0 machen.",
+  ]);
+
+  /* 5 · Partnertest */
+  $("fertig5").addEventListener("click", () => {
+    $("fbf5").textContent = "Gut. Alle Testfälle nach der Reparatur noch einmal? Dann weiter.";
+    window.Register.done("lern-6");
+  });
+
+  /* 6 · Rückblick und Regressionstest */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Das hättest du gar nicht gebraucht – der Bericht zeigte schon die Richtung.", "Kein Glück: Testfall und Teilmethoden passen zusammen."],
+    why: "Ein guter Fehlerbericht und klare Teilmethoden gehören zusammen: Der Testfall sagt, <strong>was</strong> nicht stimmt, die zuständige Teilmethode, <strong>wo</strong> man sucht." });
+  pick($("predR"), { right: 1, fb: $("fbR"),
+    miss: ["Und wenn die Reparatur etwas anderes kaputt gemacht hat? In Schritt 4 hätte „Energie 4 am Start“ T4 gerettet – und T1 zerstört.", null, "Gerade kleine Änderungen machen oft unbemerkt etwas anderes kaputt."],
+    why: "Nach jeder Änderung alle Tests: <strong>Regressionstest</strong>. In Game-Studios laufen solche Tests oft automatisch, bei jeder neuen Version." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Warum testet besser jemand anderes dein Spiel?", options: ["Wer das Spiel gebaut hat, spielt es so, wie er es sich gedacht hat. Andere probieren anderes.", "Weil man eigene Fehler nicht reparieren darf.", "Weil zu zweit doppelt so schnell getestet wird."], right: 0,
+      miss: [null, "Reparieren tust du selbst – finden können andere oft besser.", "Es geht nicht um Tempo, sondern um den fremden Blick."],
+      why: "Der fremde Blick findet, was du nie ausprobiert hättest." },
+    { q: "Was gehört in einen Fehlerbericht?", options: ["Testfall, erwartetes und tatsächliches Ergebnis", "nur „geht nicht“", "wie man den Fehler reparieren soll"], right: 0,
+      miss: [null, "Damit weiß niemand, was genau schiefgeht.", "Eine Vermutung kann falsch sein – berichte, was du beobachtet hast."],
+      why: "Was du getan hast, was hätte passieren sollen, was passiert ist." },
+    { q: "T5 fällt durch: Mit 2 Zellen kommt „Geschafft!“. Welche Teilmethode öffnest du?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>starte Spiel</em>"], right: 0,
+      miss: [null, "<em>prüfe Wände</em> kümmert sich um Lila und Energie.", "Möglich, wenn <em>Zellen</em> falsch startet – aber zuständig für „Geschafft!“ ist das Tor."],
+      why: "Tor und Zellen-Frage stehen in <em>prüfe Ziel</em> – dort zuerst suchen." },
+    { q: "Du hast <em>prüfe Ziel</em> repariert. Welche Tests machst du?", options: ["alle Testfälle noch einmal", "nur T5", "keinen"], right: 0,
+      miss: [null, "Eine Reparatur kann anderes kaputt machen – das zeigt nur der ganze Test.", "Ohne Test weißt du nicht, ob die Reparatur gewirkt hat."],
+      why: "Regressionstest: nach jeder Änderung alles." },
+  ]);
+
+  /* Pflicht · Fertig-Liste */
+  checklist($("fertig"), "k9-08-fertig");
+
+  /* Plus · zweiter Spieler */
+  pick($("predP"), { right: 1, fb: $("fbP"),
+    miss: ["Dann teilen sich beide eine Energie – trifft einer die Wand, verliert auch der andere.", null, "Ohne Energie gäbe es kein Game over mehr."],
+    why: "Nur für diese Figur: Jede Drohne hat ihre eigene <em>Energie</em>, auch wenn beide gleich heißen. <em>Zellen</em> bleibt für alle Figuren – das sammelt ihr gemeinsam." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
+  window.Register(document.getElementById("lernen"), { key: "k9-08", after: "ueben", nr: "9.8" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>
