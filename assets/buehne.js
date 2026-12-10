@@ -2056,7 +2056,7 @@
       $(".studio-midi").addEventListener("click", () => {
         const tr = bereit(); if (!tr) return;
         herunterladen(midiDatei(tr.noten, tr.tempo), dateiname("mid"));
-        say("🎹 Gespeichert. Öffne die Datei zum Beispiel in GarageBand oder MuseScore – dort siehst du deine Melodie als Noten.", "ok");
+        say("🎹 Gespeichert. Öffne die Datei zum Beispiel in GarageBand oder MuseScore – dort siehst du deine Melodie als Noten. Zum Anhören ist die WAV-Datei besser.", "ok");
       });
       $(".studio-wav").addEventListener("click", () => {
         const tr = bereit(); if (!tr) return;
