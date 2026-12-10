@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhythmus und Schleifen · Scratch-Kurs Zusatzmodul Musik</title>
+<meta name="description" content="Zusatzmodul Musik, Teil 2: Schlagzeug-Rhythmen und Lieder mit Schleifen in Scratch – Wiederholungen in der Musik erkennen und mit wiederhole … mal kürzer programmieren.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/musik-2-rhythmus.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/musik-2-rhythmus.html">
+<meta property="og:title" content="Rhythmus und Schleifen · Scratch-Kurs Zusatzmodul Musik">
+<meta property="og:description" content="Zusatzmodul Musik, Teil 2: Schlagzeug-Rhythmen und Lieder mit Schleifen in Scratch – Wiederholungen in der Musik erkennen und mit wiederhole … mal kürzer programmieren.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=5a184b6473">
+<link rel="stylesheet" href="../assets/buehne.css?v=8cd03110f9">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-musik-2-rhythmus" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=5013baeabe"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Musik">
+    <strong class="t">★ Musik:</strong>
+    <ol>
+      <li class="done"><a href="musik-1-toene.html" title="1 · Töne und Melodien">1</a></li>
+      <li class="now"><span title="2 · Rhythmus und Schleifen" aria-current="step">2</span></li>
+      <li class="done"><a href="musik-3-kanon.html" title="3 · Kanon und Band">3</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Rhythmus und Schleifen</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Musik · Teil 2</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">Musik steckt voller Wiederholungen. Das Schlagzeug spielt Takt für Takt dasselbe Muster, und viele Lieder singen jede Zeile zweimal. In Teil 1 hast du jeden Ton einzeln hingeschrieben. Jetzt lässt du die <strong>Schleife</strong> die Arbeit machen: Du schreibst das Muster einmal, und Scratch wiederholt es. So wird dein Programm kürzer, und du siehst das Muster im Lied sofort.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für dieses Modul</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">das Schlaginstrument <small>die Schlaginstrumente</small></th><td>Trommel, Becken, Klatschen … Es spielt keinen Ton mit Höhe, nur einen Schlag.</td></tr>
+      <tr><th class="wort">der Rhythmus</th><td>Das Muster aus kurzen und langen Schlägen, das sich wiederholt.</td></tr>
+      <tr><th class="wort">der Beat</th><td>Ein Schlagzeug-Rhythmus, der immer wieder gleich läuft.</td></tr>
+    </table></div>
+  </details>
+
+  <p class="note ton-hinweis">🎧 Am besten mit Kopfhörern. Ohne Ton geht es auch: Die Notenrolle zeigt alles. Mit <strong>🔊</strong> unter der Bühne schaltest du den Ton an oder aus.</p>
+
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch?</h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Schlagzeug">
+    <h2><span class="step-no">1</span> Das Schlagzeug</h2>
+    <p>Für Schlagzeug gibt es einen eigenen Block: <span id="s1"></span></p>
+    <p><strong>Überleg:</strong> Wie viele Schläge hörst du bei diesem Skript?</p>
+    <div id="s1b"></div>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">2</button>
+      <button type="button" class="choice">4</button>
+      <button type="button" class="choice">8</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <p>Probier es aus. In der Notenrolle hat jedes Schlaginstrument seine eigene Zeile.</p>
+    <div id="b1"></div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Beat bauen">
+    <h2><span class="step-no">2</span> Dein erster Beat</h2>
+    <p>Ein typischer Rock-Beat: <strong>Bass – Hi-Hat – Snare – Hi-Hat</strong>, und das viermal. Bau ihn mit einer Schleife. Die grauen Kreise zeigen, wo die Schläge hingehören.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Schleife im Lied">
+    <h2><span class="step-no">3</span> Schwimmen auf dem See – zweimal</h2>
+    <p>In „Alle meine Entchen“ kommt <strong>A A A A G</strong> zweimal hintereinander. Und darin kommt das A viermal. Das ist eine Schleife in der Schleife. Trag ein, wie oft wiederholt wird.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Kürzer">
+    <h2><span class="step-no">4</span> Bruder Jakob – kürzer</h2>
+    <p>In „Bruder Jakob“ wird jede Zeile zweimal gesungen. Dieses Skript spielt die ersten beiden Zeilen, jeden Ton einzeln. Es klingt richtig, ist aber lang.</p>
+    <p><strong>Überleg zuerst:</strong> Welche Blöcke kommen doppelt vor? Mach das Skript mit <em>wiederhole 2 mal</em> kürzer: höchstens 11 Blöcke. Überzählige Blöcke ziehst du zurück zu den Blöcken.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Das hüpfende G</h2>
+    <p>Lena wollte <strong>A A A A G</strong>, zweimal. Herausgekommen ist ein wildes Hin und Her. Starte und finde den Fehler.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Wie oft spielt das lange G – und wie oft sollte es?</li>
+      <li>In welcher Schleife steht <em>spiele Ton 67</em>?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Rückblick">
+    <h2><span class="step-no">6</span> Rückblick</h2>
+    <p><strong>Rückblick:</strong> In Schritt 4 hast du „Bruder Jakob“ kürzer gemacht. Wann lohnt sich in der Musik eine Schleife?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Wenn derselbe Teil direkt hintereinander mehrmals kommt.</button>
+      <button type="button" class="choice">Immer, wenn ein Lied länger als 10 Töne hat.</button>
+      <button type="button" class="choice">Nur beim Schlagzeug, nicht bei Melodien.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> Bei Lena stand das G in der inneren Schleife. Was ist passiert?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Das G kam nach jedem A, also achtmal statt zweimal.</button>
+      <button type="button" class="choice">Das G kam gar nicht.</button>
+      <button type="button" class="choice">Das G wurde höher.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – Muster in der Musik:</strong> Ein Beat ist eine Schleife. Eine Zeile, die zweimal gesungen wird, ist eine Schleife. Ein Ton, der viermal kommt, auch. Bei der Schleife in der Schleife wiederholt die <strong>innere</strong> die Töne in einer Zeile, die <strong>äußere</strong> die ganze Zeile.</p>
+    <div data-script='[["repeat", 2, [["repeat", 4, [["note", 69, 1]]], ["note", 67, 4]]]]' data-small></div>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Beat und Lied in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Erweiterung <em>Musik</em> hinzufügen (unten links).</li>
+      <li>Bau den Rock-Beat aus Schritt 2. Mit <em>wiederhole fortlaufend</em> statt <em>wiederhole 4 mal</em> läuft er ohne Ende – Stopp mit dem roten Achteck.</li>
+      <li>Bau „Bruder Jakob“ mit Schleifen (Zeile 1 und 2 aus Schritt 4).</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Bruder Jakob" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Das ganze „Bruder Jakob“</h3>
+    <p>Jede der vier Zeilen kommt zweimal. Bau das ganze Lied mit vier Schleifen.</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th>Zeile 1</th><td>C D E C</td><td>alle 1 Schlag</td></tr>
+      <tr><th>Zeile 2</th><td>E F G</td><td>G mit 2 Schlägen</td></tr>
+      <tr><th>Zeile 3</th><td>G A G F E C</td><td>die ersten vier mit 0.5 Schlägen, E und C mit 1</td></tr>
+      <tr><th>Zeile 4</th><td>C G C</td><td>das G ist das <strong>tiefe</strong> G (55), das letzte C mit 2 Schlägen</td></tr>
+    </table></div>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Eigener Beat" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Dein eigener Beat</h3>
+    <p>Erfinde einen Beat mit mindestens 3 verschiedenen Schlaginstrumenten und 16 Schlägen. Nutze eine Schleife. Probier auch kurze Schläge (0.25) und Pausen aus.</p>
+    <div id="bfrei"></div>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li><em>spiele Schlaginstrument … für … Schläge</em> spielt einen Schlag ohne Tonhöhe: Trommel, Becken, Klatschen …</li>
+      <li>Was in der Musik direkt hintereinander gleich kommt, schreibst du mit <em>wiederhole … mal</em> nur einmal.</li>
+      <li>Innere Schleife: Töne in einer Zeile. Äußere Schleife: die ganze Zeile.</li>
+      <li>Was nur einmal pro Runde kommen soll, gehört nicht in die innere Schleife.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Bisher spielt immer nur eins: erst die Melodie, dann das Schlagzeug. Wie spielen beide <strong>gleichzeitig</strong>? <a href="musik-3-kanon.html"><strong>Teil 3: Kanon und Band</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Vorwissen: Teil 1 und die Schleife aus Klasse 5. Die Schleife in der Schleife (Schritt 3 und 5) ist Stoff der Klasse 5. Die Schlaginstrumente klingen in der Übungsbühne einfacher als in Scratch.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const MU = { musik: true, echtzeit: true, tonumfang: [57, 74] };
+  const BEAT = { musik: true, echtzeit: true, trommel: "nur", trommeln: [2, 6, 1] };
+  const N = (l, lock) => l.map(([n, b]) => [(lock ? "!" : "") + "note", n, b]);
+  const Z2 = [[69, 1], [69, 1], [69, 1], [69, 1], [67, 4]];                    // schwimmen auf dem See
+  const J1 = [[60, 1], [62, 1], [64, 1], [60, 1]], J2 = [[64, 1], [65, 1], [67, 2]];   // Bruder Jakob
+  const J3 = [[67, 0.5], [69, 0.5], [67, 0.5], [65, 0.5], [64, 1], [60, 1]], J4 = [[60, 1], [55, 1], [60, 2]];
+  const hat = (tr, op) => tr.skripte.some((st) => JSON.stringify(st).includes(`"op":"${op}"`));
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Welche Zahl hat das A in Scratch?", options: ["69", "67", "71"], right: 0,
+      miss: [null, "67 ist das G.", "71 ist das H."],
+      why: "C 60, D 62, E 64, F 65, G 67, A 69, H 71." },
+    { q: "Wie oft wird <em>gehe 10er Schritt</em> ausgeführt?", html: sm([["repeat", 3, [["repeat", 2, [["move", 10]]]]]]),
+      options: ["6-mal", "5-mal", "3-mal"], right: 0,
+      miss: [null, "3 + 2 wäre es, wenn die Schleifen nacheinander kämen. Hier steckt eine in der anderen.", "Die innere Schleife läuft in jeder der 3 Runden zweimal."],
+      why: "Die äußere Schleife läuft 3-mal, jedes Mal läuft die innere 2-mal: 3 × 2 = 6." },
+  ]);
+
+  /* 1 · Schlagzeug */
+  $("s1").innerHTML = sm([["drum", "1", 0.25]]);
+  $("s1b").innerHTML = sm([["flag"], ["settempo", 120], ["repeat", 4, [["drum", "2", 1], ["drum", "1", 1]]]]);
+  pick($("pred1"), { right: 2, fb: $("fb1"),
+    miss: ["In der Schleife stehen 2 Schläge – aber die Schleife läuft 4-mal.", "Die Schleife läuft 4-mal – aber jedes Mal kommen 2 Schläge.", null],
+    why: "4 Runden mit je 2 Schlägen: 4 × 2 = 8. Bass, Snare, Bass, Snare …" });
+  B.create($("b1"), { ...BEAT, mode: "lesen", script: ["flag", ["settempo", 120], ["repeat", 4, [["drum", "2", 1], ["drum", "1", 1]]]] });
+
+  /* 2 · Rock-Beat */
+  const ROCK = [["drum", "2", 0.5], ["drum", "6", 0.5], ["drum", "1", 0.5], ["drum", "6", 0.5]];
+  B.create($("b2"), { ...BEAT, mode: "puzzle", ziel: ["flag", ["settempo", 120], ["repeat", 4, ROCK]],
+    script: ["!flag", ["!settempo", 120]],
+    palette: [["drum", "6", 0.5], ["repeat", 4], ["drum", "1", 0.5], ["drum", "2", 0.5], ["drum", "6", 0.5]],
+    check(tr) {
+      const n = tr.noten.length;
+      if (n === 4) return "Das Muster stimmt schon fast – aber es kommt nur einmal. Was gehört in die Schleife?";
+      if (n === 16 && tr.noten.slice(0, 4).map((x) => x.drum).join() !== "2,6,1,6") return "Alle Schläge sind da, aber in falscher Reihenfolge: Bass – Hi-Hat – Snare – Hi-Hat.";
+      if (n > 0 && n < 16 && hat(tr, "repeat")) return "Es fehlen Schläge. Stehen alle vier Schlaginstrumente in der Schleife?";
+      return null;
+    }, ok: "✔ Bum – tss – tschak – tss. Vier Blöcke in der Schleife, 16 Schläge." });
+
+  /* 3 · Schleife in der Schleife */
+  B.create($("b3"), { ...MU, edit: "gaps", ziel: ["flag", ["settempo", 120], ...N([...Z2, ...Z2])],
+    script: ["!flag", ["!settempo", 120], ["!repeat", "?", [["!repeat", "?", [["!note", 69, 1]]], ["!note", 67, 4]]]],
+    check(tr) {
+      const aus = tr.skripte[0].find((n) => n.op === "repeat"), inn = aus.body.find((n) => n.op === "repeat");
+      const a = Number(aus.args.n), i = Number(inn.args.n);
+      if (a === 2 && i === 4) return true;
+      if (a === 4 && i === 2) return "Vertauscht: Die äußere Schleife wiederholt die ganze Zeile (2-mal), die innere das A (4-mal).";
+      if (i !== 4) return "Wie oft kommt das A in einer Zeile? Das gehört in die innere Schleife.";
+      return "Wie oft kommt die ganze Zeile? Das gehört in die äußere Schleife.";
+    }, ok: "✔ Außen 2-mal die Zeile, innen 4-mal das A." });
+
+  /* 4 · Kürzer */
+  const ZIEL4 = ["flag", ["settempo", 120], ...N([...J1, ...J1, ...J2, ...J2])];
+  const ref4 = B.simulate(ZIEL4).noten;
+  B.create($("b4"), { ...MU, dauer: 8,
+    script: ["!flag", ["!settempo", 120], ...N([...J1, ...J1, ...J2, ...J2])],
+    palette: [["repeat", 2]],
+    check(tr) {
+      if (!B.sameMelody(tr.noten, ref4)) return "Die Melodie hat sich verändert. Mit <em>↺ Von vorn</em> fängst du neu an.";
+      const k = tr.blocks;
+      if (k <= 11) return true;
+      return k === 16 ? "Klingt richtig – aber 16 Blöcke. Zieh <em>wiederhole 2 mal</em> um die erste Zeile und lösch die doppelten Töne."
+        : `Klingt richtig, jetzt ${k} Blöcke. Geht es mit höchstens 11?`;
+    }, ok: "✔ Gleiche Musik, viel kürzer: jede Zeile nur einmal, in einer Schleife." });
+
+  /* 5 · Detektiv */
+  B.create($("b5"), { ...MU, ziel: ["flag", ["settempo", 120], ...N([...Z2, ...Z2])],
+    detektiv: "Hör und schau genau hin: Wie oft kommt das lange G? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    script: ["!flag", ["!settempo", 120], ["!repeat", 2, [["!repeat", 4, [["!note", 69, 1], ["note", 67, 4]]]]]],
+    palette: [],
+    check(tr) {
+      const g = tr.noten.filter((x) => x.n === 67).length;
+      if (g > 2) return `Das G kommt noch ${g}-mal. Es soll nur am Ende jeder Zeile kommen.`;
+      return null;
+    }, ok: "✔ Fall gelöst: Das G steht jetzt unter der inneren Schleife – einmal pro Zeile." });
+  hints($("hints5"), [
+    "Das G kommt nach jedem A. Es wird also so oft wiederholt wie das A.",
+    "Das G steht in der inneren Schleife. Es gehört darunter, aber noch in die äußere.",
+    "Lösung: Zieh <em>spiele Ton 67 für 4 Schläge</em> aus der inneren Schleife und setz es direkt darunter.",
+  ]);
+
+  /* 6 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Die Länge zählt nicht. Ohne Wiederholung hilft keine Schleife.", "In Schritt 3 und 4 hast du Melodien mit Schleifen gebaut."],
+    why: "Eine Schleife wiederholt, was direkt hintereinander gleich ist: ein Muster im Beat, ein Ton, eine Zeile." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Gefehlt hat es nicht – es kam zu oft.", "Die Tonhöhe bleibt 67. Es ging um die Anzahl."],
+    why: "Was in der inneren Schleife steht, läuft in jeder ihrer Runden: 2 × 4 = 8-mal." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Wie viele Schläge spielt dieses Skript?", html: sm([["repeat", 3, [["drum", "2", 1], ["drum", "8", 1]]]]), options: ["6", "3", "5"], right: 0,
+      miss: [null, "Jede Runde hat 2 Schläge.", "3 + 2 wäre es ohne Schleife in der Schleife – hier sind es 3 Runden mit je 2."],
+      why: "3 Runden × 2 Schläge = 6." },
+    { q: "Ein Lied: C C C C D D D D. Welches Skript passt?", options: ["wiederhole 4 mal (C), danach wiederhole 4 mal (D)", "wiederhole 4 mal (C, D)", "wiederhole 8 mal (C)"], right: 0,
+      miss: [null, "Das spielt C D C D C D C D.", "Dann fehlt das D."],
+      why: "Erst kommt C viermal, dann D viermal: zwei Schleifen hintereinander." },
+    { q: "Was spielt dieses Skript?", html: sm([["repeat", 2, [["repeat", 3, [["note", 60, 1]]], ["note", 67, 2]]]]),
+      options: ["C C C G C C C G", "C G C G C G", "C C C C C C G G"], right: 0,
+      miss: [null, "Das G steht nicht in der inneren Schleife.", "Die äußere Schleife wiederholt die ganze Zeile mit dem G."],
+      why: "Innen 3-mal C, dann einmal G – und das Ganze 2-mal." },
+  ]);
+
+  /* Plus · Bruder Jakob */
+  const ZIELJ = ["flag", ["settempo", 120], ...N([...J1, ...J1, ...J2, ...J2, ...J3, ...J3, ...J4, ...J4])];
+  const refJ = B.simulate(ZIELJ).noten;
+  B.create($("bplus"), { ...MU, tonumfang: [53, 72], ziel: ZIELJ,
+    script: ["!flag", ["!settempo", 120]],
+    palette: [["repeat", 2], ["note", 60, 1], ["note", 62, 1], ["note", 64, 1], ["note", 65, 1], ["note", 67, 2], ["note", 67, 0.5], ["note", 69, 0.5], ["note", 55, 1], ["note", 60, 2]],
+    check(tr) {
+      if (!B.sameMelody(tr.noten, refJ)) return null;
+      return tr.blocks <= 22 ? true : `Klingt richtig, aber ${tr.blocks} Blöcke. Mit vier Schleifen geht es in 22.`;
+    }, ok: "✔ Bruder Jakob, ganz – 32 Töne aus 22 Blöcken. In Teil 3 wird daraus ein Kanon." });
+
+  /* ★ Eigener Beat */
+  B.create($("bfrei"), { ...BEAT, trommeln: [2, 1, 6, 8], dauer: 8,
+    script: ["!flag", ["settempo", 120]],
+    palette: [["repeat", 4], ["drum", "2", 0.5], ["drum", "1", 0.5], ["drum", "6", 0.25], ["drum", "8", 0.5], ["drum", "4", 1], ["drum", "11", 0.5], ["rest", 0.5]],
+    check(tr) {
+      const n = tr.noten.length, arten = new Set(tr.noten.map((x) => x.drum)).size;
+      if (n >= 16 && arten >= 3 && hat(tr, "repeat")) return true;
+      if (n >= 16 && arten >= 3) return "Toller Beat! Jetzt noch mit einer Schleife, statt jeden Schlag einzeln.";
+      if (n) return `Bisher ${n} Schläge mit ${arten} Schlaginstrumenten. Ziel: 16 Schläge, 3 Instrumente.`;
+      return null;
+    }, ok: "✔ Dein eigener Beat. Bau ihn in Scratch nach – mit <em>wiederhole fortlaufend</em> läuft er endlos." });
+
+  window.Register(document.getElementById("lernen"), { key: "x-mu-2", after: "ueben", nr: "★ M2" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

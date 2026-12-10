@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanon und Band · Scratch-Kurs Zusatzmodul Musik</title>
+<meta name="description" content="Zusatzmodul Musik, Teil 3: Mehrere Skripte gleichzeitig in Scratch – Melodie und Schlagzeug als Band, „Bruder Jakob“ als Kanon. Parallele Abläufe verstehen.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/musik-3-kanon.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/musik-3-kanon.html">
+<meta property="og:title" content="Kanon und Band · Scratch-Kurs Zusatzmodul Musik">
+<meta property="og:description" content="Zusatzmodul Musik, Teil 3: Mehrere Skripte gleichzeitig in Scratch – Melodie und Schlagzeug als Band, „Bruder Jakob“ als Kanon. Parallele Abläufe verstehen.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=5a184b6473">
+<link rel="stylesheet" href="../assets/buehne.css?v=8cd03110f9">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-musik-3-kanon" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=5013baeabe"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Musik">
+    <strong class="t">★ Musik:</strong>
+    <ol>
+      <li class="done"><a href="musik-1-toene.html" title="1 · Töne und Melodien">1</a></li>
+      <li class="done"><a href="musik-2-rhythmus.html" title="2 · Rhythmus und Schleifen">2</a></li>
+      <li class="now"><span title="3 · Kanon und Band" aria-current="step">3</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Kanon und Band</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Musik · Teil 3</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">In einer Band spielen alle gleichzeitig: Gesang, Gitarre, Schlagzeug. In einem Skript geht das nicht, denn dort läuft ein Block nach dem anderen. Scratch kann aber <strong>mehrere Skripte gleichzeitig</strong> laufen lassen. Jedes Skript, das mit der grünen Flagge beginnt, startet im selben Moment. So baust du eine Band und einen <strong>Kanon</strong>, bei dem alle dieselbe Melodie singen, nur zeitlich versetzt.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für dieses Modul</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">gleichzeitig</th><td>Im selben Moment. Informatiker sagen auch: <em>parallel</em>.</td></tr>
+      <tr><th class="wort">die Stimme <small>die Stimmen</small></th><td>Eine Melodie, die eine Sängerin oder ein Instrument spielt.</td></tr>
+      <tr><th class="wort">der Kanon <small>die Kanons</small></th><td>Alle singen dieselbe Melodie, aber nacheinander einsetzend.</td></tr>
+    </table></div>
+  </details>
+
+  <p class="note ton-hinweis">🎧 Am besten mit Kopfhörern. Ohne Ton geht es auch: Die Notenrolle zeigt alles, jede Stimme in einer eigenen Farbe. Mit <strong>🔊</strong> unter der Bühne schaltest du den Ton an oder aus.</p>
+
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch?</h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Zwei Skripte">
+    <h2><span class="step-no">1</span> Zwei Skripte, eine Flagge</h2>
+    <p>Robo hat zwei Skripte. Beide beginnen mit <em>Wenn ⚑ angeklickt wird</em>.</p>
+    <div class="skript-paar"><div id="s1a"></div><div id="s1b"></div></div>
+    <p><strong>Überleg:</strong> Was passiert beim Klick auf die Flagge?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Erst die Melodie, danach das Schlagzeug.</button>
+      <button type="button" class="choice">Melodie und Schlagzeug gleichzeitig.</button>
+      <button type="button" class="choice">Nur das obere Skript.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <p>Probier es aus. Jedes Skript hat in der Notenrolle seine eigene Farbe.</p>
+    <div id="b1"></div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Band">
+    <h2><span class="step-no">2</span> Die Band</h2>
+    <p>Die Melodie steht schon da. Bau ein <strong>zweites Skript</strong>, das gleichzeitig Schlagzeug spielt: Bass – Snare, achtmal. Zieh dafür den Block <em>Wenn ⚑ angeklickt wird</em> unter das erste Skript – dort beginnt ein neues.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Kanon">
+    <h2><span class="step-no">3</span> Bruder Jakob als Kanon</h2>
+    <p>Beim Kanon singt die zweite Stimme dieselbe Melodie, setzt aber später ein: genau dann, wenn die erste mit Zeile 2 beginnt. Zeile 1 (C D E C, zweimal) dauert bei Tempo 120 genau 8 Schläge.</p>
+    <p><strong>Überleg zuerst:</strong> Wie viele Sekunden sind 8 Schläge bei Tempo 120? Trag die Wartezeit ein.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die stumme Stimme</h2>
+    <p>Jonas hat den Kanon gebaut. Aber es singt nur eine Stimme. Starte und finde den Fehler.</p>
+    <div id="b4"></div>
+    <ol class="howto">
+      <li>Wie viele Farben siehst du in der Notenrolle?</li>
+      <li>Vergleich die beiden Skripte: Was hat das erste, das dem zweiten fehlt?</li>
+    </ol>
+    <div id="hints4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Rückblick">
+    <h2><span class="step-no">5</span> Rückblick</h2>
+    <p><strong>Rückblick:</strong> In Schritt 2: Was wäre passiert, wenn du das Schlagzeug einfach unten an die Melodie gehängt hättest?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Es hätte erst nach der Melodie gespielt.</button>
+      <button type="button" class="choice">Es hätte trotzdem gleichzeitig gespielt.</button>
+      <button type="button" class="choice">Es hätte gar nicht gespielt.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> Warum hat Jonas' zweite Stimme geschwiegen?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Ein Skript ohne Startblock startet nie.</button>
+      <button type="button" class="choice">Zwei Stimmen gehen in Scratch nicht.</button>
+      <button type="button" class="choice">Die Wartezeit war zu lang.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – gleichzeitig:</strong> In einem Skript läuft alles <strong>nacheinander</strong>. Mehrere Skripte mit demselben Startblock laufen <strong>gleichzeitig</strong> (parallel), wie die Musiker einer Band. Jedes Skript braucht dafür seinen eigenen Startblock. Mit <em>warte … Sekunden</em> setzt ein Skript später ein.</p>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Dein Kanon in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Erweiterung <em>Musik</em> hinzufügen. Bau „Bruder Jakob“ mit Schleifen (wie in Teil 2).</li>
+      <li>Rechtsklick (am iPad: lange drücken) auf den Startblock → <em>Duplizieren</em>. So bekommst du eine Kopie des ganzen Skripts.</li>
+      <li>In die Kopie, direkt unter den Startblock: <em>warte 4 Sekunden</em>.</li>
+      <li>Schöner klingt es, wenn jede Stimme ein eigenes Instrument hat. Dafür braucht jede Stimme eine <strong>eigene Figur</strong>, denn das Instrument gilt für die ganze Figur.</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Drei Stimmen" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Kanon mit drei Stimmen</h3>
+    <p>Zwei Stimmen singen schon. Eine dritte soll einsetzen, wenn die zweite mit Zeile 2 beginnt. Bau ein drittes Skript.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Deine Band" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Deine Band</h3>
+    <p>Gründe deine eigene Band: mindestens <strong>drei Skripte</strong>, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Nutze Schleifen.</p>
+    <div id="bfrei"></div>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>In einem Skript läuft alles nacheinander (Sequenz).</li>
+      <li>Mehrere Skripte mit <em>Wenn ⚑ angeklickt wird</em> starten gleichzeitig (parallel).</li>
+      <li>Ein Skript ohne Startblock läuft nie.</li>
+      <li>Kanon: gleiche Melodie in mehreren Skripten, jedes mit einer anderen Wartezeit am Anfang.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> Geschafft!</h2>
+    <p>Du hast das Modul Musik abgeschlossen: Sequenz, Schleife und gleichzeitige Skripte, alles mit Tönen. Lust auf mehr? Auf der <a href="../index.html#jg-mehr"><strong>Startseite</strong></a> warten weitere Zusatzmodule.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Mehrere Skripte gleichzeitig sind Stoff der Klasse 6. Teil 3 geht aber auch in Klasse 5, weil die Schritte klein sind. In Scratch gilt das Tempo für das ganze Projekt, das Instrument nur für eine Figur. Ein echter Kanon mit verschiedenen Instrumenten braucht darum mehrere Figuren (Übung „In Scratch“).</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const MU = { musik: true, echtzeit: true, tonumfang: [57, 74] };
+  const N = (l, lock) => l.map(([n, b]) => [(lock ? "!" : "") + "note", n, b]);
+  const Z1 = [[60, 1], [62, 1], [64, 1], [65, 1], [67, 2], [67, 2]], Z2 = [[69, 1], [69, 1], [69, 1], [69, 1], [67, 4]];
+  const J1 = [[60, 1], [62, 1], [64, 1], [60, 1]], J2 = [[64, 1], [65, 1], [67, 2]];
+  const L = (lock) => (lock ? "!" : "");
+  const STIMME = (lock) => [[L(lock) + "repeat", 2, N(J1, lock)], [L(lock) + "repeat", 2, N(J2, lock)]];   // Bruder Jakob, Zeile 1 und 2
+  const stimmen = (tr) => new Set(tr.noten.map((x) => x.v)).size;
+  const einsatz = (tr, v) => { const e = tr.noten.filter((x) => x.v === v); return e.length ? e[0].t : null; };
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Wie viele Töne spielt dieses Skript?", html: sm([["repeat", 2, N(J1)]]), options: ["8", "4", "6"], right: 0,
+      miss: [null, "Die Schleife läuft 2-mal.", "In der Schleife stehen 4 Töne, nicht 3."],
+      why: "4 Töne, 2-mal: 8 Töne." },
+    { q: "Wie lange dauert ein Schlag bei Tempo 120?", options: ["eine halbe Sekunde", "eine Sekunde", "zwei Sekunden"], right: 0,
+      miss: [null, "Das ist bei Tempo 60.", "Das wäre bei Tempo 30."],
+      why: "120 Schläge in 60 Sekunden: jeder Schlag dauert 0,5 Sekunden." },
+  ]);
+
+  /* 1 · Zwei Skripte */
+  const MEL = ["flag", ["settempo", 120], ...N(Z1)], TROM = ["flag", ["repeat", 4, [["drum", "2", 1], ["drum", "1", 1]]]];
+  $("s1a").innerHTML = sm(MEL);
+  $("s1b").innerHTML = sm(TROM);
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Das wäre so, wenn alles in einem Skript stünde.", null, "Das untere Skript hat auch einen Startblock."],
+    why: "Beide Skripte starten mit der Flagge – also beide im selben Moment." });
+  B.create($("b1"), { ...MU, trommel: true, mode: "lesen", scripts: [MEL, TROM] });
+
+  /* 2 · Band */
+  const MELODIE = ["!flag", ["!settempo", 120], ...N([...Z1, ...Z2], true)];
+  const SCHLAG = [["drum", "2", 1], ["drum", "1", 1]];
+  B.create($("b2"), { ...MU, trommel: true, mode: "puzzle", mehrereFlaggen: true,
+    scripts: [MELODIE], zielSkripte: true, ziel: [MELODIE, ["flag", ["repeat", 8, SCHLAG]]],
+    palette: [["drum", "1", 1], ["flag"], ["repeat", 8], ["drum", "2", 1]],
+    check(tr) {
+      const tr2 = tr.noten.filter((x) => x.drum);
+      if (!tr2.length) return tr.skripte.length > 1 && tr.skripte[1].length ? "Das Schlagzeug spielt nicht. Was braucht jedes Skript ganz oben?" : null;
+      if (tr2[0].t >= 7.99) return "Das Schlagzeug spielt erst nach der Melodie, weil es unten am ersten Skript hängt. Dort läuft alles nacheinander. Für gleichzeitig braucht es ein eigenes Skript mit <em>Wenn ⚑ angeklickt wird</em>.";
+      if (tr2.length !== 16) return `Es sind ${tr2.length} Schläge. Bass – Snare, achtmal, das sind 16.`;
+      return null;
+    }, ok: "✔ Die Band spielt: zwei Skripte, ein Start, gleichzeitig." });
+
+  /* 3 · Kanon */
+  B.create($("b3"), { ...MU, edit: "gaps", dauer: 12,
+    scripts: [["!flag", ["!settempo", 120], ...STIMME(true)], ["!flag", ["!wait", "?"], ...STIMME(true)]],
+    zielSkripte: true, ziel: [["flag", ["settempo", 120], ...STIMME()], ["flag", ["wait", 4], ...STIMME()]],
+    check(tr) {
+      const w = Number(tr.skripte[1].find((n) => n.op === "wait").args.s);
+      if (w === 4) return true;
+      if (w === 8) return "8 Sekunden sind 16 Schläge – dann ist die erste Stimme schon fertig. Das ist kein Kanon mehr.";
+      if (w === 2) return "Zu früh. Bei Tempo 120 dauert ein Schlag eine halbe Sekunde. Wie lange dauern dann 8 Schläge?";
+      if (w === 0) return "Dann singen beide genau gleich – das ist kein Kanon, sondern ein Chor.";
+      return `Die zweite Stimme setzt nach ${w} Sekunden ein. Sie soll anfangen, wenn die erste mit Zeile 2 (E F G) beginnt.`;
+    }, ok: "✔ Ein Kanon! Die zweite Stimme singt C D E C, während die erste schon bei E F G ist – und es passt zusammen." });
+
+  /* 4 · Detektiv */
+  B.create($("b4"), { ...MU, mehrereFlaggen: true, dauer: 12,
+    zielSkripte: true, ziel: [["flag", ["settempo", 120], ...STIMME()], ["flag", ["wait", 4], ...STIMME()]],
+    detektiv: "Hör und schau genau hin: Wie viele Farben siehst du in der Notenrolle? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    scripts: [["!flag", ["!settempo", 120], ...STIMME(true)], [["!wait", 4], ...STIMME(true)]],
+    palette: [["flag"]],
+    check(tr) {
+      if (stimmen(tr) < 2) return "Es singt immer noch nur eine Stimme.";
+      return einsatz(tr, 1) === 4 ? true : null;
+    }, ok: "✔ Fall gelöst: Ohne Startblock weiß das Skript nicht, wann es losgehen soll. Jetzt singen beide." });
+  hints($("hints4"), [
+    "Das erste Skript beginnt mit einem gelben Block. Das zweite nicht.",
+    "Ohne Startblock startet ein Skript nie – egal, was darin steht.",
+    "Lösung: Zieh <em>Wenn ⚑ angeklickt wird</em> ganz oben an das zweite Skript, über <em>warte 4 Sekunden</em>.",
+  ]);
+
+  /* 5 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "In einem Skript läuft alles nacheinander – auch die Schläge.", "Es hätte gespielt, nur später."],
+    why: "In einem Skript wartet jeder Block, bis der vorige fertig ist. Das Schlagzeug wäre erst nach dem letzten Ton gekommen." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Das geht – du hast es in Schritt 3 gehört.", "Die Wartezeit war richtig: 4 Sekunden."],
+    why: "Ein Skript braucht einen Startblock. Ohne ihn startet es nie." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Skript A spielt 4 Sekunden Melodie, Skript B 4 Sekunden Schlagzeug. Beide beginnen mit <em>Wenn ⚑ angeklickt wird</em>. Wie lange dauert alles?",
+      options: ["4 Sekunden", "8 Sekunden", "2 Sekunden"], right: 0,
+      miss: [null, "8 wäre es, wenn beide nacheinander kämen – in einem Skript.", "Jedes Skript braucht seine 4 Sekunden."],
+      why: "Beide laufen gleichzeitig: Nach 4 Sekunden sind beide fertig." },
+    { q: "Ein Kanon: Die zweite Stimme wartet 4 Sekunden. Wie lange wartet die dritte bei gleichem Abstand?",
+      options: ["8 Sekunden", "4 Sekunden", "12 Sekunden"], right: 0,
+      miss: [null, "Dann singen zweite und dritte Stimme genau gleich.", "Das wäre der Abstand zur vierten Stimme."],
+      why: "Jede Stimme setzt 4 Sekunden nach der vorigen ein: 0, 4, 8." },
+    { q: "Welches Skript läuft nie?", html: `<div class="skript-paar">${sm([["flag"], ["note", 60, 1]])}${sm([["note", 64, 1], ["note", 67, 1]])}${sm([["key", "leertaste"], ["drum", "1", 1]])}</div>`,
+      options: ["das mittlere", "das linke", "das rechte"], right: 0,
+      miss: [null, "Das linke startet mit der Flagge.", "Das rechte startet, wenn du die Leertaste drückst."],
+      why: "Das mittlere hat keinen Startblock – es startet nie." },
+  ]);
+
+  /* Plus · Drei Stimmen */
+  B.create($("bplus"), { ...MU, mehrereFlaggen: true, dauer: 16,
+    scripts: [["!flag", ["!settempo", 120], ...STIMME(true)], ["!flag", ["!wait", 4], ...STIMME(true)]],
+    zielSkripte: true, ziel: [["flag", ["settempo", 120], ...STIMME()], ["flag", ["wait", 4], ...STIMME()], ["flag", ["wait", 8], ...STIMME()]],
+    palette: [["flag"], ["wait", 8], ["repeat", 2], ["note", 60, 1], ["note", 62, 1], ["note", 64, 1], ["note", 65, 1], ["note", 67, 2]],
+    check(tr) {
+      if (stimmen(tr) < 3) return null;
+      const e = einsatz(tr, 2);
+      if (e !== 8) return `Die dritte Stimme setzt nach ${e} Sekunden ein. Sie soll 4 Sekunden nach der zweiten beginnen.`;
+      return null;
+    }, ok: "✔ Drei Stimmen im Kanon. Hörst du, wie alle drei Zeilen zusammenklingen?" });
+
+  /* ★ Deine Band */
+  B.create($("bfrei"), { ...MU, tonumfang: [45, 76], trommel: true, mehrereFlaggen: true, dauer: 8,
+    scripts: [["flag", ["settempo", 120]]],
+    palette: [["flag"], ["repeat", 4], ["repeat", 8], ["note", 60, 1], ["note", 64, 1], ["note", 67, 1], ["note", 72, 2], ["note", 48, 2], ["note", 55, 2],
+      ["drum", "2", 1], ["drum", "1", 1], ["drum", "6", 0.5], ["rest", 1], ["wait", 1]],
+    check(tr) {
+      const s = stimmen(tr), n = tr.noten.length;
+      if (s >= 3 && n >= 20 && tr.skripte.some((st) => JSON.stringify(st).includes('"op":"repeat"'))) return true;
+      if (n) return `Bisher ${s} Stimmen und ${n} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.`;
+      return null;
+    }, ok: "✔ Deine Band spielt! Bau sie in Scratch nach – mit einer Figur pro Instrument." });
+
+  window.Register(document.getElementById("lernen"), { key: "x-mu-3", after: "ueben", nr: "★ M3" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

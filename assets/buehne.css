@@ -31,7 +31,7 @@
 .sb-looks { --c: var(--sb-looks); --b: var(--sb-looks-b); }
 .sb-events { --c: var(--sb-events); --b: var(--sb-events-b); }
 .sb-control { --c: var(--sb-control); --b: var(--sb-control-b); }
-.sb-pen { --c: var(--sb-pen); --b: var(--sb-pen-b); }
+.sb-pen, .sb-music { --c: var(--sb-pen); --b: var(--sb-pen-b); }
 .sb-sensing { --c: var(--sb-sensing); --b: var(--sb-sensing-b); }
 .sb-operators { --c: var(--sb-operators); --b: var(--sb-operators-b); }
 .sb-data { --c: var(--sb-data); --b: var(--sb-data-b); }

@@ -69,6 +69,14 @@
     backdropis: { cat: "events", hat: true, parts: ["Wenn das Bühnenbild zu", { k: "b", d: "", t: "dd", opts: "bilder" }, "wechselt"] },
     sound:    { cat: "sound",   parts: ["spiele Klang", { k: "k", d: "Pop", t: "dd", opts: "klaenge" }, "ganz"] },
     soundstart: { cat: "sound", parts: ["spiele Klang", { k: "k", d: "Pop", t: "dd", opts: "klaenge" }] },
+    // Zusatzmodul Musik: Erweiterung „Musik“ (Texte aus scratch-l10n de, extensions). Die Bühne zeigt eine Notenrolle und spielt die Töne.
+    note:     { cat: "music",   parts: ["spiele Ton", { k: "n", d: 60 }, "für", { k: "b", d: 0.25 }, "Schläge"] },
+    rest:     { cat: "music",   parts: ["pausiere", { k: "b", d: 0.25 }, "Schläge"] },
+    drum:     { cat: "music",   parts: ["spiele Schlaginstrument", { k: "d", d: "1", t: "dd", opts: "trommeln" }, "für", { k: "b", d: 0.25 }, "Schläge"] },
+    instrument: { cat: "music", parts: ["setze Instrument auf", { k: "i", d: "1", t: "dd", opts: "instrumente" }] },
+    settempo: { cat: "music",   parts: ["setze Tempo auf", { k: "n", d: 60 }] },
+    changetempo: { cat: "music", parts: ["ändere Tempo um", { k: "n", d: 20 }] },
+    tempo:    { cat: "music",   rep: true, parts: ["Tempo"] },
     // Wahrheitswert-Blöcke (Sechseck): geben wahr oder falsch
     touch:    { cat: "sensing", bool: true, parts: ["wird", { k: "w", d: "rand", t: "dd", opts: "ziele" }, "berührt?"] },
     color:    { cat: "sensing", bool: true, parts: ["wird Farbe", { k: "f", d: "rot", t: "color" }, "berührt?"] },
@@ -116,6 +124,108 @@
     return op;
   }
   const KOSTUEME = [{ name: "Robo-a", pose: 0 }, { name: "Robo-b", pose: 1 }];
+
+  /* ---------------------------------------------------------------- Musik (Zusatzmodul): Instrumente, Schlaginstrumente, Klang */
+  // Namen wie in Scratch (scratch-l10n de). Klang: im Browser erzeugt (Web Audio) – ähnlich, nicht gleich wie in Scratch, keine Tondateien.
+  // [Name, Wellenform, Filter (Hz, 0 = keiner), Hüllkurve „ab“ (klingt aus) oder „halt“ (klingt, solange der Ton dauert), Vibrato]
+  const INSTRUMENTE = [
+    ["Klavier", "triangle", 0, "ab"], ["E-Piano", "sine", 0, "ab"], ["Orgel", "square", 1800, "halt"], ["Gitarre", "sawtooth", 1500, "ab"],
+    ["E-Gitarre", "sawtooth", 2600, "ab"], ["Bass-Gitarre", "triangle", 700, "ab"], ["Pizzicato", "triangle", 0, "kurz"], ["Cello", "sawtooth", 1100, "halt", 1],
+    ["Posaune", "sawtooth", 900, "halt"], ["Klarinette", "square", 1300, "halt"], ["Saxophon", "sawtooth", 1700, "halt", 1], ["Querflöte", "sine", 0, "halt", 1],
+    ["Blockflöte", "triangle", 2000, "halt"], ["Fagott", "square", 700, "halt"], ["Chor", "sawtooth", 800, "halt", 1], ["Vibraphon", "sine", 0, "lang"],
+    ["Musikbox", "sine", 0, "kurz"], ["Steel-Drum", "triangle", 0, "lang"], ["Marimba", "sine", 0, "kurz"], ["Lead-Synthesizer", "sawtooth", 3000, "halt"],
+    ["Pad-Synthesizer", "triangle", 1500, "weich"]];
+  // [Name, Art, Werte]: kick = Ton, der nach unten rutscht · rauschen = gefiltertes Rauschen · ton = kurzer Ton · klatsch = mehrere Stöße
+  const TROMMELN = [
+    ["Snare-Drum", "snare"], ["Basstrommel", "kick", 120, 45, 0.18], ["Side-Stick", "rauschen", "bandpass", 3200, 0.05], ["Crash-Becken", "rauschen", "highpass", 5000, 1.1],
+    ["Offene Hi-Hat", "rauschen", "highpass", 7000, 0.35], ["Geschlossene Hi-Hat", "rauschen", "highpass", 7500, 0.06], ["Tamburin", "rauschen", "highpass", 6000, 0.25],
+    ["Klatschen", "klatsch", 3, 1200], ["Klangstäbe", "ton", "sine", 2500, 0.06], ["Holzblock", "ton", "sine", 850, 0.09], ["Kuhglocke", "ton", "square", 560, 0.3],
+    ["Triangel", "ton", "sine", 4200, 1], ["Bongo", "kick", 420, 300, 0.14], ["Konga", "kick", 260, 200, 0.25], ["Cabasa", "rauschen", "highpass", 4500, 0.12],
+    ["Güiro", "klatsch", 6, 3000], ["Vibraslap", "klatsch", 9, 2200], ["Cuíca", "kick", 380, 700, 0.3]];
+  const TROMMEL_KURZ = ["Snare", "Bass", "Stick", "Becken", "Hi-Hat ↑", "Hi-Hat", "Tamburin", "Klatschen", "Stäbe", "Holzblock", "Kuhglocke",
+    "Triangel", "Bongo", "Konga", "Cabasa", "Güiro", "Vibraslap", "Cuíca"];     // Zeilen der Notenrolle (nur Schlagzeug)
+  const TON_NAMEN = ["C", "Cis", "D", "Dis", "E", "F", "Fis", "G", "Gis", "A", "B", "H"];      // deutsch: B = Ais, H = englisch B
+  const tonName = (n) => TON_NAMEN[((Math.round(n) % 12) + 12) % 12];
+  let AC = null, tonAn = true;
+  function audio() {                                       // nur nach einem Antippen (Start) – sonst blocken iPad und Chrome den Ton
+    const C = window.AudioContext || window.webkitAudioContext;
+    if (!C) return null;
+    if (!AC) { AC = new C(); }
+    if (AC.state === "suspended") AC.resume();
+    return AC;
+  }
+  function klang(ton) {
+    if (!tonAn || ton.p) return;
+    const ac = audio();
+    if (!ac || ac.state !== "running") return;
+    const t0 = ac.currentTime + 0.01, out = ac.createGain();
+    out.gain.value = 0.22; out.connect(ac.destination);
+    const env = (g, a, halt, rel) => {                     // Lautstärke: anschwellen, halten, ausklingen
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(1, t0 + a);
+      g.gain.setValueAtTime(1, t0 + a + halt); g.gain.exponentialRampToValueAtTime(0.0001, t0 + a + halt + rel);
+      return t0 + a + halt + rel + 0.05;
+    };
+    if (ton.drum) {
+      const [, art, w1, w2, w3] = TROMMELN[ton.drum - 1];
+      const rauschen = (dauer, typ, f) => {
+        const len = Math.ceil(ac.sampleRate * dauer), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0);
+        for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+        const src = ac.createBufferSource(); src.buffer = buf;
+        const fi = ac.createBiquadFilter(); fi.type = typ; fi.frequency.value = f;
+        src.connect(fi); return { src, fi };
+      };
+      if (art === "kick") {
+        const o = ac.createOscillator(), g = ac.createGain();
+        o.frequency.setValueAtTime(w1, t0); o.frequency.exponentialRampToValueAtTime(w2, t0 + w3);
+        o.connect(g); g.connect(out); o.start(t0); o.stop(env(g, 0.005, 0, w3));
+      } else if (art === "ton") {
+        const o = ac.createOscillator(), g = ac.createGain();
+        o.type = w1; o.frequency.value = w2; o.connect(g); g.connect(out); o.start(t0); o.stop(env(g, 0.003, 0, w3));
+      } else if (art === "snare") {
+        const { src, fi } = rauschen(0.25, "bandpass", 1800), g = ac.createGain();
+        fi.connect(g); g.connect(out); src.start(t0); src.stop(env(g, 0.003, 0, 0.18));
+        const o = ac.createOscillator(), g2 = ac.createGain();
+        o.frequency.value = 190; o.connect(g2); g2.connect(out); o.start(t0); o.stop(env(g2, 0.003, 0, 0.08));
+      } else {                                             // rauschen oder klatsch (mehrere kurze Stöße)
+        const stoesse = art === "klatsch" ? w1 : 1, dauer = art === "klatsch" ? 0.03 : w3;
+        for (let i = 0; i < stoesse; i++) {
+          const { src, fi } = rauschen(dauer + 0.1, art === "klatsch" ? "bandpass" : w1, art === "klatsch" ? w2 : w2), g = ac.createGain();
+          fi.connect(g); g.connect(out);
+          const st = t0 + i * 0.012 * (art === "klatsch" && stoesse > 3 ? 2 : 1);
+          g.gain.setValueAtTime(0.0001, st); g.gain.exponentialRampToValueAtTime(1, st + 0.002); g.gain.exponentialRampToValueAtTime(0.0001, st + dauer);
+          src.start(st); src.stop(st + dauer + 0.05);
+        }
+      }
+      return;
+    }
+    const [, welle, filter, huelle, vib] = INSTRUMENTE[(Number(ton.inst) || 1) - 1] || INSTRUMENTE[0];
+    const f = 440 * Math.pow(2, (ton.n - 69) / 12), d = Math.max(0.05, ton.d);
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = welle; o.frequency.value = f;
+    let kette = o;
+    if (filter) { const fi = ac.createBiquadFilter(); fi.type = "lowpass"; fi.frequency.value = filter; o.connect(fi); kette = fi; }
+    kette.connect(g); g.connect(out);
+    if (vib) {                                             // leichtes Vibrato bei Streichern, Bläsern, Chor
+      const l = ac.createOscillator(), lg = ac.createGain(); l.frequency.value = 5.5; lg.gain.value = f * 0.006;
+      l.connect(lg); lg.connect(o.frequency); l.start(t0); l.stop(t0 + d + 0.4);
+    }
+    const ende = huelle === "halt" ? env(g, 0.03, Math.max(0, d - 0.1), 0.08)
+      : huelle === "weich" ? env(g, Math.min(0.25, d / 2), Math.max(0, d - 0.3), 0.25)
+      : huelle === "kurz" ? env(g, 0.004, 0, Math.min(0.35, d + 0.1))
+      : huelle === "lang" ? env(g, 0.004, 0, Math.max(0.8, d + 0.4))
+      : env(g, 0.006, 0, Math.min(1.4, d + 0.35));
+    o.start(t0); o.stop(ende);
+  }
+  /** Zwei Melodien vergleichen (Notenrolle): gleiche Töne, gleiche Längen, gleiche Einsätze – Instrument egal.
+      opt.ohneZeit: nur Reihenfolge der Tonhöhen und Längen (z. B. anderes Tempo erlaubt: opt.relativ) */
+  function sameMelody(a, b, opt) {
+    opt = opt || {};
+    const r = (x) => Math.round(x * 1000) / 1000;
+    const key = (x) => (x.drum ? "d" + x.drum : "n" + x.n) + (opt.ohneZeit ? "" : "|" + r(x.t) + "|" + r(x.d));
+    const sortiert = (l) => l.filter((x) => !x.p).slice().sort((p, q) => p.t - q.t || (p.drum || p.n) - (q.drum || q.n)).map(key);
+    const A = sortiert(a), B2 = sortiert(b);
+    return A.length === B2.length && A.every((k, i) => k === B2[i]);
+  }
   const fieldsOf = (op) => DEF[op].parts.filter((p) => p && p.k);
 
   // Auswahllisten (Texte wie in Scratch)
@@ -137,11 +247,13 @@
     if (f.opts === "nachrichten") return ((welt && welt.nachrichten) || []).map((v) => [v, v]);
     if (f.opts === "bilder") return ((welt && welt.bilder) || []).map((v) => [v, v]);
     if (f.opts === "klaenge") return ((welt && welt.klaenge) || ["Pop"]).map((v) => [v, v]);
+    if (f.opts === "instrumente") return INSTRUMENTE.map((x, i) => [String(i + 1), `(${i + 1}) ${x[0]}`]);
+    if (f.opts === "trommeln") return TROMMELN.map((x, i) => [String(i + 1), `(${i + 1}) ${x[0]}`]);
     if (f.t === "color") return Object.keys(FARBEN).map((c) => [c, c === "gruen" ? "grün" : c]);
     return [];
   }
   function ddLabel(f, v) {
-    const hit = ddOptions(f, null).find((o) => o[0] === v);
+    const hit = ddOptions(f, null).find((o) => String(o[0]) === String(v));
     return hit ? hit[1] : String(v);
   }
 
@@ -313,7 +425,8 @@
       size: 100, visible: true, vars: { ...(welt.variablen || {}) }, nKost: (welt.kostueme || KOSTUEME).length,
       keys: new Set(), maus: welt.maus || null, tasten: 0, conds: { wahr: 0, falsch: 0 }, randBeruehrt: 0, seed: 7,
       limit: MAX_STEPS, halt: false, answer: "", fragen: [], eingaben: [], antworten: [...(welt.antworten || [])],
-      penColor: null, penHue: 66.67, penSize: null, bild: (welt.bilder || [])[0] || "", dialog: [], gesendet: [] };
+      penColor: null, penHue: 66.67, penSize: null, bild: (welt.bilder || [])[0] || "", dialog: [], gesendet: [],
+      tempo: 60, inst: "1", noten: [], stimmen: [] };
   }
   /** Wert eines Feldes: Zahl/Text – oder das Ergebnis eines Werte-Blocks */
   const fmt = (v) => (typeof v === "number" ? String(Math.round(v * 1e9) / 1e9) : typeof v === "boolean" ? String(v) : String(v));
@@ -330,6 +443,7 @@
       case "richtung": return s.dir;
       case "groesse": return s.size;
       case "answer": return s.answer;
+      case "tempo": return s.tempo;
       case "kostuemnr": return a.w === "name" ? ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name : s.costume + 1;
       case "add": return zahl(A()) + zahl(Bv());
       case "sub": return zahl(A()) - zahl(Bv());
@@ -425,6 +539,9 @@
       case "pensize": s.penSize = clamp(need("n"), 1, 200); return 0;
       case "changepensize": s.penSize = clamp((s.penSize === null ? 1 : s.penSize) + need("n"), 1, 200); return 0;
       case "sound": return 0.5;                              // die Bühne spielt keine Klänge – kurze Pause wie ein kurzer Klang
+      case "instrument": { const i = Math.round(need("i")); s.inst = String(clamp(i || 1, 1, INSTRUMENTE.length)); return 0; }
+      case "settempo": s.tempo = clamp(need("n"), 20, 500); return 0;            // wie Scratch: 20 bis 500 Schläge pro Minute
+      case "changetempo": s.tempo = clamp(s.tempo + need("n"), 20, 500); return 0;
       default: return 0;
     }
   }
@@ -563,6 +680,7 @@
           const sec = zahlVon("s"), x2 = zahlVon("x"), y2 = zahlVon("y");
           if ([sec, x2, y2].some(Number.isNaN)) { s.errors.push(n.id); continue; }
           const x0 = s.x, y0 = s.y, k = Math.max(1, Math.round(Math.max(0, sec) * 30));
+          th.t = (th.t || 0) + Math.max(0, sec);
           for (let i = 1; i <= k; i++) {
             moveTo(s, x0 + (x2 - x0) * i / k, y0 + (y2 - y0) * i / k);
             yield { t: "glide", n, i, k };
@@ -574,10 +692,25 @@
           let ev;
           if (n.op === "backdrop") { s.bild = n.args.b; ev = { t: "msg", n, art: "backdropis", m: n.args.b, ths: [] }; }
           else { s.gesendet.push(n.args.m); ev = { t: "msg", n, art: "receive", m: n.args.m, ths: [] }; }
+          ev.zeit = th.t || 0;
           yield ev;
           if (n.op === "broadcastwait") {
             while (ev.ths.some((t) => !t.done)) { if (s.halt || th.end) return; yield { t: "warte", n }; }
           }
+          continue;
+        }
+        case "note": case "rest": case "drum": {          // Musik: Ton / Pause / Schlaginstrument – Dauer in Schlägen, Tempo in Schlägen pro Minute
+          const zahlVon = (k) => (isNode(n.args[k]) ? zahl(val(s, n.args[k])) : num(n.args[k]));
+          const b = zahlVon("b"), w = n.op === "note" ? zahlVon("n") : n.op === "drum" ? zahlVon("d") : 0;
+          if (Number.isNaN(b) || Number.isNaN(w)) { s.errors.push(n.id); continue; }
+          const d = clamp(b, 0, 100) * 60 / s.tempo;
+          const ton = { t: th.t || 0, d, v: th.stimme || 0, id: n.id };
+          if (n.op === "note") { ton.n = Math.round(clamp(w, 0, 130) * 100) / 100; ton.inst = s.inst; }
+          else if (n.op === "drum") ton.drum = clamp(Math.round(w) || 1, 1, TROMMELN.length);
+          else ton.p = true;
+          s.noten.push(ton);
+          th.t = (th.t || 0) + d;
+          yield { t: "block", n, from: { x: s.x, y: s.y, dir: s.dir }, wait: d, ton };
           continue;
         }
         case "stop":
@@ -588,6 +721,7 @@
           const from = { x: s.x, y: s.y, dir: s.dir };
           if ((n.op === "right" || n.op === "left") && !isNode(n.args.g)) from.turn = (n.op === "right" ? 1 : -1) * (num(n.args.g) || 0);
           const wait = apply(s, n);
+          if (wait > 0) th.t = (th.t || 0) + wait;
           yield { t: "block", n, from, wait };
         }
       }
@@ -644,7 +778,10 @@
   }
   const hatOf = (st) => (st[0] && DEF[st[0].op].hat ? st[0] : null);
   function keyMatch(st, k) { const h = hatOf(st); return !!h && h.op === "key" && (h.args.k === k || h.args.k === "beliebig"); }
-  function newThread(st, s) { const th = { stack: st, s }; th.gen = exec(st, s, th); return th; }
+  function newThread(st, s, zeit) {
+    const th = { stack: st, s, t: zeit || 0, stimme: Math.max(0, (s.stimmen || []).indexOf(st)) };
+    th.gen = exec(st, s, th); return th;
+  }
   /** Passt der Hut zur Nachricht / zum Bühnenbild? */
   const empfaengt = (st, e) => { const h = hatOf(st); return !!h && h.op === e.art && (e.art === "receive" ? h.args.m : h.args.b) === e.m; };
   /** Eigene Blöcke: Name → Skript „Definiere …“ */
@@ -667,10 +804,11 @@
     s.keys = new Set(welt.gedrueckt || []);
     if (welt.seed !== undefined) s.seed = welt.seed;
     setDefs(s, nodes);
+    s.stimmen = nodes;
     const alle = [];
     s.spawn = (e) => nodes.filter((st) => empfaengt(st, e)).map((st) => {
       alle.forEach((t) => { if (t.stack === st && !t.done) { t.end = true; t.done = true; } });   // läuft schon: von vorn (wie Scratch)
-      const th = newThread(st, s); alle.push(th); return th;
+      const th = newThread(st, s, e.zeit); alle.push(th); return th;
     });
     if (welt.flagge !== false) runSync(s, nodes.filter((st) => hatOf(st) && hatOf(st).op === "flag").map((st) => newThread(st, s)));
     (welt.tasten || []).forEach((k) => {
@@ -691,6 +829,7 @@
       errors: s.errors, script: all[0] || [], skripte: all, gefangen: s.gefangen, tasten: s.tasten, conds: { ...s.conds },
       randBeruehrt: s.randBeruehrt, gestoppt: s.halt === "stop", endlos: s.halt === "limit" || !!s.endlos, bubble: s.bubble,
       vars: { ...s.vars }, bild: s.bild, gesendet: s.gesendet.slice(), dialog: s.dialog.slice(), ueberlappt: ueberlappt(s.dialog),
+      noten: s.noten.filter((x) => !x.p).map((x) => ({ ...x })), tempo: s.tempo, inst: s.inst,
       antwort: s.answer, fragen: s.fragen.slice(), eingaben: s.eingaben.slice(), size: s.size, visible: s.visible, kostuem: ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name,
       objekte: s.obj.map((o) => ({ name: o.name, x: o.x, y: o.y, weg: o.weg })),
       beruehrt: (w) => beruehrt(s, w), farbe: (f) => farbeBeruehrt(s, f) };
@@ -822,7 +961,7 @@
     const editable = cfg.mode !== "lesen";
     const hasPalette = editable && (cfg.mode === "puzzle" || (cfg.palette && cfg.palette.length > 0));
     const editMode = cfg.mode === "puzzle" ? false : cfg.edit;
-    const target = cfg.ziel ? simulate(cfg.ziel, cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, zaehler: welt.zaehler, seed: cfg.seed }) : null;
+    const target = cfg.ziel ? simulateAll(cfg.zielSkripte ? cfg.ziel : [cfg.ziel], cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, zaehler: welt.zaehler, seed: cfg.seed }) : null;
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
@@ -834,6 +973,7 @@
           <button type="button" class="btn go" title="${T("Start (grüne Flagge)")}">${FLAG}<span>${T("Start")}</span></button>
           <button type="button" class="btn secondary stop" title="${T("Stopp")}" disabled>⏹</button>
           <button type="button" class="btn secondary step" title="${T("Ein Block weiter")}">👣 <span>${T("Schritt")}</span></button>
+          ${cfg.musik ? `<button type="button" class="btn secondary ton" title="${T("Ton an oder aus")}" aria-pressed="${tonAn}">${tonAn ? "🔊" : "🔇"}</button>` : ""}
           <span class="buehne-speed" role="group" aria-label="${T("Tempo")}">
             <button type="button" class="on" data-speed="schnell" title="${T("schnell")}">🐇</button><button type="button" data-speed="langsam" title="${T("Zeitlupe")}">🐢</button>
           </span>
@@ -869,6 +1009,7 @@
       const dpr = Math.min(3, (window.devicePixelRatio || 1) * css / W);
       if (canvas.width !== Math.round(W * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (cfg.musik) { rolle(); return; }
       ctx.fillStyle = cfg.hintergrund || "#fff"; ctx.fillRect(0, 0, W, H);
       if (cfg.buehnenbilder) buehnenbild(cfg.buehnenbilder.find((b) => b.name === S.bild) || cfg.buehnenbilder[0]);
       welt.felder.forEach(([x1, y1, x2, y2, c]) => {
@@ -980,6 +1121,105 @@
         ctx.restore();
       } else star(cx, cy, k);
     }
+    /* Zusatzmodul Musik: Notenrolle statt Bühne – Tonhöhe nach oben, Zeit nach rechts, Schlagzeug in der Spur unten */
+    const RO = { lo: (cfg.tonumfang || [55, 74])[0], hi: (cfg.tonumfang || [55, 74])[1], trommel: !!cfg.trommel };
+    const STIMMFARBEN = ["#3d7cf5", "#f08c00", "#2fb344", "#d6336c"];
+    let rollEnde = cfg.dauer || 4;
+    function rollDauer() {                                 // Breite der Zeitachse: so lang wie Vorlage oder Programm
+      let e = cfg.dauer || 4;
+      const mit = (l) => (l || []).forEach((x) => { e = Math.max(e, x.t + x.d); });
+      if (target) mit(target.noten);
+      try { mit(simulateAll(stacks, cfg.start, { variablen: welt.variablen, seed: cfg.seed }).noten); } catch (err) { /* unfertiges Skript */ }
+      rollEnde = Math.min(cfg.dauerMax || 40, e);
+    }
+    function rolle() {
+      const nur = cfg.trommel === "nur";                   // nur Schlagzeug: eine Zeile je Schlaginstrument
+      const W = 480, H = 360, TOP = 4, BOT = 18, KW = nur ? 92 : 50, LANE = nur ? H - BOT - TOP : RO.trommel ? 46 : 0;
+      const nRows = RO.hi - RO.lo + 1, rh = (H - LANE - BOT - TOP) / nRows;
+      const jetzt = performance.now(), noten = S.noten;
+      let ende = rollEnde;
+      noten.forEach((x) => { ende = Math.max(ende, x.t + x.d); });
+      const px = (W - KW - 14) / ende, X = (t) => KW + 6 + t * px, Y = (n) => TOP + (RO.hi - n) * rh;
+      const schwarz = (n) => [1, 3, 6, 8, 10].includes(((n % 12) + 12) % 12);
+      const anteil = (x) => (run && x.w0 ? clamp((jetzt - x.w0) / Math.max(1, x.d * 1000), 0, 1) : 1);
+      const rr = (x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect ? ctx.roundRect(x, y, w, h, r) : ctx.rect(x, y, w, h); };
+      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+      if (!nur) for (let n = RO.lo; n <= RO.hi; n++) {      // Zeilen: schwarze Tasten etwas dunkler, unter jedem C eine Linie
+        ctx.fillStyle = schwarz(n) ? "#eef1f6" : "#fff"; ctx.fillRect(KW, Y(n), W - KW, rh);
+        if (((n % 12) + 12) % 12 === 0) { ctx.fillStyle = "#c9d1de"; ctx.fillRect(KW, Y(n) + rh - 1, W - KW, 1); }
+      }
+      let schritt = 0.25;                                   // Zeitraster: Linie alle … Sekunden
+      while (schritt * px < 16) schritt *= 2;
+      ctx.font = "600 10px system-ui, sans-serif"; ctx.textBaseline = "middle"; ctx.textAlign = "center";
+      const marke = [1, 2, 5, 10, 20].find((m) => m * px >= 30) || 30;   // Beschriftung: höchstens alle 30 Pixel
+      for (let t = 0; t <= ende + 1e-9; t += schritt) {
+        const ganz = Math.abs(t - Math.round(t)) < 1e-9;
+        ctx.fillStyle = ganz ? "#d5dbe6" : "#eceff4"; ctx.fillRect(Math.round(X(t)), TOP, 1, H - BOT - TOP);
+        if (ganz && Math.round(t) % marke === 0) { ctx.fillStyle = "#6b7588"; ctx.fillText(`${Math.round(t)} s`, X(t), H - BOT / 2); }
+      }
+      ctx.textAlign = "left";
+      const klingt = new Map();                             // Tasten, die gerade klingen
+      noten.forEach((x) => { const a = anteil(x); if (run && !x.p && !x.drum && a < 1) klingt.set(Math.round(x.n), STIMMFARBEN[x.v % 4]); });
+      if (!nur) for (let n = RO.lo; n <= RO.hi; n++) {      // Klaviatur links
+        const y = Y(n), c = klingt.get(n);
+        if (schwarz(n)) { ctx.fillStyle = c || "#2b3a55"; ctx.fillRect(0, y, KW * 0.62, rh); ctx.fillStyle = "#fff"; ctx.fillRect(KW * 0.62, y, KW * 0.38, rh); }
+        else { ctx.fillStyle = c || "#fff"; ctx.fillRect(0, y, KW, rh); }
+        ctx.fillStyle = "#c4ccd9"; ctx.fillRect(0, y + rh - 0.5, KW, 0.5);
+        if (!schwarz(n) && rh >= 9) {
+          ctx.font = `700 ${Math.min(11, rh - 2)}px system-ui, sans-serif`; ctx.fillStyle = c ? "#fff" : "#2b3a55";
+          ctx.fillText(tonName(n), 4, y + rh / 2 + 0.5);
+          ctx.font = `500 ${Math.min(10, rh - 3)}px system-ui, sans-serif`; ctx.fillStyle = c ? "#fff" : "#7a8497";
+          ctx.textAlign = "right"; ctx.fillText(String(n), KW - 4, y + rh / 2 + 0.5); ctx.textAlign = "left";
+        }
+      }
+      ctx.fillStyle = "#9aa6b8"; ctx.fillRect(KW - 1, TOP, 1.5, H - BOT - TOP);
+      const LY = H - BOT - LANE;
+      const reihen = (cfg.trommeln || []).slice();
+      [...noten, ...(target ? target.noten : [])].forEach((x) => { if (x.drum && !reihen.includes(x.drum)) reihen.push(x.drum); });
+      const rH = LANE / Math.max(1, reihen.length);
+      if (nur) {
+        reihen.forEach((d, i) => {
+          const y = LY + i * rH;
+          ctx.fillStyle = i % 2 ? "#faf8f2" : "#f3efe3"; ctx.fillRect(0, y, KW, rH);
+          ctx.fillStyle = "rgba(217,207,182,.6)"; ctx.fillRect(0, y + rH - 1, W, 1);
+          ctx.font = "700 15px system-ui, sans-serif"; ctx.fillStyle = "#6b5a2e"; ctx.fillText(`(${d}) ${TROMMEL_KURZ[d - 1]}`, 6, y + rH / 2 + 0.5);
+        });
+      } else if (LANE) {
+        ctx.fillStyle = "#f7f4ec"; ctx.fillRect(0, LY, W, LANE); ctx.fillStyle = "#d9cfb6"; ctx.fillRect(0, LY, W, 1);
+        ctx.font = "700 11px system-ui, sans-serif"; ctx.fillStyle = "#6b5a2e"; ctx.fillText(T("Schlag-"), 4, LY + 15); ctx.fillText(T("zeug"), 4, LY + 29);
+      }
+      const notenRect = (x, w) => { const n = clamp(Math.round(x.n), RO.lo, RO.hi); return [X(x.t) + 0.5, Y(n) + 1, Math.max(3, w * px - 1.5), Math.max(2, rh - 2)]; };
+      const trommelY = (x) => (nur ? LY + (reihen.indexOf(x.drum) + 0.5) * rH : LY + 10 + ((x.drum - 1) % 3) * 13);
+      const tr0 = nur ? Math.min(12, rH / 3) : 6;
+      if (target) target.noten.forEach((x) => {             // Vorlage: grau gestrichelt
+        ctx.setLineDash([4, 3]); ctx.strokeStyle = "#9aa3b2"; ctx.fillStyle = "rgba(160,170,185,.22)"; ctx.lineWidth = 1.5;
+        if (x.drum) { if (LANE) { ctx.beginPath(); ctx.arc(X(x.t) + tr0, trommelY(x), tr0, 0, 7); ctx.fill(); ctx.stroke(); } }
+        else { rr(...notenRect(x, x.d), 4); ctx.fill(); ctx.stroke(); }
+        ctx.setLineDash([]);
+      });
+      let kopf = 0;
+      noten.forEach((x) => {
+        const a = anteil(x);
+        kopf = Math.max(kopf, x.t + a * x.d);
+        if (x.p) return;
+        const farbe = STIMMFARBEN[x.v % 4];
+        if (x.drum) {
+          if (!LANE) return;
+          const r = tr0 + (run && a < 1 ? 3 * (1 - a) : 0);
+          ctx.fillStyle = farbe; ctx.beginPath(); ctx.arc(X(x.t) + tr0, trommelY(x), r, 0, 7); ctx.fill();
+          ctx.font = `700 ${Math.round(tr0 + 2)}px system-ui, sans-serif`; ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.fillText(String(x.drum), X(x.t) + tr0, trommelY(x) + 0.5); ctx.textAlign = "left";
+          return;
+        }
+        const [rx, ry, rw, rhh] = notenRect(x, x.d * a);
+        ctx.fillStyle = farbe; rr(rx, ry, rw, rhh, Math.min(4, rhh / 2)); ctx.fill();
+        if (x.n > RO.hi + 0.5 || x.n < RO.lo - 0.5) {      // außerhalb der Rolle: Pfeil
+          ctx.fillStyle = "#d6336c"; ctx.font = "800 11px system-ui, sans-serif"; ctx.fillText(x.n > RO.hi ? "↑" : "↓", rx + 2, ry + rhh / 2 + 0.5);
+        } else if (rw > 24 && rhh >= 11 && a === 1) {
+          ctx.fillStyle = "#fff"; ctx.font = `700 ${Math.min(10, rhh - 2)}px system-ui, sans-serif`; ctx.fillText(tonName(x.n), rx + 4, ry + rhh / 2 + 0.5);
+        }
+      });
+      if (run && noten.length) { ctx.fillStyle = "#e5484d"; ctx.fillRect(X(kopf) - 1, TOP, 2, H - BOT - TOP); }
+    }
     const figurEl = el.querySelector(".buehne-figur"), werteEl = el.querySelector(".buehne-werte table");
     if (window.ResizeObserver) new ResizeObserver(() => draw()).observe(canvas);
 
@@ -1041,7 +1281,7 @@
       [[stacks, S], ...M.map((m) => [m.mit._nodes, m])].forEach(([sts, fig]) => sts.forEach((st) => {
         if (!empfaengt(st, e)) return;
         run.threads.forEach((t) => { if (t.stack === st && t.s === fig) t.end = true; });
-        const th = newThread(st, fig); neu.push(th);
+        const th = newThread(st, fig, e.zeit); neu.push(th);
       }));
       e.ths = neu;
       neu.forEach((th) => runThread(th, tok));
@@ -1243,8 +1483,8 @@
           out.push({ list, index: i, x: r.left, y });
         }
       });
-      // Startblock: neues Skript darunter (eine zweite Flagge nur, wenn es noch keine gibt)
-      if (d.hat && !(dragNode.op === "flag" && stacks.some(isFlagStack)) && stacks.some((st) => st.length)) {
+      // Startblock: neues Skript darunter (eine zweite Flagge nur, wenn es noch keine gibt – außer cfg.mehrereFlaggen, z. B. Kanon)
+      if (d.hat && !(dragNode.op === "flag" && stacks.some(isFlagStack) && !cfg.mehrereFlaggen) && stacks.some((st) => st.length)) {
         const all = [...scr.querySelectorAll(".sb-main")];
         const r = all[all.length - 1].getBoundingClientRect();
         out.push({ neu: true, x: r.left, y: r.bottom + 26 });
@@ -1494,6 +1734,7 @@
       vis = { x: S.x, y: S.y, dir: S.dir, costume: S.costume };
       segs = []; partial = null; sayBubble(null); showRun();
       scr.querySelectorAll(".sb-count, .sb-val").forEach((c) => c.remove());
+      if (cfg.musik) rollDauer();
       draw();
     }
     // Tempo wie echtes Scratch (bei 🐇): Blöcke ohne Pause, jede Schleifenrunde ein Bild (1/30 s).
@@ -1534,6 +1775,7 @@
         case "loop": await pause(tok, true); break;
         case "cond": await pause(tok, !!e.runde); break;
         case "block": {
+          if (e.ton) { e.ton.w0 = performance.now(); klang(e.ton); }
           draw();
           if (e.n.op === "say") {
             const t0 = performance.now();
@@ -1577,6 +1819,7 @@
         }
         case "block": {
           hi(th, e.n.id);
+          if (e.ton) { e.ton.w0 = performance.now(); klang(e.ton); }
           await animate(e.from, S, tok);
           if (e.n.op === "say") sayBubble(S.says[S.says.length - 1]);
           if (e.n.op === "setvar" || e.n.op === "changevar") werteZeile(e.n);
@@ -1609,6 +1852,7 @@
       run = { token: tok, threads: new Set(), anlass, t0: performance.now(), interaktiv: interaktiv(), forever: stacks.some((st) => { let f = false; walk(st, (n) => { if (n.op === "forever") f = true; }); return f; }) };
       if (cfg.seed === undefined) S.seed = 1 + Math.floor(Math.random() * 2147483645);
       setDefs(S, stacks);
+      S.stimmen = stacks;
       S.halt = false; S.live = true; S.steps = 0; S.limit = run.forever || run.interaktiv || anlass !== "flag" ? Infinity : cfg.limit || MAX_STEPS;
       el.classList.add("running");
       $(".stop").disabled = false;
@@ -1696,7 +1940,10 @@
       if ((res === null || res === undefined) && S.halt === "limit") {
         res = `${cfg.figurName || "Robo"} hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)`;
       }
-      if ((res === null || res === undefined) && target && run.anlass === "flag") {
+      if ((res === null || res === undefined) && target && run.anlass === "flag" && cfg.musik) {
+        const was = target.noten.every((x) => x.drum) ? "Schläge" : target.noten.some((x) => x.drum) ? "Töne und Schläge" : "Töne";
+        res = sameMelody(tr.noten, target.noten) ? true : `Noch nicht ganz. Vergleich deine ${was} mit der grauen Vorlage.`;
+      } else if ((res === null || res === undefined) && target && run.anlass === "flag") {
         res = sameDrawing(tr.segs, target.segs) ? true : "Noch nicht ganz. Vergleich deine Linien mit der grauen Vorlage.";
       }
       if (res === true) finish(tok, cfg.ok || "✔ Geschafft!", "ok", tr);
@@ -1720,9 +1967,15 @@
       if (askWait) answer("");
     }
 
-    $(".go").addEventListener("click", () => { stepMode = false; start(); });
+    $(".go").addEventListener("click", () => { if (cfg.musik) audio(); stepMode = false; start(); });
+    if (cfg.musik) $(".ton").addEventListener("click", () => {      // Ton an/aus gilt für alle Bühnen der Seite
+      tonAn = !tonAn;
+      document.querySelectorAll(".buehne .ton").forEach((b) => { b.textContent = tonAn ? "🔊" : "🔇"; b.setAttribute("aria-pressed", String(tonAn)); });
+      if (tonAn) audio();
+    });
     $(".stop").addEventListener("click", () => { stop(); });
     $(".step").addEventListener("click", () => {
+      if (cfg.musik) audio();
       if (run && stepMode && stepWaits.length) { stepWaits.splice(0).forEach((r) => r()); return; }
       if (run && !stepMode) { stepMode = true; return; }
       stepMode = true; start();
@@ -1776,5 +2029,5 @@
     });
   });
 
-  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, eigenerBlock };
+  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, sameMelody, tonName, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, eigenerBlock };
 })();
