@@ -10,6 +10,7 @@
   --sb-sensing: #5cb1d6; --sb-sensing-b: #2e8eb8;
   --sb-operators: #59c059; --sb-operators-b: #389438;
   --sb-data: #ff8c1a; --sb-data-b: #db6e00;
+  --sb-sound: #cf63cf; --sb-sound-b: #bd42bd;
   --sb-myblocks: #ff6680; --sb-myblocks-b: #ff3355;
   --ws: #f9f9fb;
 }
@@ -34,6 +35,7 @@
 .sb-sensing { --c: var(--sb-sensing); --b: var(--sb-sensing-b); }
 .sb-operators { --c: var(--sb-operators); --b: var(--sb-operators-b); }
 .sb-data { --c: var(--sb-data); --b: var(--sb-data-b); }
+.sb-sound { --c: var(--sb-sound); --b: var(--sb-sound-b); }
 .sb-myblocks { --c: var(--sb-myblocks); --b: var(--sb-myblocks-b); }
 /* „Definiere …“: der Name steht als eigener rosa Block im Hut (wie Scratch) */
 .sb-proto { display: inline-block; padding: 4px 10px; border-radius: 4px; background: #ff4d6a; border: 1px solid var(--sb-myblocks-b); }
@@ -115,6 +117,7 @@ select.sb-color { width: 40px; padding-right: 0; background-image: none; }
 .sb-luecke { display: inline-grid; place-items: center; width: 150px; height: 34px; margin: -8px 0; border: 2px dashed var(--muted); border-radius: 5px; font-weight: 800; }
 .script-row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; margin: 10px 0; }
 .script-row > figure { margin: 0; }
+.script-row > * { max-width: 100%; overflow-x: auto; }
 .script-row figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; font-weight: 700; }
 
 /* Lauf: aktueller Block leuchtet, Runden-Zähler */

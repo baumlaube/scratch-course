@@ -54,6 +54,21 @@
     pendown:  { cat: "pen",     parts: ["schalte Stift ein"] },
     penup:    { cat: "pen",     parts: ["schalte Stift aus"] },
     clear:    { cat: "pen",     parts: ["lösche alles"] },
+    // Zusatzmodul Kunst mit Code: Stiftfarbe (0–100 wie Scratch) und Stiftdicke
+    pencolor: { cat: "pen",     parts: ["setze Stiftfarbe auf", { k: "f", d: "blau", t: "color" }] },
+    setpen:   { cat: "pen",     parts: ["setze Stift", { fix: "Farbe" }, "auf", { k: "n", d: 50 }] },
+    changepen:{ cat: "pen",     parts: ["ändere Stift", { fix: "Farbe" }, "um", { k: "n", d: 10 }] },
+    pensize:  { cat: "pen",     parts: ["setze Stiftdicke auf", { k: "n", d: 1 }] },
+    changepensize: { cat: "pen", parts: ["ändere Stiftdicke um", { k: "n", d: 1 }] },
+    // Zusatzmodul Trickfilm: Gleiten, Nachrichten, Bühnenbild, Klang
+    glide:    { cat: "motion",  parts: ["gleite in", { k: "s", d: 1 }, "Sek. zu x:", { k: "x", d: 0 }, "y:", { k: "y", d: 0 }] },
+    broadcast:{ cat: "events",  parts: ["sende", { k: "m", d: "Nachricht1", t: "dd", opts: "nachrichten" }, "an alle"] },
+    broadcastwait: { cat: "events", parts: ["sende", { k: "m", d: "Nachricht1", t: "dd", opts: "nachrichten" }, "an alle und warte"] },
+    receive:  { cat: "events",  hat: true, parts: ["Wenn ich", { k: "m", d: "Nachricht1", t: "dd", opts: "nachrichten" }, "empfange"] },
+    backdrop: { cat: "looks",   parts: ["wechsle zu Bühnenbild", { k: "b", d: "", t: "dd", opts: "bilder" }] },
+    backdropis: { cat: "events", hat: true, parts: ["Wenn das Bühnenbild zu", { k: "b", d: "", t: "dd", opts: "bilder" }, "wechselt"] },
+    sound:    { cat: "sound",   parts: ["spiele Klang", { k: "k", d: "Pop", t: "dd", opts: "klaenge" }, "ganz"] },
+    soundstart: { cat: "sound", parts: ["spiele Klang", { k: "k", d: "Pop", t: "dd", opts: "klaenge" }] },
     // Wahrheitswert-Blöcke (Sechseck): geben wahr oder falsch
     touch:    { cat: "sensing", bool: true, parts: ["wird", { k: "w", d: "rand", t: "dd", opts: "ziele" }, "berührt?"] },
     color:    { cat: "sensing", bool: true, parts: ["wird Farbe", { k: "f", d: "rot", t: "color" }, "berührt?"] },
@@ -119,6 +134,9 @@
     if (f.opts === "vonattr") return [["Kostümnummer", "Kostümnummer"], ["Kostümname", "Kostümname"]];
     if (f.opts === "figuren") return Object.keys((welt && welt.figuren) || {}).map((n) => [n, n]);
     if (f.opts === "ziele") return [["maus", "Mauszeiger"], ["rand", "Rand"]].concat([...new Set(((welt && welt.objekte) || []).map((o) => o.name))].map((n) => [n, n]));
+    if (f.opts === "nachrichten") return ((welt && welt.nachrichten) || []).map((v) => [v, v]);
+    if (f.opts === "bilder") return ((welt && welt.bilder) || []).map((v) => [v, v]);
+    if (f.opts === "klaenge") return ((welt && welt.klaenge) || ["Pop"]).map((v) => [v, v]);
     if (f.t === "color") return Object.keys(FARBEN).map((c) => [c, c === "gruen" ? "grün" : c]);
     return [];
   }
@@ -227,6 +245,7 @@
       if (typeof p === "string") return `<span>${esc(p)}</span>`;
       if (p.flag) return FLAG;
       if (p.icon) return `<span class="sb-ico">${p.icon}</span>`;
+      if (p.fix) return `<span class="sb-dd">${esc(T(p.fix))}<i>▾</i></span>`;      // Auswahl mit nur einer Möglichkeit (Stift [Farbe ▾])
       if (p.proto) return `<span class="sb-proto">${p.proto.map((q) => (typeof q === "string" ? esc(q) : `<span class="sb-arg">${esc(q.k)}</span>`)).join(" ")}</span>`;
       const v = n.args[p.k];
       const gap = n.gaps && n.gaps[p.k];
@@ -293,7 +312,8 @@
       bubble: null, welt, obj: (welt.objekte || []).map((o) => ({ r: 18, ...o, hit: 0, weg: false })), gefangen: 0,
       size: 100, visible: true, vars: { ...(welt.variablen || {}) }, nKost: (welt.kostueme || KOSTUEME).length,
       keys: new Set(), maus: welt.maus || null, tasten: 0, conds: { wahr: 0, falsch: 0 }, randBeruehrt: 0, seed: 7,
-      limit: MAX_STEPS, halt: false, answer: "", fragen: [], eingaben: [], antworten: [...(welt.antworten || [])] };
+      limit: MAX_STEPS, halt: false, answer: "", fragen: [], eingaben: [], antworten: [...(welt.antworten || [])],
+      penColor: null, penHue: 66.67, penSize: null, bild: (welt.bilder || [])[0] || "", dialog: [], gesendet: [] };
   }
   /** Wert eines Feldes: Zahl/Text – oder das Ergebnis eines Werte-Blocks */
   const fmt = (v) => (typeof v === "number" ? String(Math.round(v * 1e9) / 1e9) : typeof v === "boolean" ? String(v) : String(v));
@@ -336,7 +356,7 @@
   }
   function moveTo(s, x2, y2) {
     x2 = clamp(x2, -FX, FX); y2 = clamp(y2, -FY, FY);
-    if (s.pen && (Math.abs(x2 - s.x) > 1e-9 || Math.abs(y2 - s.y) > 1e-9)) s.segs.push([s.x, s.y, x2, y2]);
+    if (s.pen && (Math.abs(x2 - s.x) > 1e-9 || Math.abs(y2 - s.y) > 1e-9)) s.segs.push([s.x, s.y, x2, y2, s.penColor, s.penSize]);
     s.x = x2; s.y = y2;
   }
   function bounce(s) {
@@ -399,8 +419,25 @@
       case "pendown": s.pen = true; return 0;
       case "penup": s.pen = false; return 0;
       case "clear": s.segs = []; return 0;
+      case "pencolor": s.penColor = FARBEN[a.f] || a.f; s.penHue = hueOf(s.penColor); return 0;
+      case "setpen": s.penHue = ((need("n") % 100) + 100) % 100; s.penColor = hsl(s.penHue); return 0;
+      case "changepen": s.penHue = (((s.penHue + need("n")) % 100) + 100) % 100; s.penColor = hsl(s.penHue); return 0;
+      case "pensize": s.penSize = clamp(need("n"), 1, 200); return 0;
+      case "changepensize": s.penSize = clamp((s.penSize === null ? 1 : s.penSize) + need("n"), 1, 200); return 0;
+      case "sound": return 0.5;                              // die Bühne spielt keine Klänge – kurze Pause wie ein kurzer Klang
       default: return 0;
     }
+  }
+  /** Stiftfarbe wie Scratch: 0–100 einmal rund um den Farbkreis (0 rot, 33 grün, 67 blau) */
+  const hsl = (h) => `hsl(${Math.round(h * 3.6 * 10) / 10}, 100%, 50%)`;
+  function hueOf(hex) {
+    const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || "");
+    if (!m) return 66.67;
+    const [r, g, b] = [m[1], m[2], m[3]].map((x) => parseInt(x, 16) / 255);
+    const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+    if (!d) return 0;
+    let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return ((h * 60 + 360) % 360) / 3.6;
   }
   /* Berühren und Wahrheitswerte */
   const rr = (s) => R * (s.size || 100) / 100;          // Robo wird mit seiner Größe breiter
@@ -521,6 +558,28 @@
           if (s.halt || th.end) return;
           continue;
         }
+        case "glide": {                                  // gleite in … Sek. zu x: y: – ein Bild pro 1/30 s
+          const zahlVon = (k) => { const v = isNode(n.args[k]) ? zahl(val(s, n.args[k])) : num(n.args[k]); return v; };
+          const sec = zahlVon("s"), x2 = zahlVon("x"), y2 = zahlVon("y");
+          if ([sec, x2, y2].some(Number.isNaN)) { s.errors.push(n.id); continue; }
+          const x0 = s.x, y0 = s.y, k = Math.max(1, Math.round(Math.max(0, sec) * 30));
+          for (let i = 1; i <= k; i++) {
+            moveTo(s, x0 + (x2 - x0) * i / k, y0 + (y2 - y0) * i / k);
+            yield { t: "glide", n, i, k };
+            if (s.halt || th.end) return;
+          }
+          continue;
+        }
+        case "broadcast": case "broadcastwait": case "backdrop": {   // Nachricht / Bühnenbild: passende Skripte aller Figuren starten
+          let ev;
+          if (n.op === "backdrop") { s.bild = n.args.b; ev = { t: "msg", n, art: "backdropis", m: n.args.b, ths: [] }; }
+          else { s.gesendet.push(n.args.m); ev = { t: "msg", n, art: "receive", m: n.args.m, ths: [] }; }
+          yield ev;
+          if (n.op === "broadcastwait") {
+            while (ev.ths.some((t) => !t.done)) { if (s.halt || th.end) return; yield { t: "warte", n }; }
+          }
+          continue;
+        }
         case "stop":
           if (n.args.w === "dieses Skript") th.end = true; else s.halt = "stop";
           yield { t: "stop", n };
@@ -534,7 +593,7 @@
       }
     }
   }
-  const isFrame = (e) => e.t === "loop" || (e.t === "cond" && e.runde) || (e.t === "block" && e.wait > 0);
+  const isFrame = (e) => e.t === "loop" || e.t === "glide" || e.t === "warte" || (e.t === "cond" && e.runde) || (e.t === "block" && e.wait > 0);
 
   /** Ein Bild der Welt: Objekte bewegen sich, Sterne werden gefangen. */
   function rnd(s) { s.seed = (s.seed * 16807) % 2147483647; return s.seed / 2147483647; }
@@ -567,22 +626,27 @@
   function runSync(s, ths) {
     let frames = 0;
     while (ths.length && frames < MAX_FRAMES && !s.halt) {
+      const neu = [];
       for (const th of ths) {
+        if (th.done) continue;
         for (;;) {
           const r = th.gen.next();
           if (r.done) { th.done = true; break; }
+          if (r.value.t === "msg" && s.spawn) { r.value.ths = s.spawn(r.value); neu.push(...r.value.ths); }
           if (isFrame(r.value)) break;
         }
         if (s.halt) break;
       }
-      ths = ths.filter((t) => !t.done);
+      ths = ths.filter((t) => !t.done).concat(neu);
       tick(s); frames++;
     }
     if (ths.length && !s.halt) s.endlos = true;              // läuft nach 3000 Bildern noch: endlos
   }
   const hatOf = (st) => (st[0] && DEF[st[0].op].hat ? st[0] : null);
   function keyMatch(st, k) { const h = hatOf(st); return !!h && h.op === "key" && (h.args.k === k || h.args.k === "beliebig"); }
-  function newThread(st, s) { const th = { stack: st }; th.gen = exec(st, s, th); return th; }
+  function newThread(st, s) { const th = { stack: st, s }; th.gen = exec(st, s, th); return th; }
+  /** Passt der Hut zur Nachricht / zum Bühnenbild? */
+  const empfaengt = (st, e) => { const h = hatOf(st); return !!h && h.op === e.art && (e.art === "receive" ? h.args.m : h.args.b) === e.m; };
   /** Eigene Blöcke: Name → Skript „Definiere …“ */
   function setDefs(s, stacks) {
     s.defs = {};
@@ -603,6 +667,11 @@
     s.keys = new Set(welt.gedrueckt || []);
     if (welt.seed !== undefined) s.seed = welt.seed;
     setDefs(s, nodes);
+    const alle = [];
+    s.spawn = (e) => nodes.filter((st) => empfaengt(st, e)).map((st) => {
+      alle.forEach((t) => { if (t.stack === st && !t.done) { t.end = true; t.done = true; } });   // läuft schon: von vorn (wie Scratch)
+      const th = newThread(st, s); alle.push(th); return th;
+    });
     if (welt.flagge !== false) runSync(s, nodes.filter((st) => hatOf(st) && hatOf(st).op === "flag").map((st) => newThread(st, s)));
     (welt.tasten || []).forEach((k) => {
       if (s.halt) return;
@@ -621,11 +690,19 @@
       blocks: all.reduce((k, st) => k + count(st), 0), hat: all.some((st) => st[0] && st[0].op === "flag"),
       errors: s.errors, script: all[0] || [], skripte: all, gefangen: s.gefangen, tasten: s.tasten, conds: { ...s.conds },
       randBeruehrt: s.randBeruehrt, gestoppt: s.halt === "stop", endlos: s.halt === "limit" || !!s.endlos, bubble: s.bubble,
-      vars: { ...s.vars }, antwort: s.answer, fragen: s.fragen.slice(), eingaben: s.eingaben.slice(), size: s.size, visible: s.visible, kostuem: ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name,
+      vars: { ...s.vars }, bild: s.bild, gesendet: s.gesendet.slice(), dialog: s.dialog.slice(), ueberlappt: ueberlappt(s.dialog),
+      antwort: s.answer, fragen: s.fragen.slice(), eingaben: s.eingaben.slice(), size: s.size, visible: s.visible, kostuem: ((s.welt.kostueme || KOSTUEME)[s.costume] || {}).name,
       objekte: s.obj.map((o) => ({ name: o.name, x: o.x, y: o.y, weg: o.weg })),
       beruehrt: (w) => beruehrt(s, w), farbe: (f) => farbeBeruehrt(s, f) };
   }
 
+  /** Reden zwei Figuren gleichzeitig? (Sprechblasen „sage … für … Sekunden“ überlappen länger als 0,15 s) */
+  function ueberlappt(d) {
+    for (let i = 0; i < d.length; i++) for (let j = i + 1; j < d.length; j++) {
+      if (d[i].wer !== d[j].wer && Math.min(d[i].bis, d[j].bis) - Math.max(d[i].von, d[j].von) > 0.15) return true;
+    }
+    return false;
+  }
   /** Zwei Zeichnungen vergleichen: gleiche Linien, egal in welcher Reihenfolge, Richtung oder Stückelung
       („2 × gehe 50“ = „gehe 100“). Linien auf derselben Geraden werden zusammengefasst. */
   function lines(segs) {
@@ -729,7 +806,8 @@
   function create(el, cfg) {
     cfg = Object.assign({ mode: "frei", edit: true, start: { x: 0, y: 0, dir: 90 }, palette: [], script: [] }, cfg);
     const pointer = { x: null, y: null };                 // Mauszeiger / Finger auf der Bühne
-    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [], figuren: cfg.figuren || {}, zaehler: cfg.zaehler };
+    const welt = { felder: cfg.felder || [], objekte: cfg.objekte || [], maus: pointer, variablen: cfg.variablen || {}, kostueme: cfg.kostueme || KOSTUEME, antworten: cfg.antworten || [], figuren: cfg.figuren || {}, zaehler: cfg.zaehler,
+      nachrichten: cfg.nachrichten || [], bilder: (cfg.buehnenbilder || []).map((b) => b.name), klaenge: cfg.klaenge };
     const startStacks = () => { const st = cfg.scripts ? cfg.scripts.map(parseList) : [parseList(cfg.script)]; return st.length ? st : [[]]; };
     let stacks = startStacks();
     // Fehlerdetektiv (cfg.detektiv): Solange das Skript unverändert ist, verrät ein Hinweis nichts – erst beobachten, dann suchen
@@ -775,6 +853,7 @@
     const bubble = $(".buehne-bubble"), fb = $(".buehne-fb"), pad = $(".buehne-pad");
     const pal = $(".buehne-palette"), scr = $(".buehne-script"), cnt = $(".buehne-count");
     let paletteNodes = cfg.mode === "puzzle" ? null : parseList(cfg.palette);
+    let M = [];                                            // Mitspieler (Zusatzmodul Trickfilm)
     let S = newState(cfg.start, welt);                     // Zustand der Figur (bleibt nach dem Lauf, wie in Scratch)
 
     function say(msg, kind) { fb.className = "fb buehne-fb show " + kind; fb.innerHTML = T(msg); }
@@ -791,13 +870,14 @@
       if (canvas.width !== Math.round(W * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.fillStyle = cfg.hintergrund || "#fff"; ctx.fillRect(0, 0, W, H);
+      if (cfg.buehnenbilder) buehnenbild(cfg.buehnenbilder.find((b) => b.name === S.bild) || cfg.buehnenbilder[0]);
       welt.felder.forEach(([x1, y1, x2, y2, c]) => {
         const [a, b] = P(Math.min(x1, x2), Math.max(y1, y2));
         ctx.fillStyle = FARBEN[c] || c; ctx.fillRect(a, b, Math.abs(x2 - x1), Math.abs(y2 - y1));
       });
-      ctx.strokeStyle = cfg.hintergrund ? "rgba(255,255,255,.05)" : welt.felder.length ? "rgba(120,140,170,.16)" : "#eef1f5"; ctx.lineWidth = 1;
-      for (let x = 0; x <= W; x += 40) { ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke(); }
-      for (let y = 0; y <= H; y += 40) { ctx.beginPath(); ctx.moveTo(0, y + .5); ctx.lineTo(W, y + .5); ctx.stroke(); }
+      if (!cfg.buehnenbilder) ctx.strokeStyle = cfg.hintergrund ? "rgba(255,255,255,.05)" : welt.felder.length ? "rgba(120,140,170,.16)" : "#eef1f5"; ctx.lineWidth = 1;
+      if (!cfg.buehnenbilder) for (let x = 0; x <= W; x += 40) { ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke(); }
+      if (!cfg.buehnenbilder) for (let y = 0; y <= H; y += 40) { ctx.beginPath(); ctx.moveTo(0, y + .5); ctx.lineTo(W, y + .5); ctx.stroke(); }
       if (cfg.koordinaten) {                                // x- und y-Achse mit Beschriftung
         ctx.strokeStyle = "rgba(43,58,85,.55)"; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(0, 180); ctx.lineTo(W, 180); ctx.moveTo(240, 0); ctx.lineTo(240, H); ctx.stroke();
@@ -814,8 +894,9 @@
       if (target) target.segs.forEach((s) => line(s, "#c3cad6", 7, [10, 9]));
       (cfg.sterne || []).forEach(([sx, sy]) => star(...P(sx, sy), 1));
       S.obj.forEach((o) => { if (!o.weg) objekt(o); });
-      segs.forEach((s) => line(s, "#3d5afe", 3.5));
-      if (partial) line(partial, "#3d5afe", 3.5);
+      segs.forEach((s) => line(s, s[4] || "#3d5afe", s[5] || 3.5));
+      if (partial) line(partial, partial[4] || "#3d5afe", partial[5] || 3.5);
+      M.forEach((m) => { if (m.visible) figurMalen(m.kost[m.costume] || m.kost[0], m.x, m.y, m.dir, m.size, m.mit.drehtyp || "links-rechts"); });
       const [px, py] = P(vis.x, vis.y);
       const kost = welt.kostueme[vis.costume] || welt.kostueme[0];
       const img = roboImg(kost), gr = S.size / 100;
@@ -868,6 +949,7 @@
         ctx.fillStyle = "#1c3d73"; ctx.textBaseline = "middle"; ctx.fillText(txt, W - w + 1, H - 23);
       }
       if (!bubble.hidden) placeBubble();
+      M.forEach((m, i) => mitBlase(m, i));
     }
     // Stern (cfg.sterne: [[x, y], …] zeigt, wohin Robo laufen soll; Objekte mit art "stern")
     function star(cx, cy, k) {
@@ -901,6 +983,69 @@
     const figurEl = el.querySelector(".buehne-figur"), werteEl = el.querySelector(".buehne-werte table");
     if (window.ResizeObserver) new ResizeObserver(() => draw()).observe(canvas);
 
+    /* Zusatzmodul Trickfilm: Bühnenbilder und Mitspieler (weitere Figuren mit festen Skripten) */
+    function buehnenbild(b) {
+      const W = 480, H = 360;
+      ctx.fillStyle = b.farbe || "#cfe8ff"; ctx.fillRect(0, 0, W, H);
+      if (b.deko === "sonne") { ctx.fillStyle = "#ffd34d"; ctx.beginPath(); ctx.arc(400, 70, 34, 0, 7); ctx.fill(); }
+      if (b.deko === "mond") {
+        ctx.fillStyle = "#fff6c8"; ctx.beginPath(); ctx.arc(395, 72, 28, 0, 7); ctx.fill();
+        ctx.fillStyle = b.farbe || "#1b2340"; ctx.beginPath(); ctx.arc(408, 64, 24, 0, 7); ctx.fill();
+        ctx.fillStyle = "#fff"; [[60, 50], [140, 90], [220, 40], [300, 100], [470 - 120, 150], [90, 140], [250, 150]].forEach(([x, y]) => ctx.fillRect(x, y, 3, 3));
+      }
+      if (b.boden) { ctx.fillStyle = b.boden; ctx.fillRect(0, H - 80, W, 80); }
+      if (b.text) { ctx.fillStyle = b.textfarbe || "#fff"; ctx.font = "800 30px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(b.text, W / 2, 130); ctx.textAlign = "left"; }
+    }
+    function figurMalen(kost, x, y, dir, size, dreh) {
+      const [px, py] = P(x, y), img = roboImg(kost), gr = size / 100;
+      if (!img.complete) img.addEventListener("load", draw, { once: true });
+      ctx.save(); ctx.translate(px, py); ctx.scale(gr, gr);
+      if (dreh === "links-rechts") { if (Math.sign(dir) < 0) ctx.scale(-1, 1); } else ctx.rotate(rad(dir - 90));
+      if (img.complete && img.naturalWidth) ctx.drawImage(img, -32, -32, 64, 64);
+      ctx.restore();
+    }
+    const mitBlasen = (cfg.mitspieler || []).map(() => {
+      const b = document.createElement("div"); b.className = "buehne-bubble"; b.hidden = true;
+      el.querySelector(".buehne-canvas").appendChild(b); return b;
+    });
+    function mitBlase(m, i) {
+      const b = mitBlasen[i];
+      if (!b) return;
+      const t = m.visible ? m.bubble : null;
+      if (t === null || t === undefined) { b.hidden = true; return; }
+      if (b.textContent !== t) b.textContent = t;
+      b.hidden = false;
+      const r = canvas.getBoundingClientRect(), k = r.width / 480;
+      b.style.left = `${Math.max(4, Math.min(r.width - 120, (240 + m.x + 18) * k))}px`;
+      b.style.bottom = `${Math.max(4, (180 + m.y + 22) * k)}px`;
+    }
+    function mitspielerNeu() {
+      M = (cfg.mitspieler || []).map((m) => {
+        if (!m._nodes) m._nodes = (m.scripts || []).map(parseList);
+        const kost = m.kostueme || [{ name: m.name + "-a", pose: 0, farbe: m.farbe }, { name: m.name + "-b", pose: 1, farbe: m.farbe }];
+        const e = newState({ x: m.x || 0, y: m.y || 0, dir: m.dir === undefined ? 90 : m.dir, costume: 0 }, { ...welt, kostueme: kost, objekte: [] });
+        ["halt", "steps", "limit", "live", "seed", "bild"].forEach((k) => Object.defineProperty(e, k, { get: () => S[k], set: (v) => { S[k] = v; } }));
+        e.vars = S.vars; e.keys = S.keys; e.dialog = S.dialog; e.gesendet = S.gesendet;
+        e.mit = m; e.name = m.name; e.kost = kost; e.visible = m.sichtbar !== false;
+        return e;
+      });
+    }
+    function sprecher(th) { return th.s && th.s !== S ? th.s.name : cfg.figurName || "Robo"; }
+    function dialogEintrag(wer, text, t0) {
+      if (!run) return;
+      S.dialog.push({ wer, text, von: (t0 - run.t0) / 1000, bis: (performance.now() - run.t0) / 1000 });
+    }
+    /** Nachricht gesendet / Bühnenbild gewechselt: passende Skripte aller Figuren starten (laufende von vorn, wie Scratch) */
+    function spawnLive(e, tok) {
+      const neu = [];
+      [[stacks, S], ...M.map((m) => [m.mit._nodes, m])].forEach(([sts, fig]) => sts.forEach((st) => {
+        if (!empfaengt(st, e)) return;
+        run.threads.forEach((t) => { if (t.stack === st && t.s === fig) t.end = true; });
+        const th = newThread(st, fig); neu.push(th);
+      }));
+      e.ths = neu;
+      neu.forEach((th) => runThread(th, tok));
+    }
     function sayBubble(text) {
       if (text === null || text === undefined) { bubble.hidden = true; return; }
       bubble.textContent = text;
@@ -1345,6 +1490,7 @@
         S.vars = alt.vars;
         if (cfg.merken) ["x", "y", "dir", "size", "visible", "costume"].forEach((k) => { S[k] = alt[k]; });
       }
+      mitspielerNeu();
       vis = { x: S.x, y: S.y, dir: S.dir, costume: S.costume };
       segs = []; partial = null; sayBubble(null); showRun();
       scr.querySelectorAll(".sb-count, .sb-val").forEach((c) => c.remove());
@@ -1373,15 +1519,45 @@
         let dd = s.dir - from.dir; if (dd > 180) dd -= 360; if (dd < -180) dd += 360;
         if (from.turn !== undefined) dd = from.turn;
         vis.dir = from.dir + dd * t;
-        partial = seg ? [seg[0], seg[1], vis.x, vis.y] : null;
+        partial = seg ? [seg[0], seg[1], vis.x, vis.y, seg[4], seg[5]] : null;
         draw();
         if (t >= 1) break;
         await frame();
       }
       partial = null; segs = s.segs.slice(); vis = { x: s.x, y: s.y, dir: s.dir, costume: s.costume }; draw();
     }
-    async function handle(e, th, tok) {
+    async function handleMit(e, th, tok) {                 // Ablauf eines Mitspielers: nichts hervorheben, nur zeigen
+      const m = th.s;
       switch (e.t) {
+        case "msg": spawnLive(e, tok); draw(); await pause(tok); break;
+        case "glide": case "warte": draw(); await sleep(1000 / 30, tok); break;
+        case "loop": await pause(tok, true); break;
+        case "cond": await pause(tok, !!e.runde); break;
+        case "block": {
+          draw();
+          if (e.n.op === "say") {
+            const t0 = performance.now();
+            m.bubble = m.says[m.says.length - 1]; draw();
+            if (e.wait > 0) await sleep(e.wait * 1000, tok);
+            if (!alive(tok)) break;
+            dialogEintrag(m.name, m.bubble, t0); m.bubble = null; draw();
+          } else if (e.wait > 0) await sleep(e.wait * 1000, tok);
+          await pause(tok);
+          break;
+        }
+        default: await pause(tok);
+      }
+    }
+    async function handle(e, th, tok) {
+      if (th.s && th.s !== S) return handleMit(e, th, tok);
+      switch (e.t) {
+        case "msg": hi(th, e.n.id); spawnLive(e, tok); draw(); await pause(tok); break;
+        case "glide":
+          if (e.i === 1) { hi(th, e.n.id); if (stepMode) await pause(tok); }
+          vis = { x: S.x, y: S.y, dir: S.dir, costume: S.costume }; segs = S.segs.slice(); draw();
+          await sleep(1000 / 30, tok);
+          break;
+        case "warte": await sleep(1000 / 30, tok); break;
         case "hat": hi(th, e.n.id); await pause(tok); break;
         case "loop": hi(th, e.n.id); counter(e.n.id, e.i, e.k); await pause(tok, true); break;
         case "end": counter(e.n.id, 0); break;
@@ -1405,7 +1581,9 @@
           if (e.n.op === "say") sayBubble(S.says[S.says.length - 1]);
           if (e.n.op === "setvar" || e.n.op === "changevar") werteZeile(e.n);
           else if (e.n.op === "saynow") sayBubble(S.bubble);
+          const t0 = performance.now();
           if (e.wait > 0) await sleep(e.wait * 1000, tok);
+          if (e.n.op === "say" && alive(tok)) dialogEintrag(sprecher(th), S.says[S.says.length - 1], t0);
           if (e.n.op === "say") { S.bubble = null; sayBubble(null); }
           await pause(tok);
           break;
@@ -1419,15 +1597,16 @@
         const r = th.gen.next();
         if (r.done) break;
         await handle(r.value, th, tok);
-        if (S.halt === "stop" && alive(tok)) { done(tok); return; }   // „stoppe alles“
+        if (S.halt === "stop" && alive(tok)) { th.done = true; done(tok); return; }   // „stoppe alles“
       }
+      th.done = true;
       if (!alive(tok)) return;
       run.threads.delete(th); th.cur = null; showRun();
       if (!run.threads.size) done(tok);
     }
     function beginRun(anlass) {
       const tok = Symbol("lauf");
-      run = { token: tok, threads: new Set(), anlass, interaktiv: interaktiv(), forever: stacks.some((st) => { let f = false; walk(st, (n) => { if (n.op === "forever") f = true; }); return f; }) };
+      run = { token: tok, threads: new Set(), anlass, t0: performance.now(), interaktiv: interaktiv(), forever: stacks.some((st) => { let f = false; walk(st, (n) => { if (n.op === "forever") f = true; }); return f; }) };
       if (cfg.seed === undefined) S.seed = 1 + Math.floor(Math.random() * 2147483645);
       setDefs(S, stacks);
       S.halt = false; S.live = true; S.steps = 0; S.limit = run.forever || run.interaktiv || anlass !== "flag" ? Infinity : cfg.limit || MAX_STEPS;
@@ -1470,7 +1649,8 @@
       const tok = beginRun("flag");
       if (hasEmptyGap()) { finish(tok, "Füll zuerst alle gelben Felder aus.", "hint"); return; }
       const flagStacks = stacks.filter(isFlagStack);
-      if (!flagStacks.length) {
+      const mitFlag = M.flatMap((m) => m.mit._nodes.filter(isFlagStack).map((st) => [st, m]));
+      if (!flagStacks.length && !mitFlag.length) {
         await sleep(200, tok);
         const keyHat = stacks.find((st) => hatOf(st) && ["key", "click"].includes(hatOf(st).op));
         finish(tok, keyHat
@@ -1480,7 +1660,8 @@
             : "Das Skript ist noch leer.", "hint");
         return;
       }
-      await Promise.all(flagStacks.map((st) => runThread(newThread(st, S), tok)));
+      await Promise.all(flagStacks.map((st) => runThread(newThread(st, S), tok))
+        .concat(mitFlag.map(([st, m]) => runThread(newThread(st, m), tok))));
     }
     /** Taste gedrückt oder Robo angeklickt: passende Skripte starten (läuft schon eins, bleibt es dabei – wie Scratch). */
     function trigger(kind, k, repeat) {
@@ -1509,6 +1690,7 @@
     function done(tok) {
       if (!alive(tok)) return;
       const tr = trace(S, stacks); tr.anlass = run.anlass;
+      tr.mitspieler = M.map((m) => ({ name: m.name, x: m.x, y: m.y, visible: m.visible, says: m.says.slice() }));
       api.last = tr;
       let res = S.errors.length ? "In einem Feld steht keine Zahl." : cfg.check ? neutral(cfg.check(tr, api)) : null;
       if ((res === null || res === undefined) && S.halt === "limit") {
@@ -1533,7 +1715,7 @@
       if (cfg.onRun && tr) cfg.onRun(tr, kind === "ok", api);
     }
     function stop() {
-      if (run) { run = null; el.classList.remove("running"); $(".stop").disabled = true; showRun(); S.bubble = null; sayBubble(null); }
+      if (run) { run = null; el.classList.remove("running"); $(".stop").disabled = true; showRun(); S.bubble = null; sayBubble(null); M.forEach((m) => { m.bubble = null; }); draw(); }
       stepWaits.splice(0).forEach((r) => r());
       if (askWait) answer("");
     }

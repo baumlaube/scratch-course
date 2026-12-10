@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auftritt und Dialog · Scratch-Kurs Zusatzmodul Trickfilm</title>
+<meta name="description" content="Zusatzmodul Trickfilm, Teil 1: Figuren gleiten auf die Bühne und führen einen Dialog. Mit „gleite“ und „warte“ das Timing so planen, dass niemand dazwischenredet.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/trickfilm-1-auftritt.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/trickfilm-1-auftritt.html">
+<meta property="og:title" content="Auftritt und Dialog · Scratch-Kurs Zusatzmodul Trickfilm">
+<meta property="og:description" content="Zusatzmodul Trickfilm, Teil 1: Figuren gleiten auf die Bühne und führen einen Dialog. Mit „gleite“ und „warte“ das Timing so planen, dass niemand dazwischenredet.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=081b44ef9e">
+<link rel="stylesheet" href="../assets/buehne.css?v=f936e5b1ef">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-trickfilm-1-auftritt" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=8be0d1e876"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Trickfilm">
+    <strong class="t">★ Trickfilm:</strong>
+    <ol>
+      <li class="now"><span title="1 · Auftritt und Dialog" aria-current="step">1</span></li>
+      <li class="done"><a href="trickfilm-2-nachrichten.html" title="2 · Nachrichten">2</a></li>
+      <li class="done"><a href="trickfilm-3-mein-film.html" title="3 · Mein Trickfilm">3</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Auftritt und Dialog</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Trickfilm · Teil 1</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">Ein Trickfilm in Scratch ist ein Programm, das niemand steuert: Du klickst auf ⚑, und der Film läuft ab. Zwei Figuren treten auf, reden miteinander und bewegen sich. Damit das wie ein Film wirkt und nicht wie ein Durcheinander, muss das <strong>Timing</strong> stimmen. Heute lässt du Robo auf die Bühne gleiten und planst einen Dialog mit Pixi, Sekunde für Sekunde.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für dieses Modul</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">der Dialog <small>die Dialoge</small></th><td>Ein Gespräch zwischen zwei oder mehr Figuren.</td></tr>
+      <tr><th class="wort">das Timing</th><td>Wann genau etwas passiert. Im Film: Wer redet wann, wie lange?</td></tr>
+      <tr><th class="wort">die Zeitleiste <small>die Zeitleisten</small></th><td>Ein Plan, der Sekunde für Sekunde zeigt, wer was tut.</td></tr>
+    </table></div>
+  </details>
+
+  <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card" id="lern-1" data-tab="Auftritt">
+    <h2><span class="step-no">1</span> Der Auftritt</h2>
+    <p><strong>Überleg:</strong> Robo steht links am Rand. Was ist der Unterschied zwischen diesen beiden Blöcken?</p>
+    <div class="script-row"><div id="s1a"></div><div id="s1b"></div></div>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Beide bringen Robo sofort ans Ziel.</button>
+      <button type="button" class="choice"><em>gehe zu</em> springt sofort hin, <em>gleite</em> bewegt Robo in 2 Sekunden sichtbar dorthin.</button>
+      <button type="button" class="choice"><em>gleite</em> geht nur nach rechts.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="teil1" hidden>
+      <p>Lass Robo in <strong>2 Sekunden</strong> von links bis <strong>x: -60</strong> gleiten. Starte den Film danach <strong>zweimal</strong>.</p>
+      <div id="b1"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Dialog">
+    <h2><span class="step-no">2</span> Wer redet wann?</h2>
+    <p>Pixi begrüßt Robo. Pixis Skript ist fertig:</p>
+    <div id="p2"></div>
+    <p><strong>Überleg zuerst:</strong> Pixi redet 2 Sekunden. Wie lange muss Robo warten, bevor er antwortet? Trag die Zahl ein und starte.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Detektiv">
+    <h2><span class="step-no">3</span> Fehlerdetektiv 🔍: Alle reden durcheinander</h2>
+    <p>Lena hat eine längere Szene geplant. Robo grüßt, geht zu Pixi und fragt, wie es ihr geht. Pixis Skript:</p>
+    <div id="p3"></div>
+    <p>Starte den Film und hör genau hin. Dann repariere Robos Skript.</p>
+    <div id="b3"></div>
+    <ol class="howto">
+      <li>Wer redet wann? Schreib die Sekunden auf: Robo 0–2, …</li>
+      <li>Wie lange braucht Robo für das Gleiten? Wann fängt er danach an zu reden?</li>
+    </ol>
+    <div id="hints3"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Rückblick und Zeitleiste">
+    <h2><span class="step-no">4</span> Rückblick und Zeitleiste</h2>
+    <p><strong>Rückblick:</strong> In Schritt 2 hast du Robos <em>warte</em> genau so lang gemacht wie Pixis Satz. Jetzt soll Pixi ihren ersten Satz <strong>4 Sekunden</strong> lang sagen. Was musst du ändern?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Nur die Zahl in Pixis <em>sage</em>-Block.</button>
+      <button type="button" class="choice">Pixis Zahl <strong>und</strong> Robos <em>warte</em>.</button>
+      <button type="button" class="choice">Nichts – Scratch wartet von selbst, bis Pixi fertig ist.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Neu – die Zeitleiste:</strong> Wer einen Film plant, schreibt das Timing auf. So sieht Lenas Szene nach deiner Reparatur aus:</p>
+    <div class="tbl-scroll"><table class="plain zeitleiste">
+      <tr><th>Sekunde</th><th>Robo</th><th>Pixi</th></tr>
+      <tr><td>0–2</td><td>„Hallo Pixi!“</td><td><em>wartet</em></td></tr>
+      <tr><td>2–4</td><td><em>wartet</em></td><td>„Hallo Robo!“</td></tr>
+      <tr><td>4–5</td><td><em>gleitet zu Pixi</em></td><td><em>wartet</em></td></tr>
+      <tr><td>5–7</td><td>„Wie geht's dir?“</td><td><em>wartet</em></td></tr>
+      <tr><td>7–9</td><td><em>wartet</em></td><td>„Gut, danke!“</td></tr>
+    </table></div>
+    <p>Jede Zeile hängt an der vorigen. Wird ein Satz länger, verrutscht alles danach – in jedem Skript, das wartet.</p>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Deine erste Szene in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Unten rechts: <em>Bühnenbild wählen</em> – such dir einen Ort aus.</li>
+      <li>Unten im Figurenbereich: <em>Figur wählen</em> – nimm zwei Figuren, die sich unterhalten sollen. (Die Katze darfst du löschen: Rechtsklick → <em>löschen</em>.)</li>
+      <li>Jede Figur hat <strong>eigene Skripte</strong>. Tipp unten zuerst auf eine Figur, dann baust du ihr Skript. Dann die andere Figur.</li>
+      <li>Jede Figur beginnt mit <em>gehe zu x: … y: …</em> – so steht sie bei jedem Start am richtigen Platz.</li>
+      <li>Plane den Dialog mit einer Zeitleiste wie in Schritt 4: mindestens 4 Sätze, niemand redet dazwischen.</li>
+      <li>Speichern: <em>Datei → Auf deinem Computer speichern</em>. Du brauchst die Szene in Teil 2 wieder.</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Winken" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Robo winkt beim Reden</h3>
+    <p>Im Film bewegen sich Figuren, während sie reden. Robo hat zwei Kostüme: Arm unten (<em>Robo-a</em>) und Arm oben (<em>Robo-b</em>). Lass Robo beim „Hallo Pixi!“ den Arm heben – und danach wieder senken.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Drei Figuren" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Drei Figuren, ein Gespräch</h3>
+    <p>Bau in Scratch eine Szene mit <strong>drei</strong> Figuren. Schreib zuerst die Zeitleiste auf Papier: eine Spalte pro Figur, eine Zeile pro Abschnitt. Erst dann programmieren. Was fällt dir auf, wenn du nachträglich einen Satz einfügst?</p>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li><em>gehe zu</em> springt sofort, <em>gleite in … Sek. zu x: … y: …</em> bewegt sichtbar und dauert so lange wie angegeben.</li>
+      <li>Jede Figur hat eigene Skripte. Mit ⚑ starten alle gleichzeitig.</li>
+      <li>Figuren bleiben nach dem Film stehen, wo sie sind. Darum beginnt jedes Skript mit der Startposition.</li>
+      <li>Mit <em>warte</em> plant man das Timing: Wer antwortet, wartet so lange, wie der andere redet.</li>
+      <li>Eine <strong>Zeitleiste</strong> zeigt Sekunde für Sekunde, wer was tut.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Sekunden zählen ist mühsam – und ein längerer Satz bringt alles durcheinander. Es geht auch ohne: <a href="trickfilm-2-nachrichten.html"><strong>Teil 2: Nachrichten</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Das Modul passt zum Wahlfach „Informatik und digitales Gestalten“ (Computeranimation). Vorwissen: Klasse 5 (Sequenz, warte); Variablen sind nicht nötig. Die Übungsbühne spielt keine Klänge – Ton kommt in Teil 3 in Scratch dazu.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+  /** Bühne für den Trickfilm: Wiese, Robo links, Pixi rechts (Pixis Skripte stehen fest) */
+  const BILD = [{ name: "Wiese", farbe: "#bfe3ff", boden: "#8fd17f", deko: "sonne" }];
+  const film = (pixi, extra) => ({ echtzeit: true, buehnenbilder: BILD, start: { x: -120, y: -90, dir: 90 },
+    mitspieler: [{ name: "Pixi", farbe: "#4c97ff", x: 120, y: -90, dir: -90, scripts: pixi }], ...extra });
+  const pixiZeigen = (el, pixi) => { el.innerHTML = '<div class="script-row">' + pixi.map(sm).join("") + "</div>"; };
+  /** Reihenfolge der Sprecher, z. B. "RPRP" */
+  const reihe = (tr) => tr.dialog.map((d) => d.wer[0]).join("");
+
+  /* 1 · Auftritt */
+  $("s1a").innerHTML = sm([["goto", -60, -90]]);
+  $("s1b").innerHTML = sm([["glide", 2, -60, -90]]);
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Probier es gleich aus: <em>gleite</em> braucht Zeit.", null, "<em>gleite</em> fährt zu jedem Punkt, in jede Richtung."],
+    why: "<em>gleite</em> ist der Block für Bewegung im Film: Du sagst, wohin und wie lange.",
+    onDone: () => { $("teil1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
+  const b1 = B.create($("b1"), film([], { start: { x: -240, y: -90, dir: 90 }, merken: true,
+    script: ["!flag"], palette: [["goto", -240, -90], ["glide", 2, -60, -90]],
+    check(tr) {
+      const sk = tr.skripte[0], ops = sk.map((n) => n.op);
+      const g = sk.find((n) => n.op === "glide");
+      if (!g) return null;
+      if (Number(g.args.x) !== -60) return "Robo soll bis <strong>x: -60</strong> gleiten. Schau auf die Zahl hinter <em>x:</em>.";
+      if (Number(g.args.s) !== 2) return "Robo soll <strong>2 Sekunden</strong> unterwegs sein. Schau auf die erste Zahl im <em>gleite</em>-Block.";
+      const i = ops.indexOf("goto");
+      if (i > ops.indexOf("glide")) return "<em>gehe zu</em> steht nach dem Gleiten – Robo springt am Ende zurück an den Rand. Die Startposition gehört an den Anfang.";
+      if (i < 0) return "Einmal klappt es. Starte noch einmal: Robo steht schon am Ziel und gleitet nirgendwohin. Eine Figur bleibt nach dem Film dort stehen, wo sie war. Setz <em>gehe zu x: -240 y: -90</em> direkt unter die Flagge.";
+      return true;
+    }, ok: "✔ Robo tritt auf – bei jedem Start von vorn. Die Startposition gehört an den Anfang jedes Films." }));
+
+  /* 2 · Dialog mit warte */
+  const PIXI2 = [["flag", ["say", "Hi! Bist du neu hier?", 2], ["wait", 2], ["say", "Dann: Willkommen!", 2]]];
+  pixiZeigen($("p2"), PIXI2);
+  B.create($("b2"), film(PIXI2, { edit: "gaps",
+    script: ["!flag", ["!wait", "?"], ["!say", "Ja, heute ist mein erster Tag.", 2]],
+    check(tr) {
+      const w = Number((tr.skripte[0].find((n) => n.op === "wait") || { args: {} }).args.s);
+      const r = reihe(tr);
+      if (r === "PRP" && !tr.ueberlappt) return true;
+      if (w < 2) return "Robo fällt Pixi ins Wort: Er fängt an, bevor Pixi fertig ist. Pixi redet 2 Sekunden.";
+      if (r === "PPR") return "Robo antwortet erst, als Pixi schon „Willkommen!“ gesagt hat. Das passt nicht zusammen.";
+      if (tr.ueberlappt) return "Jetzt redet Robo, während Pixi schon ihren zweiten Satz sagt. Pixi wartet nach ihrem ersten Satz nur 2 Sekunden – genau so lang wie Robos Antwort.";
+      return null;
+    }, ok: "✔ Erst Pixi, dann Robo, dann wieder Pixi. Robo wartet genau so lang, wie Pixi redet." }));
+
+  /* 3 · Detektiv */
+  const PIXI3 = [["flag", ["wait", 2], ["say", "Hallo Robo!", 2], ["wait", 3], ["say", "Gut, danke!", 2]]];
+  pixiZeigen($("p3"), PIXI3);
+  B.create($("b3"), film(PIXI3, { detektiv: "Hör genau hin: Wer redet wann? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    script: ["!flag", ["!goto", -120, -90], ["say", "Hallo Pixi!", 2], ["glide", 1, 40, -90], ["say", "Wie geht's dir?", 2]],
+    palette: [["wait", 2], ["wait", 1]],
+    check(tr) {
+      const r = reihe(tr);
+      if (r === "RPRP" && !tr.ueberlappt) return true;
+      if (tr.ueberlappt) return "Immer noch reden zwei gleichzeitig. Robo muss Pixi zuhören, bevor er losgeht: Pixi redet von Sekunde 2 bis 4.";
+      return "Die Reihenfolge stimmt noch nicht: Robo, Pixi, Robo, Pixi.";
+    }, ok: "✔ Fall gelöst: Robo hört Pixi zu, bevor er losgeht. Gleiten kostet auch Zeit – die muss man mitrechnen." }));
+  hints($("hints3"), [
+    "Robo: „Hallo Pixi!“ von 0 bis 2, gleiten von 2 bis 3, „Wie geht's dir?“ ab 3. Pixi: „Hallo Robo!“ von 2 bis 4.",
+    "Robo geht los, während Pixi noch redet. Er muss Pixi 2 Sekunden lang zuhören.",
+    "Lösung: Zieh <em>warte 2 Sekunden</em> direkt unter Robos „Hallo Pixi!“.",
+  ]);
+
+  /* 4 · Rückblick */
+  pick($("r1"), { right: 1, fb: $("fbr1"),
+    miss: ["Dann redet Robo nach 2 Sekunden los – mitten in Pixis Satz.", null, "Scratch weiß nicht, worauf Robo wartet. <em>warte</em> zählt nur Sekunden."],
+    why: "Jede Wartezeit hängt an anderen Zeiten. In einem langen Film wird das mühsam." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Welcher Block braucht Zeit?", options: ["gleite in 2 Sek. zu x: 100 y: 0", "gehe zu x: 100 y: 0", "setze x auf 100"], right: 0,
+      miss: [null, "<em>gehe zu</em> springt sofort.", "<em>setze x</em> springt sofort."],
+      why: "Nur <em>gleite</em> dauert – so lange, wie du angibst." },
+    { q: "Robo sagt „Hi!“ 3 Sekunden lang. Pixi soll danach antworten. Wie lange muss Pixi vorher warten?", options: ["3 Sekunden", "1 Sekunde", "gar nicht"], right: 0,
+      miss: [null, "Dann redet Pixi nach 1 Sekunde dazwischen.", "Beide starten mit ⚑ gleichzeitig – dann reden beide sofort."],
+      why: "Wer antwortet, wartet so lange, wie der andere redet." },
+    { q: "Beim zweiten Start steht Robo schon am Ziel und bewegt sich nicht mehr. Was fehlt?", options: ["gehe zu x: … y: … am Anfang", "ein zweites gleite", "eine längere Zeit im gleite"], right: 0,
+      miss: [null, "Das Problem ist der Startplatz, nicht das Ziel.", "Robo gleitet vom Ziel zum Ziel – egal wie lange."],
+      why: "Figuren bleiben stehen, wo sie sind. Jeder Film beginnt mit der Startposition." },
+  ]);
+
+  /* Plus · Winken */
+  B.create($("bplus"), film([["flag", ["wait", 2], ["say", "Hallo Robo!", 2]]], {
+    script: ["!flag", ["!goto", -120, -90], ["say", "Hallo Pixi!", 2]],
+    palette: [["costumeto", "Robo-b"], ["costumeto", "Robo-a"]],
+    check(tr) {
+      const sk = tr.skripte[0], ops = sk.map((n) => n.op);
+      const s = ops.indexOf("say"), hoch = sk.findIndex((n) => n.op === "costumeto" && n.args.c === "Robo-b"), runter = sk.findIndex((n) => n.op === "costumeto" && n.args.c === "Robo-a");
+      if (hoch < 0) return null;
+      if (hoch > s) return "Der Arm geht erst hoch, wenn Robo schon fertig geredet hat. Heb ihn <strong>vor</strong> dem Sprechen.";
+      if (runter < 0 || tr.kostuem !== "Robo-a") return "Robo hebt den Arm – und lässt ihn oben. Nach dem Satz: <em>wechsle zu Kostüm Robo-a</em>.";
+      if (runter < s) return "Der Arm geht wieder runter, bevor Robo redet. <em>Robo-a</em> gehört unter den <em>sage</em>-Block.";
+      return true;
+    }, ok: "✔ Robo winkt, solange er redet. <em>sage … für 2 Sekunden</em> wartet, bis die Sprechblase weg ist – erst dann geht der Arm runter." }));
+
+  window.Register(document.getElementById("lernen"), { key: "x-tf-1", after: "ueben", nr: "★ T1" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

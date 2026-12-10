@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nachrichten · Scratch-Kurs Zusatzmodul Trickfilm</title>
+<meta name="description" content="Zusatzmodul Trickfilm, Teil 2: Figuren geben sich mit Nachrichten das Wort – „sende … an alle“ und „Wenn ich … empfange“. Szenenwechsel mit dem Bühnenbild, ohne Sekunden zu zählen.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/trickfilm-2-nachrichten.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/trickfilm-2-nachrichten.html">
+<meta property="og:title" content="Nachrichten · Scratch-Kurs Zusatzmodul Trickfilm">
+<meta property="og:description" content="Zusatzmodul Trickfilm, Teil 2: Figuren geben sich mit Nachrichten das Wort – „sende … an alle“ und „Wenn ich … empfange“. Szenenwechsel mit dem Bühnenbild, ohne Sekunden zu zählen.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=081b44ef9e">
+<link rel="stylesheet" href="../assets/buehne.css?v=f936e5b1ef">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-trickfilm-2-nachrichten" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=8be0d1e876"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Trickfilm">
+    <strong class="t">★ Trickfilm:</strong>
+    <ol>
+      <li class="done"><a href="trickfilm-1-auftritt.html" title="1 · Auftritt und Dialog">1</a></li>
+      <li class="now"><span title="2 · Nachrichten" aria-current="step">2</span></li>
+      <li class="done"><a href="trickfilm-3-mein-film.html" title="3 · Mein Trickfilm">3</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Nachrichten</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Trickfilm · Teil 2</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">In Teil 1 hast du Sekunden gezählt: Pixi wartet 2 Sekunden, weil Robo 2 Sekunden redet. Wird ein Satz länger, verrutscht alles. Heute geben sich die Figuren das Wort mit <strong>Nachrichten</strong>. Robo ruft „Pixi, du bist dran!“, und Pixi antwortet genau dann – egal, wie lange Robo geredet hat. Mit Nachrichten wechselst du auch die Szene, zum Beispiel von Tag zu Nacht.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Nachricht <small>die Nachrichten</small></th><td>Ein Signal, das eine Figur an alle schickt. Jede Figur kann darauf reagieren.</td></tr>
+      <tr><th class="wort">empfangen</th><td>Eine Nachricht bekommen. Das Skript unter <em>Wenn ich … empfange</em> startet dann.</td></tr>
+      <tr><th class="wort">die Szene <small>die Szenen</small></th><td>Ein Abschnitt im Film, meist an einem Ort – in Scratch ein Bühnenbild.</td></tr>
+    </table></div>
+  </details>
+
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch?</h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Du bist dran">
+    <h2><span class="step-no">1</span> „Du bist dran!“</h2>
+    <p><strong>Überleg:</strong> Robo und Pixi haben diese Skripte. Wann sagt Pixi „Hallo Robo!“?</p>
+    <div class="script-row"><div><p class="note">Robo</p><div id="s1a"></div></div><div><p class="note">Pixi</p><div id="s1b"></div></div></div>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Sofort beim Start – zusammen mit Robo.</button>
+      <button type="button" class="choice">Gleich nachdem Robo fertig geredet hat.</button>
+      <button type="button" class="choice">Nie – Pixi hat keine grüne Flagge.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Dialog mit Nachrichten">
+    <h2><span class="step-no">2</span> Ein Dialog ohne Stoppuhr</h2>
+    <p>Pixi antwortet auf „Pixi dran“ und gibt danach mit „Robo dran“ das Wort zurück:</p>
+    <div id="p2"></div>
+    <p>Bau Robos Teil: Erst „Hallo Pixi!“, dann ist Pixi dran. Wenn Robo wieder dran ist, sagt er „Mir auch!“. <em>Wenn ich … empfange</em> ist ein Startblock – er beginnt ein neues Skript.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Länger reden">
+    <h2><span class="step-no">3</span> Länger reden – nichts verrutscht</h2>
+    <p>Robo soll sein „Hallo Pixi!“ jetzt <strong>5 Sekunden</strong> lang sagen. Ändere nur diese eine Zahl und starte. Achte auf Pixi.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Szenenwechsel">
+    <h2><span class="step-no">4</span> Szenenwechsel: Es wird Nacht</h2>
+    <p>Ein Bühnenbild wechseln wirkt wie eine Nachricht: <em>Wenn das Bühnenbild zu Nacht wechselt</em> startet bei allen Figuren. Pixi hat schon ein Skript dafür:</p>
+    <div id="p4"></div>
+    <p>Robo sagt „Oh, es wird dunkel.“ – <strong>danach</strong> soll es Nacht werden. Und jeder Film beginnt am Tag. Bau die zwei Bühnenbild-Blöcke ein.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo redet mit sich selbst</h2>
+    <p>Pixis Skript ist dasselbe wie in Schritt 2. Starte und beobachte, wer was sagt.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Wer sagt „Mir auch!“ – und auf wen hat er geantwortet?</li>
+      <li>Welche Nachricht schickt Robo? Auf welche Nachricht wartet Pixi?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Rückblick">
+    <h2><span class="step-no">6</span> Rückblick und „… und warte“</h2>
+    <p><strong>Rückblick:</strong> In Schritt 3 hast du nur eine Zahl geändert, und trotzdem hat Pixi pünktlich geantwortet. Warum?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Pixi wartet auf die Nachricht, nicht auf eine Zahl von Sekunden.</button>
+      <button type="button" class="choice">Scratch rechnet die Sekunden automatisch um.</button>
+      <button type="button" class="choice">Weil Pixis Satz auch länger geworden ist.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Neu:</strong> Es gibt die Nachricht auch mit „und warte“. Robo schickt sie – und wartet, bis alle Skripte, die sie empfangen, <strong>fertig</strong> sind.</p>
+    <div class="script-row"><div><p class="note">Robo</p><div id="s6a"></div></div><div><p class="note">Pixi</p><div id="s6b"></div></div></div>
+    <p><strong>Überleg:</strong> Wann sagt Robo „Mir auch!“?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Gleich nach dem Senden, während Pixi redet.</button>
+      <button type="button" class="choice">Erst wenn Pixi ihren Satz fertig gesagt hat.</button>
+      <button type="button" class="choice">Gar nicht – dafür braucht er „Wenn ich Robo dran empfange“.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+  </section>
+
+  <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Deine Szene mit Nachrichten</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a> Deine Szene aus Teil 1: <em>Datei → Von deinem Computer hochladen</em>.</p>
+    <ol class="howto">
+      <li>Die Blöcke findest du unter <em>Ereignisse</em> (gelb).</li>
+      <li>Eine neue Nachricht: im Block <em>sende … an alle</em> auf ▾ tippen → <em>Neue Nachricht</em> → Name eintippen, z. B. „Pixi dran“.</li>
+      <li>Ersetze in deiner Szene alle <em>warte</em>-Blöcke, die nur auf die andere Figur warten, durch Nachrichten.</li>
+      <li>Test: Mach einen Satz doppelt so lang. Läuft der Dialog trotzdem richtig?</li>
+      <li>Zweites Bühnenbild: unten rechts die Bühne antippen, dann oben <em>Bühnenbilder</em>. Wechsle die Szene mit <em>wechsle zu Bühnenbild</em> – und stell am Anfang das erste Bühnenbild ein.</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · und warte" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Ein Skript statt zwei</h3>
+    <p>Mit <em>sende … an alle und warte</em> braucht Robo kein zweites Skript: Er schickt die Nachricht, wartet, bis Pixi fertig ist, und redet dann weiter. Bau es so, dass wieder Robo – Pixi – Robo redet.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Abspann" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Der Abspann</h3>
+    <p>Mal in Scratch ein drittes Bühnenbild „Ende“ mit großer Schrift (Text-Werkzeug <strong>T</strong> im Malprogramm). Am Schluss des Films wechselt die Bühne dorthin. Jede Figur bekommt ein Skript <em>Wenn das Bühnenbild zu Ende wechselt</em> → <em>verstecke dich</em>. Denk dran: Wer sich versteckt, muss sich beim nächsten Start wieder <em>zeigen</em>.</p>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li><em>sende … an alle</em> schickt eine Nachricht. Jedes Skript mit <em>Wenn ich … empfange</em> startet dann – bei allen Figuren.</li>
+      <li>Mit Nachrichten wartet eine Figur auf ein <strong>Ereignis</strong>, nicht auf Sekunden. Längere Sätze bringen nichts durcheinander.</li>
+      <li><em>sende … an alle und warte</em> wartet, bis alle Empfänger-Skripte fertig sind.</li>
+      <li><em>wechsle zu Bühnenbild</em> wechselt die Szene. <em>Wenn das Bühnenbild zu … wechselt</em> reagiert darauf.</li>
+      <li>Auch das Bühnenbild bleibt nach dem Film, wie es ist – am Anfang das erste Bühnenbild einstellen.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Du hast alle Werkzeuge. Jetzt planst und baust du deinen eigenen Film – mit Ton: <a href="trickfilm-3-mein-film.html"><strong>Teil 3: Mein Trickfilm</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Nachrichten sind ereignisgesteuerte Programmierung: Ein Ereignis löst Skripte in anderen Objekten aus. Das passt zu den Objekten aus Klasse 7 und zum Wahlfach (Computeranimation, OOP). Ein häufiger Fehler in Scratch: Die Nachricht heißt fast gleich („Pixi dran“ / „pixi dran“) – Scratch unterscheidet sie.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const TAG = { name: "Tag", farbe: "#bfe3ff", boden: "#8fd17f", deko: "sonne" }, NACHT = { name: "Nacht", farbe: "#1b2340", boden: "#2c4a2c", deko: "mond" };
+  const film = (pixi, extra) => ({ echtzeit: true, buehnenbilder: [TAG, NACHT], nachrichten: ["Pixi dran", "Robo dran"], start: { x: -100, y: -90, dir: 90 },
+    mitspieler: [{ name: "Pixi", farbe: "#4c97ff", x: 100, y: -90, dir: -90, scripts: pixi }], ...extra });
+  const pixiZeigen = (el, pixi) => { el.innerHTML = '<p class="note">Pixis Skripte – die bleiben so:</p><div class="script-row">' + pixi.map(sm).join("") + "</div>"; };
+  const reihe = (tr) => tr.dialog.map((d) => d.wer[0]).join("");
+  const PIXI = [[["receive", "Pixi dran"], ["say", "Schön, dich zu sehen!", 2], ["broadcast", "Robo dran"]]];
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Robo sagt „Hi!“ 3 Sekunden lang. Wie lange muss Pixi warten, bevor sie antwortet?", options: ["3 Sekunden", "2 Sekunden", "gar nicht"], right: 0,
+      miss: [null, "Dann redet Pixi eine Sekunde lang dazwischen.", "Beide starten mit ⚑ – dann reden sie gleichzeitig."],
+      why: "Mit <em>warte</em> muss Pixi die Sekunden genau kennen." },
+    { q: "Warum beginnt das Skript einer Figur im Film mit <em>gehe zu x: … y: …</em>?", options: ["Damit sie bei jedem Start am selben Platz steht.", "Sonst startet das Skript nicht.", "Damit sie schneller gleitet."], right: 0,
+      miss: [null, "Starten tut es mit ⚑ – auch ohne <em>gehe zu</em>.", "Das Tempo steht im <em>gleite</em>-Block."],
+      why: "Figuren bleiben nach dem Film stehen, wo sie sind." },
+  ]);
+
+  /* 1 · Überleg */
+  $("s1a").innerHTML = sm([["flag"], ["say", "Hallo Pixi!", 2], ["broadcast", "Pixi dran"]]);
+  $("s1b").innerHTML = sm([["receive", "Pixi dran"], ["say", "Hallo Robo!", 2]]);
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Pixis Skript startet nicht mit ⚑, sondern erst mit der Nachricht.", null, "Pixi braucht keine Flagge: <em>Wenn ich Pixi dran empfange</em> ist auch ein Startblock."],
+    why: "Robo redet 2 Sekunden, dann schickt er „Pixi dran“ – und genau in dem Moment startet Pixis Skript." });
+
+  /* 2 · Dialog bauen */
+  pixiZeigen($("p2"), PIXI);
+  B.create($("b2"), film(PIXI, { mode: "puzzle",
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2]]],
+    palette: [["broadcast", "Pixi dran"], ["receive", "Robo dran"], ["say", "Mir auch!", 2]],
+    check(tr) {
+      const r = reihe(tr);
+      if (r === "RPR" && !tr.ueberlappt) return true;
+      if (!tr.gesendet.includes("Pixi dran")) return null;
+      if (tr.ueberlappt) return "Zwei reden gleichzeitig. Schau, wo „Mir auch!“ hängt: Es gehört unter <em>Wenn ich Robo dran empfange</em>, nicht unter die Flagge.";
+      if (r === "RP") return "Pixi gibt das Wort zurück – aber Robo hört nicht hin. Unter welchen Startblock gehört „Mir auch!“?";
+      return null;
+    }, ok: "✔ Robo – Pixi – Robo. Keine einzige Wartezeit nötig." }));
+
+  /* 3 · Länger reden */
+  B.create($("b3"), film(PIXI, { edit: true,
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["!broadcast", "Pixi dran"]], [["!receive", "Robo dran"], ["!say", "Mir auch!", 2]]],
+    check(tr) {
+      const s = Number(tr.skripte[0].find((n) => n.op === "say").args.s);
+      if (reihe(tr) !== "RPR" || tr.ueberlappt) return null;
+      if (s < 4) return "Läuft. Jetzt ändere die 2 bei „Hallo Pixi!“ in eine 5 und starte noch einmal.";
+      return true;
+    }, ok: "✔ Pixi wartet von selbst, bis Robo fertig ist. Mit <em>warte</em> hättest du auch Pixis Skript ändern müssen." }));
+
+  /* 4 · Szenenwechsel */
+  const PIXI4 = PIXI.concat([[["backdropis", "Nacht"], ["say", "Gähn … gute Nacht!", 2]]]);
+  pixiZeigen($("p4"), PIXI4);
+  B.create($("b4"), film(PIXI4, { mode: "puzzle",
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["!broadcast", "Pixi dran"]], [["!receive", "Robo dran"], ["!say", "Oh, es wird dunkel.", 2]]],
+    palette: [["backdrop", "Tag"], ["backdrop", "Nacht"]],
+    check(tr) {
+      const sk = tr.skripte, flag = sk[0], emp = sk.find((st) => st[0] && st[0].op === "receive") || [];
+      const tag = flag.findIndex((n) => n.op === "backdrop" && n.args.b === "Tag");
+      const nacht = emp.findIndex((n) => n.op === "backdrop" && n.args.b === "Nacht"), sagt = emp.findIndex((n) => n.op === "say");
+      if (flag.some((n) => n.op === "backdrop" && n.args.b === "Nacht")) return "Mit Nacht in diesem Skript wird es zu früh dunkel. Nacht soll es erst werden, wenn Robo „Oh, es wird dunkel.“ gesagt hat.";
+      if (nacht >= 0 && nacht < sagt) return "Es wird dunkel, bevor Robo es ankündigt. <em>Nacht</em> gehört unter seinen Satz.";
+      if (tr.bild !== "Nacht") return null;
+      if (tag < 0) return "Nacht wird es richtig. Aber starte den Film in Scratch zweimal: Er beginnt dann schon in der Nacht. Setz <em>wechsle zu Bühnenbild Tag</em> an den Anfang.";
+      if (sk.some((st) => st.some((n) => n.op === "backdrop" && n.args.b === "Tag") && st !== flag)) return "<em>Tag</em> gehört an den Anfang des Films – unter die Flagge.";
+      return true;
+    }, ok: "✔ Der Film beginnt am Tag, und Pixi reagiert von selbst auf die Nacht." }));
+
+  /* 5 · Detektiv */
+  B.create($("b5"), film(PIXI, { detektiv: "Schau genau hin: Wer sagt was – und auf wen antwortet er? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["broadcast", "Robo dran"]], [["!receive", "Robo dran"], ["!say", "Mir auch!", 2]]],
+    check(tr) {
+      const r = reihe(tr);
+      if (r === "RPR" && !tr.ueberlappt) return true;
+      if (r === "RR") return "Robo schickt „Robo dran“ – und antwortet sich selbst. Pixi hört nur auf „Pixi dran“.";
+      return null;
+    }, ok: "✔ Fall gelöst: Die Nachricht muss genau so heißen wie im Empfänger-Block." }));
+  hints($("hints5"), [
+    "Pixi sagt gar nichts. Auf welche Nachricht reagiert ihr Skript?",
+    "Robo schickt „Robo dran“. Wer empfängt diese Nachricht?",
+    "Lösung: Stell im Block <em>sende … an alle</em> die Nachricht „Pixi dran“ ein (auf ▾ tippen).",
+  ]);
+
+  /* 6 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Scratch rechnet nichts um – Pixis Skript hat gar keine Sekunden zum Warten.", "Pixis Satz ist gleich geblieben."],
+    why: "Pixi reagiert auf ein <strong>Ereignis</strong>: Die Nachricht kommt genau dann, wenn Robo fertig ist." });
+  $("s6a").innerHTML = sm([["flag"], ["say", "Hallo Pixi!", 2], ["broadcastwait", "Pixi dran"], ["say", "Mir auch!", 2]]);
+  $("s6b").innerHTML = sm([["receive", "Pixi dran"], ["say", "Schön, dich zu sehen!", 2]]);
+  pick($("r2"), { right: 1, fb: $("fbr2"),
+    miss: ["Ohne „und warte“ wäre das so. Mit „und warte“ hält Robo an.", null, "Mit „und warte“ braucht er kein zweites Skript – er wartet ja."],
+    why: "„… und warte“ hält Robos Skript an, bis Pixis Empfänger-Skript zu Ende ist. Probier es im Plus aus." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Welcher Block startet ein Skript, wenn eine Nachricht kommt?", options: ["Wenn ich [Pixi dran] empfange", "sende [Pixi dran] an alle", "warte bis"], right: 0,
+      miss: [null, "Das ist der Block, der die Nachricht <strong>schickt</strong>.", "<em>warte bis</em> wartet auf eine Bedingung, nicht auf eine Nachricht."],
+      why: "Der gelbe Startblock <em>Wenn ich … empfange</em> reagiert auf die Nachricht." },
+    { q: "Robo schickt „Szene 2“. Drei Figuren haben ein Skript <em>Wenn ich Szene 2 empfange</em>. Was passiert?", options: ["Alle drei Skripte starten.", "Nur das erste startet.", "Nur bei der Figur, die am nächsten steht."], right: 0,
+      miss: [null, "„an alle“ heißt: alle Empfänger starten gleichzeitig.", "Der Abstand spielt keine Rolle."],
+      why: "Eine Nachricht geht an alle. So kann ein Signal eine ganze Szene starten." },
+    { q: "Ein Satz im Film wird länger. Was musst du mit Nachrichten noch ändern?", options: ["nichts", "alle warte-Zeiten der anderen Figuren", "die Namen der Nachrichten"], right: 0,
+      miss: [null, "Genau das spart man sich mit Nachrichten.", "Die Namen bleiben gleich."],
+      why: "Die nächste Figur startet, wenn die Nachricht kommt – nicht nach einer festen Zeit." },
+  ]);
+
+  /* Plus · und warte */
+  B.create($("bplus"), film([[["receive", "Pixi dran"], ["say", "Schön, dich zu sehen!", 2]]], { mode: "puzzle",
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2]]],
+    palette: [["broadcastwait", "Pixi dran"], ["say", "Mir auch!", 2]],
+    check(tr) {
+      const r = reihe(tr);
+      if (r === "RPR" && !tr.ueberlappt) return true;
+      if (tr.ueberlappt) return "Zwei reden gleichzeitig. Steht „Mir auch!“ unter dem <em>sende … und warte</em>?";
+      return null;
+    }, ok: "✔ Robo wartet, bis Pixi fertig ist – ganz ohne zweites Skript." }));
+
+  window.Register(document.getElementById("lernen"), { key: "x-tf-2", after: "ueben", nr: "★ T2" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

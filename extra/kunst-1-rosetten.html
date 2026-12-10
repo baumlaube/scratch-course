@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farben und Rosetten · Scratch-Kurs Zusatzmodul Kunst mit Code</title>
+<meta name="description" content="Zusatzmodul Kunst mit Code, Teil 1: Stiftfarbe und Stiftdicke in Scratch, Farbe in der Schleife verändern und Rosetten aus gedrehten Quadraten – Wiederholung plus kleine Änderung ergibt ein Muster.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/kunst-1-rosetten.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/kunst-1-rosetten.html">
+<meta property="og:title" content="Farben und Rosetten · Scratch-Kurs Zusatzmodul Kunst mit Code">
+<meta property="og:description" content="Zusatzmodul Kunst mit Code, Teil 1: Stiftfarbe und Stiftdicke in Scratch, Farbe in der Schleife verändern und Rosetten aus gedrehten Quadraten – Wiederholung plus kleine Änderung ergibt ein Muster.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=081b44ef9e">
+<link rel="stylesheet" href="../assets/buehne.css?v=f936e5b1ef">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-kunst-1-rosetten" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=8be0d1e876"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Kunst mit Code">
+    <strong class="t">★ Kunst mit Code:</strong>
+    <ol>
+      <li class="now"><span title="1 · Farben und Rosetten" aria-current="step">1</span></li>
+      <li class="done"><a href="kunst-2-spiralen.html" title="2 · Spiralen">2</a></li>
+      <li class="done"><a href="kunst-3-zufall.html" title="3 · Kunst mit Zufall">3</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Farben und Rosetten</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Kunst mit Code · Teil 1</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">Mit dem Malstift hast du schon Quadrate und Blumen gezeichnet. Jetzt wird es bunt. In Scratch ist die Stiftfarbe eine <strong>Zahl</strong>, und mit Zahlen kann ein Programm rechnen. Wenn sich die Farbe in jeder Runde einer Schleife ein bisschen ändert, entsteht ein Farbverlauf. So einfach ist das Rezept für Computerkunst: <strong>Wiederholung plus kleine Änderung</strong>. Am Ende baust du Rosetten aus gedrehten Quadraten.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für dieses Modul</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">der Malstift</th><td>Eine Erweiterung in Scratch: Die Figur zieht beim Bewegen eine Linie.</td></tr>
+      <tr><th class="wort">die Stiftfarbe</th><td>In Scratch eine Zahl von 0 bis 100, einmal rund um den Farbkreis.</td></tr>
+      <tr><th class="wort">die Rosette <small>die Rosetten</small></th><td>Ein rundes Muster aus vielen gleichen, gedrehten Formen.</td></tr>
+    </table></div>
+  </details>
+
+  <div id="lernen">
+  <section class="card wdh" id="lern-1" data-tab="Weißt du noch?">
+    <h2><span class="step-no">↺</span> Weißt du noch?</h2>
+    <div id="wdh"></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Farbe als Zahl">
+    <h2><span class="step-no">1</span> Farbe als Zahl</h2>
+    <p>So stehen die Farben im Block <em>setze Stift Farbe auf …</em>:</p>
+    <div class="farbband" aria-hidden="true"></div>
+    <div class="farbband-zahlen" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+    <p><strong>Überleg:</strong> Welche Farbe malt Robo nach <em>setze Stift Farbe auf 33</em>?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">rot</button>
+      <button type="button" class="choice">grün</button>
+      <button type="button" class="choice">blau</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <p class="note">Nach 100 kommt wieder Rot: 100 ist wie 0, 110 wie 10. Die Farben laufen im Kreis.</p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Bunte Seiten">
+    <h2><span class="step-no">2</span> Jede Seite eine neue Farbe</h2>
+    <p>Robo soll ein Quadrat malen, jede Seite in einer anderen Farbe. Der Block <em>ändere Stift Farbe um 25</em> rückt die Farbe ein Stück weiter. Bau das Quadrat mit Schleife.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Rosette">
+    <h2><span class="step-no">3</span> Die Rosette</h2>
+    <p>Eine Rosette: Robo malt ein Quadrat, dreht sich ein Stück und malt das nächste. Die Quadrate sollen <strong>gleichmäßig einmal rundherum</strong> verteilt sein.</p>
+    <p><strong>Überleg zuerst:</strong> Wie viele Quadrate willst du – und um wie viel Grad muss Robo sich dann jedes Mal drehen? Trag beide Zahlen ein.</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die graue Rosette</h2>
+    <p>Mia wollte eine bunte Rosette. Herausgekommen ist eine einfarbige. Starte und finde den Fehler.</p>
+    <div id="b4"></div>
+    <ol class="howto">
+      <li>Wie oft ändert sich die Farbe, während Robo malt?</li>
+      <li>Wo steht <em>ändere Stift Farbe</em> – in der Schleife oder danach?</li>
+    </ol>
+    <div id="hints4"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Rückblick">
+    <h2><span class="step-no">5</span> Rückblick</h2>
+    <p><strong>Rückblick:</strong> Bei welcher Rosette aus Schritt 3 waren die Quadrate gleichmäßig rundherum verteilt?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Wenn Anzahl × Drehwinkel = 360 Grad ergibt.</button>
+      <button type="button" class="choice">Wenn der Drehwinkel 90 Grad ist.</button>
+      <button type="button" class="choice">Wenn die Anzahl gerade ist.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> Mias Rosette blieb einfarbig, weil <em>ändere Stift Farbe</em> erst nach der Schleife kam. Welche Regel steckt dahinter?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Was sich in jeder Runde ändern soll, gehört <strong>in</strong> die Schleife.</button>
+      <button type="button" class="choice">Farbblöcke gehören immer ganz ans Ende.</button>
+      <button type="button" class="choice">Die Übungsbühne kann keine Farben in Schleifen.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – das Rezept:</strong> Fast jedes Muster in der Computerkunst ist eine Schleife mit einer kleinen Änderung pro Runde: ein bisschen drehen, eine andere Farbe, etwas länger, etwas dicker. Ändere eine dieser Kleinigkeiten, und das Bild wird ein ganz anderes.</p>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Die Rosette in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Die Malstift-Blöcke holst du unten links: <em>Erweiterung hinzufügen</em> → <em>Malstift</em>.</li>
+      <li>Ein gutes Bild beginnt mit einem sauberen Anfang: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90</em>, <em>setze Stiftdicke auf 3</em> – dann <em>schalte Stift ein</em>.</li>
+      <li>Bau deine Rosette aus Schritt 3, mit Farbwechsel.</li>
+      <li>Schöner ohne Figur: <em>verstecke dich</em> an den Anfang. (Malen kann sie trotzdem.)</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Dicker werden" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Dicker werden</h3>
+    <p>Nicht nur die Farbe kann sich ändern. Lass die Rosette von innen nach außen <strong>dicker</strong> werden: Mit jedem Quadrat soll der Stift um 1 dicker sein.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Eigene Rosette" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Deine eigene Rosette</h3>
+    <p>Statt Quadraten: Dreiecke (3 × 120°), Sechsecke (6 × 60°) oder ein Stern (5 × 144°). Probier verschiedene Formen, Anzahlen und Farbschritte aus. Ab 6 Farben und 60 Linien gilt es als Kunstwerk.</p>
+    <div id="bfrei"></div>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Die Stiftfarbe ist eine Zahl von 0 bis 100 (0 rot, 33 grün, 67 blau). Danach beginnt der Kreis von vorn.</li>
+      <li><em>ändere Stift Farbe um …</em> rückt die Farbe weiter. In einer Schleife entsteht so ein Farbverlauf.</li>
+      <li>Rosette: Anzahl × Drehwinkel = 360 Grad.</li>
+      <li>Was sich in jeder Runde ändern soll, gehört in die Schleife.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Bisher war jede Seite gleich lang. Was passiert, wenn sie mit jeder Runde wächst? <a href="kunst-2-spiralen.html"><strong>Teil 2: Spiralen</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Das Modul passt zum Wahlfach „Informatik und digitales Gestalten“ (Computergrafiken). Vorwissen: Klasse 5 (Schleife, Schleife in der Schleife). Teil 2 braucht eine Variable (Klasse 7); sie wird dort kurz erklärt. Rosetten verbinden Informatik mit Mathematik: Vollwinkel 360°, Teiler von 360.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const farben = (tr) => new Set(tr.segs.map((s) => s[4] || "start")).size;
+  const QUADRAT = (k) => ["repeat", 4, [["move", k], ["right", 90]]];
+  const KUNST = { echtzeit: true, start: { x: 0, y: 0, dir: 90 } };
+
+  /* Weißt du noch? */
+  quiz($("wdh"), [
+    { q: "Wie oft dreht sich Robo bei einem Quadrat – und um wie viel Grad?", options: ["4-mal um 90 Grad", "4-mal um 45 Grad", "2-mal um 180 Grad"], right: 0,
+      miss: [null, "Dann wäre er erst halb herum.", "Dann läuft er nur hin und zurück."],
+      why: "4 × 90° = 360°: einmal ganz herum." },
+    { q: "Was zeichnet dieses Skript?", html: sm([["repeat", 6, [QUADRAT(50), ["right", 60]]]]),
+      options: ["6 gedrehte Quadrate – eine Blume", "ein Sechseck", "ein großes Quadrat"], right: 0,
+      miss: [null, "Innen steckt ein ganzes Quadrat.", "Nach jedem Quadrat dreht sich Robo um 60 Grad."],
+      why: "Schleife in der Schleife: 6-mal ein Quadrat, dazwischen 60 Grad drehen." },
+  ]);
+
+  /* 1 · Farbe als Zahl */
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Rot ist 0 (und 100).", null, "Blau liegt bei etwa 67."],
+    why: "33 ist ein Drittel des Kreises: Grün." });
+
+  /* 2 · Bunte Seiten */
+  const ZIEL2 = ["flag", ["pensize", 5], ["pendown"], ["repeat", 4, [["move", 120], ["right", 90], ["changepen", 25]]]];
+  const ref2 = B.simulate(ZIEL2, { x: -60, y: 60, dir: 90 }).segs;
+  B.create($("b2"), { ...KUNST, start: { x: -60, y: 60, dir: 90 }, mode: "puzzle", ziel: ZIEL2,
+    script: ["!flag", ["!pensize", 5], ["!pendown"]],
+    palette: [["repeat", 4], ["move", 120], ["right", 90], ["changepen", 25]],
+    check(tr) {
+      if (!B.sameDrawing(tr.segs, ref2)) return null;
+      if (farben(tr) < 4) return "Das Quadrat steht – aber nicht jede Seite hat eine eigene Farbe. Wo steht <em>ändere Stift Farbe</em>?";
+      return true;
+    }, ok: "✔ Vier Seiten, vier Farben. Die Farbe ändert sich in jeder Runde." });
+
+  /* 3 · Rosette: Anzahl und Winkel */
+  B.create($("b3"), { ...KUNST, edit: "gaps",
+    script: ["!flag", ["!pensize", 3], ["!pendown"], ["!repeat", "?", [["!repeat", 4, [["!move", 70], ["!right", 90]]], ["!right", "?"], ["!changepen", 5]]]],
+    check(tr) {
+      const aus = tr.skripte[0].find((n) => n.op === "repeat");
+      const n = Number(aus.args.n), w = Number(aus.body.find((b) => b.op === "right").args.g);
+      if (!(n > 0) || !(w > 0)) return null;
+      if (n > 72) return "So viele Quadrate dauern sehr lange. Nimm höchstens 72.";
+      if (n * w === 360) return n >= 3 ? true : "Das sind zu wenige Quadrate für eine Rosette. Nimm mindestens 3.";
+      if (n * w < 360) return `${n} × ${w}° = ${n * w}°. Für einmal rundherum fehlen noch ${360 - n * w}° – es bleibt eine Lücke.`;
+      return `${n} × ${w}° = ${n * w}°. Das ist mehr als einmal herum – manche Quadrate liegen übereinander. Für gleichmäßig: Anzahl × Winkel = 360.`;
+    }, ok: "✔ Gleichmäßig rundherum: Anzahl × Winkel = 360°. Probier auch andere Paare aus – 8 und 45, 36 und 10 …" });
+
+  /* 4 · Detektiv */
+  B.create($("b4"), { ...KUNST, detektiv: "Schau genau hin: Wann ändert sich die Farbe? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    script: ["!flag", ["!pensize", 3], ["!pendown"], ["!repeat", 12, [["!repeat", 4, [["!move", 70], ["!right", 90]]], ["!right", 30]]], ["changepen", 8]],
+    palette: [],
+    check(tr) {
+      if (farben(tr) >= 6) return true;
+      return "Die Rosette ist immer noch einfarbig. Die Farbe ändert sich erst, wenn alles fertig ist.";
+    }, ok: "✔ Fall gelöst: <em>ändere Stift Farbe</em> steht jetzt in der Schleife – in jeder Runde eine neue Farbe." });
+  hints($("hints4"), [
+    "Die Farbe ändert sich genau einmal – aber erst, wenn Robo mit Malen fertig ist.",
+    "Der Block steht unter der großen Schleife. Er muss hinein.",
+    "Lösung: Zieh <em>ändere Stift Farbe um 8</em> in die äußere Schleife, unter <em>drehe dich um 30 Grad</em>.",
+  ]);
+
+  /* 5 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "90 Grad passt nur bei 4 Quadraten.", "9 × 40 = 360 geht auch – mit einer ungeraden Anzahl."],
+    why: "Der Vollwinkel hat 360 Grad. Die Anzahl muss also ein Teiler von 360 sein, damit der Winkel glatt aufgeht." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Am Ende wirkt die Farbe erst, wenn alles gemalt ist.", "Das kann sie – du hast es in Schritt 2 gesehen."],
+    why: "Ein Block nach der Schleife läuft einmal, ein Block in der Schleife in jeder Runde." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Welche Farbe hat <em>setze Stift Farbe auf 100</em>?", options: ["rot – wie 0", "schwarz", "weiß"], right: 0,
+      miss: [null, "Schwarz liegt nicht auf dem Farbkreis.", "Weiß liegt nicht auf dem Farbkreis."],
+      why: "Der Farbkreis ist rund: 100 ist wieder Rot." },
+    { q: "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?", options: ["45", "90", "8"], right: 0,
+      miss: [null, "Dann liegen die Quadrate doppelt – 8 × 90 = 720.", "8 × 8 = 64 – das ist nicht einmal herum."],
+      why: "360 : 8 = 45." },
+    { q: "Was ändert dieses Skript in jeder Runde?", html: sm([["repeat", 10, [["move", 100], ["right", 36], ["changepensize", 1]]]]),
+      options: ["die Stiftdicke", "die Stiftfarbe", "die Länge"], right: 0,
+      miss: [null, "Hier steht <em>Stiftdicke</em>, nicht <em>Farbe</em>.", "<em>gehe 100</em> ist immer gleich lang."],
+      why: "<em>ändere Stiftdicke um 1</em> in der Schleife: Jede Linie ist dicker als die vorige." },
+  ]);
+
+  /* Plus · Dicker werden */
+  B.create($("bplus"), { ...KUNST,
+    script: ["!flag", ["!pensize", 1], ["!pendown"], ["!repeat", 12, [["!repeat", 4, [["!move", 70], ["!right", 90]]], ["!right", 30], ["!changepen", 8]]]],
+    palette: [["changepensize", 1]],
+    check(tr) {
+      const d = new Set(tr.segs.map((s) => s[5])).size;
+      if (d >= 10) return true;
+      if (d > 1) return "Die Dicke ändert sich – aber nicht bei jedem Quadrat. Steht der Block in der äußeren Schleife?";
+      return null;
+    }, ok: "✔ Jedes Quadrat ist dicker als das vorige." });
+
+  /* ★ Eigene Rosette */
+  B.create($("bfrei"), { ...KUNST,
+    script: ["!flag", ["!pensize", 3], ["!pendown"]],
+    palette: [["repeat", 12], ["repeat", 6], ["move", 60], ["right", 60], ["right", 120], ["right", 144], ["changepen", 5], ["setpen", 0], ["changepensize", 1], ["pensize", 2]],
+    check(tr) {
+      if (tr.segs.length >= 60 && farben(tr) >= 6) return true;
+      if (tr.segs.length) return `Bisher ${tr.segs.length} Linien in ${farben(tr)} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.`;
+      return null;
+    }, ok: "✔ Ein echtes Kunstwerk. Bau es in Scratch nach und speichere ein Bildschirmfoto." });
+
+  window.Register(document.getElementById("lernen"), { key: "x-ku-1", after: "ueben", nr: "★ K1" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

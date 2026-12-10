@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunst mit Zufall · Scratch-Kurs Zusatzmodul Kunst mit Code</title>
+<meta name="description" content="Zusatzmodul Kunst mit Code, Teil 3: Kunst mit Zufall in Scratch – Konfetti, Seifenblasen und Sternenhimmel mit Zufallszahlen für Ort, Farbe und Größe. Jedes Bild ist einmalig.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/kunst-3-zufall.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/kunst-3-zufall.html">
+<meta property="og:title" content="Kunst mit Zufall · Scratch-Kurs Zusatzmodul Kunst mit Code">
+<meta property="og:description" content="Zusatzmodul Kunst mit Code, Teil 3: Kunst mit Zufall in Scratch – Konfetti, Seifenblasen und Sternenhimmel mit Zufallszahlen für Ort, Farbe und Größe. Jedes Bild ist einmalig.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=081b44ef9e">
+<link rel="stylesheet" href="../assets/buehne.css?v=f936e5b1ef">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-kunst-3-zufall" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=8be0d1e876"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Kunst mit Code">
+    <strong class="t">★ Kunst mit Code:</strong>
+    <ol>
+      <li class="done"><a href="kunst-1-rosetten.html" title="1 · Farben und Rosetten">1</a></li>
+      <li class="done"><a href="kunst-2-spiralen.html" title="2 · Spiralen">2</a></li>
+      <li class="now"><span title="3 · Kunst mit Zufall" aria-current="step">3</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Kunst mit Zufall</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Kunst mit Code · Teil 3</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">Bisher sah dein Bild bei jedem Start gleich aus. Mit der <strong>Zufallszahl</strong> entscheidet das Programm selbst: wohin, welche Farbe, wie groß. Du schreibst nur die Regeln, und jedes Bild wird einmalig. Diese Art von Kunst heißt <strong>generative Kunst</strong>. Heute malst du Konfetti, Seifenblasen und einen Sternenhimmel.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Zufallszahl <small>die Zufallszahlen</small></th><td>Eine Zahl, die der Computer bei jedem Mal neu auswürfelt, z. B. von 1 bis 10.</td></tr>
+      <tr><th class="wort">generative Kunst</th><td>Kunst, bei der ein Programm nach Regeln (und oft mit Zufall) das Bild erzeugt.</td></tr>
+    </table></div>
+  </details>
+
+  <div id="lernen">
+  <section class="card" id="lern-1" data-tab="Springen mit Stift">
+    <h2><span class="step-no">1</span> Springen mit Stift</h2>
+    <p>Robo springt mit eingeschaltetem Stift 20-mal an einen zufälligen Ort:</p>
+    <div class="script-row"><div id="s1"></div></div>
+    <p><strong>Überleg:</strong> Was entsteht?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">20 einzelne Punkte</button>
+      <button type="button" class="choice">ein Gewirr aus Linien kreuz und quer</button>
+      <button type="button" class="choice">gar nichts – beim Springen malt der Stift nicht</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="teil1" hidden><div id="b1"></div></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Konfetti">
+    <h2><span class="step-no">2</span> Konfetti</h2>
+    <p>Jetzt sollen es <strong>Punkte</strong> werden: Stift aus, an einen zufälligen Ort springen, Stift ein, ein winziger Schritt. Das 40-mal. Der dicke Stift macht aus dem kleinen Schritt einen runden Punkt.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Detektiv">
+    <h2><span class="step-no">3</span> Fehlerdetektiv 🔍: Einfarbiges Konfetti</h2>
+    <p>Elias wollte buntes Konfetti: jeder Punkt eine Zufallsfarbe. Starte zwei-, dreimal.</p>
+    <div id="b3"></div>
+    <ol class="howto">
+      <li>Ändert sich die Farbe von Start zu Start? Und von Punkt zu Punkt?</li>
+      <li>Wie oft wird die Zufallsfarbe ausgewürfelt?</li>
+    </ol>
+    <div id="hints3"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Seifenblasen">
+    <h2><span class="step-no">4</span> Seifenblasen</h2>
+    <p>Statt Punkten: kleine Kreise. Ein Kreis ist ein Vieleck mit vielen kurzen Seiten – 18-mal <em>gehe 8</em> und <em>drehe dich um 20 Grad</em> (18 × 20 = 360). Bau den Kreis in die große Schleife ein.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Rückblick">
+    <h2><span class="step-no">5</span> Rückblick</h2>
+    <p><strong>Rückblick:</strong> In Schritt 1 entstand ein Liniengewirr, in Schritt 2 Konfetti. Was war der Unterschied?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Beim Konfetti war der Stift beim Springen aus.</button>
+      <button type="button" class="choice">Beim Konfetti waren die Zufallszahlen kleiner.</button>
+      <button type="button" class="choice">Das Konfetti hatte mehr Runden.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> Bei Elias war jeder Punkt gleich bunt. Warum?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Die Zufallsfarbe wurde nur einmal ausgewürfelt – vor der Schleife.</button>
+      <button type="button" class="choice">Zufallszahlen sind in Schleifen immer gleich.</button>
+      <button type="button" class="choice">Von 0 bis 100 gibt es zu wenige Farben.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu – Regeln und Zufall:</strong> Bei generativer Kunst bestimmst du die <strong>Regeln</strong> (Kreise, nicht zu groß, bunt) und der Zufall die <strong>Einzelheiten</strong> (wo, welche Farbe). Gute Regeln sind wichtig: Bei <em>Zufallszahl von -240 bis 240</em> landen manche Kreise halb außerhalb der Bühne. Bei -200 bis 200 bleiben sie drin.</p>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Konfetti und Abdrücke in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Malstift holen (<em>Erweiterung hinzufügen</em> → <em>Malstift</em>) und das Konfetti aus Schritt 2 bauen. <em>Zufallszahl</em> findest du unter <em>Operatoren</em> (grün).</li>
+      <li>In Scratch reicht schon <em>schalte Stift ein</em> für einen Punkt – der kleine Schritt schadet aber nicht.</li>
+      <li>Neu in Scratch: <em>hinterlasse Abdruck</em> stempelt das Bild der Figur auf die Bühne. Ersetz den Punkt durch einen Abdruck – mit <em>setze Größe auf (Zufallszahl von 20 bis 80) %</em> davor.</li>
+      <li>Mit <em>Bearbeiten → Turbo-Modus</em> geht es schneller.</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Sternenhimmel" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Sternenhimmel</h3>
+    <p>Auf dunklem Grund: 60 gelbe Punkte, jeder mit einer <strong>zufälligen Stiftdicke</strong> von 2 bis 8. Große Punkte sind nahe Sterne, kleine ferne.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Dein Kunstwerk" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Dein generatives Kunstwerk</h3>
+    <p>Verbinde alles aus dem Modul: Rosetten, Spiralen oder Kreise an zufälligen Orten, in zufälligen Farben und Größen. Starte mehrmals – welches Bild gefällt dir am besten? Ab 100 Linien und 10 Farben ist es geschafft.</p>
+    <div id="bfrei"></div>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li><em>Zufallszahl von … bis …</em> würfelt bei jedem Aufruf eine neue Zahl.</li>
+      <li>Springen ohne Linie: erst <em>schalte Stift aus</em>, dann <em>gehe zu</em>, dann <em>schalte Stift ein</em>.</li>
+      <li>Soll jeder Punkt anders sein, muss der Zufall <strong>in</strong> der Schleife stehen.</li>
+      <li>Generative Kunst: Du bestimmst die Regeln, der Zufall die Einzelheiten.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Geschafft – das Modul Kunst mit Code ist zu Ende. Lust auf Bewegung und Geschichten? Probier das Zusatzmodul <a href="trickfilm-1-auftritt.html"><strong>Trickfilm</strong></a> oder schau auf der <a href="../index.html">Startseite</a> unter ★ Mehr.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Die Bilder eignen sich für eine kleine Galerie (Bildschirmfotos). In der Übungsbühne werden die Zufallszahlen bei jedem Start neu gewürfelt, genau wie in Scratch. Die Prüfung achtet deshalb auf die Form (kurze Striche, Anzahl, Farben), nicht auf ein festes Bild.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const farben = (tr) => new Set(tr.segs.map((s) => s[4] || "start")).size;
+  const laenge = (s) => Math.hypot(s[2] - s[0], s[3] - s[1]);
+  const ZUFALLSORT = ["goto", ["random", -200, 200], ["random", -150, 150]];
+  const KUNST = { echtzeit: true, start: { x: 0, y: 0, dir: 90 } };
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+
+  /* 1 · Springen mit Stift */
+  const GEWIRR = ["flag", ["pensize", 3], ["pendown"], ["repeat", 20, [ZUFALLSORT]]];
+  $("s1").innerHTML = sm(GEWIRR);
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Der Stift ist die ganze Zeit eingeschaltet – auch auf dem Weg.", null, "Doch: Auch <em>gehe zu</em> zieht eine Linie, wenn der Stift an ist."],
+    why: "Bei eingeschaltetem Stift malt jede Bewegung – auch ein Sprung. Starte es selbst:",
+    onDone: () => { $("teil1").hidden = false; } });
+  B.create($("b1"), { ...KUNST, mode: "lesen", script: GEWIRR });
+
+  /* 2 · Konfetti */
+  B.create($("b2"), { ...KUNST, mode: "puzzle",
+    script: ["!flag", ["!pensize", 12], ["!setpen", 50]],
+    palette: [["repeat", 40], ["penup"], ZUFALLSORT, ["pendown"], ["move", 1]],
+    check(tr) {
+      if (!tr.segs.length) return alles(tr.skripte).some((n) => n.op === "repeat") ? "Es ist nichts zu sehen. Ist der Stift eingeschaltet, wenn Robo den kleinen Schritt macht?" : null;
+      const lang = tr.segs.filter((s) => laenge(s) > 3).length;
+      if (lang) return "Es gibt noch lange Linien: Beim Springen ist der Stift an. Erst <em>schalte Stift aus</em>, dann springen, dann <em>schalte Stift ein</em>.";
+      if (tr.segs.length < 30) return "Nur wenige Punkte. Steht alles in der Schleife?";
+      return true;
+    }, ok: "✔ Konfetti! Starte noch einmal – jedes Mal ein anderes Bild." });
+
+  /* 3 · Detektiv: Zufallsfarbe vor der Schleife */
+  B.create($("b3"), { ...KUNST, detektiv: "Starte mehrmals und vergleiche die Farben. Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    script: ["!flag", ["!pensize", 12], ["setpen", ["random", 0, 100]], ["!repeat", 40, [["!penup"], ["!" + ZUFALLSORT[0], ...ZUFALLSORT.slice(1)], ["!pendown"], ["!move", 1]]]],
+    palette: [],
+    check(tr) {
+      if (farben(tr) >= 10) return true;
+      return "Alle Punkte haben noch dieselbe Farbe. Die Zufallsfarbe wird nur einmal ausgewürfelt.";
+    }, ok: "✔ Fall gelöst: Die Zufallsfarbe steht in der Schleife – für jeden Punkt wird neu gewürfelt." });
+  hints($("hints3"), [
+    "Von Start zu Start ändert sich die Farbe, von Punkt zu Punkt nicht.",
+    "<em>setze Stift Farbe auf (Zufallszahl …)</em> steht vor der Schleife – es läuft nur einmal.",
+    "Lösung: Zieh den Farbblock in die Schleife, zum Beispiel direkt unter <em>schalte Stift aus</em>.",
+  ]);
+
+  /* 4 · Seifenblasen */
+  B.create($("b4"), { ...KUNST, mode: "puzzle",
+    script: ["!flag", ["!pensize", 3], ["!repeat", 12, [["!penup"], ["!" + ZUFALLSORT[0], ...ZUFALLSORT.slice(1)], ["!setpen", ["!random", 0, 100]], ["!pendown"]]]],
+    palette: [["repeat", 18], ["move", 8], ["right", 20]],
+    check(tr) {
+      const kreise = alles(tr.skripte).filter((n) => n.op === "repeat" && Number(n.args.n) === 18);
+      if (!kreise.length) return null;
+      const aussen = tr.skripte[0].find((n) => n.op === "repeat" && Number(n.args.n) === 12);
+      if (!aussen.body.includes(kreise[0])) return "Der Kreis steht außerhalb der großen Schleife – dann gibt es nur einen. Zieh ihn hinein, unter <em>schalte Stift ein</em>.";
+      if (tr.segs.some((s) => laenge(s) > 10)) return "Lange Linien: Der Kreis muss <strong>nach</strong> <em>schalte Stift ein</em> kommen, nicht vor dem Sprung.";
+      if (farben(tr) < 6) return null;
+      return tr.segs.length >= 12 * 18 ? true : "Noch nicht alle Kreise sind rund. In den Kreis gehören <em>gehe 8</em> und <em>drehe dich um 20 Grad</em>.";
+    }, ok: "✔ Seifenblasen – zwölf bunte Kreise, jedes Mal woanders." });
+
+  /* 5 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Die Zahlen waren gleich – der Stift war der Unterschied.", "Auch 20 Sprünge mit Stift aus wären Punkte geworden."],
+    why: "Stift aus zum Springen, Stift ein zum Malen – genau wie beim Zeichnen mit der Hand." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Nein – in der Schleife wird bei jeder Runde neu gewürfelt.", "100 Farben reichen locker für 40 Punkte."],
+    why: "Ein Block vor der Schleife läuft nur einmal. Der Zufall muss in die Schleife, damit jeder Punkt eine eigene Farbe bekommt." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Was kann <em>Zufallszahl von 1 bis 6</em> liefern?", options: ["1, 2, 3, 4, 5 oder 6", "nur 1 oder 6", "jede Zahl"], right: 0,
+      miss: [null, "Die Grenzen sind mit dabei – und alles dazwischen.", "Nur Zahlen von 1 bis 6, wie ein Würfel."],
+      why: "Ganze Zahlen von der ersten bis zur zweiten Zahl, die Grenzen eingeschlossen." },
+    { q: "Robo soll an einen zufälligen Ort springen, ohne eine Linie zu malen. Was steht davor?", options: ["schalte Stift aus", "lösche alles", "setze Stiftdicke auf 1"], right: 0,
+      miss: [null, "Das löscht das ganze Bild.", "Eine dünne Linie ist immer noch eine Linie."],
+      why: "Stift aus, springen, Stift ein." },
+    { q: "Was zeichnet dieses Skript?", html: sm([["pendown"], ["repeat", 36, [["move", 10], ["right", 10]]]]),
+      options: ["einen Kreis", "eine Spirale", "einen Stern"], right: 0,
+      miss: [null, "Für eine Spirale müsste die Länge wachsen.", "Ein Stern braucht große Winkel, z. B. 144°."],
+      why: "36 × 10° = 360°: viele kurze Seiten, einmal rundherum – ein Kreis." },
+  ]);
+
+  /* Plus · Sternenhimmel */
+  B.create($("bplus"), { ...KUNST, hintergrund: "#141a2b",
+    script: ["!flag", ["!pencolor", "gelb"], ["!repeat", 60, [["!penup"], ["!" + ZUFALLSORT[0], ...ZUFALLSORT.slice(1)], ["!pendown"], ["!move", 1]]]],
+    palette: [["pensize", ["random", 2, 8]], ["pensize", 5]],
+    check(tr) {
+      const d = new Set(tr.segs.map((s) => s[5])).size;
+      if (d >= 4) return true;
+      if (tr.segs.length && d <= 1) return "Alle Sterne sind gleich groß. Die Stiftdicke soll zufällig sein – und in jeder Runde neu.";
+      return null;
+    }, ok: "✔ Ein Sternenhimmel mit nahen und fernen Sternen." });
+
+  /* ★ Dein Kunstwerk */
+  B.create($("bfrei"), { ...KUNST,
+    script: ["!flag", ["!pensize", 3]],
+    palette: [["repeat", 12], ["repeat", 18], ["repeat", 4], ["penup"], ["pendown"], ZUFALLSORT, ["move", 8], ["move", 40], ["right", 20], ["right", 90],
+      ["setpen", ["random", 0, 100]], ["changepen", 5], ["pensize", ["random", 1, 6]], ["right", ["random", 0, 90]]],
+    check(tr) {
+      if (tr.segs.length >= 100 && farben(tr) >= 10) return true;
+      if (tr.segs.length) return `Bisher ${tr.segs.length} Linien in ${farben(tr)} Farben. Geschafft ist es ab 100 Linien und 10 Farben.`;
+      return null;
+    }, ok: "✔ Dein generatives Kunstwerk. Starte mehrmals – jedes Bild gibt es nur einmal." });
+
+  window.Register(document.getElementById("lernen"), { key: "x-ku-3", after: "ueben", nr: "★ K3" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

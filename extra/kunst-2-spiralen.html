@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spiralen · Scratch-Kurs Zusatzmodul Kunst mit Code</title>
+<meta name="description" content="Zusatzmodul Kunst mit Code, Teil 2: Spiralen in Scratch – eine Variable „Länge“ wächst in jeder Runde. Eckige, verdrehte und Dreieck-Spiralen, bunt und mit wachsender Stiftdicke.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/kunst-2-spiralen.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/kunst-2-spiralen.html">
+<meta property="og:title" content="Spiralen · Scratch-Kurs Zusatzmodul Kunst mit Code">
+<meta property="og:description" content="Zusatzmodul Kunst mit Code, Teil 2: Spiralen in Scratch – eine Variable „Länge“ wächst in jeder Runde. Eckige, verdrehte und Dreieck-Spiralen, bunt und mit wachsender Stiftdicke.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=081b44ef9e">
+<link rel="stylesheet" href="../assets/buehne.css?v=f936e5b1ef">
+<script src="../assets/i18n.js?v=4588e8929d" data-page="extra-kunst-2-spiralen" data-langs="de"></script>
+<script src="../assets/kurs.js?v=b523224c05"></script>
+<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/buehne.js?v=8be0d1e876"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Kunst mit Code">
+    <strong class="t">★ Kunst mit Code:</strong>
+    <ol>
+      <li class="done"><a href="kunst-1-rosetten.html" title="1 · Farben und Rosetten">1</a></li>
+      <li class="now"><span title="2 · Spiralen" aria-current="step">2</span></li>
+      <li class="done"><a href="kunst-3-zufall.html" title="3 · Kunst mit Zufall">3</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Spiralen</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Kunst mit Code · Teil 2</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">Eine Spirale ist fast ein Quadrat. Nur wird jede Seite ein Stück länger als die vorige. Dafür muss sich das Programm die Länge merken und sie in jeder Runde vergrößern. Das macht eine <strong>Variable</strong>. Ein einziger Winkel entscheidet dann, ob daraus eine eckige Spirale, ein Dreieck-Wirbel oder eine verdrehte Blume wird.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für diese Lektion</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">die Spirale <small>die Spiralen</small></th><td>Eine Linie, die sich immer weiter von der Mitte entfernt.</td></tr>
+      <tr><th class="wort">die Variable <small>die Variablen</small></th><td>Ein Speicher mit Namen. Er hat einen Wert, den das Programm ändern kann. In Scratch: orange Blöcke unter <em>Variablen</em>.</td></tr>
+    </table></div>
+  </details>
+
+  <div id="lernen">
+  <section class="card" id="lern-1" data-tab="Was wächst?">
+    <h2><span class="step-no">1</span> Was wächst?</h2>
+    <p>Starte und schau Robo beim Malen zu.</p>
+    <div id="b1"></div>
+    <p><strong>Überleg:</strong> Was ist bei jeder Runde anders als bei einem Quadrat?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Robo dreht sich jedes Mal weiter.</button>
+      <button type="button" class="choice">Jede Linie ist ein Stück länger als die vorige.</button>
+      <button type="button" class="choice">Die Farbe wechselt.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+    <div id="teil1" hidden>
+      <p>Die Länge muss sich das Programm merken: in der Variable <strong>Länge</strong>. Der runde Block <span class="sb-inline" id="v1"></span> liefert ihren Wert, zum Beispiel in <span class="sb-inline" id="v2"></span>.</p>
+    </div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Spirale bauen">
+    <h2><span class="step-no">2</span> Die Spirale bauen</h2>
+    <p>Bau die Spirale: Länge beginnt bei 5. In jeder Runde geht Robo so weit, wie die Länge sagt, dreht sich um 90 Grad, und die Länge wächst um 5.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Ein Winkel">
+    <h2><span class="step-no">3</span> Ein Winkel, viele Bilder</h2>
+    <p>Ändere nur den Drehwinkel. Probier zuerst <strong>91</strong> und <strong>89</strong> aus. Dann mach eine <strong>Dreieck-Spirale</strong>: Bei welchem Winkel hat sie drei Ecken?</p>
+    <div id="b3"></div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Detektiv">
+    <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die Spirale, die keine ist</h2>
+    <p>Jonas hat dieselben Blöcke benutzt wie du. Starte und schau auf die Anzeige von Länge.</p>
+    <div id="b4"></div>
+    <ol class="howto">
+      <li>Welchen Wert hat Länge, wenn Robo eine Linie malt?</li>
+      <li>Wie oft wird Länge auf 5 gesetzt?</li>
+    </ol>
+    <div id="hints4"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Bunt">
+    <h2><span class="step-no">5</span> Deine bunte Spirale</h2>
+    <p>Kombiniere mit Teil 1: Bau Farbe und Stiftdicke in die Spirale ein. Wähl einen Winkel, der dir gefällt. Ab 10 Farben ist es geschafft.</p>
+    <div id="b5"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Rückblick">
+    <h2><span class="step-no">6</span> Rückblick</h2>
+    <p><strong>Rückblick:</strong> Bei Jonas stand <em>setze Länge auf 5</em> in der Schleife. Warum muss es davor stehen?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Sonst wird die Länge in jeder Runde wieder 5 – sie kann nie wachsen.</button>
+      <button type="button" class="choice">Variablen darf man nur einmal setzen.</button>
+      <button type="button" class="choice">Sonst zeigt Scratch die Variable nicht an.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p><strong>Rückblick:</strong> In Schritt 3 sah 91° ganz anders aus als 90°, obwohl es nur 1 Grad mehr ist. Warum?</p>
+    <div class="choices" id="r2">
+      <button type="button" class="choice">Das eine Grad zählt in jeder Runde dazu – nach 40 Runden ist die Spirale um 40° verdreht.</button>
+      <button type="button" class="choice">Scratch rundet 91 auf 100.</button>
+      <button type="button" class="choice">Bei 91 werden die Linien länger.</button>
+    </div>
+    <p class="fb" id="fbr2"></p>
+    <p><strong>Neu:</strong> Das ist ein Muster, das du auch später brauchst: <strong>Startwert vor der Schleife, Änderung in der Schleife.</strong> So zählt ein Spiel Punkte, so wächst eine Spirale.</p>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Die Spirale in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li><em>Variablen</em> → <em>Neue Variable</em> → Name „Länge“ → <em>OK</em>.</li>
+      <li>Malstift holen: unten links <em>Erweiterung hinzufügen</em> → <em>Malstift</em>.</li>
+      <li>Sauberer Anfang: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90</em>, <em>schalte Stift ein</em>.</li>
+      <li>Bau deine Spirale aus Schritt 5. Den runden Block <em>Länge</em> ziehst du in das weiße Feld von <em>gehe … er Schritt</em>.</li>
+      <li>Tipp: Wenn es zu langsam geht, <em>Bearbeiten → Turbo-Modus</em>.</li>
+    </ol>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Rund" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Die runde Spirale</h3>
+    <p>Wie eine Schnecke: kleiner Drehwinkel (10 bis 20 Grad), viele Runden (100 oder mehr) und eine Länge, die nur ganz wenig wächst (0,2 oder 0,5). Probier, bis es rund aussieht.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Nach innen" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Von außen nach innen</h3>
+    <p>Kann eine Spirale auch schrumpfen? Starte mit Länge 200, und die Länge wird in jeder Runde um 5 <strong>kleiner</strong>. <strong>Überleg:</strong> Was passiert, wenn Länge unter 0 fällt?</p>
+    <div class="choices" id="predI">
+      <button type="button" class="choice">Robo bleibt stehen.</button>
+      <button type="button" class="choice">Robo geht rückwärts – die Spirale wächst wieder, aber andersherum.</button>
+      <button type="button" class="choice">Scratch meldet einen Fehler.</button>
+    </div>
+    <p class="fb" id="fbI"></p>
+    <div id="bfrei"></div>
+    </section>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Eine Spirale ist ein Vieleck, dessen Seiten wachsen: <em>gehe (Länge)</em>, drehen, <em>ändere Länge um 5</em>.</li>
+      <li>Startwert <strong>vor</strong> der Schleife, Änderung <strong>in</strong> der Schleife.</li>
+      <li>Der Drehwinkel bestimmt die Form: 90° eckig, 120° Dreieck, 91° verdreht, 10° rund.</li>
+      <li>Kleine Abweichungen summieren sich in der Schleife – daher kommen die schönsten Muster.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Bisher sieht dein Bild bei jedem Start gleich aus. Mit dem Zufall wird jedes Bild einmalig: <a href="kunst-3-zufall.html"><strong>Teil 3: Kunst mit Zufall</strong></a>.</p>
+  </section>
+
+  <details class="card">
+    <summary>Für Lehrkräfte</summary>
+    <p>Wiederholt aus Klasse 7: Variable mit Startwert und Änderung in der Schleife (vgl. Lektion „Variablen verfolgen“). Für Jüngere reicht die kurze Erklärung in Schritt 1; die Bühne zeigt den Wert der Variable live.</p>
+  </details>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const farben = (tr) => new Set(tr.segs.map((s) => s[4] || "start")).size;
+  const L = ["var", "Länge"];
+  const KUNST = { echtzeit: true, start: { x: 0, y: 0, dir: 90 }, variablen: { "Länge": 0 } };
+  const SPIRALE = (w, n) => ["flag", ["pensize", 3], ["pendown"], ["setvar", "Länge", 5], ["repeat", n || 30, [["move", L], ["right", w], ["changevar", "Länge", 5]]]];
+  const lock = (x) => (Array.isArray(x) ? (typeof x[0] === "string" ? ["!" + x[0], ...x.slice(1).map(lock)] : x.map(lock)) : x);
+
+  /* 1 · Was wächst? */
+  B.create($("b1"), { ...KUNST, mode: "lesen", script: SPIRALE(90) });
+  $("v1").innerHTML = sm([L]);
+  $("v2").innerHTML = sm([["move", L]]);
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Gedreht wird immer gleich: 90 Grad – wie beim Quadrat.", null, "Die Farbe bleibt hier gleich."],
+    why: "Die erste Linie ist 5 lang, die nächste 10, dann 15 … Jede Runde ein Stück mehr.",
+    onDone: () => { $("teil1").hidden = false; } });
+
+  /* 2 · Spirale bauen */
+  const ZIEL = SPIRALE(90);
+  B.create($("b2"), { ...KUNST, mode: "puzzle", ziel: ZIEL,
+    script: ["!flag", ["!pensize", 3], ["!pendown"]],
+    palette: [["setvar", "Länge", 5], ["repeat", 30], ["move", L], ["right", 90], ["changevar", "Länge", 5]],
+    check(tr) {
+      const sk = tr.skripte[0], rep = sk.find((n) => n.op === "repeat");
+      if (!rep) return null;
+      if (rep.body.some((n) => n.op === "setvar")) return "<em>setze Länge auf 5</em> steht in der Schleife. Dann ist die Länge in jeder Runde wieder 5.";
+      if (sk.some((n) => n.op === "changevar")) return "<em>ändere Länge um 5</em> steht außerhalb der Schleife – die Länge wächst erst, wenn alles fertig ist.";
+      if (sk.indexOf(sk.find((n) => n.op === "setvar")) > sk.indexOf(rep)) return "Der Startwert kommt zu spät: <em>setze Länge auf 5</em> gehört <strong>vor</strong> die Schleife.";
+      return null;
+    }, ok: "✔ Die Spirale! Länge wächst in jeder Runde um 5." });
+
+  /* 3 · Winkel */
+  B.create($("b3"), { ...KUNST, edit: true, script: lock(SPIRALE(90, 40)),
+    check(tr) {
+      const rep = tr.skripte[0].find((n) => n.op === "repeat");
+      const w = Number((rep.body.find((n) => n.op === "right") || { args: {} }).args.g);
+      if (w >= 117 && w <= 123) return true;
+      if (w === 90) return null;
+      if (w > 88 && w < 92) return `Schön verdreht! ${w}° statt 90°: Die Spirale dreht sich jede Runde ein bisschen weiter. Jetzt such den Winkel für drei Ecken.`;
+      if (w > 123 && w < 130 || w > 110 && w < 117) return "Fast ein Dreieck. Für drei Ecken muss der Winkel 360 : 3 sein.";
+      return "Spannend! Für drei Ecken: 360 : 3 Grad.";
+    }, ok: "✔ Die Dreieck-Spirale: 120° – wie beim Dreieck. Probier auch 121° oder 144°." });
+
+  /* 4 · Detektiv */
+  B.create($("b4"), { ...KUNST, detektiv: "Schau auf die Anzeige von Länge, während Robo malt. Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+    script: ["!flag", ["!pensize", 3], ["!pendown"], ["!repeat", 30, [["setvar", "Länge", 5], ["!move", L], ["!right", 90], ["!changevar", "Länge", 5]]]],
+    palette: [],
+    check(tr) {
+      const sk = tr.skripte[0], rep = sk.find((n) => n.op === "repeat");
+      if (rep.body.some((n) => n.op === "setvar")) return "Die Länge springt in jeder Runde zurück auf 5.";
+      if (!sk.some((n) => n.op === "setvar")) return "Jetzt fehlt der Startwert ganz. Beim zweiten Start beginnt die Länge dann groß. Zieh <em>setze Länge auf 5</em> vor die Schleife.";
+      if (sk.indexOf(sk.find((n) => n.op === "setvar")) > sk.indexOf(rep)) return "<em>setze Länge auf 5</em> gehört <strong>vor</strong> die Schleife, nicht dahinter.";
+      return true;
+    }, ok: "✔ Fall gelöst: Der Startwert steht vor der Schleife. Jetzt kann die Länge wachsen." });
+  hints($("hints4"), [
+    "Länge zeigt nur 5 und 10 an – sie wird nie größer.",
+    "In jeder Runde steht zuerst <em>setze Länge auf 5</em>. Was danach dazukommt, ist in der nächsten Runde wieder weg.",
+    "Lösung: Zieh <em>setze Länge auf 5</em> aus der Schleife heraus und setz es direkt über <em>wiederhole</em>.",
+  ]);
+
+  /* 5 · Bunt */
+  B.create($("b5"), { ...KUNST, script: SPIRALE(91, 60),
+    palette: [["changepen", 2], ["changepen", 5], ["changepensize", 0.2], ["setpen", 0], ["right", 121], ["right", 61]],
+    check(tr) {
+      if (farben(tr) >= 10) return true;
+      if (tr.segs.length) return "Noch zu wenige Farben. Bau <em>ändere Stift Farbe</em> in die Schleife ein.";
+      return null;
+    }, ok: "✔ Deine bunte Spirale. Schöne Bilder entstehen oft durch Ausprobieren – ändere ruhig noch eine Zahl." });
+
+  /* 6 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Man darf Variablen so oft setzen, wie man will – aber hier stört es.", "Die Anzeige erscheint immer, egal wo der Block steht."],
+    why: "In der Schleife würde <em>setze</em> den Wert in jeder Runde zurückdrehen. Startwert davor, Änderung darin." });
+  pick($("r2"), { right: 0, fb: $("fbr2"),
+    miss: [null, "Scratch rechnet genau mit 91.", "Die Länge wächst genauso wie bei 90°."],
+    why: "Kleine Abweichungen summieren sich: 40 Runden × 1° = 40° verdreht." });
+
+  /* Kurz-Check */
+  quiz($("quiz"), [
+    { q: "Was zeichnet dieses Skript?", html: sm([["setvar", "Länge", 10], ["repeat", 20, [["move", L], ["right", 90], ["changevar", "Länge", 10]]]]),
+      options: ["eine eckige Spirale", "ein Quadrat", "eine gerade Linie"], right: 0,
+      miss: [null, "Beim Quadrat wären alle Seiten gleich lang.", "Robo dreht sich in jeder Runde um 90 Grad."],
+      why: "Länge wächst in jeder Runde um 10, gedreht wird um 90 Grad." },
+    { q: "Länge beginnt bei 5 und wächst in jeder Runde um 5. Wie lang ist die dritte Linie?", options: ["15", "10", "5"], right: 0,
+      miss: [null, "10 ist die zweite Linie.", "5 ist die erste Linie."],
+      why: "5, 10, 15 – vor jeder neuen Linie kamen 5 dazu." },
+    { q: "Wo steht der Startwert einer Variable, die in der Schleife wachsen soll?", options: ["vor der Schleife", "in der Schleife", "nach der Schleife"], right: 0,
+      miss: [null, "Dann wird sie in jeder Runde zurückgesetzt.", "Dann ist die Schleife schon vorbei."],
+      why: "Startwert davor, Änderung darin." },
+  ]);
+
+  /* Plus · rund */
+  B.create($("bplus"), { ...KUNST, edit: true,
+    script: ["!flag", ["!pensize", 3], ["!pendown"], ["!setvar", "Länge", 1], ["!repeat", 30, [["!move", L], ["!right", 90], ["!changevar", "Länge", 5], ["!changepen", 1]]]],
+    check(tr) {
+      const rep = tr.skripte[0].find((n) => n.op === "repeat");
+      const w = Number(rep.body.find((n) => n.op === "right").args.g), n = Number(rep.args.n), d = Number(rep.body.find((x) => x.op === "changevar").args.n);
+      if (w <= 25 && n >= 80 && d > 0 && d <= 1) return true;
+      if (w === 90) return null;
+      if (w > 25) return "Für rund: kleiner Drehwinkel, zwischen 10 und 20 Grad.";
+      if (n < 80) return "Mehr Runden – mindestens 100.";
+      if (d > 1) return "Die Länge wächst zu schnell. Nimm 0,2 oder 0,5.";
+      return null;
+    }, ok: "✔ Eine runde Spirale – wie ein Schneckenhaus." });
+
+  /* ★ Nach innen */
+  pick($("predI"), { right: 1, fb: $("fbI"),
+    miss: ["<em>gehe -5</em> ist ein ganz normaler Schritt – nur rückwärts.", null, "Scratch rechnet mit negativen Zahlen ohne Fehler."],
+    why: "Negative Schritte gehen rückwärts. Probier es aus: 60 Runden, Länge von 200 in Schritten von -5." });
+  B.create($("bfrei"), { ...KUNST, edit: true,
+    script: ["!flag", ["!pensize", 3], ["!pendown"], ["!setvar", "Länge", 200], ["!repeat", 60, [["!move", L], ["!right", 91], ["!changevar", "Länge", -5], ["!changepen", 2]]]],
+    start: { x: -100, y: 100, dir: 90 } });
+
+  window.Register(document.getElementById("lernen"), { key: "x-ku-2", after: "ueben", nr: "★ K2" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

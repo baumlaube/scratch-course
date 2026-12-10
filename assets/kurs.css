@@ -339,3 +339,7 @@ details.woerter td { text-align: start; }
   .reg-tab { padding: 8px 10px 9px; }
   .reg-nr { display: none; }
 }
+/* Zusatzmodul Kunst mit Code: Stiftfarben 0–100 als Band */
+.farbband { height: 26px; border-radius: 8px; border: 1px solid var(--line);
+  background: linear-gradient(90deg, hsl(0,100%,50%), hsl(60,100%,50%) 16.7%, hsl(120,100%,50%) 33.3%, hsl(180,100%,50%) 50%, hsl(240,100%,50%) 66.7%, hsl(300,100%,50%) 83.3%, hsl(360,100%,50%)); }
+.farbband-zahlen { display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; color: var(--muted); margin: 2px 0 10px; }
