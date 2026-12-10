@@ -312,3 +312,10 @@ table.wt td, table.wt th { padding: 4px 10px; vertical-align: middle; }
 .brett button svg { width: 100%; height: 100%; display: block; }
 .brett.klein { max-width: 150px; gap: 3px; }
 .brett.klein button { cursor: default; }
+/* Tonstudio (Zusatzmodul Musik): Melodie als WAV/MIDI speichern */
+.buehne-studio { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-top: 10px; padding: 10px 12px; border: 2px dashed var(--sb-pen, #0fbd8c); border-radius: 12px; }
+.buehne-studio label { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 15px; font-weight: 600; }
+.buehne-studio input { font: inherit; font-weight: 400; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; width: 13em; max-width: 100%; background: var(--surface); color: var(--text); }
+.buehne-studio .studio-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; }
+.buehne-studio .btn { padding: 8px 12px; font-size: 15px; }
+.buehne-studio .btn small { opacity: .75; font-size: 12px; }

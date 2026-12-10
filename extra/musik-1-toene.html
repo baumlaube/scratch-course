@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6029a48858">
-<link rel="stylesheet" href="../assets/buehne.css?v=8cd03110f9">
+<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="extra-musik-1-toene" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=5013baeabe"></script>
+<script src="../assets/buehne.js?v=ddde28d34b"></script>
 </head>
 <body class="extra">
 
@@ -176,10 +176,11 @@
     <div id="bplus"></div>
   </section>
 
-    <section id="ueb-3" data-tab="★ Eigene Melodie" data-stufe="frei">
-    <h3><span class="badge expedition">★ Expedition</span> Deine eigene Melodie</h3>
-    <p>Erfinde eine Melodie mit mindestens 8 Tönen und 4 verschiedenen Tonhöhen. Such dir ein Instrument aus. Tipp: Melodien klingen oft gut, wenn sie auf dem Ton enden, mit dem sie angefangen haben.</p>
+    <section id="ueb-3" data-tab="★ Tonstudio" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Dein Tonstudio</h3>
+    <p>Erfinde eine Melodie mit mindestens 8 Tönen und 4 verschiedenen Tonhöhen. Such dir ein Instrument aus. Die Zahlen in den Blöcken kannst du ändern. Tipp: Melodien klingen oft gut, wenn sie auf dem Ton enden, mit dem sie angefangen haben.</p>
     <div id="bfrei"></div>
+    <p class="note">💾 <strong>Als Musik speichern</strong> macht eine Tondatei (WAV), die auf jedem Handy, Tablet und Computer läuft – zum Vorspielen. 🎹 <strong>Als Noten speichern</strong> macht eine MIDI-Datei zum Weiterbearbeiten, zum Beispiel in GarageBand oder MuseScore. Speichere, bevor du die Seite schließt: Die Seite merkt sich dein Skript nicht.</p>
     </section>
   </section>
 
@@ -332,16 +333,17 @@ document.addEventListener("DOMContentLoaded", () => {
     }, ok: "✔ Das ganze Lied – 27 Töne in der richtigen Reihenfolge. In Teil 2 schreibst du es viel kürzer." });
 
   /* ★ Eigene Melodie */
-  B.create($("bfrei"), { ...MU, tonumfang: [55, 79], dauer: 8,
+  B.create($("bfrei"), { ...MU, tonumfang: [53, 81], dauer: 8, dauerMax: 60, studio: "Meine Melodie",
     script: ["!flag", ["settempo", 120], ["instrument", "1"]],
-    palette: [["note", 60, 1], ["note", 64, 1], ["note", 67, 1], ["note", 72, 2], ["rest", 1], ["instrument", "12"], ["settempo", 90]],
+    palette: [["note", 60, 1], ["note", 62, 1], ["note", 64, 1], ["note", 65, 1], ["note", 67, 1], ["note", 69, 1], ["note", 71, 1], ["note", 72, 2],
+      ["note", 67, 0.5], ["rest", 1], ["instrument", "12"], ["settempo", 90]],
     check(tr) {
       const n = tr.noten.length, h = new Set(hoehen(tr)).size;
       if (n >= 8 && h >= 4 && tr.inst !== "1") return true;
       if (n >= 8 && h >= 4) return "Schöne Melodie! Such dir noch ein anderes Instrument als das Klavier aus.";
       if (n) return `Bisher ${n} Töne mit ${h} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.`;
       return null;
-    }, ok: "✔ Deine eigene Melodie. Bau sie in Scratch nach und spiel sie jemandem vor." });
+    }, ok: "✔ Deine eigene Melodie. Speichere sie als Musik und spiel sie jemandem vor – oder bau sie in Scratch nach." });
 
   window.Register(document.getElementById("lernen"), { key: "x-mu-1", after: "ueben", nr: "★ M1" });
   window.Register.frei(document.getElementById("ueben"));

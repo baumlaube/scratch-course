@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6029a48858">
-<link rel="stylesheet" href="../assets/buehne.css?v=8cd03110f9">
+<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="extra-musik-2-rhythmus" data-langs="de"></script>
 <script src="../assets/kurs.js?v=b523224c05"></script>
 <script src="../assets/register.js?v=523448e093"></script>
-<script src="../assets/buehne.js?v=5013baeabe"></script>
+<script src="../assets/buehne.js?v=ddde28d34b"></script>
 </head>
 <body class="extra">
 
@@ -175,6 +175,7 @@
     <h3><span class="badge expedition">★ Expedition</span> Dein eigener Beat</h3>
     <p>Erfinde einen Beat mit mindestens 3 verschiedenen Schlaginstrumenten und 16 Schlägen. Nutze eine Schleife. Probier auch kurze Schläge (0.25) und Pausen aus.</p>
     <div id="bfrei"></div>
+    <p class="note">💾 <strong>Als Musik speichern</strong> macht eine Tondatei (WAV), die auf jedem Handy, Tablet und Computer läuft – zum Vorspielen. 🎹 <strong>Als Noten speichern</strong> macht eine MIDI-Datei zum Weiterbearbeiten, zum Beispiel in GarageBand oder MuseScore. Speichere, bevor du die Seite schließt: Die Seite merkt sich dein Skript nicht.</p>
     </section>
   </section>
 
@@ -330,7 +331,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }, ok: "✔ Bruder Jakob, ganz – 32 Töne aus 22 Blöcken. In Teil 3 wird daraus ein Kanon." });
 
   /* ★ Eigener Beat */
-  B.create($("bfrei"), { ...BEAT, trommeln: [2, 1, 6, 8], dauer: 8,
+  B.create($("bfrei"), { ...BEAT, trommeln: [2, 1, 6, 8], dauer: 8, dauerMax: 60, studio: "Mein Beat",
     script: ["!flag", ["settempo", 120]],
     palette: [["repeat", 4], ["drum", "2", 0.5], ["drum", "1", 0.5], ["drum", "6", 0.25], ["drum", "8", 0.5], ["drum", "4", 1], ["drum", "11", 0.5], ["rest", 0.5]],
     check(tr) {

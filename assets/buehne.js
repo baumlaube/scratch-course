@@ -158,8 +158,12 @@
     if (!tonAn || ton.p) return;
     const ac = audio();
     if (!ac || ac.state !== "running") return;
-    const t0 = ac.currentTime + 0.01, out = ac.createGain();
-    out.gain.value = 0.22; out.connect(ac.destination);
+    klangIn(ac, ac.destination, ac.currentTime + 0.01, ton);
+  }
+  /** einen Ton in einen Audio-Kontext legen – live (klang) oder für die Aufnahme (wavDatei, OfflineAudioContext) */
+  function klangIn(ac, ziel, t0, ton) {
+    const out = ac.createGain();
+    out.gain.value = 0.22; out.connect(ziel);
     const env = (g, a, halt, rel) => {                     // Lautstärke: anschwellen, halten, ausklingen
       g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(1, t0 + a);
       g.gain.setValueAtTime(1, t0 + a + halt); g.gain.exponentialRampToValueAtTime(0.0001, t0 + a + halt + rel);
@@ -215,6 +219,68 @@
       : huelle === "lang" ? env(g, 0.004, 0, Math.max(0.8, d + 0.4))
       : env(g, 0.006, 0, Math.min(1.4, d + 0.35));
     o.start(t0); o.stop(ende);
+  }
+  /* ---- Speichern (Tonstudio): Melodie als WAV (mit den Klängen der Bühne) oder als MIDI (nur Noten, für GarageBand, MuseScore …) */
+  const ende = (noten) => noten.reduce((e, x) => Math.max(e, x.t + x.d), 0);
+  /** WAV-Datei: dieselben Klänge wie auf der Bühne, unhörbar und schneller als in Echtzeit aufgenommen → Promise<Blob> */
+  function wavDatei(noten) {
+    const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    if (!OAC) return Promise.reject(new Error("kein OfflineAudioContext"));
+    const rate = 32000, sek = Math.min(180, ende(noten) + 2), ac = new OAC(1, Math.ceil(rate * sek), rate);
+    noten.filter((x) => !x.p && x.t < sek).forEach((x) => klangIn(ac, ac.destination, x.t + 0.05, x));
+    const fertig = new Promise((ok) => { ac.oncomplete = (e) => ok(e.renderedBuffer); });
+    const r = ac.startRendering();
+    return (r && r.then ? r : fertig).then((buf) => {
+      const d = buf.getChannelData(0);
+      let spitze = 0;
+      for (let i = 0; i < d.length; i++) spitze = Math.max(spitze, Math.abs(d[i]));
+      const g = spitze > 0 ? Math.min(4, 0.89 / spitze) : 1;          // gleichmäßig laut, nie übersteuert
+      const v = new DataView(new ArrayBuffer(44 + d.length * 2));
+      const txt = (o, t) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); };
+      txt(0, "RIFF"); v.setUint32(4, 36 + d.length * 2, true); txt(8, "WAVE"); txt(12, "fmt ");
+      v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, rate, true);
+      v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); txt(36, "data"); v.setUint32(40, d.length * 2, true);
+      for (let i = 0; i < d.length; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, d[i] * g)) * 32767, true);
+      return new Blob([v], { type: "audio/wav" });
+    });
+  }
+  // General-MIDI-Klänge zu den Scratch-Instrumenten (1–21) und Schlaginstrumenten (1–18)
+  const GM_INSTRUMENT = [0, 4, 19, 24, 27, 33, 45, 42, 57, 71, 65, 73, 74, 70, 52, 11, 10, 114, 12, 81, 89];
+  const GM_TROMMEL = [38, 36, 37, 49, 46, 42, 54, 39, 75, 76, 56, 81, 60, 63, 69, 74, 58, 79];
+  /** MIDI-Datei (Format 0): jedes Instrument ein eigener Kanal, Schlagzeug auf Kanal 10. tempo: für die Notenschrift (Zeiten bleiben exakt) */
+  function midiDatei(noten, tempo) {
+    tempo = Math.max(20, Math.min(500, Number(tempo) || 60));
+    const tick = (sek) => Math.round(sek * tempo / 60 * 480), ev = [], kanal = {};
+    let frei = 0;
+    noten.filter((x) => !x.p).forEach((x) => {
+      let k, ton;
+      if (x.drum) { k = 9; ton = GM_TROMMEL[x.drum - 1] || 38; }
+      else {
+        const inst = String(x.inst || "1");
+        if (!(inst in kanal)) {
+          kanal[inst] = frei > 14 ? 14 : frei + (frei >= 9 ? 1 : 0); frei++;
+          ev.push({ t: 0, o: 0, b: [0xC0 | kanal[inst], GM_INSTRUMENT[Number(inst) - 1] || 0] });
+        }
+        k = kanal[inst]; ton = Math.max(0, Math.min(127, Math.round(x.n)));
+      }
+      const an = tick(x.t), aus = Math.max(an + 1, tick(x.t + (x.drum ? Math.min(x.d, 0.25) : x.d)));
+      ev.push({ t: an, o: 2, b: [0x90 | k, ton, 96] }, { t: aus, o: 1, b: [0x80 | k, ton, 0] });
+    });
+    ev.sort((a, b) => a.t - b.t || a.o - b.o);             // Programmwahl, dann Ton aus, dann Ton an
+    const vlq = (n) => { const r = [n & 0x7f]; while ((n >>= 7)) r.unshift((n & 0x7f) | 0x80); return r; };
+    const us = Math.round(60000000 / tempo), name = Array.from(new TextEncoder().encode("Meine Melodie"));
+    const spur = [0, 0xff, 0x03, name.length, ...name, 0, 0xff, 0x51, 3, (us >> 16) & 255, (us >> 8) & 255, us & 255, 0, 0xff, 0x58, 4, 4, 2, 24, 8];
+    let zuletzt = 0;
+    ev.forEach((e) => { spur.push(...vlq(e.t - zuletzt), ...e.b); zuletzt = e.t; });
+    spur.push(0, 0xff, 0x2f, 0);
+    const kopf = [0x4d, 0x54, 0x68, 0x64, 0, 0, 0, 6, 0, 0, 0, 1, 480 >> 8, 480 & 255];
+    const l = spur.length, mtrk = [0x4d, 0x54, 0x72, 0x6b, (l >>> 24) & 255, (l >> 16) & 255, (l >> 8) & 255, l & 255];
+    return new Blob([new Uint8Array([...kopf, ...mtrk, ...spur])], { type: "audio/midi" });
+  }
+  function herunterladen(blob, name) {
+    const a = document.createElement("a"), url = URL.createObjectURL(blob);
+    a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
   /** Zwei Melodien vergleichen (Notenrolle): gleiche Töne, gleiche Längen, gleiche Einsätze – Instrument egal.
       opt.ohneZeit: nur Reihenfolge der Tonhöhen und Längen (z. B. anderes Tempo erlaubt: opt.relativ) */
@@ -978,6 +1044,11 @@
             <button type="button" class="on" data-speed="schnell" title="${T("schnell")}">🐇</button><button type="button" data-speed="langsam" title="${T("Zeitlupe")}">🐢</button>
           </span>
         </div>
+        ${cfg.studio ? `<div class="buehne-studio" role="group" aria-label="${T("Speichern")}">
+          <label>${T("Name deines Stücks")} <input type="text" class="studio-name" value="${esc(T(cfg.studio === true ? "Meine Melodie" : cfg.studio))}" maxlength="40" autocomplete="off"></label>
+          <span class="studio-knoepfe"><button type="button" class="btn studio-wav">💾 <span>${T("Als Musik speichern")}</span> <small>WAV</small></button>
+          <button type="button" class="btn secondary studio-midi">🎹 <span>${T("Als Noten speichern")}</span> <small>MIDI</small></button></span>
+        </div>` : ""}
         <div class="buehne-pad" role="group" aria-label="${T("Tasten zum Antippen")}" hidden></div>
         ${cfg.figur ? `<div class="buehne-figur" aria-live="off"></div>` : ""}
         <p class="fb buehne-fb" aria-live="polite"></p>
@@ -1973,6 +2044,31 @@
       document.querySelectorAll(".buehne .ton").forEach((b) => { b.textContent = tonAn ? "🔊" : "🔇"; b.setAttribute("aria-pressed", String(tonAn)); });
       if (tonAn) audio();
     });
+    if (cfg.studio) {                                      // Tonstudio: Skript als Datei speichern (alles im Browser, nichts wird hochgeladen)
+      const lauf = () => { try { return simulateAll(stacks, cfg.start, { variablen: welt.variablen, seed: cfg.seed }); } catch (err) { return null; } };
+      const dateiname = (endung) => ($(".studio-name").value.trim() || T("Meine Melodie"))
+        .replace(/[\\/:*?"<>|]+/g, "").replace(/\s+/g, " ").trim().slice(0, 40) + "." + endung;
+      const bereit = () => {
+        const tr = lauf();
+        if (!tr || !tr.noten.length) { say("Dein Skript spielt noch keinen Ton. Bau zuerst deine Melodie.", "hint"); return null; }
+        return tr;
+      };
+      $(".studio-midi").addEventListener("click", () => {
+        const tr = bereit(); if (!tr) return;
+        herunterladen(midiDatei(tr.noten, tr.tempo), dateiname("mid"));
+        say("🎹 Gespeichert. Öffne die Datei zum Beispiel in GarageBand oder MuseScore – dort siehst du deine Melodie als Noten.", "ok");
+      });
+      $(".studio-wav").addEventListener("click", () => {
+        const tr = bereit(); if (!tr) return;
+        const knopf = $(".studio-wav"); knopf.disabled = true;
+        say("Einen Moment, deine Musik wird aufgenommen …", "hint");
+        wavDatei(tr.noten).then((blob) => {
+          herunterladen(blob, dateiname("wav"));
+          say("💾 Gespeichert. Die Datei spielt auf jedem Handy, Tablet und Computer – spiel sie jemandem vor!", "ok");
+        }).catch(() => say("Das Speichern hat in diesem Browser leider nicht geklappt. Probier „Als Noten speichern“.", "hint"))
+          .then(() => { knopf.disabled = false; });
+      });
+    }
     $(".stop").addEventListener("click", () => { stop(); });
     $(".step").addEventListener("click", () => {
       if (cfg.musik) audio();
@@ -2029,5 +2125,5 @@
     });
   });
 
-  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, sameMelody, tonName, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, eigenerBlock };
+  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, sameMelody, tonName, wavDatei, midiDatei, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, eigenerBlock };
 })();
