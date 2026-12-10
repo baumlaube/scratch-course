@@ -96,7 +96,7 @@
 
   <section class="card" id="lern-3" data-tab="Erste Melodie">
     <h2><span class="step-no">2</span> Alle meine Entchen</h2>
-    <p>Bau den Anfang von „Alle meine Entchen“: <strong>C D E F G G</strong>. Die grauen Kästchen in der Notenrolle zeigen, wo jeder Ton hingehört. Die beiden G sind länger: 2 Schläge statt 1.</p>
+    <p>Bau den Anfang von „Alle meine Entchen“: <strong>C D E F G G</strong>. Die grauen Kästchen in der Notenrolle zeigen, wo jeder Ton hingehört. Die beiden G sind länger: 2 Schläge statt 1. Oben steht schon <em>setze Tempo auf 120</em>, damit es flott klingt – was der Block macht, erfährst du in Schritt 4.</p>
     <div id="b2"></div>
   </section>
 
@@ -108,7 +108,7 @@
 
   <section class="card" id="lern-5" data-tab="Tempo">
     <h2><span class="step-no">4</span> Schneller bitte!</h2>
-    <p>Bei Tempo 60 dauert ein Schlag eine Sekunde. Das klingt ziemlich langsam. Mit <em>setze Tempo auf …</em> änderst du das.</p>
+    <p>Hier fehlt der Block <em>setze Tempo auf 120</em>. Ohne ihn spielt Scratch mit Tempo 60: Ein Schlag dauert eine ganze Sekunde. Drück auf Start und hör, wie zäh das klingt.</p>
     <p><strong>Überleg:</strong> Was passiert mit <em>setze Tempo auf 120</em>?</p>
     <div class="choices" id="pred4">
       <button type="button" class="choice">Die Melodie wird doppelt so schnell.</button>
@@ -243,8 +243,8 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Von D (62) zu E sind es zwei Tasten: über die schwarze Taste 63 zur 64." });
 
   /* 2 · Alle meine Entchen */
-  B.create($("b2"), { ...MU, mode: "puzzle", ziel: ["flag", ...N(Z1)],
-    script: ["!flag"],
+  B.create($("b2"), { ...MU, mode: "puzzle", ziel: ["flag", ["settempo", 120], ...N(Z1)],
+    script: ["!flag", ["!settempo", 120]],
     palette: N([[67, 2], [62, 1], [60, 1], [67, 2], [65, 1], [64, 1]]),
     check(tr) {
       const h = hoehen(tr);
@@ -253,8 +253,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }, ok: "✔ Alle meine Entchen … Die Reihenfolge der Blöcke ist die Reihenfolge der Töne." });
 
   /* 3 · Zahlen eintragen */
-  B.create($("b3"), { ...MU, edit: "gaps", ziel: ["flag", ...N(Z2)],
-    script: ["!flag", ["!note", "?", 1], ["!note", "?", 1], ["!note", "?", 1], ["!note", "?", 1], ["!note", "?", 4]],
+  B.create($("b3"), { ...MU, edit: "gaps", ziel: ["flag", ["settempo", 120], ...N(Z2)],
+    script: ["!flag", ["!settempo", 120], ["!note", "?", 1], ["!note", "?", 1], ["!note", "?", 1], ["!note", "?", 1], ["!note", "?", 4]],
     check(tr) {
       const h = hoehen(tr);
       if (h.slice(0, 4).some((n) => n !== 69)) return "Die vier gleichen Töne sind A. Schau links auf die Klaviatur: Welche Zahl steht beim A?";
@@ -266,8 +266,8 @@ document.addEventListener("DOMContentLoaded", () => {
   pick($("pred4"), { right: 0, fb: $("fb4"),
     miss: [null, "Langsamer würde es mit einer kleineren Zahl, zum Beispiel 30.", "Das Tempo ändert nur die Länge, nicht die Höhe."],
     why: "Tempo 120 heißt: 120 Schläge pro Minute statt 60. Jeder Schlag dauert nur noch halb so lang." });
-  const LANGSAM = [...Z1, ...Z2];
-  B.create($("b4"), { ...MU, dauer: 16,
+  const LANGSAM = Z1;
+  B.create($("b4"), { ...MU, dauer: 8,
     script: ["!flag", ...N(LANGSAM, true)],
     palette: [["settempo", 120]],
     check(tr) {
