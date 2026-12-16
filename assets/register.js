@@ -45,10 +45,12 @@
     const store = window.Kurs.store;
     const key = "register:" + (opts.key || location.pathname);
     const panels = Array.from(box.children).filter((e) => e.matches("section"));
-    const aufgabeDrin = (p) => p.querySelector(".choices, .diag") || pruefbar(p).length;
+    const aufgabeDrin = (p) => p.querySelector(".choices, .quiz, .diag") || pruefbar(p).length;
     const auto = new Set(panels.filter((p) => !p.hasAttribute("data-wait") && !p.hasAttribute("data-frei") && aufgabeDrin(p)).map((p) => p.id));
     const wait = new Set(panels.filter((p) => p.hasAttribute("data-wait") || auto.has(p.id)).map((p) => p.id));
-    const erledigt = (p) => [...p.querySelectorAll(".choices")].every((c) => [...c.querySelectorAll(".choice")].every((b) => b.disabled))
+    // Quiz/Kurz-Check zeigen eine Frage nach der anderen: dort zählt erst .quiz-fertig, nicht die gerade sichtbaren Knöpfe.
+    const erledigt = (p) => [...p.querySelectorAll(".choices")].filter((c) => !c.closest(".quiz")).every((c) => [...c.querySelectorAll(".choice")].every((b) => b.disabled))
+      && [...p.querySelectorAll(".quiz")].every((q) => q.classList.contains("quiz-fertig"))
       && pruefbar(p).every((b) => b.classList.contains("geloest"))
       && (!p.hasAttribute("data-richtig") || [...p.querySelectorAll(".quiz")].every((q) => q.classList.contains("alle-richtig")))
       && [...p.querySelectorAll(".diag")].every((x) => x.querySelector(".diag-score"));   // Start-Check: erst wenn der Bericht da ist
@@ -90,6 +92,7 @@
       nb.addEventListener("click", () => {
         if (last) {
           tabs.forEach((t) => t.b.classList.toggle("passed", done.has(t.p.id)));
+          zuklappen(true);   // Lernblock geschafft: zur grünen Leiste zusammenklappen, der Bildschirm ist frei fürs Üben
           const after = opts.after && document.getElementById(opts.after);
           if (after) after.scrollIntoView({ behavior: "smooth", block: "start" });
           return;
@@ -101,6 +104,7 @@
       const warte = document.createElement("p");
       warte.className = "reg-warte";
       warte.textContent = T(p.dataset.wait ? p.dataset.wait : p.querySelector(".diag") ? "„Weiter“ kommt, wenn du den Start-Check fertig hast."
+        : p.querySelector(".kurz-check") ? "„Weiter“ kommt, wenn du den Kurz-Check geschafft hast."
         : p.hasAttribute("data-richtig") ? "„Weiter“ kommt, wenn alle Antworten richtig sind."
         : pruefbar(p).length ? "„Weiter“ kommt, wenn Robo die Aufgabe geschafft hat."
         : "„Weiter“ kommt, wenn du alle Fragen beantwortet hast.");
@@ -118,6 +122,65 @@
     }
     box.prepend(bar);
     box.classList.add("register");
+
+    // Übungsblock (opts.after) erst nach dem Kurz-Check offen – sonst weichen Schüler nach unten aus
+    // (16.12.2026, wie im Calc-Kurs). „Trotzdem öffnen“ geht immer, färbt den Block aber in Warnfarbe:
+    // Die Lehrkraft sieht es vom Pult aus. Die Freischaltung hat einen eigenen Speicher und bleibt.
+    // Lektionen ohne Kurz-Check (data-richtig) – Start-Checks, K5/08 – bleiben wie bisher offen.
+    const checkP = panels.find((p) => p.hasAttribute("data-richtig"));
+    const ueben = checkP && opts.after ? document.getElementById(opts.after) : null;
+    const freiKey = "ueben-frei:" + (opts.key || location.pathname);
+    const trotzKey = "ueben-trotzdem:" + (opts.key || location.pathname);
+    const istFrei = () => store.get(freiKey) === "1";
+    function uebenZeigen() {
+      if (!ueben) return;
+      if (done.has(checkP.id) && !istFrei()) { store.set(freiKey, "1"); store.set(trotzKey, ""); }
+      const frei = istFrei();
+      const trotz = !frei && store.get(trotzKey) === "1";
+      ueben.classList.toggle("ue-zu", !frei && !trotz);
+      ueben.classList.toggle("ue-warn", trotz);
+    }
+    if (ueben) {
+      const sperre = document.createElement("div");
+      sperre.className = "ue-sperre";
+      sperre.innerHTML = `<p class="ue-sperre-titel">🔒 ${T("Mach zuerst den Lernblock oben fertig.")}</p>` +
+        `<p>${T("Die Übungen gehen auf, sobald du den Kurz-Check geschafft hast.")}</p>` +
+        `<button type="button" class="btn secondary ue-trotzdem">${T("Trotzdem öffnen")}</button>`;
+      const warn = document.createElement("div");   // mit Knopf zurück: Wer nur schauen wollte, klappt wieder zu
+      warn.className = "ue-warnung";
+      warn.innerHTML = `<span>⚠ ${T("Der Lernblock oben ist noch nicht fertig.")}</span>` +
+        `<button type="button" class="btn secondary ue-wieder-zu">${T("Wieder zuklappen")}</button>`;
+      warn.querySelector(".ue-wieder-zu").addEventListener("click", () => {
+        store.set(trotzKey, "");
+        uebenZeigen();
+        if (ueben.getBoundingClientRect().top < 0) ueben.scrollIntoView({ block: "start" });
+      });
+      const h2 = ueben.querySelector("h2");
+      if (h2) h2.after(sperre, warn); else ueben.prepend(sperre, warn);
+      sperre.querySelector(".ue-trotzdem").addEventListener("click", () => {
+        store.set(trotzKey, "1");
+        uebenZeigen();
+      });
+    }
+
+    // Nach „Weiter zum Üben ↓“ klappt der Lernblock zur grünen Leiste zusammen. Sie bleibt stehen,
+    // damit man beim Üben noch einmal nachschauen kann (Stand nur für diesen Tab).
+    const memZu = window.Kurs.sitzung("lernblock-zu");
+    const zuLeiste = document.createElement("div");
+    zuLeiste.className = "reg-zu-leiste";
+    zuLeiste.innerHTML = `<span class="reg-zu-text">✔ ${T("Lernblock geschafft")}${opts.nr ? " · " + opts.nr : ""}</span>` +
+      `<button type="button" class="btn secondary">${T("Lernblock wieder aufklappen")}</button>`;
+    box.prepend(zuLeiste);
+    function zuklappen(zu) {
+      zu = !!(zu && (!ueben || istFrei()));
+      box.classList.toggle("reg-zu", zu);
+      memZu.set(zu);
+    }
+    zuLeiste.querySelector("button").addEventListener("click", () => {
+      zuklappen(false);
+      show(cur, false);
+      bar.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
 
     function refresh() {
       tabs.forEach((t, i) => {
@@ -152,12 +215,15 @@
       done.add(id);
       save();
       refresh();
+      uebenZeigen();
     });
     panels.filter((p) => auto.has(p.id)).forEach((p) => beobachte(p, () => {
       markiereGeloest(p);
       if (!done.has(p.id) && erledigt(p)) Register.done(p.id);
     }));
     show(cur, false);
+    uebenZeigen();
+    if (memZu.get()) zuklappen(true);
   }
 
   /** Meldet: Schritt mit dieser id ist bearbeitet – „Weiter“ erscheint. */

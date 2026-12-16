@@ -361,3 +361,35 @@ details.woerter td { text-align: start; }
 .mb-heute { background: var(--merke-bg); border-left: 4px solid var(--basis); border-radius: 8px; padding: 8px 12px; }
 @media (max-width: 560px) { .merkblatt-block { grid-template-columns: 1fr; } .mb-vorschau { width: 160px; margin: 0 auto; } }
 @media (prefers-reduced-motion: reduce) { .mb-vorschau img { transform: none; transition: none; } }
+
+/* Eine Frage nach der anderen (Kurs.quiz, Kurs.kurzCheck – 16.12.2026 wie im Calc-Kurs) */
+.wdh-step { margin: 8px 0 0; color: var(--muted); font-weight: 700; }
+.quiz .wdh-step + .quiz-q { margin-top: 6px; }
+.quiz-nav { margin-top: 12px; }
+.quiz-nav:empty { display: none; }
+.quiz .btn[hidden] { display: none; }
+
+/* Übungsblock zu, bis der Kurz-Check geschafft ist (register.js, 16.12.2026 wie im Calc-Kurs).
+   „Trotzdem öffnen“ = Warnfarbe mit Streifen: Die Lehrkraft sieht vom Pult aus, wer ausgewichen ist. */
+.ue-sperre, .ue-warnung { display: none; }
+.ueben-block.ue-zu > :not(h2):not(.ue-sperre) { display: none !important; }
+.ueben-block.ue-zu .ue-sperre { display: block; padding: 6px 0 2px; }
+.ue-sperre .ue-sperre-titel { font-weight: 700; font-size: 18px; margin: 4px 0; }
+.ue-sperre p { margin: 6px 0; }
+.ue-sperre .btn { margin-top: 8px; }
+.ueben-block.ue-warn { background: repeating-linear-gradient(135deg, #ffd9cc 0 26px, #ffc6b3 26px 52px);
+  border: 4px solid #d84315; }
+.ueben-block.ue-warn .ue-warnung { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap;
+  font-weight: 700; color: #8f1d00; background: #fff; border-radius: 10px; padding: 8px 12px; margin: 8px 0 12px; }
+.ueben-block.ue-warn > .reg-panel { background: var(--surface); border-radius: 10px; padding: 14px 12px 4px; }
+:root[data-theme="dark"] .ueben-block.ue-warn { background: repeating-linear-gradient(135deg, #4a1f14 0 26px, #5c271a 26px 52px); border-color: #ff7043; }
+:root[data-theme="dark"] .ueben-block.ue-warn .ue-warnung { background: #19202a; color: #ffab91; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ueben-block.ue-warn { background: repeating-linear-gradient(135deg, #4a1f14 0 26px, #5c271a 26px 52px); border-color: #ff7043; }
+  :root:not([data-theme="light"]) .ueben-block.ue-warn .ue-warnung { background: #19202a; color: #ffab91; } }
+
+/* Lernblock geschafft: zur grünen Leiste zusammengeklappt (register.js) */
+.reg-zu-leiste { display: none; }
+.register.reg-zu > :not(.reg-zu-leiste) { display: none !important; }
+.register.reg-zu > .reg-zu-leiste { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap;
+  background: var(--ok-bg); color: var(--ok-fg); border: 2px solid var(--basis); border-radius: var(--radius); padding: 10px 16px; font-weight: 700; margin: 16px 0; }

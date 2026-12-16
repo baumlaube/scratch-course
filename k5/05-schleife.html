@@ -22,11 +22,11 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=30440dff59">
+<link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-05-schleife" data-langs="de"></script>
-<script src="../assets/kurs.js?v=b523224c05"></script>
-<script src="../assets/register.js?v=523448e093"></script>
+<script src="../assets/kurs.js?v=9d0116a3a5"></script>
+<script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
 <body>
@@ -189,7 +189,7 @@
 
   <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
   <section class="card ueben-block" id="ueben">
-    <h2><span class="step-no">🏋</span> Üben <span class="chip">immer offen</span></h2>
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
 
     <section id="ueb-1" data-tab="Plus · Kürzer machen: die Treppe" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Kürzer machen: die Treppe <span class="chip">für Schnelle</span></h3>
@@ -249,7 +249,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, pick, quiz, hints } = window.Kurs;
+  const { feedback, pick, quiz, kurzCheck, hints } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const QUADRAT = ["flag", ["pendown"], ["repeat", 4, [["move", 100], ["right", 90]]]];
@@ -360,33 +360,63 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Stark! 7 Blöcke statt 14 – halb so viele." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wie oft sagt Robo „Hallo!“?",
       html: B.render(["flag", ["repeat", 3, [["say", "Hallo!", 1]]]], { small: true }),
       options: ["1-mal", "2-mal", "3-mal", "4-mal"], right: 2,
-      miss: ["Der sage-Block steht nur einmal da – aber in der Schleife. Sie läuft 3 Runden.",
-        "Zähl die Runden: Die Zahl im wiederhole-Block ist 3.", null,
-        "Die Flagge zählt nicht mit. Die Schleife läuft 3 Runden."],
+      miss: ["Der sage-Block steht nur einmal da – aber in der Schleife. Schau, wie viele Runden sie läuft.",
+        "Zähl noch einmal: Welche Zahl steht im wiederhole-Block?", null,
+        "Die Flagge zählt nicht mit. Nur die Runden der Schleife zählen."],
       why: "Die Schleife läuft 3-mal. In jeder Runde sagt Robo einmal „Hallo!“." },
     { q: "Was malt Robo?",
       html: B.render(["flag", ["pendown"], ["repeat", 4, [["move", 50]]], ["right", 90]], { small: true }),
       options: ["ein Quadrat", "eine lange Linie", "vier kleine Quadrate", "gar nichts"], right: 1,
       miss: ["Der drehe-Block steht <strong>unter</strong> der Schleife. Er läuft erst ganz am Ende – nur einmal.", null,
         "In der Schleife steht nur gehe. Robo dreht sich in den Runden gar nicht.",
-        "Der Stift ist eingeschaltet, also malt Robo eine Linie."],
+        "Der Stift ist eingeschaltet. Robo malt also etwas."],
       why: "Robo geht 4-mal 50 Schritte geradeaus: eine lange Linie. Erst danach dreht er sich." },
     { q: "Robo soll ein Sechseck malen (6 Ecken). Welche Zahlen passen?",
       options: ["wiederhole 6 mal, drehe 90 Grad", "wiederhole 60 mal, drehe 6 Grad", "wiederhole 6 mal, drehe 60 Grad", "wiederhole 4 mal, drehe 60 Grad"], right: 2,
-      miss: ["90 Grad passt zum Quadrat: 360 : 4 = 90. Beim Sechseck rechnest du 360 : 6.",
+      miss: ["90 Grad passt zum Quadrat: 360 : 4 = 90. Beim Sechseck teilst du 360 durch die Zahl der Ecken.",
         "Das wird ein Vieleck mit 60 Ecken – fast ein Kreis.", null,
-        "Ein Sechseck hat 6 Ecken. Dann brauchst du auch 6 Wiederholungen."],
+        "Zähl die Ecken: Für jede Ecke braucht die Schleife eine Runde."],
       why: "6 Ecken → wiederhole 6 mal. Drehung: 360 : 6 = 60 Grad." },
     { q: "Wozu braucht man eine Schleife?",
       options: ["Damit das Skript startet", "Damit Robo schneller läuft", "Damit Robo sich dreht", "Damit man gleiche Blöcke nicht immer wieder hinschreiben muss"], right: 3,
       miss: ["Zum Starten ist <em>Wenn ⚑ angeklickt wird</em> da.",
-        "Die Schleife macht nichts schneller. Sie spart nur Blöcke.",
+        "Die Schleife macht nichts schneller.",
         "Drehen macht der Block <em>drehe dich</em>. Die Schleife wiederholt nur, was in ihr steht."],
       why: "Eine Schleife wiederholt Blöcke. So wird das Skript kurz und übersichtlich." },
+    { q: "Robo soll ein Dreieck malen (3 Ecken). Welche Zahlen passen?",
+      options: ["wiederhole 3 mal, drehe 120 Grad", "wiederhole 3 mal, drehe 60 Grad", "wiederhole 3 mal, drehe 90 Grad", "wiederhole 4 mal, drehe 120 Grad"], right: 0,
+      miss: [null,
+        "Mit 60 Grad dreht Robo zu wenig. Er muss sich in allen Runden zusammen einmal ganz herumdrehen: 360 Grad.",
+        "90 Grad passt zum Quadrat mit 4 Ecken. Beim Dreieck teilst du 360 durch 3.",
+        "Zähl die Ecken: Für jede Ecke braucht die Schleife eine Runde."],
+      why: "3 Ecken → wiederhole 3 mal. Drehung: 360 : 3 = 120 Grad." },
+    { q: "Kai wollte ein Quadrat malen. Robo malt aber eine lange Linie. Welcher Block muss in die Schleife?",
+      html: B.render(["flag", ["pendown"], ["repeat", 4, [["move", 100]]], ["right", 90]], { small: true }),
+      options: ["drehe dich ↻ um 90 Grad", "Wenn ⚑ angeklickt wird", "schalte Stift ein", "keiner – das Skript stimmt schon"], right: 0,
+      miss: [null,
+        "Der Startblock gehört immer ganz nach oben, nie in eine Schleife.",
+        "Der Stift muss nur einmal eingeschaltet werden. Danach bleibt er an.",
+        "Robo malt eine Linie statt eines Quadrats. Also stimmt etwas nicht: Er dreht sich in den Runden nicht."],
+      why: "Das Drehen muss in jeder Runde passieren. Darum gehört <em>drehe dich ↻ um 90 Grad</em> in die Schleife, unter <em>gehe</em>." },
+    { q: "Wie oft läuft der Block <em>gehe 60er Schritt</em>?",
+      html: B.render(["flag", ["pendown"], ["repeat", 5, [["move", 60], ["right", 72]]]], { small: true }),
+      options: ["1-mal", "5-mal", "6-mal", "72-mal"], right: 1,
+      miss: ["Der Block steht zwar nur einmal da. Aber er steht in der Schleife – und die läuft mehrere Runden.", null,
+        "Die Flagge und der Stift-Block stehen nicht in der Schleife. Zähl nur die Runden.",
+        "72 ist der Winkel, also wie weit Robo sich dreht – nicht wie oft."],
+      why: "Die Schleife läuft 5 Runden. In jeder Runde läuft jeder Block in ihr einmal." },
+    { q: "Mit welchem Skript sagt Robo 5-mal „Hüpf!“?",
+      options: ["wiederhole 5 mal – darin: sage Hüpf!", "sage Hüpf! – darunter: wiederhole 5 mal (leer)",
+        "wiederhole 1 mal – darin: sage Hüpf!", "wiederhole 5 mal – darin: gehe 10er Schritt"], right: 0,
+      miss: [null,
+        "Die Schleife ist leer, sie wiederholt nichts. Der sage-Block steht außerhalb und läuft nur einmal.",
+        "Die Zahl im wiederhole-Block sagt, wie oft. Bei 1 läuft alles darin nur einmal.",
+        "In dieser Schleife steht kein sage-Block. Robo läuft nur, er sagt nichts."],
+      why: "Was wiederholt werden soll, kommt <strong>in</strong> die Schleife. Die Zahl sagt, wie oft." },
   ]);
 
   /* Freiwillig */

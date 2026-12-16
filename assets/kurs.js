@@ -45,10 +45,6 @@
     }));
   }
 
-  /**
-   * Quiz: questions = [{ q, options:[...], right: index, why, miss:[...] }]
-   * miss (optional): pro Antwort ein Satz zum typischen Denkfehler dahinter (null bei der richtigen).
-   */
   /** Zufällige Reihenfolge 0 … n-1 – damit die richtige Antwort nicht immer an derselben Stelle steht */
   function mischen(n) {
     const a = [...Array(n).keys()];
@@ -56,61 +52,214 @@
     return a;
   }
 
-  function quiz(el, questions) {
-    let answered = 0, correct = 0;
-    el.classList.add("quiz");
-    el.classList.remove("alle-richtig");
-    const score = document.createElement("p");
-    score.className = "quiz-score";
-    score.setAttribute("aria-live", "polite");
-    questions.forEach((item, qi) => {
-      const q = document.createElement("p");
-      q.className = "quiz-q";
-      q.innerHTML = `${qi + 1}. <span class="t">${item.q}</span>`;
-      el.appendChild(q);
-      if (item.html) {                     // z. B. ein Skript als Bild der Blöcke
-        const extra = document.createElement("div");
-        extra.className = "quiz-extra";
-        extra.innerHTML = item.html;
-        el.appendChild(extra);
-      }
-      const box = document.createElement("div");
-      box.className = "choices";
-      const why = document.createElement("p");
-      why.className = "fb quiz-why";
-      const order = mischen(item.options.length);       // Antworten gemischt; data-i = Nummer in der Liste der Seite
-      order.forEach((oi) => {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.className = "choice";
-        b.dataset.i = oi;
-        b.innerHTML = item.options[oi];
-        box.appendChild(b);
-      });
-      pick(box, {
-        right: order.indexOf(item.right), why: item.why, miss: item.miss && order.map((oi) => item.miss[oi]), fb: why,
-        onDone(ok) {
-          answered++; if (ok) correct++;
-          if (answered === questions.length) {
-            score.innerHTML = T(correct === questions.length
-              ? `🏆 ${correct} von ${questions.length} – stark!`
-              : `${correct} von ${questions.length} richtig. Lies dir die Erklärungen noch einmal durch.`);
-            if (correct === questions.length) el.classList.add("alle-richtig");
-            else {   // noch einmal – bis alles sitzt (der Lernblock wartet im Kurz-Check darauf)
-              const again = document.createElement("button");
-              again.type = "button";
-              again.className = "btn secondary quiz-again";
-              again.textContent = T("↺ Noch einmal");
-              again.addEventListener("click", () => { el.innerHTML = ""; quiz(el, questions); el.scrollIntoView({ block: "start" }); });
-              score.after(again);
-            }
-          }
-        },
-      });
-      el.appendChild(box);
-      el.appendChild(why);
+  /* Zwischenstand, solange der Tab offen ist (sessionStorage): übersteht F5, am nächsten Tag ist alles frisch.
+     Ein Schlüssel je Seite und Aufgabe (wie im Calc-Kurs). */
+  const PRE = () => "sitzung:" + location.pathname + ":";
+  function sitzung(name) {
+    const k = PRE() + name;
+    return {
+      get() { try { return JSON.parse(sessionStorage.getItem(k) || "null"); } catch (e) { return null; } },
+      set(v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* egal */ } },
+    };
+  }
+
+  /* Eine Frage aufbauen: Nummer, Frage, ggf. Skript-Bild, gemischte Antworten, Rückmeldung, Knopfzeile. */
+  function frageBauen(el, item, ord, nrText) {
+    el.innerHTML = "";
+    if (nrText) {
+      const nr = document.createElement("p");
+      nr.className = "wdh-step";
+      nr.textContent = nrText;
+      el.appendChild(nr);
+    }
+    const q = document.createElement("p");
+    q.className = "quiz-q";
+    q.innerHTML = `<span class="t">${T(item.q)}</span>`;
+    el.appendChild(q);
+    if (item.html) {                     // z. B. ein Skript als Bild der Blöcke
+      const extra = document.createElement("div");
+      extra.className = "quiz-extra";
+      extra.innerHTML = item.html;
+      el.appendChild(extra);
+    }
+    const box = document.createElement("div");
+    box.className = "choices";
+    const btns = ord.map((oi) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "choice";
+      b.dataset.i = oi;                  // Nummer in der Liste der Seite
+      b.innerHTML = T(item.options[oi]);
+      box.appendChild(b);
+      return b;
     });
-    el.appendChild(score);
+    const why = document.createElement("p");
+    why.className = "fb quiz-why";
+    why.setAttribute("aria-live", "polite");
+    const row = document.createElement("div");
+    row.className = "btn-row quiz-nav";
+    el.append(box, why, row);
+    return { btns, why, row };
+  }
+  const knopf = (text, cls) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = cls || "btn";
+    b.textContent = T(text);
+    return b;
+  };
+
+  /**
+   * Quiz (z. B. „Weißt du noch?“): questions = [{ q, html?, options:[...], right: index, why, miss:[...] }]
+   * Eine Frage nach der anderen („Aufgabe 2 von 3“, 16.12.2026 wie im Calc-Kurs): „Weiter →“ erst nach der Antwort,
+   * „← Zurück“ zeigt die vorige Frage beantwortet. Nach der letzten Frage: Ergebnis, Klasse .quiz-fertig
+   * (und .alle-richtig, wenn alles stimmt – für data-richtig, sonst „Noch einmal“).
+   * miss (optional): pro Antwort ein Satz zum typischen Denkfehler dahinter (null bei der richtigen).
+   */
+  function quiz(el, questions) {
+    const n = questions.length;
+    const mem = sitzung("quiz:" + (el.id || "quiz"));
+    const neu = () => ({ i: 0, ord: questions.map((it) => mischen(it.options.length)), antw: [] });
+    let st = mem.get();
+    if (!st || !Array.isArray(st.ord) || st.ord.length !== n || st.ord.some((o, k) => o.length !== questions[k].options.length)) st = neu();
+    el.classList.add("quiz");
+    const beantwortet = () => questions.every((_, k) => st.antw[k] != null);
+    const richtig = () => questions.filter((it, k) => st.antw[k] != null && st.ord[k][st.antw[k]] === it.right).length;
+
+    function zeige(scroll) {
+      const k = st.i, item = questions[k], ord = st.ord[k];
+      const { btns, why, row } = frageBauen(el, item, ord, n > 1 ? T(`Aufgabe ${k + 1} von ${n}`) : "");
+      const zurueck = knopf("← Zurück", "btn secondary");
+      zurueck.hidden = k === 0;
+      zurueck.addEventListener("click", () => { st.i--; mem.set(st); zeige(true); });
+      const weiter = knopf("Weiter →");
+      weiter.hidden = true;
+      weiter.addEventListener("click", () => { st.i++; mem.set(st); zeige(true); });
+      row.append(zurueck, weiter);
+      const score = document.createElement("p");
+      score.className = "quiz-score";
+      score.setAttribute("aria-live", "polite");
+      el.appendChild(score);
+
+      function antwort(pos) {
+        const r = ord.indexOf(item.right);
+        btns.forEach((b, j) => { b.disabled = true; if (j === r) b.classList.add("right"); });
+        const ok = pos === r;
+        if (!ok) btns[pos].classList.add("wrong");
+        const miss = !ok && item.miss && item.miss[ord[pos]] ? T(item.miss[ord[pos]]) + " " : "";
+        feedback(why, T(ok ? "✔ Richtig!" : "✘ Nicht ganz.") + " " + miss + T(item.why || ""), ok ? "ok" : "hint");
+        why.classList.add("quiz-why");
+        if (k < n - 1) { weiter.hidden = false; return; }
+        if (!beantwortet()) return;
+        const c = richtig();
+        el.classList.add("quiz-fertig");
+        score.innerHTML = T(c === n ? `🏆 ${c} von ${n} – stark!` : `${c} von ${n} richtig. Lies dir die Erklärungen noch einmal durch.`);
+        if (c === n) { el.classList.add("alle-richtig"); return; }
+        const again = knopf("↺ Noch einmal", "btn secondary quiz-again");   // bis alles sitzt (data-richtig wartet darauf)
+        again.addEventListener("click", () => { st = neu(); mem.set(st); el.classList.remove("quiz-fertig"); zeige(true); });
+        score.after(again);
+      }
+      btns.forEach((b, pos) => b.addEventListener("click", () => {
+        if (st.antw[k] != null) return;
+        st.antw[k] = pos; mem.set(st);
+        antwort(pos);
+      }));
+      if (st.antw[k] != null) antwort(st.antw[k]);
+      if (scroll && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" });
+    }
+    zeige(false);
+  }
+
+  /**
+   * Kurz-Check in Runden (16.12.2026, Idee der Lehrkraft im Calc-Kurs: Schüler klickten wahllos, bis alles grün war).
+   * Aus dem Pool (≥ 8 Fragen, Format wie quiz) werden `ziehen` (4) Fragen gezogen, eine nach der anderen.
+   * Nur die erste Antwort zählt. Falsch → nur der miss-Satz zur gewählten Antwort, die richtige wird NICHT verraten.
+   * Ab `mindestens` (75 %) richtig: geschafft (.alle-richtig, .quiz-fertig, onDone). Sonst neue Runde mit anderen Fragen.
+   * Zustand in sessionStorage: F5 würfelt nicht neu (sonst könnte man durch Neuladen schummeln).
+   */
+  function kurzCheck(el, pool, opts = {}) {
+    const n = Math.min(opts.ziehen || 4, pool.length);
+    const need = Math.min(opts.mindestens || Math.ceil(n * 0.75), n);
+    const mem = sitzung("check:" + (el.id || "quiz"));
+    let st = mem.get();
+    let vorher = null;
+    el.classList.add("quiz", "kurz-check");
+
+    function neueRunde(scroll) {
+      let ids;
+      do { ids = mischen(pool.length).slice(0, n); }   // nicht genau dieselben Fragen wie eben
+      while (vorher && pool.length > n && ids.slice().sort().join() === vorher);
+      vorher = ids.slice().sort().join();
+      st = { runde: ids.map((k) => [k, mischen(pool[k].options.length)]), i: 0, antw: [], fertig: false };
+      mem.set(st);
+      el.classList.remove("quiz-fertig", "alle-richtig");
+      zeige(scroll);
+    }
+    const richtig = () => st.antw.filter((a, k) => a != null && st.runde[k][1][a] === pool[st.runde[k][0]].right).length;
+
+    function zeige(scroll) {
+      if (st.i >= n) ergebnis();
+      else {
+        const [k, ord] = st.runde[st.i];
+        const item = pool[k];
+        const { btns, why, row } = frageBauen(el, item, ord, T(`Frage ${st.i + 1} von ${n}`));
+        const weiter = knopf(st.i + 1 < n ? "Weiter →" : "Auswerten");
+        weiter.hidden = true;
+        weiter.addEventListener("click", () => { st.i++; mem.set(st); zeige(true); });
+        row.appendChild(weiter);
+        const antwort = (pos) => {
+          const o = ord[pos];
+          btns.forEach((b) => { b.disabled = true; });
+          if (o === item.right) {
+            btns[pos].classList.add("right");
+            feedback(why, T("✔ Richtig!") + " " + T(item.why || ""), "ok");
+          } else {
+            btns[pos].classList.add("wrong");
+            const miss = item.miss && item.miss[o] ? T(item.miss[o]) : T("Das passt nicht. Schau dir das Thema in den Reitern davor noch einmal an.");
+            feedback(why, T("✘ Nicht ganz.") + " " + miss, "hint");
+          }
+          why.classList.add("quiz-why");
+          weiter.hidden = false;
+        };
+        btns.forEach((b, pos) => b.addEventListener("click", () => {
+          if (st.antw[st.i] != null) return;
+          st.antw[st.i] = pos; mem.set(st);
+          antwort(pos);
+        }));
+        if (st.antw[st.i] != null) antwort(st.antw[st.i]);
+      }
+      if (scroll && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" });
+    }
+
+    function ergebnis() {
+      el.innerHTML = "";
+      const r = richtig();
+      const p = document.createElement("p");
+      p.className = "quiz-score";
+      p.setAttribute("aria-live", "polite");
+      el.appendChild(p);
+      if (r >= need) {
+        p.innerHTML = r === n ? T(`🏆 ${n} von ${n} – stark!`) : T(`✔ ${r} von ${n} richtig – geschafft!`);
+        if (!st.fertig) { st.fertig = true; mem.set(st); }
+        el.classList.add("quiz-fertig", "alle-richtig");
+        if (opts.onDone) opts.onDone();
+        return;
+      }
+      p.innerHTML = T(`${r} von ${n} richtig. Du brauchst ${need}.`);
+      const tipp = document.createElement("p");
+      tipp.className = "note";
+      tipp.textContent = T("Schau in den Reitern davor noch einmal nach. Die neue Runde hat andere Fragen.");
+      const row = document.createElement("div");
+      row.className = "btn-row";
+      const neu = knopf("↻ Neue Runde");
+      neu.addEventListener("click", () => neueRunde(true));
+      row.appendChild(neu);
+      el.append(tipp, row);
+    }
+
+    const ok = st && Array.isArray(st.runde) && st.runde.length === n
+      && st.runde.every(([k, ord]) => pool[k] && ord.length === pool[k].options.length);
+    if (ok) { vorher = st.runde.map(([k]) => k).sort().join(); zeige(false); } else neueRunde(false);
   }
 
   /**
@@ -288,5 +437,5 @@
     }
   });
 
-  window.Kurs = { feedback, pick, quiz, hints, checklist, diagnose, store };
+  window.Kurs = { feedback, pick, quiz, kurzCheck, hints, checklist, diagnose, store, sitzung };
 })();
