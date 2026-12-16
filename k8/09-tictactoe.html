@@ -226,7 +226,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Auf dem Feld steht ein O. Was liefert der Block?", html: sm([["kostuemnr", "name"]]), options: ["O", "3", "leer"], right: 0,
       miss: [null, "3 wäre die Kostüm-<strong>Nummer</strong>.", "Leer ist das Feld nicht mehr."],
       why: "Mit <em>Name</em> liefert der Block den Namen des Kostüms: O." },
@@ -360,6 +360,20 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Du hast Feld1 verbessert. Wie bekommen die anderen acht Felder das neue Skript am einfachsten?", options: ["Feld2 bis Feld9 löschen und Feld1 neu duplizieren", "Sie bekommen es von selbst.", "Die Variable auf „für alle Figuren“ stellen"], right: 0,
       miss: [null, "Kopien sind selbstständig – sie ändern sich nicht mit.", "Das betrifft die Variable, nicht die Skripte."],
       why: "Ein Feld fertig machen, dann neu kopieren – so änderst du nur an einer Stelle." },
+    { q: "Welche Regel verhindert, dass man ein besetztes Feld überschreibt?",
+      options: [sm([["if", ["eq", ["kostuemnr", "name"], "leer"], []]]), sm([["if", ["eq", ["var", "Spieler"], "X"], []]]), sm([["repeat", 9, []]])], right: 0,
+      miss: [null, "Diese Frage prüft, wer dran ist – nicht, ob das Feld frei ist.", "Eine Schleife prüft gar nichts."],
+      why: "Nur wenn das Feld leer ist, darf gesetzt werden." },
+    { q: "Wie viele Gewinnreihen gibt es beim Tic-Tac-Toe?", options: ["8", "3", "6", "9"], right: 0,
+      miss: [null, "Das sind nur die waagrechten Reihen.", "Waagrecht und senkrecht – aber die Schrägen fehlen.", "9 ist die Zahl der Felder."],
+      why: "3 waagrecht + 3 senkrecht + 2 schräg = 8." },
+    { q: "Alle 9 Felder sind voll, niemand hat drei in einer Reihe. Was ist das?",
+      options: ["unentschieden", "X hat gewonnen", "O hat gewonnen", "Das Spiel geht weiter."], right: 0,
+      miss: [null, "Ohne drei in einer Reihe gewinnt niemand.", "Ohne drei in einer Reihe gewinnt niemand.", "Es gibt kein freies Feld mehr."],
+      why: "Brett voll, keine Reihe: unentschieden." },
+    { q: "Jemand tippt auf ein Feld mit X. Was soll passieren?", options: ["nichts", "Das Feld wird O.", "Der Spieler wechselt.", "Züge wird um 1 größer."], right: 0,
+      miss: [null, "Dann könnte man den Gegner überschreiben – Schummeln.", "Dann wäre der Zug verschenkt, obwohl nichts gesetzt wurde.", "Es war ja kein echter Zug."],
+      why: "Besetzt ist besetzt: Das falls ist falsch, also passiert gar nichts." },
   ]);
 
   /* Plus · Gewinn erkennen */

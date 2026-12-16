@@ -227,7 +227,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -321,7 +321,7 @@ document.addEventListener("DOMContentLoaded", () => {
     + `<div class="nsd-row">sage „Geschafft! Versuche: …“</div></div>`;
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wohin gehört <em>setze Versuche auf 0</em>?", options: ["vor die Schleife", "in die Schleife", "hinter die Schleife"], right: 0,
       miss: [null, "Dann fängt der Zähler jede Runde wieder bei 0 an.", "Dann ist der Zähler am Ende wieder 0 – die Versuche sind weg."],
       why: "Einmal vor dem Spiel auf 0 – dann zählt die Schleife hoch." },
@@ -334,6 +334,23 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Am Ende sagt Robo immer „Versuche: 0“. Was fehlt?", options: ["<em>ändere Versuche um 1</em> in der Schleife", "eine größere Zufallszahl", "ein zweites <em>frage … und warte</em>"], right: 0,
       miss: [null, "Die Zufallszahl hat mit dem Zählen nichts zu tun.", "Gefragt wird schon – aber nicht gezählt."],
       why: "Ohne <em>ändere … um 1</em> bleibt der Zähler auf 0." },
+    { q: "Welche Schleife passt für ein Ratespiel?",
+      options: ["wiederhole bis Antwort = Zahl", "wiederhole 10 mal", "wiederhole fortlaufend", "gar keine Schleife"], right: 0,
+      miss: [null, "Vielleicht rät man schon nach 3 Versuchen richtig – oder braucht mehr als 10.", "Dann hört das Spiel auch nach dem Treffer nicht auf.", "Dann darf man nur einmal raten."],
+      why: "Man weiß nicht, wie oft – aber wann Schluss ist: beim Treffer." },
+    { q: "Warum speichert man die Zufallszahl am Anfang in einer Variable?",
+      options: ["Damit sie das ganze Spiel über gleich bleibt.", "Damit sie größer wird.", "Weil Variablen schneller sind.", "Damit Robo sie gleich verrät."], right: 0,
+      miss: [null, "Speichern verändert die Zahl nicht.", "Es geht nicht um Tempo.", "Dann wäre das Spiel langweilig."],
+      why: "Der Zufallsblock liefert jedes Mal eine neue Zahl. In der Variable bleibt die eine Zahl, die man erraten soll." },
+    { q: "Die geheime Zahl ist 40. Du tippst 25. Was soll ein guter Tipp sagen?",
+      options: ["Größer!", "Kleiner!", "Treffer!", "Nichts."], right: 0,
+      miss: [null, "25 liegt unter 40. In welche Richtung musst du weiterraten?", "25 ist nicht 40.", "Ein Tipp hilft beim nächsten Versuch."],
+      why: "25 &lt; 40: Die gesuchte Zahl ist größer." },
+    { q: "<em>Versuche</em> startet bei 0. Du rätst 4-mal, beim 4. Mal richtig. Was zeigt <em>Versuche</em> am Ende?",
+      html: sm([["setvar", "Versuche", 0], ["until", ["eq", ["answer"], ["var", "Zahl"]], [["ask", "Rate!"], ["changevar", "Versuche", 1]]]]),
+      options: ["4", "0", "3", "5"], right: 0,
+      miss: [null, "Der ändere-Block steht in der Schleife. Er läuft bei jedem Versuch.", "Auch der richtige Versuch wird gezählt.", "Es zählt nur, was in der Schleife passiert."],
+      why: "Jede Runde: einmal fragen, einmal zählen. 4 Runden → 4." },
   ]);
 
   /* Plus · Tipps */

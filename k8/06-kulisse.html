@@ -207,7 +207,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -362,12 +362,12 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Robo soll merken, dass er eine Wand berührt. Welcher Block passt?", options: [sm([["color", "schwarz"]]), sm([["touch", "rand"]]), sm([["keypressed", "rechts"]])], right: 0,
       miss: [null, "Der Rand ist der Rand der Bühne – nicht die Wände im Bild.", "Der fragt nach einer Taste, nicht nach der Wand."],
       why: "Die Wände sind schwarz gemalt. Also: <em>wird Farbe Schwarz berührt?</em>" },
     { q: "Lea malt das Ziel schwarz – wie die Wände. Was passiert, wenn Robo am Ziel ankommt?", options: ["Er muss zurück zum Start.", "Er gewinnt sofort.", "Nichts – Farben sind egal."], right: 0,
-      miss: [null, "Robo sieht nur Schwarz – und bei Schwarz springt er zurück.", "Für Robo sind Farben alles, was er sieht."],
+      miss: [null, "Für Robo zählt nur die Farbe. Was macht er bei Schwarz?", "Für Robo sind Farben alles, was er sieht."],
       why: "Für Robo ist das Ziel dann eine Wand. Das Ziel braucht eine eigene Farbe." },
     { q: "Warum steht das <em>falls</em> in <em>wiederhole fortlaufend</em>?", options: ["Robo soll bei jedem Schritt neu nachsehen.", "Damit Robo schneller läuft.", "Ein <em>falls</em> geht nur in einer Schleife."], right: 0,
       miss: [null, "Schneller wird Robo mit größeren Schritten, nicht mit einer Schleife.", "Ein <em>falls</em> geht auch allein – aber dann prüft es nur einmal."],
@@ -375,6 +375,22 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Robo ist so groß, dass er in jedem Gang die Wand berührt. Was hilft?", options: ["<em>setze Größe auf 50 %</em>", "die Wände grün malen", "<em>ändere x um 50</em>"], right: 0,
       miss: [null, "Dann sind es keine Wände mehr – Robo läuft durch.", "Größere Schritte machen Robo nicht schmaler."],
       why: "Eine kleinere Figur passt durch die Gänge." },
+    { q: "Robo berührt eine Wand. Welcher Block bringt ihn zurück an den Start?",
+      options: [sm([["goto", -220, 0]]), sm([["changex", -10]]), sm([["right", 180]]), sm([["hide"]])], right: 0,
+      miss: [null, "Damit rückt Robo nur ein kleines Stück zurück – er steht noch fast an der Wand.", "Robo dreht sich nur um. Er bleibt an der Wand stehen.", "Robo wird unsichtbar, bleibt aber an der Wand."],
+      why: "<em>gehe zu x: … y: …</em> setzt Robo genau auf den Startplatz." },
+    { q: "Das Ziel ist grün gemalt. Welcher Block erkennt, dass Robo im Ziel ist?",
+      options: [sm([["color", "gruen"]]), sm([["color", "schwarz"]]), sm([["touch", "rand"]]), sm([["keypressed", "rechts"]])], right: 0,
+      miss: [null, "Schwarz sind die Wände.", "Der Rand ist der Rand der Bühne, nicht das Ziel.", "Der fragt nach einer Taste."],
+      why: "Robo erkennt das Ziel an seiner Farbe: <em>wird Farbe Grün berührt?</em>" },
+    { q: "Robo soll laufen, bis er im Ziel ist. Welche Schleife passt?",
+      options: [sm([["until", ["color", "gruen"], []]]), sm([["repeat", 10, []]]), sm([["until", ["color", "schwarz"], []]])], right: 0,
+      miss: [null, "Du weißt nicht, wie viele Runden der Weg braucht.", "Dann ist das Spiel schon bei der ersten Wand zu Ende."],
+      why: "<em>wiederhole bis</em> mit der Ziel-Farbe: Das Spiel läuft, bis Robo Grün berührt." },
+    { q: "Warum muss die Kulisse klare, verschiedene Farben haben?",
+      options: ["Robo erkennt Wände und Ziel nur an der Farbe.", "Damit sie schöner aussieht.", "Scratch kann sonst nicht speichern.", "Damit Robo schneller läuft."], right: 0,
+      miss: [null, "Schön ist gut – aber es gibt einen Grund fürs Programm.", "Speichern geht mit jeder Kulisse.", "Mit dem Tempo haben Farben nichts zu tun."],
+      why: "Das Bild ist Teil des Programms: Die Farben sagen Robo, was Wand und was Ziel ist." },
   ]);
 
   /* Plus · Lava */

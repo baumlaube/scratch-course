@@ -230,7 +230,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -330,7 +330,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welchen Wert hat <em>x</em> danach?", html: sm([["setvar", "x", ["mul", 3, 4]]]), options: ["12", "34", "7"], right: 0,
       miss: [null, "Das Mal-Zeichen hängt nichts an – es rechnet.", "Das wäre 3 + 4."],
       why: "Erst rechnen: 3 · 4 = 12. Dann speichern." },
@@ -343,6 +343,23 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Vorher: a = 2, b = 5. Welchen Wert hat <em>b</em> danach?", html: sm([["setvar", "a", ["var", "b"]], ["setvar", "b", ["var", "a"]]]), options: ["5", "2", "7"], right: 0,
       miss: [null, "Achtung: a ist nach dem ersten Block schon 5. Die 2 ist weg.", "Hier wird nichts zusammengezählt."],
       why: "Erst wird a = 5. Dann bekommt b den Wert von a – also auch 5. Die 2 ist verloren." },
+    { q: "Welchen Wert hat <em>Summe</em> danach?", html: sm([["setvar", "Summe", 4], ["setvar", "Summe", ["add", ["var", "Summe"], 6]]]),
+      options: ["10", "6", "46", "4"], right: 0,
+      miss: [null, "Im zweiten Block wird mit dem alten Wert gerechnet.", "Das Plus hängt nichts an – es rechnet.", "Der zweite Block ändert die Summe noch."],
+      why: "Erst rechnen mit dem alten Wert: 4 + 6 = 10. Dann speichern." },
+    { q: "Ein Kino-Ticket kostet 8 €. In <em>Antwort</em> steht, wie viele Tickets. Welcher Block rechnet den Preis aus?",
+      options: [sm([["setvar", "Preis", ["mul", ["answer"], 8]]]), sm([["setvar", "Preis", ["add", ["answer"], 8]]]), sm([["setvar", "Preis", 8]]), sm([["setvar", "Preis", ["answer"]]])], right: 0,
+      miss: [null, "Bei 3 Tickets wären das 11 €. Für jedes Ticket kommen 8 € dazu.", "Dann kostet es immer 8 € – egal, wie viele Tickets.", "Dann steht nur die Zahl der Tickets drin."],
+      why: "Anzahl mal Preis: (Antwort) · 8." },
+    { q: "Bei <em>setze Preis auf (Antwort · 8)</em>: Was passiert zuerst?",
+      options: ["Erst wird gerechnet, dann gespeichert.", "Erst wird gespeichert, dann gerechnet.", "Beides gleichzeitig.", "Es wird nur gespeichert, nicht gerechnet."], right: 0,
+      miss: [null, "Gespeichert werden kann nur ein fertiger Wert.", "Scratch macht eins nach dem anderen.", "Der grüne Block rechnet, bevor gespeichert wird."],
+      why: "Der Ausdruck rechts wird ausgerechnet. Das Ergebnis kommt in die Variable." },
+    { q: "Elif will zwei Eingaben zusammenzählen. Sie tippt 1 und 2. Robo sagt aber nur 2. Warum?",
+      html: sm([["setvar", "Summe", 0], ["repeat", 2, [["ask", "Zahl?"], ["setvar", "Summe", ["answer"]]]], ["say", ["var", "Summe"], 2]]),
+      options: ["Summe wird überschrieben statt dazugezählt.", "Die Schleife läuft zu oft.", "Summe braucht einen anderen Namen.", "Der Startwert 0 ist falsch."], right: 0,
+      miss: [null, "Sie läuft genau zweimal – für zwei Eingaben.", "Der Name ist nicht das Problem. Schau, was gespeichert wird.", "Mit 0 anzufangen ist richtig. Schau in die Schleife."],
+      why: "<em>setze Summe auf Antwort</em> ersetzt den alten Wert. Richtig: <em>setze Summe auf (Summe + Antwort)</em>." },
   ]);
 
   /* Plus · Pizza-Teiler */

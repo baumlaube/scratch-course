@@ -237,7 +237,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -311,7 +311,7 @@ document.addEventListener("DOMContentLoaded", () => {
     onDone: () => { $("teil5").hidden = false; b5.el.dispatchEvent(new Event("resize")); } });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welcher Block ist eine <strong>Eingabe</strong>?", options: [sm([["ask", "Wie alt bist du?"]]), sm([["say", "Hallo!", 2]]), sm([["join", "Hallo ", "Kai"]])], right: 0,
       miss: [null, "<em>sage</em> zeigt etwas – das ist eine Ausgabe.", "<em>verbinde</em> verarbeitet Texte."],
       why: "<em>frage … und warte</em> holt etwas von dir: Eingabe." },
@@ -325,6 +325,21 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Robo grüßt, bevor er fragt.", "<em>verbinde</em> fehlt.", "<em>Antwort</em> gehört in die Frage."], right: 0,
       miss: [null, "<em>verbinde</em> ist da – im Feld von <em>sage</em>.", "Die Frage ist ein Text. <em>Antwort</em> gehört in die Ausgabe."],
       why: "Die Ausgabe steht vor der Eingabe. Erst fragen, dann antworten!" },
+    { q: "Welcher Block ist eine <strong>Ausgabe</strong>?", options: [sm([["say", "Hallo!", 2]]), sm([["ask", "Wie heißt du?"]]), sm([["setvar", "Name", ["answer"]]])], right: 0,
+      miss: [null, "<em>frage</em> holt etwas von dir – das ist eine Eingabe.", "Hier wird nur gespeichert. Zu sehen ist noch nichts."],
+      why: "<em>sage</em> zeigt etwas auf dem Bildschirm: Ausgabe." },
+    { q: "Du tippst „Mia“ ein. Was sagt Robo?", html: sm(["flag", ["ask", "Wie heißt du?"], ["say", ["join", "Hallo ", ["answer"]], 2]]),
+      options: ["Hallo Mia", "Hallo Antwort", "Mia", "Hallo"], right: 0,
+      miss: [null, "Der runde Block <em>Antwort</em> liefert, was du getippt hast – nicht das Wort „Antwort“.", "<em>verbinde</em> hängt zwei Teile aneinander. Der erste Teil fehlt hier.", "<em>verbinde</em> hängt noch etwas an."],
+      why: "<em>verbinde</em> hängt „Hallo “ und deine Eingabe aneinander: Hallo Mia." },
+    { q: "Robo fragt erst nach dem Namen, dann nach dem Lieblingsessen. Wie merkt er sich den Namen?",
+      options: ["Direkt nach der ersten Frage: <em>setze Name auf Antwort</em>", "<em>Antwort</em> merkt sich beide Eingaben.", "Er nimmt zwei Antwort-Blöcke.", "Gar nicht – das geht in Scratch nicht."], right: 0,
+      miss: [null, "<em>Antwort</em> hat immer nur die letzte Eingabe.", "Alle Antwort-Blöcke liefern dasselbe: die letzte Eingabe.", "Doch – mit einer Variable."],
+      why: "Die zweite Frage überschreibt <em>Antwort</em>. Darum vorher in eine Variable speichern." },
+    { q: "In welcher Reihenfolge arbeitet ein Programm?",
+      options: ["Eingabe → Verarbeitung → Ausgabe", "Ausgabe → Eingabe → Verarbeitung", "Verarbeitung → Ausgabe → Eingabe", "Eingabe → Ausgabe → Verarbeitung"], right: 0,
+      miss: [null, "Was soll gezeigt werden, bevor etwas da ist?", "Womit soll gerechnet werden, bevor etwas eingegeben ist?", "Was gezeigt wird, muss vorher schon fertig verarbeitet sein."],
+      why: "EVA: Erst kommt etwas herein, dann wird es verarbeitet, dann wird das Ergebnis gezeigt." },
   ]);
 
   /* Plus · Verdoppler */

@@ -214,7 +214,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -309,12 +309,12 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wofür baust du einen eigenen Block?", options: ["Damit derselbe Code nur einmal dasteht.", "Damit das Programm bunter aussieht.", "Weil das Programm sonst nicht startet."], right: 0,
       miss: [null, "Rosa ist nur die Farbe – der Nutzen ist ein anderer.", "Das Quiz läuft auch ohne eigenen Block – nur ist der Code dann viel länger."],
       why: "Einmal definieren, oft benutzen, an einer Stelle ändern." },
     { q: "Was passiert bei diesem Block?", html: sm([["call", "prüfe Antwort"]]), options: ["Robo macht die Blöcke unter <em>Definiere prüfe Antwort</em>.", "Robo fragt nach einer Antwort.", "Nichts, es fehlt <em>Wenn ⚑ angeklickt wird</em>."], right: 0,
-      miss: [null, "Fragen tut <em>frage … und warte</em>. Dieser Block prüft nur.", "Er steht ja in einem Skript mit ⚑ – und springt dann in die Definition."],
+      miss: [null, "Fragen tut <em>frage … und warte</em>. Dieser Block prüft nur.", "Ein eigener Block braucht keinen eigenen Startblock. Er wird aus einem Skript heraus aufgerufen."],
       why: "Der rosa Block ruft die Teilmethode auf." },
     { q: "Ein Quiz hat 10 Fragen und den Block <em>prüfe Antwort</em>. Robo soll „Super!“ statt „Richtig!“ sagen. An wie vielen Stellen änderst du etwas?", options: ["an 1 Stelle", "an 10 Stellen", "an 11 Stellen"], right: 0,
       miss: [null, "Das wäre ohne eigenen Block so.", "Die Aufrufe bleiben gleich – nur die Definition ändert sich."],
@@ -322,6 +322,22 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Robo sagt bei „4 · 5 = 20“ „Leider falsch.“. Was fehlt wahrscheinlich?", options: ["<em>setze Lösung auf 20</em> vor der Frage", "ein zweiter Hut <em>Definiere prüfe Antwort</em>", "<em>ändere Punkte um 1</em>"], right: 0,
       miss: [null, "Ein Block braucht nur eine Definition.", "Die Punkte erklären nicht, warum „falsch“ kommt."],
       why: "Ohne neue Lösung vergleicht Robo mit der alten." },
+    { q: "Wo stehen die Blöcke, die ein eigener Block ausführt?",
+      options: ["unter dem Hut <em>Definiere …</em>", "im rosa Aufruf-Block selbst", "unter <em>Wenn ⚑ angeklickt wird</em>", "in der Blockpalette"], right: 0,
+      miss: [null, "Der rosa Block ruft nur auf. Was passiert, steht woanders.", "Dort steht der Aufruf, nicht der Inhalt.", "In der Palette liegt nur der Block zum Herausziehen."],
+      why: "Unter <em>Definiere prüfe Antwort</em> steht, was der Block tut." },
+    { q: "Ein Skript ruft <em>prüfe Antwort</em> 3-mal auf. Wie oft laufen die Blöcke der Definition?",
+      options: ["3-mal", "1-mal", "0-mal", "immer weiter"], right: 0,
+      miss: [null, "Definiert wird einmal – aber jeder Aufruf führt sie aus.", "Jeder Aufruf startet die Definition.", "Nach jedem Aufruf geht es im Skript weiter."],
+      why: "Jeder Aufruf führt die Definition einmal aus: 3 Aufrufe, 3-mal." },
+    { q: "Welcher Name passt am besten für einen eigenen Block?",
+      options: ["zeichne Quadrat", "Block 1", "mach was", "xyz"], right: 0,
+      miss: [null, "Bei „Block 1“ weiß niemand, was er tut.", "Was genau? Der Name soll es sagen.", "Bei „xyz“ weiß niemand, was er tut."],
+      why: "Ein guter Name sagt, was der Block tut – dann liest sich das Skript wie ein Plan." },
+    { q: "Wo legst du in Scratch einen neuen eigenen Block an?",
+      options: ["bei <em>Meine Blöcke</em>", "bei <em>Steuerung</em>", "bei <em>Aussehen</em>", "bei <em>Klang</em>"], right: 0,
+      miss: [null, "Dort gibt es Schleifen und falls, aber keine eigenen Blöcke.", "Dort geht es um Kostüme und Sprechblasen.", "Dort geht es um Töne."],
+      why: "Unter <em>Meine Blöcke</em> gibt es den Knopf <em>Neuer Block</em>." },
   ]);
 
   /* Plus · sage Ergebnis */

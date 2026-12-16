@@ -237,7 +237,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -342,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wahr oder falsch?", html: sm([["gt", 5, 5]]), options: ["falsch", "wahr"], right: 0,
       miss: [null, "5 ist gleich 5 – aber nicht größer."],
       why: "Die Grenze selbst ist bei &gt; falsch." },
@@ -354,8 +354,23 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Grenze, eins darunter, eins darüber." },
     { q: "Du tippst 50. Was sagt Robo?", html: sm([["ifelse", ["gt", ["answer"], 50], [["say", "Zu groß!", 2]], [["ifelse", ["lt", ["answer"], 50], [["say", "Zu klein!", 2]], [["say", "Treffer!", 2]]]]]]),
       options: ["Treffer!", "Zu groß!", "Zu klein!"], right: 0,
-      miss: [null, "50 &gt; 50 ist falsch – Robo geht in den sonst-Weg.", "Auch 50 &lt; 50 ist falsch. Es bleibt der letzte Weg."],
+      miss: [null, "50 &gt; 50 ist falsch – Robo geht in den sonst-Weg.", "Auch 50 &lt; 50 ist falsch. Schau, welcher Weg dann noch übrig ist."],
       why: "Beide Vergleiche sind falsch. Übrig bleibt: Treffer!" },
+    { q: "Wahr oder falsch?", html: sm([["lt", 3, 10]]), options: ["wahr", "falsch", "kommt darauf an"], right: 0,
+      miss: [null, "Lies vor: 3 ist kleiner als 10. Stimmt das?", "Hier stehen feste Zahlen. Die Antwort steht fest."],
+      why: "3 ist kleiner als 10: wahr." },
+    { q: "Kai prüft „ab 12“ mit <em>Antwort &gt; 12</em>. Bei welcher Eingabe merkt er den Fehler?",
+      options: ["12", "13", "20", "5"], right: 0,
+      miss: [null, "Bei 13 stimmt alles: Zutritt.", "Bei 20 stimmt alles: Zutritt.", "Bei 5 stimmt alles: zu jung."],
+      why: "Ein 12-Jähriger darf rein. Aber 12 &gt; 12 ist falsch – er wird abgewiesen. Der Fehler sitzt genau an der Grenze." },
+    { q: "Was bedeutet das = in <em>Antwort = 7</em>?",
+      options: ["eine Frage: Ist die Antwort 7? (wahr/falsch)", "Antwort wird auf 7 gesetzt.", "Antwort plus 7", "Robo sagt 7."], right: 0,
+      miss: [null, "Setzen macht <em>setze … auf</em>. Der grüne Block vergleicht nur.", "Plus ist ein anderer Block.", "Der Block zeigt nichts an."],
+      why: "Der grüne Sechseck-Block vergleicht. Er liefert wahr oder falsch." },
+    { q: "In der Testtabelle steht: erwartet „Zutritt“, tatsächlich „Zu jung“. Was heißt das?",
+      options: ["Das Programm hat einen Fehler.", "Der Test ist bestanden.", "Die Eingabe war falsch.", "Der Test ist unwichtig."], right: 0,
+      miss: [null, "Bestanden ist ein Test nur, wenn erwartet und tatsächlich gleich sind.", "Die Eingabe hat der Tester mit Absicht gewählt.", "Genau so findet man Fehler."],
+      why: "Erwartet und tatsächlich sind verschieden – das Programm macht etwas anderes als geplant." },
   ]);
 
   /* Plus · Wer ist älter? */

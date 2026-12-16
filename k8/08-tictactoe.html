@@ -212,7 +212,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz } = window.Kurs;
+  const { pick, quiz, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -306,7 +306,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }, ok: "✔ ⚑ räumt das Feld auf – und X fängt an." }, BUEHNE));
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Warum heißen die Kostüme genau X und O?", options: ["Damit <em>wechsle zu Kostüm (Spieler)</em> das richtige Kostüm findet.", "Weil Scratch keine anderen Namen erlaubt.", "Damit sie schöner aussehen."], right: 0,
       miss: [null, "Scratch erlaubt fast jeden Namen – aber das Skript braucht genau diese.", "Wie sie aussehen, bestimmt die Zeichnung, nicht der Name."],
       why: "Der Wert von <em>Spieler</em> (X oder O) ist der Name des Kostüms." },
@@ -318,8 +318,24 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Alle neun Felder lesen und ändern dieselbe Variable." },
     { q: "Was passiert beim ersten Antippen eines leeren Feldes, wenn X dran ist?", html: sm([["click"], ["costumeto", ["var", "Spieler"]], ["ifelse", ["eq", ["var", "Spieler"], "X"], [["setvar", "Spieler", "O"]], [["setvar", "Spieler", "X"]]]]),
       options: ["Das Feld zeigt X, dann ist O dran.", "Das Feld zeigt O, dann ist X dran.", "Das Feld bleibt leer."], right: 0,
-      miss: [null, "Erst wird das Kostüm gewechselt – da ist <em>Spieler</em> noch X.", "<em>wechsle zu Kostüm (Spieler)</em> setzt das Zeichen."],
+      miss: [null, "Schau, was zuerst passiert: Kostüm wechseln oder Spieler wechseln?", "<em>wechsle zu Kostüm (Spieler)</em> setzt das Zeichen."],
       why: "Erst das Zeichen, dann der Wechsel." },
+    { q: "Welches Kostüm braucht jedes Feld am Anfang?",
+      options: ["leer", "X", "O", "gar keins"], right: 0,
+      miss: [null, "Dann wäre schon vor dem ersten Zug alles voll mit X.", "Dann wäre schon vor dem ersten Zug alles voll mit O.", "Jede Figur hat immer ein Kostüm."],
+      why: "Am Anfang ist jedes Feld leer – erst ein Zug setzt X oder O." },
+    { q: "Was muss beim Klick auf ⚑ (neues Spiel) passieren?",
+      options: ["Alle Felder wechseln zu Kostüm leer, und X ist dran.", "Nur das erste Feld wird leer.", "Nichts – das Brett bleibt, wie es war.", "Alle Felder zeigen X."], right: 0,
+      miss: [null, "Dann bleiben die Zeichen auf den anderen acht Feldern stehen.", "Dann geht das neue Spiel mit dem alten Brett weiter.", "Dann wären alle Felder schon besetzt."],
+      why: "Neues Spiel = alle Startwerte: leere Felder, Spieler = X." },
+    { q: "Aus wie vielen Figuren besteht das Brett?", options: ["9", "1", "3", "8"], right: 0,
+      miss: [null, "Ein einzelnes Bild kann nicht auf jedes Feld einzeln reagieren.", "3 ist nur eine Reihe.", "Zähl die Felder: 3 Reihen mit je 3."],
+      why: "Jedes Feld ist eine eigene Figur: 3 × 3 = 9." },
+    { q: "<em>Spieler</em> ist O. Welchen Wert hat <em>Spieler</em> danach?",
+      html: sm([["ifelse", ["eq", ["var", "Spieler"], "X"], [["setvar", "Spieler", "O"]], [["setvar", "Spieler", "X"]]]]),
+      options: ["X", "O", "leer", "XO"], right: 0,
+      miss: [null, "Spieler = X ist falsch. Welcher Weg läuft dann?", "Beide Wege setzen ein Zeichen.", "Es wird nichts aneinandergehängt."],
+      why: "O = X ist falsch → der sonst-Weg läuft: Spieler wird X. So wechseln sich die beiden ab." },
   ]);
 
   /* Plus · Wer ist dran? */
