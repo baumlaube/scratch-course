@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-05-wiederhole-bis" data-langs="de"></script>
-<script src="../assets/kurs.js?v=2bc282a7a6"></script>
+<script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -237,7 +237,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -349,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Kurz-Check */
   const NSD_Q = `<div class="nsd" aria-label="Struktogramm: wiederhole bis Rand berührt: gehe 10 Schritte, drehe dich um 15 Grad.">
     <div class="nsd-loop"><div class="nsd-head">wiederhole bis Rand berührt</div><div class="nsd-body"><div class="nsd-row">gehe 10 Schritte</div><div class="nsd-row">drehe dich um 15°</div></div></div></div>`;
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wann nimmst du <em>wiederhole bis</em> statt <em>wiederhole 10 mal</em>?",
       options: ["wenn ich nicht weiß, wie oft – aber wann Schluss ist", "wenn ich genau weiß, wie oft", "wenn es nie aufhören soll"], right: 0,
       miss: [null, "Dann passt <em>wiederhole 10 mal</em> mit der richtigen Zahl.", "Dafür gibt es <em>wiederhole fortlaufend</em>."],
@@ -371,6 +371,30 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Im Kopf der Schleife steht eine Bedingung („bis Rand berührt“), keine Zahl.",
         "Im Struktogramm stehen <strong>beide</strong> Blöcke in der Schleife. Hier steht <em>drehe dich</em> darunter."],
       why: "Kopf: „wiederhole bis Rand berührt“. Darin: gehe und drehe dich." },
+    { q: "Wann fragt Robo bei <em>wiederhole bis</em> die Bedingung?",
+      options: ["vor jeder Runde", "nur einmal ganz am Anfang", "nur einmal ganz am Ende", "nie, er zählt die Runden"], right: 0,
+      miss: [null, "Dann wüsste Robo später nie, dass er angekommen ist.",
+        "Dann liefe die Schleife mindestens einmal, auch wenn sie schon fertig ist.",
+        "Bei <em>wiederhole bis</em> gibt es keine Rundenzahl."],
+      why: "Vor jeder Runde fragt Robo: Ist die Bedingung schon wahr? Wenn ja, ist Schluss." },
+    { q: "Robo steht weit weg von der Wand. Was passiert?",
+      html: sm(["flag", ["until", ["color", "rot"], [["move", 10]]], ["say", "Angekommen!", 2]]),
+      options: ["Er läuft bis zur roten Wand und sagt dann „Angekommen!“.", "Er sagt sofort „Angekommen!“.", "Er läuft 10 Schritte und bleibt stehen.", "Er läuft durch die Wand weiter."], right: 0,
+      miss: [null, "Am Anfang berührt Robo noch kein Rot. Die Bedingung ist falsch – die Schleife läuft.",
+        "Die 10 ist die Schrittweite pro Runde, keine Rundenzahl.",
+        "An der Wand wird die Bedingung wahr. Dann hört die Schleife auf."],
+      why: "Runde für Runde 10 Schritte, bis Rot berührt wird. Danach läuft der Block unter der Schleife." },
+    { q: "Welcher Block wartet, bis etwas passiert – ohne dass Robo sich bewegt?",
+      options: ["warte bis …", "wiederhole 10 mal", "gehe 10 er Schritt", "drehe dich ↻ um 15 Grad"], right: 0,
+      miss: [null, "Diese Schleife zählt Runden. Sie wartet auf nichts.",
+        "Robo bewegt sich dabei.", "Robo dreht sich dabei."],
+      why: "<em>warte bis</em> hält das Skript an, bis die Bedingung wahr ist. Erst dann geht es weiter." },
+    { q: "Robo soll laufen, bis er den Stern berührt. Welche Schleife passt am besten?",
+      options: ["wiederhole bis wird Stern berührt?", "wiederhole 10 mal", "wiederhole fortlaufend", "gar keine Schleife"], right: 0,
+      miss: [null, "Du weißt nicht, ob genau 10 Runden passen. Vielleicht ist der Stern näher oder weiter weg.",
+        "Diese Schleife hört nie auf – auch nicht am Stern.",
+        "Ohne Schleife macht Robo nur einen Schritt."],
+      why: "Du weißt nicht, wie oft – aber wann Schluss ist: wenn der Stern berührt wird." },
   ]);
 
   /* Freiwillig */

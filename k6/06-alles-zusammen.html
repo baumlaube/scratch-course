@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-06-alles-zusammen" data-langs="de"></script>
-<script src="../assets/kurs.js?v=2bc282a7a6"></script>
+<script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -222,7 +222,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -378,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Drei Schachteln: Schleife – falls – Schleife. Robo hüpft nur auf den Trampolinen." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Robo steht <strong>nicht</strong> auf Grün. Wie oft dreht er sich?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
       options: ["0-mal", "4-mal", "1-mal"], right: 0,
       miss: [null, "Die Schleife steckt im falls. Die Bedingung ist falsch – also wird die ganze Schleife übersprungen.",
@@ -386,7 +386,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Die Bedingung ist falsch. Die Schleife im falls läuft gar nicht." },
     { q: "Wie oft fragt Robo: <em>Wird der Rand berührt?</em>", html: sm([["repeat", 10, [["move", 10], ["if", ["touch", "rand"], [["right", 180]]]]]]),
       options: ["10-mal", "1-mal", "nur, wenn er am Rand ist"], right: 0,
-      miss: [null, "Das falls steckt in der Schleife. Es läuft in jeder der 10 Runden.",
+      miss: [null, "Das falls steckt in der Schleife. Wie oft läuft die Schleife?",
         "Robo <strong>fragt</strong> in jeder Runde. Am Rand ist nur die <strong>Antwort</strong> ja."],
       why: "Das falls steckt in der Schleife: 10 Runden, 10 Fragen." },
     { q: "Was heißt <strong>Schachtelung</strong>?",
@@ -398,6 +398,32 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Das Tempo kommt von <em>ändere x um 5</em>. Die Schleife sorgt dafür, dass immer wieder gefragt wird.",
         "Ein falls darf auch allein stehen – dann fragt Robo aber nur einmal."],
       why: "Ohne Schleife fragt Robo nur ganz am Anfang. In der Schleife fragt er immer wieder." },
+    { q: "Was steckt worin?", html: sm(["flag", ["forever", [["if", ["keypressed", "rechts"], [["changex", 5]]]]]]),
+      options: ["Das falls steckt in der Schleife.", "Die Schleife steckt im falls.", "Schleife und falls stehen untereinander.", "Nichts steckt in etwas anderem."], right: 0,
+      miss: [null, "Schau, welcher Block außen ist: Er hat den anderen im Bauch.",
+        "Untereinander hieße: eins nach dem anderen. Hier steckt ein Block im C des anderen.",
+        "Schau genau: Ein Block sitzt im C eines anderen."],
+      why: "Außen: <em>wiederhole fortlaufend</em>. Darin: das falls. Darin: <em>ändere x um 5</em>." },
+    { q: "Robo steht <strong>auf</strong> Grün. Wie oft dreht er sich?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
+      options: ["0-mal", "1-mal", "4-mal", "90-mal"], right: 2,
+      miss: ["Robo steht auf Grün. Die Bedingung ist also wahr.", "Im falls steckt eine Schleife. Sie läuft mehr als eine Runde.", null,
+        "90 ist der Winkel, nicht die Zahl der Drehungen."],
+      why: "Die Bedingung ist wahr. Dann läuft die Schleife im falls: 4 Runden, 4 Drehungen." },
+    { q: "Robo läuft über drei Felder: trocken, blau, trocken. Was sagt er der Reihe nach?",
+      html: sm(["flag", ["repeat", 3, [["ifelse", ["color", "blau"], [["say", "Platsch!", 1]], [["say", "Trocken!", 1]]], ["move", 50]]]]),
+      options: ["Trocken!, Platsch!, Trocken!", "Platsch!, Platsch!, Platsch!", "nur einmal Trocken!", "Trocken!, Trocken!, Trocken!"], right: 0,
+      miss: [null, "Auf trockenen Feldern ist die Bedingung falsch. Dann läuft der sonst-Weg.",
+        "Das falls steckt in der Schleife. Robo fragt in jeder Runde neu.",
+        "Auf dem blauen Feld ist die Bedingung wahr. Dann läuft der obere Weg."],
+      why: "In jeder Runde fragt Robo neu: trocken → sonst, blau → dann, trocken → sonst." },
+    { q: "Welches Skript passt zu diesem Struktogramm?",
+      html: `<div class="nsd" aria-label="Struktogramm: wiederhole fortlaufend: Verzweigung Rand berührt? wahr: drehe dich um 180 Grad, falsch: nichts. Danach gehe 10 Schritte."><div class="nsd-loop"><div class="nsd-head">wiederhole fortlaufend</div><div class="nsd-body"><div class="nsd-if"><div class="nsd-cond"><span class="nsd-q">Rand berührt?</span><span class="nsd-w">wahr</span><span class="nsd-f">falsch</span></div><div class="nsd-cols"><div class="nsd-col"><div class="nsd-row">drehe dich um 180°</div></div><div class="nsd-col"><div class="nsd-row nsd-leer">–</div></div></div></div><div class="nsd-row">gehe 10 Schritte</div></div></div></div>`,
+      options: [sm([["forever", [["if", ["touch", "rand"], [["right", 180]]], ["move", 10]]]]),
+        sm([["if", ["touch", "rand"], [["forever", [["right", 180], ["move", 10]]]]]]),
+        sm([["forever", [["right", 180], ["move", 10]]]])], right: 0,
+      miss: [null, "Hier steckt die Schleife im falls. Im Struktogramm ist die Schleife außen.",
+        "Hier fehlt die Verzweigung: Robo dreht sich in jeder Runde, auch ohne Rand."],
+      why: "Außen die Schleife, darin die Verzweigung und darunter <em>gehe 10 Schritte</em>." },
   ]);
 
   /* Freiwillig */

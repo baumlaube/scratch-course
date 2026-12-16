@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-04-falls-sonst" data-langs="de"></script>
-<script src="../assets/kurs.js?v=2bc282a7a6"></script>
+<script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -271,7 +271,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -395,7 +395,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const NSD_Q = `<div class="nsd" aria-label="Struktogramm: Verzweigung: Taste Leertaste gedrückt? Wenn wahr: ändere y um 10. Wenn falsch: ändere y um minus 5.">
     <div class="nsd-if"><div class="nsd-cond"><span class="nsd-q">Leertaste gedrückt?</span><span class="nsd-w">wahr</span><span class="nsd-f">falsch</span></div>
     <div class="nsd-cols"><div class="nsd-col"><div class="nsd-row">ändere y um 10</div></div><div class="nsd-col"><div class="nsd-row">ändere y um −5</div></div></div></div></div>`;
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Robo kommt an ein <em>falls … , dann … sonst</em>. Wie viele der beiden Wege laufen?",
       options: ["genau einer", "beide", "manchmal keiner"], right: 0,
       miss: [null, "Robo prüft die Bedingung einmal. Wahr: oben. Falsch: unten. Nie beides.",
@@ -419,6 +419,28 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Robo steht auf Rot – das erste falls ist <strong>wahr</strong>. Er springt also nach Grün.",
         "Robo prüft jedes falls. Nach dem Sprung ist er auf Grün – das zweite falls ist wahr."],
       why: "Zwei falls sind zwei Fragen. Nach dem ersten Sprung ist auch die zweite Antwort ja. Mit <em>falls … sonst</em> wäre das nicht passiert." },
+    { q: "Robo steht <strong>nicht</strong> am Rand. Was sagt er?", html: sm([["ifelse", ["touch", "rand"], [["say", "Stopp!", 2]], [["say", "Weiter!", 2]]]]),
+      options: ["„Weiter!“", "„Stopp!“", "„Stopp!“ und „Weiter!“", "gar nichts"], right: 0,
+      miss: [null, "Dieser Weg läuft nur, wenn die Bedingung wahr ist.", "Robo nimmt nur einen Weg.",
+        "Bei <em>falls … sonst</em> läuft immer einer der beiden Wege."],
+      why: "Nicht am Rand: Die Bedingung ist falsch. Dann läuft der Weg bei <em>sonst</em>." },
+    { q: "Wann brauchst du <em>falls … sonst</em> statt <em>falls … dann</em>?",
+      options: ["wenn auch bei „falsch“ etwas passieren soll", "wenn etwas wiederholt werden soll", "wenn das Skript starten soll", "wenn gar keine Bedingung nötig ist"], right: 0,
+      miss: [null, "Fürs Wiederholen gibt es Schleifen.", "Dafür gibt es Startblöcke.",
+        "Beide falls-Blöcke brauchen eine Bedingung."],
+      why: "<em>falls … dann</em> hat nur einen Weg. <em>falls … sonst</em> hat einen zweiten Weg für „falsch“." },
+    { q: "Robo läuft über Pfützen (blau). Was sagt er auf einem trockenen Feld?",
+      html: sm([["ifelse", ["color", "blau"], [["say", "Platsch!", 1]], [["say", "Trocken!", 1]]]]),
+      options: ["„Trocken!“", "„Platsch!“", "beides nacheinander", "nichts"], right: 0,
+      miss: [null, "Auf einem trockenen Feld berührt Robo kein Blau. Die Bedingung ist falsch.",
+        "Robo nimmt nur einen Weg.", "Bei <em>falls … sonst</em> läuft immer einer der beiden Wege."],
+      why: "Kein Blau → Bedingung falsch → der sonst-Weg läuft: „Trocken!“." },
+    { q: "Elif hat bei falls … sonst die beiden Wege vertauscht. Was passiert?",
+      html: sm([["ifelse", ["color", "blau"], [["say", "Trocken!", 1]], [["say", "Platsch!", 1]]]]),
+      options: ["Robo sagt immer das Falsche: „Trocken!“ in der Pfütze.", "Robo merkt es und sagt es trotzdem richtig.", "Robo sagt gar nichts mehr.", "Robo sagt beides."], right: 0,
+      miss: [null, "Robo denkt nicht mit. Er führt genau aus, was im Skript steht.",
+        "Beide Wege haben einen sage-Block. Einer läuft immer.", "Robo nimmt nur einen Weg."],
+      why: "Bei wahr läuft der obere Weg. Hier steht oben „Trocken!“ – also sagt Robo es ausgerechnet in der Pfütze." },
   ]);
 
   /* Freiwillig · Robo fliegt */

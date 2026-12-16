@@ -195,6 +195,7 @@
     });
     if (pool.length < 8 && window.__fehler) window.__fehler.push(`Kurz-Check: nur ${pool.length} Fragen im Pool (mind. 8)`);
     el.classList.add("quiz", "kurz-check");
+    el.kurzCheck = { pool, stand: () => st };   // für den Registertest
 
     function neueRunde(scroll) {
       let ids;

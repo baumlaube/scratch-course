@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-07-projekt-fangspiel" data-langs="de"></script>
-<script src="../assets/kurs.js?v=2bc282a7a6"></script>
+<script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -233,7 +233,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -352,7 +352,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Robo schaut jetzt immer dorthin, wohin er fliegt." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Robo soll nach <strong>unten</strong> fliegen. Was gehört in <em>falls Taste Pfeil nach unten gedrückt?</em>",
       options: [sm([["changey", -5]]), sm([["changey", 5]]), sm([["changex", -5]])], right: 0,
       miss: [null, "+5 bei y heißt: nach oben.", "x ist links und rechts. Hoch und runter ist y."],
@@ -360,7 +360,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Du drückst <strong>keine</strong> Taste. Was macht Robo?",
       html: sm(["flag", ["forever", [["ifelse", ["keypressed", "rechts"], [["changex", 5]], [["changex", -5]]]]]]),
       options: ["Er fliegt nach links.", "Er bleibt stehen.", "Er fliegt nach rechts."], right: 0,
-      miss: [null, "Ohne Taste ist die Bedingung falsch – dann läuft der sonst-Weg: ändere x um −5.", "Nach rechts geht es nur bei gedrückter Taste."],
+      miss: [null, "Ohne Taste ist die Bedingung falsch. Schau, was dann im sonst-Weg steht.", "Nach rechts geht es nur bei gedrückter Taste."],
       why: "Ohne Taste läuft immer der sonst-Weg. Darum passt <em>falls … sonst</em> nicht für die Steuerung." },
     { q: "Lena drückt ▶, aber Robo bewegt sich nicht. Warum?",
       html: sm(["flag", ["if", ["keypressed", "rechts"], [["changex", 5]]], ["forever", []]]),
@@ -368,8 +368,30 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Die Taste ist in Ordnung. Schau, <strong>wo</strong> das falls steht.", "Auch 5 Schritte sieht man – wenn sie immer wieder passieren. Hier passieren sie nie."],
       why: "Das falls steht vor der Schleife. Es muss <strong>in</strong> die Spielschleife." },
     { q: "Wie viele <em>falls</em> brauchst du für vier Pfeiltasten?", options: ["4", "1", "2"], right: 0,
-      miss: [null, "Ein falls stellt eine Frage. Für vier Tasten brauchst du vier Fragen.", "Mit zwei Fragen kannst du nur zwei Tasten abfragen."],
+      miss: [null, "Ein falls stellt eine Frage. Wie viele Tasten willst du abfragen?", "Mit zwei Fragen kannst du nur zwei Tasten abfragen."],
       why: "Für jede Taste eine eigene Frage: 4-mal <em>falls</em>." },
+    { q: "Robo soll nach <strong>rechts</strong> fliegen. Was gehört in <em>falls Taste Pfeil nach rechts gedrückt?</em>",
+      options: [sm([["changex", 5]]), sm([["changex", -5]]), sm([["changey", 5]])], right: 0,
+      miss: [null, "Minus bei x heißt: nach links.", "y ist oben und unten. Links und rechts ist x."],
+      why: "Rechts heißt: x wird größer. Also <em>ändere x um 5</em>." },
+    { q: "Du hältst ▶ und ▲ <strong>gleichzeitig</strong> gedrückt. Robo fliegt schräg nach rechts oben. Warum?",
+      options: ["Beide falls sind wahr – beide Blöcke laufen in jeder Runde.", "Scratch hat einen eigenen Block für schräg.", "Nur das erste falls läuft.", "Robo sucht sich die Richtung selbst aus."], right: 0,
+      miss: [null, "Einen Schräg-Block gibt es nicht. Es passiert etwas mit den beiden falls.",
+        "Robo prüft jedes falls. Keines wird übersprungen, nur weil ein anderes wahr war.",
+        "Robo sucht sich nichts aus. Er führt genau aus, was im Skript steht."],
+      why: "In jeder Runde fragt Robo beide Tasten. Ist beides wahr, ändert er x <strong>und</strong> y." },
+    { q: "Du hältst ▶ gedrückt. Was macht Robo?", html: sm(["flag", ["forever", [["if", ["keypressed", "rechts"], [["changex", 5]]]]]]),
+      options: ["Er fliegt immer weiter nach rechts.", "Er macht genau einen Schritt nach rechts.", "Er fliegt nach links.", "Nichts."], right: 0,
+      miss: [null, "Das falls steckt in der Schleife. Robo fragt immer wieder – und die Taste ist immer noch gedrückt.",
+        "Plus bei x heißt: nach rechts.", "Die Taste ist gedrückt. Die Bedingung ist wahr."],
+      why: "In jeder Runde ist die Taste noch gedrückt: Robo rückt immer wieder 5 nach rechts." },
+    { q: "Kai drückt ▲, aber Robo fliegt nach <strong>unten</strong>. Was ist falsch?",
+      html: sm(["flag", ["forever", [["if", ["keypressed", "oben"], [["changey", -5]]]]]]),
+      options: ["Im falls steht −5 statt 5.", "Im falls steht die falsche Taste.", "Die Schleife fehlt.", "Es müsste x statt y sein."], right: 0,
+      miss: [null, "Die Taste stimmt: Pfeil nach oben. Schau auf die Zahl.",
+        "Die Schleife ist da: <em>wiederhole fortlaufend</em>.",
+        "Hoch und runter ist y – das stimmt schon. Schau auf die Zahl."],
+      why: "Nach oben heißt: y wird größer. Mit −5 wird y kleiner – Robo fliegt nach unten." },
   ]);
 
   /* Freiwillig */

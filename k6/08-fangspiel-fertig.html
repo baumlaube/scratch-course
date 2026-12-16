@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-08-fangspiel-fertig" data-langs="de"></script>
-<script src="../assets/kurs.js?v=2bc282a7a6"></script>
+<script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -241,7 +241,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -369,7 +369,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Turbo! Ein falls … sonst im falls in der Schleife – drei Schachteln." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was macht <em>stoppe alles</em>?", options: ["Es hält das ganze Programm an.", "Es hält nur Robo kurz an.", "Es startet das Spiel neu."], right: 0,
       miss: [null, "Kurz anhalten wäre <em>warte</em>. <em>stoppe alles</em> beendet alle Skripte.", "Neu starten musst du selbst mit ⚑."],
       why: "<em>stoppe alles</em> beendet alle Skripte – das Spiel ist aus." },
@@ -386,6 +386,30 @@ document.addEventListener("DOMContentLoaded", () => {
       options: [sm([["until", ["color", "gruen"], []]]), sm([["forever", []]]), sm([["repeat", 100, []]])], right: 0,
       miss: [null, "<em>wiederhole fortlaufend</em> hört nie von selbst auf.", "Nach 100 Runden (gut 3 Sekunden) wäre das Spiel vorbei – egal, wo Robo ist."],
       why: "<em>wiederhole bis</em> läuft, bis die Bedingung wahr ist: bis Robo im Ziel ist." },
+    { q: "Robo berührt den Meteor. Was passiert?",
+      html: sm(["flag", ["forever", [["if", ["touch", "Meteor"], [["saynow", "Game over!"], ["stop", "alles"]]]]]]),
+      options: ["Robo sagt „Game over!“ und das Spiel ist aus.", "Robo sagt „Game over!“, und das Spiel läuft weiter.", "Robo fliegt durch, nichts passiert.", "Das Spiel startet neu."], right: 0,
+      miss: [null, "Unter <em>sage</em> steht noch ein Block. Was macht er?",
+        "Robo fragt in jeder Runde nach dem Meteor. Bei Berührung ist die Antwort ja.",
+        "Neu starten musst du selbst mit ⚑."],
+      why: "Die Bedingung ist wahr: Robo sagt „Game over!“, dann beendet <em>stoppe alles</em> das Spiel." },
+    { q: "Warum steht <em>sage Gewonnen!</em> <strong>unter</strong> der Spielschleife und nicht darin?",
+      options: ["Damit es erst kommt, wenn die Schleife fertig ist – also am Ziel.", "Weil sage-Blöcke nie in Schleifen dürfen.", "Damit Robo es in jeder Runde sagt.", "Das ist egal, beides geht gleich."], right: 0,
+      miss: [null, "sage-Blöcke dürfen in Schleifen stehen. Dann laufen sie aber in jeder Runde.",
+        "Dann stünde es <strong>in</strong> der Schleife. Robo würde dauernd „Gewonnen!“ sagen.",
+        "Nein: In der Schleife käme es in jeder Runde, darunter nur einmal."],
+      why: "Was unter der Schleife steht, läuft einmal, wenn die Schleife aufhört – hier: wenn Robo im Ziel ist." },
+    { q: "Welche Schleife hört <strong>nie</strong> von selbst auf?",
+      options: ["wiederhole fortlaufend", "wiederhole bis …", "wiederhole 10 mal", "Alle hören von selbst auf."], right: 0,
+      miss: [null, "Diese Schleife hört auf, sobald die Bedingung wahr ist.",
+        "Diese Schleife hört nach 10 Runden auf.", "Eine der drei läuft endlos, bis jemand stoppt."],
+      why: "<em>wiederhole fortlaufend</em> läuft, bis <em>stoppe alles</em> kommt oder jemand auf Stopp klickt." },
+    { q: "Robo soll schneller fliegen. Was änderst du?", html: sm(["flag", ["forever", [["if", ["keypressed", "rechts"], [["changex", 5]]]]]]),
+      options: ["ändere x um 5 → ändere x um 10", "wiederhole fortlaufend → wiederhole 10 mal", "einen warte-Block in die Schleife setzen", "den Startblock tauschen"], right: 0,
+      miss: [null, "Dann fliegt Robo nicht schneller – das Spiel hört nur nach 10 Runden auf.",
+        "<em>warte</em> macht Robo langsamer, nicht schneller.",
+        "Der Startblock sagt nur, wann es losgeht."],
+      why: "Pro Runde rückt Robo um die Zahl im Block. Größere Zahl → größere Sprünge → schneller." },
   ]);
 
   /* Freiwillig · Wände */

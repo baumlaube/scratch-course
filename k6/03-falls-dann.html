@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k6-03-falls-dann" data-langs="de"></script>
-<script src="../assets/kurs.js?v=2bc282a7a6"></script>
+<script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -265,7 +265,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -365,7 +365,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const NSD_Q = `<div class="nsd" aria-label="Struktogramm: Verzweigung: Taste Leertaste gedrückt? Wenn wahr: sage Hallo. Wenn falsch: nichts.">
     <div class="nsd-if"><div class="nsd-cond"><span class="nsd-q">Leertaste gedrückt?</span><span class="nsd-w">wahr</span><span class="nsd-f">falsch</span></div>
     <div class="nsd-cols"><div class="nsd-col"><div class="nsd-row">sage „Hallo!“</div></div><div class="nsd-col"><div class="nsd-row nsd-leer">–</div></div></div></div></div>`;
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was gehört in das Sechseck-Feld von <em>falls … , dann</em>?",
       options: ["eine Ja-Nein-Frage (Bedingung)", "eine Zahl", "ein Bewegungsblock", "ein Startblock"], right: 0,
       miss: [null, "Zahlen kommen in die runden Felder, z. B. bei <em>gehe 10 er Schritt</em>.",
@@ -382,13 +382,38 @@ document.addEventListener("DOMContentLoaded", () => {
         + `<figure>${sm(["flag", ["repeat", 40, [["move", 10], ["if", ["touch", "rand"], [["right", 180]]]]]])}<figcaption>Skript B</figcaption></figure></div>`,
       options: ["Skript A", "Skript B", "bei beiden"], right: 1,
       miss: ["Bei A steht das falls <strong>unter</strong> der Schleife. Robo fragt nur einmal, ganz am Ende.", null,
-        "Schau genau, wo das falls steht: Nur bei B ist es in der Schleife."],
+        "Schau genau, wo das falls jeweils steht: in der Schleife oder darunter?"],
       why: "Nur bei B steht das falls in der Schleife. Dann fragt Robo in jeder Runde." },
     { q: "Welches Skript passt zu diesem Struktogramm?", html: NSD_Q,
       options: [sm([["if", ["keypressed", "leertaste"], [["say", "Hallo!", 2]]]]), sm([["say", "Hallo!", 2], ["if", ["keypressed", "leertaste"], []]]), sm([["repeat", 10, [["say", "Hallo!", 2]]]])], right: 0,
       miss: [null, "Hier sagt Robo „Hallo!“ immer – auch ohne Leertaste. Im Struktogramm steht „sage“ unter <strong>wahr</strong>.",
         "Das ist eine Schleife. Im Struktogramm steht ein Dreieck – das ist eine Entscheidung."],
       why: "Das Dreieck ist die Entscheidung. Unter <strong>wahr</strong> steht „sage Hallo!“ – das kommt in das falls." },
+    { q: "Die Bedingung im falls ist <strong>falsch</strong>. Was passiert mit den Blöcken im falls?",
+      options: ["Sie werden übersprungen.", "Sie laufen trotzdem einmal.", "Das ganze Skript stoppt.", "Sie laufen rückwärts."], right: 0,
+      miss: [null, "Bei falsch läuft nichts, was im falls steht.",
+        "Das Skript stoppt nicht. Es geht mit dem Block <strong>unter</strong> dem falls weiter.",
+        "Rückwärts gibt es in Scratch nicht."],
+      why: "Bei falsch springt Scratch über das falls hinweg und macht darunter weiter." },
+    { q: "Welcher Block ist eine Bedingung (ein Sechseck)?",
+      options: ["wird Rand berührt?", "gehe 10 er Schritt", "wiederhole 10 mal", "Wenn ⚑ angeklickt wird"], right: 0,
+      miss: [null, "Das ist ein Befehl. Robo tut etwas – er fragt nichts.",
+        "Das ist eine Schleife. Sie hat eine Zahl, keine Ja-Nein-Frage.", "Das ist ein Startblock."],
+      why: "Eine Bedingung ist eine Frage mit Fragezeichen. Die Antwort ist wahr oder falsch." },
+    { q: "Robo läuft nach rechts. Was passiert, wenn er die rote Wand erreicht?",
+      html: sm(["flag", ["repeat", 50, [["move", 10], ["if", ["color", "rot"], [["right", 180]]]]]]),
+      options: ["Er dreht um und läuft zurück.", "Er bleibt an der Wand stehen.", "Er läuft durch die Wand.", "Er hört sofort ganz auf."], right: 0,
+      miss: [null, "Im falls steht kein Stopp. Die Schleife läuft weiter.",
+        "Robo fragt in jeder Runde nach Rot. An der Wand ist die Antwort wahr.",
+        "Im Skript steht nichts, was alles stoppt. Schau, was im falls steht."],
+      why: "An der Wand ist die Bedingung wahr: Robo dreht sich um 180 Grad. Die Schleife läuft weiter – jetzt zurück." },
+    { q: "Lena drückt die Leertaste <strong>nicht</strong>. Was sagt Robo?",
+      html: sm(["flag", ["if", ["keypressed", "leertaste"], [["say", "Hallo!", 1]]], ["say", "Tschüss!", 1]]),
+      options: ["nur „Tschüss!“", "„Hallo!“ und „Tschüss!“", "nur „Hallo!“", "gar nichts"], right: 0,
+      miss: [null, "„Hallo!“ steht im falls. Ohne Leertaste ist die Bedingung falsch.",
+        "„Hallo!“ steht im falls. Ohne Leertaste ist die Bedingung falsch.",
+        "<em>sage Tschüss!</em> steht <strong>unter</strong> dem falls. Es läuft immer."],
+      why: "Das falls wird übersprungen. Der Block darunter läuft immer: „Tschüss!“." },
   ]);
 
   /* Freiwillig */
