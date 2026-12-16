@@ -196,7 +196,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Ein Block nach der Schleife läuft einmal, ein Block in der Schleife in jeder Runde." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welche Farbe hat <em>setze Stift Farbe auf 100</em>?", options: ["rot – wie 0", "schwarz", "weiß"], right: 0,
       miss: [null, "Schwarz liegt nicht auf dem Farbkreis.", "Weiß liegt nicht auf dem Farbkreis."],
       why: "Der Farbkreis ist rund: 100 ist wieder Rot." },
@@ -279,6 +279,23 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["die Stiftdicke", "die Stiftfarbe", "die Länge"], right: 0,
       miss: [null, "Hier steht <em>Stiftdicke</em>, nicht <em>Farbe</em>.", "<em>gehe 100</em> ist immer gleich lang."],
       why: "<em>ändere Stiftdicke um 1</em> in der Schleife: Jede Linie ist dicker als die vorige." },
+    { q: "Eine Rosette aus 6 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?", options: ["60", "90", "6", "36"], right: 0,
+      miss: [null, "90 Grad sind die Ecken im Quadrat. Zwischen den Quadraten teilst du 360 durch die Anzahl.", "6 ist die Anzahl, kein Winkel.", "36 passt zu 10 Quadraten."],
+      why: "360 : 6 = 60." },
+    { q: "Eine Rosette aus 5 Quadraten. Wie oft läuft die äußere Schleife?", options: ["5-mal", "4-mal", "20-mal", "72-mal"], right: 0,
+      miss: [null, "4 ist die innere Schleife – die Ecken eines Quadrats.", "20 ist die Zahl aller Seiten zusammen.", "72 ist der Winkel, nicht die Anzahl."],
+      why: "Die äußere Schleife malt in jeder Runde ein Quadrat: 5 Quadrate, 5 Runden." },
+    { q: "Was macht <em>setze Stiftdicke auf 5</em>?", options: ["Die Linien werden dicker.", "Die Linien werden länger.", "Die Farbe ändert sich.", "Robo malt 5 Linien."], right: 0,
+      miss: [null, "Die Länge steht im gehe-Block.", "Die Farbe hat einen eigenen Block.", "Der Block malt selbst gar nichts."],
+      why: "Die Stiftdicke bestimmt, wie breit die Linie ist." },
+    { q: "Eine Rosette aus 8 Quadraten, aber Robo dreht nur 40 Grad. Was passiert?",
+      options: ["Die Rosette schließt sich nicht – es bleibt eine Lücke.", "Die Rosette wird genau rund.", "Die Quadrate liegen doppelt übereinander.", "Robo malt nur ein Quadrat."], right: 0,
+      miss: [null, "Rechne nach: 8 × 40. Ist das eine ganze Runde?", "Doppelt läge es bei zu viel Drehung.", "Die Schleife läuft 8 Runden."],
+      why: "8 × 40 = 320 Grad – es fehlen 40 Grad bis zur ganzen Runde." },
+    { q: "Robo soll jede Seite in einer anderen Farbe malen. Wohin gehört der Farbblock?",
+      options: ["in die Schleife", "vor die Schleife", "hinter die Schleife", "gar nicht – das geht nicht"], right: 0,
+      miss: [null, "Davor ändert er die Farbe nur einmal.", "Dahinter ist das Bild schon fertig.", "Doch – mit einer Farbänderung in jeder Runde."],
+      why: "In der Schleife ändert sich die Farbe in jeder Runde – jede Seite bekommt eine neue." },
   ]);
 
   /* Plus · Dicker werden */

@@ -187,7 +187,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -255,7 +255,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Ein Block vor der Schleife läuft nur einmal. Der Zufall muss in die Schleife, damit jeder Punkt eine eigene Farbe bekommt." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was kann <em>Zufallszahl von 1 bis 6</em> liefern?", options: ["1, 2, 3, 4, 5 oder 6", "nur 1 oder 6", "jede Zahl"], right: 0,
       miss: [null, "Die Grenzen sind mit dabei – und alles dazwischen.", "Nur Zahlen von 1 bis 6, wie ein Würfel."],
       why: "Ganze Zahlen von der ersten bis zur zweiten Zahl, die Grenzen eingeschlossen." },
@@ -266,6 +266,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["einen Kreis", "eine Spirale", "einen Stern"], right: 0,
       miss: [null, "Für eine Spirale müsste die Länge wachsen.", "Ein Stern braucht große Winkel, z. B. 144°."],
       why: "36 × 10° = 360°: viele kurze Seiten, einmal rundherum – ein Kreis." },
+    { q: "Wie malt Robo einen einzelnen <strong>Punkt</strong>?",
+      options: ["Stift ein und gleich wieder aus, ohne zu gehen", "gehe 100 er Schritt mit Stift an", "lösche alles", "drehe dich um 360 Grad"], right: 0,
+      miss: [null, "Das wird eine lange Linie.", "Das löscht alles.", "Drehen malt nichts."],
+      why: "Schon beim Einschalten setzt der Stift einen Punkt – so dick wie die Stiftdicke." },
+    { q: "Die Stiftdicke ist eine Zufallszahl von 10 bis 50. Was ändert sich beim Konfetti?",
+      options: ["Jeder Punkt ist unterschiedlich groß.", "Alle Punkte sind 30 groß.", "Die Punkte werden bunt.", "Es gibt 50 Punkte."], right: 0,
+      miss: [null, "Zufall heißt: jedes Mal eine neue Zahl.", "Die Farbe hat einen eigenen Block.", "Die Anzahl steht im wiederhole-Block."],
+      why: "Jedes Mal eine neue Zufallszahl → jeder Punkt eine andere Größe." },
+    { q: "Warum sieht das Konfetti bei jedem Start anders aus?",
+      options: ["Die Zufallszahlen sind jedes Mal neu.", "Scratch vergisst das Skript.", "Der Stift ist kaputt.", "Robo malt mit Absicht falsch."], right: 0,
+      miss: [null, "Das Skript bleibt gleich.", "Der Stift macht genau, was das Skript sagt.", "Robo hat keine Absicht – er führt aus."],
+      why: "Gleiches Skript, neue Zufallszahlen – darum ein neues Bild." },
+    { q: "Was zeichnet dieses Skript?", html: sm([["pendown"], ["repeat", 5, [["move", 100], ["right", 144]]]]),
+      options: ["einen fünfzackigen Stern", "ein Fünfeck", "einen Kreis", "eine Spirale"], right: 0,
+      miss: [null, "Ein Fünfeck hätte 72 Grad.", "Für einen Kreis braucht es viele kleine Winkel.", "Die Länge wächst nicht."],
+      why: "5 × 144 = 720 Grad: Robo dreht sich zweimal herum und überkreuzt die Linien – ein Stern." },
+    { q: "Robo soll an 50 zufällige Orte springen und dort je einen Punkt setzen. Wohin gehört <em>gehe zu Zufallsposition</em>?",
+      options: ["in die Schleife, vor Stift ein", "vor die Schleife", "hinter die Schleife", "in die Schleife, nach Stift ein"], right: 0,
+      miss: [null, "Dann springt Robo nur einmal – alle Punkte landen am selben Ort.", "Dann ist das Bild schon fertig.", "Dann malt Robo beim Springen Linien."],
+      why: "In jeder Runde: springen (Stift aus), Punkt setzen (Stift ein und aus)." },
   ]);
 
   /* Plus · Sternenhimmel */

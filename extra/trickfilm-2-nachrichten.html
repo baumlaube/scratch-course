@@ -204,7 +204,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -300,16 +300,36 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "„… und warte“ hält Robos Skript an, bis Pixis Empfänger-Skript zu Ende ist. Probier es im Plus aus." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welcher Block startet ein Skript, wenn eine Nachricht kommt?", options: ["Wenn ich [Pixi dran] empfange", "sende [Pixi dran] an alle", "warte bis"], right: 0,
       miss: [null, "Das ist der Block, der die Nachricht <strong>schickt</strong>.", "<em>warte bis</em> wartet auf eine Bedingung, nicht auf eine Nachricht."],
       why: "Der gelbe Startblock <em>Wenn ich … empfange</em> reagiert auf die Nachricht." },
     { q: "Robo schickt „Szene 2“. Drei Figuren haben ein Skript <em>Wenn ich Szene 2 empfange</em>. Was passiert?", options: ["Alle drei Skripte starten.", "Nur das erste startet.", "Nur bei der Figur, die am nächsten steht."], right: 0,
-      miss: [null, "„an alle“ heißt: alle Empfänger starten gleichzeitig.", "Der Abstand spielt keine Rolle."],
+      miss: [null, "Schau auf den Block: <em>sende … an alle</em>.", "Der Abstand spielt keine Rolle."],
       why: "Eine Nachricht geht an alle. So kann ein Signal eine ganze Szene starten." },
     { q: "Ein Satz im Film wird länger. Was musst du mit Nachrichten noch ändern?", options: ["nichts", "alle warte-Zeiten der anderen Figuren", "die Namen der Nachrichten"], right: 0,
       miss: [null, "Genau das spart man sich mit Nachrichten.", "Die Namen bleiben gleich."],
       why: "Die nächste Figur startet, wenn die Nachricht kommt – nicht nach einer festen Zeit." },
+    { q: "Welcher Block schickt eine Nachricht und wartet, bis alle Empfänger fertig sind?",
+      options: ["sende … an alle und warte", "sende … an alle", "Wenn ich … empfange", "warte 1 Sekunden"], right: 0,
+      miss: [null, "Dieser Block schickt und macht sofort weiter.", "Dieser Block empfängt nur.", "Der wartet eine feste Zeit, nicht auf andere Figuren."],
+      why: "„und warte“: Das Skript geht erst weiter, wenn alle Empfänger-Skripte fertig sind." },
+    { q: "Robo sendet „Pixi dran“, aber Pixi antwortet nicht. Was ist am wahrscheinlichsten falsch?",
+      options: ["Pixi empfängt eine Nachricht mit anderem Namen.", "Pixi ist zu weit weg.", "Robo redet zu leise.", "Nachrichten gehen nur an die Bühne."], right: 0,
+      miss: [null, "Der Abstand spielt keine Rolle.", "Lautstärke gibt es bei Nachrichten nicht.", "Nachrichten gehen an alle Figuren."],
+      why: "Der Name muss genau stimmen. „Pixi dran“ und „Pixi Dran“ sind zwei verschiedene Nachrichten." },
+    { q: "Mit welchem Block wechselt man die Szene?",
+      options: ["wechsle zu Bühnenbild …", "wechsle zum nächsten Kostüm", "gehe zu x: 0 y: 0", "verstecke dich"], right: 0,
+      miss: [null, "Das ändert nur das Aussehen einer Figur.", "Das bewegt nur eine Figur.", "Dann verschwindet eine Figur, die Szene bleibt."],
+      why: "Die Szene ist das Bühnenbild. <em>wechsle zu Bühnenbild</em> tauscht es aus." },
+    { q: "Welcher Startblock reagiert auf einen Szenenwechsel?",
+      options: ["Wenn das Bühnenbild zu … wechselt", "Wenn ⚑ angeklickt wird", "Wenn diese Figur angeklickt wird", "Wenn Taste Leertaste gedrückt wird"], right: 0,
+      miss: [null, "Der startet nur einmal beim Start des Films.", "Der wartet auf einen Klick.", "Der wartet auf eine Taste."],
+      why: "Dieser Startblock wartet auf ein bestimmtes Bühnenbild – ideal für den Beginn einer Szene." },
+    { q: "Warum sind Nachrichten besser als lange warte-Zeiten?",
+      options: ["Der Ablauf stimmt auch, wenn sich ein Satz ändert.", "Nachrichten sind lauter.", "Mit Nachrichten läuft der Film schneller.", "Warte-Blöcke gibt es nicht mehr."], right: 0,
+      miss: [null, "Nachrichten machen keinen Ton.", "Das Tempo ist dasselbe.", "Die gibt es noch – sie sind nur unpraktisch für Dialoge."],
+      why: "Mit warte müsste man alle Zeiten neu rechnen. Mit Nachrichten startet die nächste Figur genau dann, wenn sie dran ist." },
   ]);
 
   /* Plus · und warte */

@@ -211,7 +211,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -306,7 +306,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Was in der inneren Schleife steht, läuft in jeder ihrer Runden: 2 × 4 = 8-mal." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wie viele Schläge spielt dieses Skript?", html: sm([["repeat", 3, [["drum", "2", 1], ["drum", "8", 1]]]]), options: ["6", "3", "5"], right: 0,
       miss: [null, "Jede Runde hat 2 Schläge.", "3 + 2 wäre es ohne Schleife in der Schleife – hier sind es 3 Runden mit je 2."],
       why: "3 Runden × 2 Schläge = 6." },
@@ -317,6 +317,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["C C C G C C C G", "C G C G C G", "C C C C C C G G"], right: 0,
       miss: [null, "Das G steht nicht in der inneren Schleife.", "Die äußere Schleife wiederholt die ganze Zeile mit dem G."],
       why: "Innen 3-mal C, dann einmal G – und das Ganze 2-mal." },
+    { q: "Was macht <em>pausiere 1 Schläge</em>?", options: ["einen Schlag lang Stille", "einen Trommelschlag", "das ganze Lied anhalten", "einen Ton höher spielen"], right: 0,
+      miss: [null, "Trommeln spielt das Schlaginstrument.", "Nach der Pause geht es weiter.", "Eine Pause spielt keinen Ton."],
+      why: "Pausen gehören zum Rhythmus – Stille genau einen Schlag lang." },
+    { q: "Ein Beat soll 8-mal hintereinander laufen. Wie wird das Skript kurz?", options: ["wiederhole 8 mal um den Beat", "den Beat 8-mal untereinander kopieren", "setze Tempo auf 8", "spiele Ton 8"], right: 0,
+      miss: [null, "Das geht – aber dann ist das Skript achtmal so lang.", "Das ändert nur die Geschwindigkeit.", "Das ist ein einzelner, sehr tiefer Ton."],
+      why: "Was sich wiederholt, gehört in eine Schleife." },
+    { q: "Wie viele Töne spielt dieses Skript?", html: sm([["repeat", 4, [["note", 60, 1], ["note", 64, 1], ["note", 67, 1]]]]),
+      options: ["12", "4", "3", "7"], right: 0,
+      miss: [null, "In jeder Runde spielt Robo mehr als einen Ton.", "Das ist nur eine Runde.", "Nicht plus rechnen: 4 Runden mit je 3 Tönen."],
+      why: "4 Runden × 3 Töne = 12." },
+    { q: "Welcher Block spielt Schlagzeug?", options: ["spiele Schlaginstrument …", "spiele Ton 60", "setze Instrument auf …", "spiele Klang Pop"], right: 0,
+      miss: [null, "Das ist ein Ton der Melodie.", "Damit wählst du das Instrument für Töne, nicht fürs Schlagzeug.", "Das ist ein Geräusch, kein Schlagzeug."],
+      why: "<em>spiele Schlaginstrument</em> spielt Trommel, Becken & Co." },
+    { q: "In „Bruder Jakob“ kommt jede Zeile zweimal. Was hilft?", options: ["wiederhole 2 mal um jede Zeile", "eine Schleife um das ganze Lied", "das Tempo verdoppeln", "jeden Ton doppelt so lang"], right: 0,
+      miss: [null, "Dann kommt das ganze Lied zweimal – nicht jede Zeile.", "Dann klingt alles schneller, aber nicht doppelt.", "Dann wird jeder Ton länger, nicht wiederholt."],
+      why: "Jede Zeile bekommt ihre eigene Schleife: viermal <em>wiederhole 2 mal</em> hintereinander." },
   ]);
 
   /* Plus · Bruder Jakob */

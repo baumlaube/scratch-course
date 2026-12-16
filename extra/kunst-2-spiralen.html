@@ -203,7 +203,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -283,7 +283,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Kleine Abweichungen summieren sich: 40 Runden × 1° = 40° verdreht." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was zeichnet dieses Skript?", html: sm([["setvar", "Länge", 10], ["repeat", 20, [["move", L], ["right", 90], ["changevar", "Länge", 10]]]]),
       options: ["eine eckige Spirale", "ein Quadrat", "eine gerade Linie"], right: 0,
       miss: [null, "Beim Quadrat wären alle Seiten gleich lang.", "Robo dreht sich in jeder Runde um 90 Grad."],
@@ -294,6 +294,25 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wo steht der Startwert einer Variable, die in der Schleife wachsen soll?", options: ["vor der Schleife", "in der Schleife", "nach der Schleife"], right: 0,
       miss: [null, "Dann wird sie in jeder Runde zurückgesetzt.", "Dann ist die Schleife schon vorbei."],
       why: "Startwert davor, Änderung darin." },
+    { q: "Länge beginnt bei 10 und wächst in jeder Runde um 10. Wie lang ist die fünfte Linie?", options: ["50", "15", "10", "60"], right: 0,
+      miss: [null, "In jeder Runde kommen 10 dazu, nicht 1.", "Das ist die erste Linie.", "Zähl noch einmal: 10, 20, 30, …"],
+      why: "10, 20, 30, 40, 50." },
+    { q: "Im Spiralen-Skript fehlt <em>ändere Länge um 10</em>. Was zeichnet Robo (Drehung 90 Grad)?",
+      options: ["ein Quadrat – immer wieder dasselbe", "eine noch größere Spirale", "eine gerade Linie", "gar nichts"], right: 0,
+      miss: [null, "Ohne Änderung wächst die Länge nicht.", "Robo dreht sich ja noch um 90 Grad.", "Gemalt wird noch – nur alle Seiten gleich lang."],
+      why: "Gleich lange Seiten und 90 Grad: Robo fährt immer dasselbe Quadrat ab." },
+    { q: "Die Spirale soll nach <strong>innen</strong> laufen. Was änderst du?",
+      options: ["ändere Länge um −10, mit großem Startwert", "ändere Länge um 20", "drehe dich um 180 Grad", "setze Länge auf 0"], right: 0,
+      miss: [null, "Dann wächst die Spirale nur schneller nach außen.", "Dann läuft Robo hin und zurück.", "Mit Länge 0 bewegt sich Robo gar nicht."],
+      why: "Die Linien müssen kürzer werden: großer Startwert, dann in jeder Runde etwas abziehen." },
+    { q: "Statt 90 Grad dreht Robo 91 Grad. Was entsteht?",
+      options: ["Die Spirale verdreht sich langsam.", "ein Kreis", "ein Quadrat", "Nichts ändert sich."], right: 0,
+      miss: [null, "Für einen Kreis bräuchte es viele kleine Winkel.", "Die Länge wächst ja weiter.", "Ein Grad mehr summiert sich Runde für Runde."],
+      why: "Jede Runde ein Grad mehr: Die Ecken wandern – die Spirale dreht sich wie ein Wirbel." },
+    { q: "Was liefert der runde Block <em>(Länge)</em> in <em>gehe (Länge) er Schritt</em>?",
+      options: ["den Wert, den Länge gerade hat", "immer den Startwert", "das Wort „Länge“", "die Zahl der Runden"], right: 0,
+      miss: [null, "Der Startwert gilt nur am Anfang. Danach ändert sich der Wert.", "Der runde Block liefert den Wert, nicht den Namen.", "Die Runden zählt Scratch nicht in dieser Variable."],
+      why: "Der Block liefert immer den aktuellen Wert – darum wird jede Linie länger." },
   ]);
 
   /* Plus · rund */

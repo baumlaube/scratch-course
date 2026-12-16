@@ -198,7 +198,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -282,7 +282,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Ein Skript braucht einen Startblock. Ohne ihn startet es nie." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Skript A spielt 4 Sekunden Melodie, Skript B 4 Sekunden Schlagzeug. Beide beginnen mit <em>Wenn ⚑ angeklickt wird</em>. Wie lange dauert alles?",
       options: ["4 Sekunden", "8 Sekunden", "2 Sekunden"], right: 0,
       miss: [null, "8 wäre es, wenn beide nacheinander kämen – in einem Skript.", "Jedes Skript braucht seine 4 Sekunden."],
@@ -295,6 +295,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["das mittlere", "das linke", "das rechte"], right: 0,
       miss: [null, "Das linke startet mit der Flagge.", "Das rechte startet, wenn du die Leertaste drückst."],
       why: "Das mittlere hat keinen Startblock – es startet nie." },
+    { q: "Wie spielen zwei Stimmen <strong>gleichzeitig</strong>?", options: ["zwei Skripte, beide mit Wenn ⚑ angeklickt wird", "alle Töne in ein Skript", "ein Skript mit doppeltem Tempo", "zwei Töne in einem Block"], right: 0,
+      miss: [null, "In einem Skript kommt ein Ton nach dem anderen.", "Schneller ist nicht gleichzeitig.", "Ein Ton-Block spielt nur einen Ton."],
+      why: "Jedes Skript mit Flagge startet zur selben Zeit." },
+    { q: "Was macht die zweite Stimme in einem Kanon?", options: ["Sie wartet und spielt dann dieselbe Melodie.", "Sie spielt eine ganz andere Melodie.", "Sie spielt dieselbe Melodie rückwärts.", "Sie spielt nur Schlagzeug."], right: 0,
+      miss: [null, "Beim Kanon singen alle dieselbe Melodie.", "Rückwärts gehört nicht zum Kanon.", "Beim Kanon singen alle dieselbe Melodie."],
+      why: "Kanon: gleiche Melodie, versetzter Einsatz." },
+    { q: "Das Schlagzeug läuft in <em>wiederhole fortlaufend</em>, die Melodie 8 Sekunden. Was passiert nach 8 Sekunden?",
+      options: ["Das Schlagzeug spielt weiter.", "Beides hört auf.", "Die Melodie fängt von vorn an.", "Das Schlagzeug wird lauter."], right: 0,
+      miss: [null, "Jedes Skript läuft für sich. Fortlaufend hört nicht von selbst auf.", "Die Melodie steht nicht in einer Schleife.", "Lautstärke steht nirgends im Skript."],
+      why: "<em>wiederhole fortlaufend</em> hört nicht von selbst auf – bis jemand auf Stopp klickt." },
+    { q: "Zwei Stimmen sollen nach verschiedenen Instrumenten klingen. Welcher Block?", options: ["setze Instrument auf …", "setze Tempo auf …", "spiele Schlaginstrument …", "pausiere … Schläge"], right: 0,
+      miss: [null, "Das ändert die Geschwindigkeit.", "Das spielt Trommel, nicht die Melodie.", "Das ist Stille."],
+      why: "Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte." },
+    { q: "Zweite Stimme: <em>warte 4 Sekunden</em> fehlt. Wie klingt der Kanon?", options: ["beide spielen genau gleichzeitig dieselbe Melodie", "die zweite Stimme spielt gar nicht", "die zweite Stimme spielt später", "es klingt wie vorher"], right: 0,
+      miss: [null, "Sie startet ja mit der Flagge.", "Ohne warte gibt es keinen Abstand.", "Der Abstand macht den Kanon aus."],
+      why: "Ohne Wartezeit startet die zweite Stimme sofort – das ist kein Kanon mehr, sondern einstimmig." },
   ]);
 
   /* Plus · Drei Stimmen */

@@ -204,7 +204,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints, checklist } = window.Kurs;
+  const { pick, quiz, hints, checklist, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -253,7 +253,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Womit beginnt ein Trickfilm-Projekt?", options: ["mit dem Drehbuch", "mit dem ersten Skript", "mit den Klängen"], right: 0,
       miss: [null, "Ohne Plan weißt du nicht, welche Szenen und Nachrichten du brauchst.", "Klänge kommen dazu, wenn die Szenen stehen."],
       why: "Erst planen, dann bauen – das spart viel Umbauen." },
@@ -263,6 +263,26 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Eine Figur wird im Film immer größer. Beim nächsten Start ist sie riesig. Was fehlt?", options: ["setze Größe auf 100 % am Anfang", "ändere Größe um -10 am Ende", "ein zweites Bühnenbild"], right: 0,
       miss: [null, "Das hilft nur, wenn der Film bis zum Ende läuft. Wird er vorher gestoppt, stimmt es nicht.", "Das Bühnenbild ändert die Größe nicht."],
       why: "Der Startzustand gehört an den Anfang – dann stimmt er immer, egal wie der letzte Film geendet hat." },
+    { q: "Was steht in einem Drehbuch?",
+      options: ["Szenen: wer was sagt und tut, in welcher Reihenfolge", "die fertigen Skripte", "nur der Titel des Films", "die Namen der Klänge"], right: 0,
+      miss: [null, "Skripte baut man erst nach dem Plan.", "Mit dem Titel allein kann man nichts bauen.", "Klänge kommen später dazu."],
+      why: "Das Drehbuch ist der Plan des Films – Szene für Szene." },
+    { q: "Was passiert bei <em>spiele Klang … ganz</em>?",
+      options: ["Das Skript wartet, bis der Klang zu Ende ist.", "Der Klang läuft nebenher, das Skript geht weiter.", "Der Klang läuft für immer.", "Der Klang wird lauter."], right: 0,
+      miss: [null, "So macht es der Block ohne „ganz“.", "Ein Klang hört auf, wenn er zu Ende ist.", "Mit der Lautstärke hat „ganz“ nichts zu tun."],
+      why: "„ganz“ heißt: erst den Klang ganz spielen, dann der nächste Block." },
+    { q: "Was gehört zum <strong>Startzustand</strong> eines Films?",
+      options: ["Position, Größe, Kostüm, sichtbar und Bühnenbild", "nur die Position", "nur das Bühnenbild", "gar nichts – Scratch setzt alles zurück"], right: 0,
+      miss: [null, "Auch Größe, Kostüm und Sichtbarkeit bleiben vom letzten Mal.", "Auch die Figuren bleiben, wie sie waren.", "Scratch setzt nichts zurück. Alles bleibt, wie es war."],
+      why: "Alles, was sich im Film ändert, muss am Anfang wieder gesetzt werden." },
+    { q: "Eine Figur versteckt sich am Ende des Films. Beim nächsten Start bleibt sie unsichtbar. Was fehlt?",
+      options: ["<em>zeige dich</em> am Anfang", "<em>verstecke dich</em> am Anfang", "ein zweites Bühnenbild", "eine längere Wartezeit"], right: 0,
+      miss: [null, "Dann bleibt sie erst recht unsichtbar.", "Das Bühnenbild macht keine Figur sichtbar.", "Warten macht sie nicht sichtbar."],
+      why: "Startzustand: Die Figur muss zu Beginn wieder sichtbar gemacht werden." },
+    { q: "Der Film soll immer mit Szene 1 beginnen. Wohin gehört <em>wechsle zu Bühnenbild Szene 1</em>?",
+      options: ["ganz an den Anfang, unter ⚑", "ans Ende des Films", "in jede Szene", "unter <em>Wenn ich … empfange</em>"], right: 0,
+      miss: [null, "Dann gilt es erst nach dem Film.", "Dann springt der Film immer wieder zurück.", "Dann wartet es auf eine Nachricht – beim Start kommt keine."],
+      why: "Was beim Start gelten soll, steht direkt unter <em>Wenn ⚑ angeklickt wird</em>." },
   ]);
 
   /* Plus · Kamerafahrt */

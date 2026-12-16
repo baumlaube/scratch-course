@@ -216,7 +216,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -309,7 +309,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Doppeltes Tempo, halbe Zeit: 2 Schläge bei Tempo 120 dauern 1 Sekunde." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welcher Ton ist 12 Zahlen höher als 60?", options: ["wieder ein C, eine Oktave höher", "ein H", "ein G"], right: 0,
       miss: [null, "H ist 71, eins unter dem nächsten C.", "G ist 67."],
       why: "12 Tasten weiter (weiße und schwarze) beginnt die Klaviatur von vorn: 72 ist wieder ein C." },
@@ -320,6 +320,21 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["E D C – eine Melodie nach unten", "C D E – eine Melodie nach oben", "drei gleiche Töne"], right: 0,
       miss: [null, "Lies von oben nach unten: zuerst 64.", "64, 62 und 60 sind verschiedene Zahlen."],
       why: "64 (E), dann 62 (D), dann 60 (C): Die Töne werden tiefer." },
+    { q: "Welcher Ton ist höher?", options: ["spiele Ton 67", "spiele Ton 60", "Beide sind gleich hoch.", "Das kann man nicht sagen."], right: 0,
+      miss: [null, "Kleinere Zahl heißt tieferer Ton.", "Verschiedene Zahlen sind verschiedene Töne.", "Doch: Die Zahl sagt die Tonhöhe."],
+      why: "Größere Zahl, höherer Ton: 67 (G) ist höher als 60 (C)." },
+    { q: "Das Lied klingt viel zu langsam. Was änderst du?", options: ["setze Tempo auf eine größere Zahl", "alle Töne um 12 erhöhen", "setze Tempo auf eine kleinere Zahl", "einen Ton weglassen"], right: 0,
+      miss: [null, "Dann klingt es höher, nicht schneller.", "Kleinere Zahl heißt weniger Schläge pro Minute – noch langsamer.", "Dann fehlt ein Ton, langsam bleibt es trotzdem."],
+      why: "Tempo = Schläge pro Minute. Mehr Schläge pro Minute: schneller." },
+    { q: "Was heißt <em>spiele Ton 60 für 0.5 Schläge</em>?", options: ["ein C, halb so lang wie ein Schlag", "ein C, 5 Schläge lang", "60 Töne nacheinander", "eine Pause"], right: 0,
+      miss: [null, "0.5 ist weniger als 1.", "60 ist die Tonhöhe, nicht die Anzahl.", "Eine Pause hat einen eigenen Block."],
+      why: "Die erste Zahl ist die Tonhöhe (60 = C), die zweite die Länge (0.5 = halber Schlag)." },
+    { q: "Welche Zahl hat das C eine Oktave über 72?", options: ["84", "73", "144", "80"], right: 0,
+      miss: [null, "73 ist nur eine Taste höher.", "Nicht verdoppeln: Eine Oktave sind 12 Tasten.", "Eine Oktave sind 12 Tasten, nicht 8."],
+      why: "72 + 12 = 84." },
+    { q: "Ein Ton klingt schief: Da steht 61 statt 62. Was ist 61?", options: ["eine schwarze Taste zwischen C und D", "ein D", "ein C", "ein Schlagzeug"], right: 0,
+      miss: [null, "D ist 62.", "C ist 60.", "Schlagzeug hat einen eigenen Block."],
+      why: "Jede Zahl ist eine Taste – auch die schwarzen. 61 liegt zwischen C (60) und D (62)." },
   ]);
 
   /* Plus · Das ganze Lied */

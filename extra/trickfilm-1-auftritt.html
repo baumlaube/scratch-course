@@ -195,7 +195,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Jede Wartezeit hängt an anderen Zeiten. In einem langen Film wird das mühsam." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welcher Block braucht Zeit?", options: ["gleite in 2 Sek. zu x: 100 y: 0", "gehe zu x: 100 y: 0", "setze x auf 100"], right: 0,
       miss: [null, "<em>gehe zu</em> springt sofort.", "<em>setze x</em> springt sofort."],
       why: "Nur <em>gleite</em> dauert – so lange, wie du angibst." },
@@ -278,6 +278,26 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Beim zweiten Start steht Robo schon am Ziel und bewegt sich nicht mehr. Was fehlt?", options: ["gehe zu x: … y: … am Anfang", "ein zweites gleite", "eine längere Zeit im gleite"], right: 0,
       miss: [null, "Das Problem ist der Startplatz, nicht das Ziel.", "Robo gleitet vom Ziel zum Ziel – egal wie lange."],
       why: "Figuren bleiben stehen, wo sie sind. Jeder Film beginnt mit der Startposition." },
+    { q: "Robo soll zu x: 100 gleiten und <strong>dann</strong> „Da bin ich!“ sagen. Welche Reihenfolge stimmt?",
+      options: ["gleite … · sage Da bin ich!", "sage Da bin ich! · gleite …", "Beides in zwei Skripten mit ⚑", "Die Reihenfolge ist egal."], right: 0,
+      miss: [null, "Dann redet Robo, bevor er ankommt.", "Dann laufen beide gleichzeitig – Robo redet unterwegs.", "Scratch macht die Blöcke der Reihe nach. Es kommt darauf an."],
+      why: "Erst gleiten, dann reden: Die Blöcke laufen von oben nach unten." },
+    { q: "Robo und Pixi haben je ein Skript mit ⚑. Wie laufen sie?",
+      options: ["gleichzeitig", "erst Robo, dann Pixi", "nur das Skript von Robo", "erst Pixi, dann Robo"], right: 0,
+      miss: [null, "Die Skripte warten nicht aufeinander.", "Jedes Skript mit Flagge startet.", "Die Skripte warten nicht aufeinander."],
+      why: "Alle Skripte mit ⚑ starten zur selben Zeit. Darum muss man Dialoge mit warte oder Nachrichten abstimmen." },
+    { q: "Was passiert bei <em>gleite in 0 Sek. zu x: 100 y: 0</em>?",
+      options: ["Robo springt sofort hin.", "Robo bewegt sich gar nicht.", "Robo gleitet ganz langsam.", "Scratch meldet einen Fehler."], right: 0,
+      miss: [null, "Das Ziel ist x: 100 – Robo kommt dort an.", "Langsam wäre eine große Zahl.", "0 ist erlaubt."],
+      why: "Ohne Zeit gibt es kein Gleiten – Robo ist sofort am Ziel, wie bei <em>gehe zu</em>." },
+    { q: "Robo gleitet in 4 Sekunden statt in 2 zum selben Ziel. Was ändert sich?",
+      options: ["Er ist halb so schnell.", "Er ist doppelt so schnell.", "Er kommt woanders an.", "Nichts."], right: 0,
+      miss: [null, "Mehr Zeit für denselben Weg heißt nicht schneller.", "Das Ziel bleibt gleich.", "Die Dauer ändert sich – und damit das Tempo."],
+      why: "Gleicher Weg, doppelte Zeit: halbes Tempo." },
+    { q: "Was zeigt eine <strong>Zeitleiste</strong> im Trickfilm?",
+      options: ["wer wann etwas tut", "wie groß die Figuren sind", "welche Farben die Bühne hat", "wie viele Blöcke das Skript hat"], right: 0,
+      miss: [null, "Die Größe steht in der Objektkarte, nicht auf der Zeitleiste.", "Farben stehen im Bühnenbild.", "Blöcke zählt man im Skript."],
+      why: "Auf der Zeitleiste sieht man, welche Figur in welcher Sekunde redet oder sich bewegt." },
   ]);
 
   /* Plus · Winken */
