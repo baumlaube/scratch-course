@@ -215,7 +215,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -319,22 +319,35 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Nur bei <em>gehe 120</em> im Struktogramm der Teilmethode: Der Hauptplan bleibt, wie er ist." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Warum zerlegt man ein Programm in Teilmethoden?", options: ["Damit man es besser lesen und ändern kann.", "Damit es schneller läuft.", "Weil Scratch lange Skripte nicht ausführt."], right: 0,
       miss: [null, "Schneller wird es dadurch nicht – Scratch führt dieselben Blöcke aus.", "Scratch führt auch sehr lange Skripte aus. Nur Menschen verlieren dabei den Überblick."],
       why: "Teilmethoden sind für Menschen: lesen, Fehler finden, ändern." },
     { q: "Wie viele Hochhäuser zeichnet dieses Hauptskript?", html: sm(["flag", ["call", "zeichne Hochhaus"], ["call", "rücke weiter"], ["call", "zeichne Hochhaus"]]),
       options: ["2", "3", "1"], right: 0,
-      miss: [null, "<em>rücke weiter</em> zeichnet nichts – es verschiebt nur.", "<em>zeichne Hochhaus</em> wird zweimal aufgerufen."],
+      miss: [null, "<em>rücke weiter</em> zeichnet nichts – es verschiebt nur.", "Zähl nur die Aufrufe, die etwas zeichnen."],
       why: "Zwei Aufrufe von <em>zeichne Hochhaus</em>: zwei Hochhäuser." },
     { q: "In der Definition von <em>zeichne Hochhaus</em> ist ein Fehler. Das Hauptskript ruft sie 5-mal auf. Wie viele Hochhäuser sind falsch?",
       options: ["alle 5", "nur das erste", "keins – das Hauptskript ist richtig"], right: 0,
-      miss: [null, "Jeder Aufruf führt dieselbe Definition aus – mit demselben Fehler.", "Das Hauptskript ruft die fehlerhafte Definition auf."],
+      miss: [null, "Jeder Aufruf führt dieselbe Definition aus. Was heißt das für die anderen?", "Das Hauptskript ruft die fehlerhafte Definition auf."],
       why: "Ein Fehler in der Definition wirkt bei jedem Aufruf. Repariert wird auch nur an einer Stelle." },
     { q: "Was bedeutet im Struktogramm ein Kasten mit doppeltem Rand links und rechts?",
       options: ["der Aufruf einer Teilmethode", "eine Schleife", "eine Bedingung"], right: 0,
       miss: [null, "Eine Schleife hat einen eingerückten Teil.", "Eine Bedingung ist ein Kasten mit Dreieck und wahr/falsch."],
       why: "Der Doppelrand zeigt: Hier wird eine Teilmethode aufgerufen. Ihr Inhalt steht in einem eigenen Struktogramm." },
+    { q: "Was steht im Hauptskript?", options: ["die Aufrufe der Teilmethoden in der richtigen Reihenfolge", "alle Blöcke des Programms untereinander", "nur der Startblock", "die Definitionen der Teilmethoden"], right: 0,
+      miss: [null, "Dann bräuchte man keine Teilmethoden.", "Ein Startblock allein tut nichts.", "Die Definitionen stehen jeweils unter ihrem eigenen Hut."],
+      why: "Das Hauptskript ist der Plan: Es ruft die Teilmethoden der Reihe nach auf." },
+    { q: "Woran erkennt man einen guten Namen für eine Teilmethode?", options: ["Er sagt, was sie tut.", "Er ist möglichst kurz, z. B. „a“.", "Er enthält eine Nummer, z. B. „Teil 2“.", "Er ist lustig."], right: 0,
+      miss: [null, "Bei „a“ weiß niemand, was passiert.", "„Teil 2“ sagt nicht, was der Teil tut.", "Lustig hilft nicht beim Lesen des Plans."],
+      why: "Mit Namen wie <em>zeichne Hochhaus</em> liest sich das Hauptskript wie ein Plan." },
+    { q: "Jedes Hochhaus kippt nach links statt nach rechts. Wo reparierst du?", options: ["in der Definition von <em>zeichne Hochhaus</em>", "in jedem Aufruf einzeln", "im Startblock", "in der Blockpalette"], right: 0,
+      miss: [null, "Die Aufrufe enthalten keine Drehung. Sie starten nur die Definition.", "Der Startblock hat nichts mit Drehungen zu tun.", "Die Palette ist nur das Lager."],
+      why: "Der Fehler steckt in der Definition. Dort reparieren – alle Aufrufe sind dann richtig." },
+    { q: "Das Hauptskript ruft <em>zeichne Hochhaus</em> und <em>rücke weiter</em> 4-mal im Wechsel auf. Wie wird es kürzer?",
+      options: ["<em>wiederhole 4 mal</em> mit beiden Aufrufen darin", "Die Aufrufe weglassen", "Eine zweite Definition bauen", "Gar nicht – das geht nur so lang."], right: 0,
+      miss: [null, "Dann wird nichts gezeichnet.", "Eine zweite Definition macht es länger, nicht kürzer.", "Was sich wiederholt, gehört in eine Schleife."],
+      why: "Teilmethoden und Schleifen passen zusammen: zwei Aufrufe in der Schleife statt acht untereinander." },
   ]);
 
   /* Plus · Turm */

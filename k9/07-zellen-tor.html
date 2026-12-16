@@ -241,7 +241,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne, H = window.Hoehlenflug;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -341,7 +341,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Jede Figur hat ihr eigenes Struktogramm. Beide laufen gleichzeitig – die Zelle schreibt in <em>Zellen</em>, die Drohne liest daraus." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Drei Zellen-Figuren, die Variable <em>Zellen</em> ist <strong>für alle Figuren</strong>. Wie viele Variablen <em>Zellen</em> gibt es?", options: ["eine", "drei", "vier – eine pro Figur"], right: 0,
       miss: [null, "Drei gäbe es, wenn jede Zelle ihre eigene hätte – nur für diese Figur.", "Für alle Figuren heißt: eine für das ganze Projekt."],
       why: "Für alle Figuren: Es gibt sie genau einmal. Alle drei Zellen zählen in dieselbe hinein." },
@@ -355,6 +355,22 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Elif hat <em>setze Zellen auf 0</em> vergessen. Wann fällt das auf?", options: ["erst beim zweiten Spiel", "sofort beim ersten Start", "nie"], right: 0,
       miss: [null, "Beim ersten Start ist <em>Zellen</em> noch 0 – darum fällt es nicht auf.", "Spätestens dein Partner beim Testen findet es."],
       why: "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll." },
+    { q: "Was macht <em>warte bis wird Drohne berührt?</em> im Skript der Zelle?",
+      options: ["Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.", "Die Zelle fragt einmal und macht dann weiter.", "Die Zelle bewegt sich zur Drohne.", "Die Zelle stoppt das Spiel."], right: 0,
+      miss: [null, "Einmal fragen macht <em>falls</em>. <em>warte bis</em> fragt immer wieder.", "Bewegt wird hier nichts.", "Gestoppt wird nichts."],
+      why: "<em>warte bis</em> hält das Skript an, bis die Bedingung wahr ist." },
+    { q: "Die Drohne berührt eine Zelle. Was soll danach passieren?",
+      options: ["ändere Zellen um 1, dann verstecke dich", "nur verstecke dich", "nur ändere Zellen um 1", "stoppe alles"], right: 0,
+      miss: [null, "Dann verschwindet die Zelle, aber sie wird nicht gezählt.", "Dann bleibt die Zelle sichtbar – und man weiß nicht, dass sie eingesammelt ist.", "Dann ist das ganze Spiel aus."],
+      why: "Zählen und verschwinden: Die Zelle ist eingesammelt." },
+    { q: "Warum muss <em>Zellen</em> „für alle Figuren“ sein?",
+      options: ["Alle Zellen zählen in dieselbe Variable, und das Tor liest sie.", "Sonst kann man sie nicht anzeigen.", "Sonst gibt es einen Fehler beim Start.", "Das ist egal."], right: 0,
+      miss: [null, "Anzeigen kann man beides.", "Scratch meldet keinen Fehler – es zählt nur falsch.", "Nicht egal: Sonst hätte jede Zelle ihren eigenen Zähler."],
+      why: "Nur eine gemeinsame Variable sammelt alle drei Zellen – und das Tor sieht das Ergebnis." },
+    { q: "Drohne und Zellen haben je ein Skript mit ⚑. Wie laufen sie?",
+      options: ["gleichzeitig", "erst die Drohne, dann die Zellen", "nur das erste Skript", "erst die Zellen, dann die Drohne"], right: 0,
+      miss: [null, "Sie warten nicht aufeinander.", "Jedes Skript mit Flagge startet.", "Sie warten nicht aufeinander."],
+      why: "Alle Skripte mit Flagge starten gleichzeitig." },
   ]);
 
   /* Plus · zurück zum Start */

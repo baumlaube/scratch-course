@@ -228,7 +228,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne, H = window.Hoehlenflug;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -317,7 +317,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Die Drohne reagiert nicht mehr auf ▶. Wo suchst du zuerst?", options: ["in <em>steuere Drohne</em>", "in <em>prüfe Ziel</em>", "in <em>starte Spiel</em>"], right: 0,
       miss: [null, "<em>prüfe Ziel</em> ist fürs Tor zuständig.", "<em>starte Spiel</em> setzt nur die Startwerte."],
       why: "Die Tasten fragt <em>steuere Drohne</em> ab – dort ist der Fehler." },
@@ -330,6 +330,22 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Das Tor lässt dich nie durch, auch mit drei Zellen. Welche Teilmethode öffnest du?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>steuere Drohne</em>"], right: 0,
       miss: [null, "<em>prüfe Wände</em> ist für die lila Wände zuständig.", "Steuern funktioniert ja – du kommst bis zum Tor."],
       why: "Ob das Tor zählt, entscheidet <em>prüfe Ziel</em>." },
+    { q: "Was hilft ein Hauptskript aus Aufrufen bei der Fehlersuche?",
+      options: ["Man sieht sofort, welche Teilmethode wofür zuständig ist.", "Fehler können gar nicht mehr passieren.", "Scratch zeigt Fehler dann rot an.", "Gar nichts."], right: 0,
+      miss: [null, "Fehler passieren trotzdem – man findet sie nur schneller.", "Scratch markiert keine Fehler.", "Doch: Die Namen zeigen, wo man suchen muss."],
+      why: "Die Namen im Plan sagen, wo man nachsehen muss." },
+    { q: "Die Drohne fliegt durch lila Wände, ohne dass etwas passiert. Welche Teilmethode öffnest du?",
+      options: ["<em>prüfe Wände</em>", "<em>prüfe Ziel</em>", "<em>steuere Drohne</em>", "<em>starte Spiel</em>"], right: 0,
+      miss: [null, "<em>prüfe Ziel</em> ist fürs Tor zuständig.", "Die Steuerung funktioniert ja – die Drohne fliegt.", "<em>starte Spiel</em> setzt nur die Startwerte."],
+      why: "Die Wände prüft <em>prüfe Wände</em> – dort steckt der Fehler." },
+    { q: "Warum ändert man beim Untersuchen immer nur <strong>eine</strong> Sache auf einmal?",
+      options: ["So weiß man, welche Änderung was bewirkt.", "Scratch erlaubt nur eine Änderung.", "Damit es schneller geht.", "Das ist egal."], right: 0,
+      miss: [null, "Scratch erlaubt beliebig viele Änderungen.", "Mehrere Änderungen gehen schneller – aber dann weiß man nicht, was gewirkt hat.", "Bei zwei Änderungen weiß man nicht, welche schuld ist."],
+      why: "Eine Änderung, ein Test: Dann ist klar, was die Änderung bewirkt." },
+    { q: "Welche Teilmethode läuft nur <strong>einmal</strong> pro Spiel?",
+      options: ["<em>starte Spiel</em>", "<em>steuere Drohne</em>", "<em>prüfe Wände</em>", "<em>prüfe Ziel</em>"], right: 0,
+      miss: [null, "Sie steht in der Spielschleife – sie läuft immer wieder.", "Sie steht in der Spielschleife – sie läuft immer wieder.", "Sie steht in der Spielschleife – sie läuft immer wieder."],
+      why: "<em>starte Spiel</em> steht vor der Spielschleife. Alles in der Schleife läuft etwa 30-mal pro Sekunde." },
   ]);
 
   /* Plus · Tempo sinkt */

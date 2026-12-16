@@ -259,7 +259,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints, checklist } = window.Kurs;
+  const { pick, quiz, hints, checklist, kurzCheck } = window.Kurs;
   const B = window.Buehne, H = window.Hoehlenflug;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -340,7 +340,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Nach jeder Änderung alle Tests: <strong>Regressionstest</strong>. In Game-Studios laufen solche Tests oft automatisch, bei jeder neuen Version." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Warum testet besser jemand anderes dein Spiel?", options: ["Wer das Spiel gebaut hat, spielt es so, wie er es sich gedacht hat. Andere probieren anderes.", "Weil man eigene Fehler nicht reparieren darf.", "Weil zu zweit doppelt so schnell getestet wird."], right: 0,
       miss: [null, "Reparieren tust du selbst – finden können andere oft besser.", "Es geht nicht um Tempo, sondern um den fremden Blick."],
       why: "Der fremde Blick findet, was du nie ausprobiert hättest." },
@@ -353,6 +353,22 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Du hast <em>prüfe Ziel</em> repariert. Welche Tests machst du?", options: ["alle Testfälle noch einmal", "nur T5", "keinen"], right: 0,
       miss: [null, "Eine Reparatur kann anderes kaputt machen – das zeigt nur der ganze Test.", "Ohne Test weißt du nicht, ob die Reparatur gewirkt hat."],
       why: "Regressionstest: nach jeder Änderung alles." },
+    { q: "Was macht einen guten Testfall aus?",
+      options: ["genaue Aktion und erwartetes Ergebnis", "„Einfach mal spielen“", "möglichst viele Aktionen auf einmal", "nur das, was sicher funktioniert"], right: 0,
+      miss: [null, "Dann weiß man nicht, was genau geprüft wurde.", "Dann weiß man bei einem Fehler nicht, welche Aktion schuld ist.", "Tests sollen Fehler finden – auch unbequeme."],
+      why: "Was tue ich genau – und was soll dann passieren? Nur so kann man prüfen." },
+    { q: "Wann ist ein Test bestanden?",
+      options: ["wenn erwartet und tatsächlich gleich sind", "wenn das Spiel nicht abstürzt", "wenn es Spaß macht", "wenn der Tester zufrieden ist"], right: 0,
+      miss: [null, "Ein Spiel kann laufen und trotzdem falsch rechnen.", "Spaß ist kein Prüfkriterium.", "Die Meinung zählt nicht – das Ergebnis zählt."],
+      why: "Der Test vergleicht: Passiert genau das, was erwartet wurde?" },
+    { q: "Was ist ein <strong>Regressionstest</strong>?",
+      options: ["nach einer Änderung alle Tests wiederholen", "nur den Test, der vorher durchgefallen ist", "einen Test rückwärts spielen", "einen Test ohne erwartetes Ergebnis"], right: 0,
+      miss: [null, "Das reicht nicht: Eine Reparatur kann anderes kaputt machen.", "Rückwärts spielen ist kein Test.", "Ohne erwartetes Ergebnis gibt es nichts zu vergleichen."],
+      why: "Regression heißt Rückschritt: Prüfen, ob die Änderung nichts anderes kaputt gemacht hat." },
+    { q: "Testfall: Mit 3 Zellen ins Tor – erwartet „Geschafft!“. Tatsächlich wird die Drohne zurückgeschoben. Was trägst du ein?",
+      options: ["nicht bestanden, dazu ein Fehlerbericht", "bestanden", "Testfall streichen", "nichts, einfach weiterspielen"], right: 0,
+      miss: [null, "Erwartet und tatsächlich sind verschieden.", "Der Testfall hat gerade einen Fehler gefunden – genau dafür ist er da.", "Ohne Eintrag geht der Fehler verloren."],
+      why: "Nicht bestanden – und ein Fehlerbericht, damit jemand den Fehler reparieren kann." },
   ]);
 
   /* Pflicht · Fertig-Liste */

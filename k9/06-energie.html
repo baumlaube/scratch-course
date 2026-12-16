@@ -239,7 +239,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne, H = window.Hoehlenflug;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Ein Testfall prüft auch, was <strong>nicht</strong> passieren darf: Das Tor darf keine Energie kosten. Kais Fehler wäre damit sofort aufgefallen." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wohin gehört <em>setze Energie auf 3</em>?", options: ["in <em>starte Spiel</em>", "in <em>prüfe Wände</em>", "ins Hauptskript in die Schleife"], right: 0,
       miss: [null, "Dann würde die Energie bei jeder Wandberührung wieder 3.", "Dann würde die Energie 30-mal pro Sekunde wieder 3 – man könnte nie verlieren."],
       why: "Startwerte setzt <em>starte Spiel</em> – einmal vor der Spielschleife." },
@@ -363,8 +363,24 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Man kann sie auch mit Reglern einstellen – aber dann stimmt sie selten genau.", "Die Pipette ändert nichts am Bild."],
       why: "Schon ein etwas anderes Lila zählt nicht. Die Pipette übernimmt genau die Farbe aus dem Bild." },
     { q: "In <em>prüfe Wände</em> steht „falls Energie = 0“ <strong>über</strong> „ändere Energie um -1“. Bei welcher Berührung kommt Game over?", options: ["bei der vierten", "bei der dritten", "nie"], right: 0,
-      miss: [null, "Bei der dritten wird zuerst gefragt (Energie ist noch 1), dann erst abgezogen.", "Bei der vierten ist die Energie vor dem Fragen 0 – dann kommt es."],
+      miss: [null, "Bei der dritten wird zuerst gefragt (Energie ist noch 1), dann erst abgezogen.", "Irgendwann ist die Energie 0, wenn gefragt wird. Zähl die Berührungen mit."],
       why: "Die Frage sieht die 0 erst bei der nächsten Berührung – eine Runde zu spät." },
+    { q: "Warum braucht <em>prüfe Wände</em> nach einer Berührung <em>gehe zu</em> (Startplatz)?",
+      options: ["Sonst bleibt die Drohne in der Wand und verliert jedes Bild Energie.", "Damit die Drohne schneller wird.", "Damit die Wand verschwindet.", "Das braucht es nicht."], right: 0,
+      miss: [null, "Mit dem Tempo hat das nichts zu tun.", "Die Wand bleibt. Die Drohne muss weg.", "Ohne den Block passiert etwas Unerwartetes mit der Energie."],
+      why: "Die Spielschleife fragt etwa 30-mal pro Sekunde. Steckt die Drohne in der Wand, kostet jedes Bild Energie." },
+    { q: "Welcher Testfall prüft „Game over“?",
+      options: ["so oft gegen die Wand fliegen, bis die Energie 0 ist", "einmal kurz die Wand berühren", "nur ins Ziel fliegen", "gar nicht spielen"], right: 0,
+      miss: [null, "Damit testest du nur, ob die Energie sinkt.", "Dabei kommt man nie an Game over.", "Ohne Spielen kein Test."],
+      why: "Ein Testfall muss genau die Situation herbeiführen, die er prüft: Energie bis 0." },
+    { q: "Energie startet bei 3. Die Drohne berührt zweimal die Wand (und wird jedes Mal zurückgesetzt). Welchen Wert hat Energie?",
+      options: ["1", "2", "3", "0"], right: 0,
+      miss: [null, "Es gab zwei Berührungen, nicht eine.", "Jede Berührung zieht etwas ab.", "Es gab nur zwei Berührungen."],
+      why: "3 − 1 − 1 = 1." },
+    { q: "Die Wände sind grün gemalt, <em>prüfe Wände</em> fragt aber nach Lila. Was passiert?",
+      options: ["Die Drohne fliegt durch die Wände, Energie bleibt gleich.", "Game over beim ersten Start.", "Die Wände werden lila.", "Die Drohne prallt ab."], right: 0,
+      miss: [null, "Ohne Berührung mit Lila wird nichts abgezogen.", "Das Programm ändert keine Bilder.", "Abprallen steht nirgends im Programm."],
+      why: "Die Bedingung fragt nach Lila. Grün zählt nicht – sie ist nie wahr." },
   ]);
 
   /* Plus · Treffer zeigen */

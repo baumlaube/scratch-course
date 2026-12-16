@@ -251,7 +251,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz } = window.Kurs;
+  const { pick, quiz, kurzCheck } = window.Kurs;
   const B = window.Buehne, H = window.Hoehlenflug;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -370,7 +370,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Vier Verzweigungen <strong>untereinander</strong>, jede mit leerem Nein-Zweig. Jede wird in jedem Bild geprüft – darum fliegt die Drohne schräg, wenn du ▶ und ▲ zugleich drückst." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Du drückst ▶ und ▲ gleichzeitig. Was macht die Drohne?", options: ["Sie fliegt schräg nach rechts oben.", "Sie fliegt nur nach rechts.", "Sie bleibt stehen."], right: 0,
       miss: [null, "Auch das <em>falls</em> für oben wird geprüft – jedes für sich.", "Beide Bewegungen kommen dazu, keine hebt die andere auf."],
       why: "Vier <em>falls</em> untereinander: Beide passenden werden ausgeführt – x und y ändern sich." },
@@ -383,6 +383,22 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Im Hauptskript steht <em>steuere Drohne (8)</em> statt (4). Was ändert sich?", options: ["Die Drohne fliegt doppelt so schnell.", "Die Drohne hat 8 Energie.", "Es gibt doppelt so viele Tasten."], right: 0,
       miss: [null, "Die Energie setzt <em>starte Spiel</em>, nicht die Steuerung.", "Die Tasten stehen in der Definition. Die 8 ist der Wert für <em>Tempo</em>."],
       why: "8 Schritte pro Bild statt 4: Die Eingabe <em>Tempo</em> bekommt den Wert 8." },
+    { q: "Was ist ein <strong>Platzhalter</strong> im Hauptskript?",
+      options: ["ein Aufruf, dessen Definition noch leer ist", "ein Block, der gelöscht werden soll", "eine Variable ohne Wert", "ein Fehler"], right: 0,
+      miss: [null, "Ein Platzhalter bleibt – er wird später gefüllt.", "Es geht um eine Teilmethode, nicht um eine Variable.", "Er ist Absicht: Der Plan steht schon, die Arbeit kommt später."],
+      why: "Der Aufruf steht schon an der richtigen Stelle. Die Definition füllt man später." },
+    { q: "Warum malt man die Höhlenwände in einer eigenen Farbe, z. B. Lila?",
+      options: ["Damit <em>prüfe Wände</em> sie mit <em>wird Farbe ◼ berührt?</em> erkennt.", "Damit die Höhle schöner aussieht.", "Weil Scratch nur Lila erlaubt.", "Damit die Drohne schneller fliegt."], right: 0,
+      miss: [null, "Aussehen ist schön – aber die Farbe hat einen Zweck im Programm.", "Scratch erlaubt jede Farbe.", "Die Farbe ändert das Tempo nicht."],
+      why: "Die Wandfarbe darf sonst nirgends vorkommen – dann erkennt das Programm die Wand sicher." },
+    { q: "Tempo ist 4. Um wie viel ändert sich x, wenn man ◀ drückt?", html: sm([["changex", ["mul", ["var", "Tempo"], -1]]]),
+      options: ["um −4", "um 4", "um 0", "um −1"], right: 0,
+      miss: [null, "Hier wird mal −1 gerechnet.", "Tempo ist 4, nicht 0.", "−1 ist nur der Faktor. Gerechnet wird mit Tempo."],
+      why: "4 · (−1) = −4: Die Drohne fliegt 4 nach links." },
+    { q: "In <em>steuere Drohne</em> stehen vier <em>falls</em> untereinander, nicht ineinander. Warum?",
+      options: ["Jede Taste wird für sich geprüft – auch zwei gleichzeitig.", "Ineinander geht in Scratch nicht.", "Untereinander ist schneller.", "Das ist egal."], right: 0,
+      miss: [null, "Ineinander geht – aber dann würde ein falls nur geprüft, wenn das äußere wahr ist.", "Mit Tempo hat das nichts zu tun.", "Ineinander würde z. B. ▲ nur prüfen, wenn auch ▶ gedrückt ist."],
+      why: "Vier unabhängige Fragen: Jede Taste wirkt für sich, auch zusammen mit einer anderen." },
   ]);
 
   /* Plus · Rotoren */

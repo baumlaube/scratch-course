@@ -225,7 +225,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -340,9 +340,9 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Ein Struktogramm für <em>zeichne Hochhaus (Höhe)</em>. Die 10 Höhen stehen in den Aufrufen im Hauptskript." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wie hoch wird dieses Hochhaus?", html: sm([["hh", 200]]) + sm([["def:hh"], ...SEITEN(H, H, 40)]), options: ["200", "40", "120"], right: 0,
-      miss: [null, "40 ist die Breite – sie steht fest in der Definition.", "120 war die alte feste Höhe. Jetzt zählt der übergebene Wert."],
+      miss: [null, "40 ist die Breite – sie steht fest in der Definition.", "120 war die alte feste Höhe. Schau, was beim Aufruf übergeben wird."],
       why: "<em>Höhe</em> bekommt beim Aufruf den Wert 200." },
     { q: "Welchen Wert hat <em>Höhe</em> beim <strong>zweiten</strong> Aufruf?", html: sm(["flag", ["hh", 50], ["call", "rücke weiter"], ["hh", 90]]), options: ["90", "50", "140"], right: 0,
       miss: [null, "50 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert – jeder Aufruf hat seinen eigenen."],
@@ -354,6 +354,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Die Seite wird trotzdem 120 lang.", "Die Seite wird 60 lang.", "Scratch meldet einen Fehler."], right: 0,
       miss: [null, "Die 60 kommt nur dort an, wo der rosa Block <em>Höhe</em> steht.", "Scratch meldet nichts – es benutzt einfach die feste Zahl."],
       why: "Ohne den rosa Block in der Definition wird der übergebene Wert nicht benutzt." },
+    { q: "Was ist der Vorteil von <em>zeichne Hochhaus (Höhe)</em> gegenüber <em>zeichne Hochhaus</em> ohne Eingabe?",
+      options: ["Ein Block zeichnet verschieden hohe Hochhäuser.", "Der Block läuft schneller.", "Man braucht kein Hauptskript mehr.", "Die Hochhäuser werden bunt."], right: 0,
+      miss: [null, "Am Tempo ändert die Eingabe nichts.", "Das Hauptskript bleibt der Plan.", "Mit der Farbe hat die Eingabe nichts zu tun."],
+      why: "Ohne Eingabe bräuchte man für jede Höhe einen eigenen Block." },
+    { q: "Das Hauptskript ruft <em>zeichne Hochhaus</em> mit 120, 60 und 160 auf. Was entsteht?",
+      options: ["drei verschieden hohe Hochhäuser", "drei gleich hohe Hochhäuser", "ein Hochhaus, 340 hoch", "nur das erste Hochhaus"], right: 0,
+      miss: [null, "Jeder Aufruf übergibt einen eigenen Wert.", "Die Werte werden nicht addiert.", "Jeder Aufruf führt die Definition aus."],
+      why: "Drei Aufrufe, drei Werte: 120, 60 und 160 hoch." },
+    { q: "Wo in der Definition wird der übergebene Wert benutzt?",
+      options: ["dort, wo der rosa Block <em>Höhe</em> in einem Feld steckt", "überall in der Definition automatisch", "nur im Hut <em>Definiere …</em>", "nirgends – er wird nur angezeigt"], right: 0,
+      miss: [null, "Feste Zahlen bleiben fest. Der Wert landet nur, wo <em>Höhe</em> steht.", "Im Hut steht nur der Name der Eingabe.", "Der Wert verändert, was der Block zeichnet."],
+      why: "Den rosa Block <em>Höhe</em> zieht man aus dem Hut in die Felder, die sich ändern sollen." },
+    { q: "Ein Block soll beliebige Vielecke zeichnen: <em>zeichne Vieleck (Ecken)</em>. Um wie viel Grad dreht er sich an jeder Ecke?",
+      options: ["360 / Ecken", "Ecken · 360", "immer 90", "Ecken"], right: 0,
+      miss: [null, "Dann dreht er sich viel zu weit – mehrmals im Kreis.", "90 Grad passen nur zum Viereck.", "Die Zahl der Ecken ist kein Winkel."],
+      why: "Alle Drehungen zusammen ergeben eine volle Umdrehung: 360 geteilt durch die Zahl der Ecken." },
   ]);
 
   /* Plus · Breite */
