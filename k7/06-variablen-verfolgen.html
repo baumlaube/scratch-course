@@ -234,7 +234,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -339,7 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ 55! Zahl zählt 1 bis 10, Summe sammelt alles ein." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welchen Wert hat <em>Zeit</em> danach?", html: sm([["setvar", "Zeit", 2], ["setvar", "Zeit", 5]]), options: ["5", "7", "2"], right: 0,
       miss: [null, "<em>setze</em> rechnet nicht dazu – es überschreibt.", "Der zweite Block überschreibt die 2."],
       why: "<em>setze</em> überschreibt: Zeit = 5." },
@@ -352,6 +352,20 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Startwert x = 0. Welchen Wert hat x nach der <strong>2.</strong> Runde?", html: sm([["repeat", 3, [["changevar", "x", 2]]]]), options: ["4", "2", "6"], right: 0,
       miss: [null, "Das ist der Wert nach der 1. Runde.", "Das ist der Wert nach der 3. Runde."],
       why: "Runde 1: 2. Runde 2: 4. Runde 3: 6." },
+    { q: "Welche Werte haben <em>a</em> und <em>b</em> danach?", html: sm([["setvar", "a", 3], ["setvar", "b", 4], ["changevar", "a", ["var", "b"]]]),
+      options: ["a = 7, b = 4", "a = 3, b = 7", "a = 7, b = 7", "a = 3, b = 4"], right: 0,
+      miss: [null, "Der letzte Block ändert <em>a</em>, nicht <em>b</em>.", "<em>b</em> wird nur gelesen. Sein Wert bleibt.", "Der letzte Block ändert noch etwas."],
+      why: "a bekommt den Wert von b dazu: 3 + 4 = 7. b bleibt 4." },
+    { q: "Welcher Wert ist eine <strong>Zahl</strong>?", options: ["42", "zweiundvierzig", "true", "Robo"], right: 0,
+      miss: [null, "Das sind Buchstaben – also Text. Damit kann Scratch nicht rechnen.", "Das ist ein Wahrheitswert.", "Das ist Text."],
+      why: "Mit Zahlen kann man rechnen. 42 ist eine Zahl." },
+    { q: "Was sagt Robo?", html: sm([["say", ["add", 3, 4], 2]]), options: ["7", "34", "3 + 4", "12"], right: 0,
+      miss: [null, "Anhängen macht <em>verbinde</em>. Hier steht ein Plus.", "Scratch rechnet die Aufgabe aus, bevor Robo spricht.", "Hier wird plus gerechnet, nicht mal."],
+      why: "Der grüne Plus-Block rechnet: 3 + 4 = 7." },
+    { q: "Welchen Wert hat <em>Punkte</em> am Ende?", html: sm([["setvar", "Punkte", 10], ["changevar", "Punkte", 5], ["setvar", "Punkte", 0], ["changevar", "Punkte", 2]]),
+      options: ["2", "17", "7", "0"], right: 0,
+      miss: [null, "In der Mitte steht ein <em>setze</em>. Es überschreibt alles davor.", "Verfolg Zeile für Zeile. Ein Block in der Mitte überschreibt.", "Nach dem Setzen kommt noch ein Block."],
+      why: "10 → 15 → 0 → 2. Das setze in der Mitte fängt neu an." },
   ]);
 
   /* Freiwillig */

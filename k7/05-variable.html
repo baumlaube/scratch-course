@@ -224,7 +224,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -313,14 +313,14 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ 21 Schritte! Robo hat mitgezählt – du musstest nicht rechnen." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", 5], ["changevar", "Punkte", 2]]),
       options: ["7", "2", "5"], right: 0,
-      miss: [null, "<em>ändere</em> zählt zum alten Wert dazu: 5 + 2.", "Der zweite Block ändert den Wert noch."],
+      miss: [null, "<em>ändere</em> zählt zum alten Wert dazu.", "Der zweite Block ändert den Wert noch."],
       why: "Erst 5, dann 2 dazu: 7." },
     { q: "<em>Klicks</em> hat den Wert 4. Was sagt Robo?", html: sm([["say", ["var", "Klicks"], 2]]),
       options: ["4", "Klicks", "0"], right: 0,
-      miss: [null, "Der runde Block liefert den <strong>Wert</strong>, nicht den Namen.", "0 war vielleicht der Startwert. Jetzt steht 4 drin."],
+      miss: [null, "Der runde Block liefert den <strong>Wert</strong>, nicht den Namen.", "0 war vielleicht der Startwert. Jetzt steht etwas anderes drin."],
       why: "Der runde Variablen-Block wird durch seinen Wert ersetzt: 4." },
     { q: "Welcher Bezeichner ist am besten für eine Variable, die die Spielzeit speichert?", options: ["Zeit", "x1", "Variable"], right: 0,
       miss: [null, "Bei <em>x1</em> weiß niemand, was drin ist.", "Jede Variable ist eine Variable – der Name sagt nichts aus."],
@@ -329,6 +329,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["1", "3", "0"], right: 0,
       miss: [null, "Bei jedem Antippen wird Klicks erst auf 0 gesetzt – dann 1 dazu.", "Nach dem Setzen kommt noch <em>ändere um 1</em>."],
       why: "Der Startwert steht im falschen Skript: Jedes Antippen beginnt wieder bei 0. Er gehört unter die Flagge." },
+    { q: "Welchen Wert hat <em>Leben</em> danach?", html: sm([["setvar", "Leben", 3], ["changevar", "Leben", -1], ["changevar", "Leben", -1]]),
+      options: ["1", "3", "2", "−2"], right: 0,
+      miss: [null, "Die beiden ändere-Blöcke ziehen etwas ab.", "Es gibt zwei ändere-Blöcke, nicht nur einen.", "Der Startwert ist 3, nicht 0."],
+      why: "3 − 1 = 2, dann 2 − 1 = 1." },
+    { q: "Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", 0], ["repeat", 5, [["changevar", "Punkte", 2]]]]),
+      options: ["10", "2", "5", "7"], right: 0,
+      miss: [null, "Der ändere-Block steht in der Schleife. Er läuft mehr als einmal.", "Das ist die Zahl der Runden. In jeder Runde kommt mehr als 1 dazu.", "Nicht plus rechnen: In jeder Runde kommen 2 dazu."],
+      why: "5 Runden, jedes Mal 2 dazu: 5 × 2 = 10." },
+    { q: "Was ist eine <strong>Variable</strong>?",
+      options: ["ein Speicher mit Namen für einen Wert", "ein Block, der Robo bewegt", "eine Figur auf der Bühne", "ein Startblock"], right: 0,
+      miss: [null, "Bewegen machen Bewegungsblöcke. Eine Variable merkt sich etwas.", "Figuren sind Objekte. Eine Variable gehört zu den Daten.", "Startblöcke sagen, wann ein Skript losgeht."],
+      why: "Eine Variable hat einen Namen und speichert einen Wert, z. B. Punkte = 7." },
+    { q: "Was ist der Unterschied zwischen <em>setze Punkte auf 1</em> und <em>ändere Punkte um 1</em>?",
+      options: ["setze ersetzt den Wert, ändere rechnet dazu.", "Es gibt keinen Unterschied.", "setze rechnet dazu, ändere ersetzt den Wert.", "ändere funktioniert nur mit 1."], right: 0,
+      miss: [null, "Probier es mit Punkte = 5: Danach steht nicht dasselbe drin.", "Genau andersherum. Probier es mit Punkte = 5.", "Bei ändere geht jede Zahl, auch −1."],
+      why: "Punkte = 5: nach <em>setze auf 1</em> steht 1 drin, nach <em>ändere um 1</em> steht 6 drin." },
   ]);
 
   /* Freiwillig · Leben */

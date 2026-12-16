@@ -242,7 +242,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -334,7 +334,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Robo liest seinen eigenen Attributwert: 150, 200, 250, 300." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was ist eine <strong>Methode</strong> von Robo?", options: [sm([["hide"]]), "Größe", "x = 20"], right: 0,
       miss: [null, "Größe ist ein <strong>Attribut</strong> – eine Eigenschaft, kein Tun.", "Das ist ein Attribut mit seinem Wert."],
       why: "Methoden sind das, was Robo tun kann – in Scratch die Blöcke." },
@@ -350,6 +350,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Richtung = 180", "Richtung = 90", "Richtung = 50"], right: 0,
       miss: [null, "<em>setze Richtung auf 180</em> ändert den Wert.", "50 ist die Strecke für <em>gehe</em>. Sie ändert x oder y, nicht die Richtung."],
       why: "Die Methode <em>setze Richtung auf</em> ändert das Attribut Richtung auf 180." },
+    { q: "Was ist ein <strong>Attribut</strong> von Robo?", options: ["Größe", sm([["hide"]]), "Robo", sm([["flag"]])], right: 0,
+      miss: [null, "Das ist eine Methode – etwas, das Robo tun kann.", "Robo ist das Objekt selbst, keine Eigenschaft von ihm.", "Das ist ein Startblock. Er sagt nur, wann ein Skript losgeht."],
+      why: "Attribute sind Eigenschaften mit einem Wert, z. B. Größe = 100." },
+    { q: "Robo steht bei x = 0. Welchen Wert hat x danach?", html: sm([["changex", 30], ["changex", 30]]),
+      options: ["60", "30", "0", "90"], right: 0,
+      miss: [null, "Es gibt zwei Blöcke. Beide ändern x.", "<em>ändere</em> rechnet etwas dazu. x bleibt nicht gleich.", "Zähl nur die Blöcke, die da sind."],
+      why: "0 + 30 = 30, dann 30 + 30 = 60." },
+    { q: "Robo war sichtbar. Was steht danach in der Objektkarte?", html: sm([["hide"]]),
+      options: ["sichtbar = nein", "sichtbar = ja", "Größe = 0", "x = 0"], right: 0,
+      miss: [null, "<em>verstecke dich</em> ändert ein Attribut. Welches?", "Robo wird nicht kleiner. Er bleibt so groß, man sieht ihn nur nicht.", "Robo bleibt, wo er ist."],
+      why: "Die Methode <em>verstecke dich</em> setzt das Attribut sichtbar auf nein." },
+    { q: "Robo hat Größe 100. Welchen Wert hat Größe danach?", html: sm([["setsize", 50], ["changesize", 10]]),
+      options: ["60", "160", "110", "50"], right: 0,
+      miss: [null, "<em>setze</em> rechnet nicht dazu. Es ersetzt den alten Wert.",
+        "Der erste Block setzt die Größe neu. Die 100 ist danach weg.", "Der zweite Block ändert die Größe noch."],
+      why: "Erst auf 50 setzen, dann 10 dazu: 60." },
   ]);
 
   /* Freiwillig */

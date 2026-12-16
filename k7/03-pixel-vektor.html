@@ -236,7 +236,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -338,7 +338,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Ein Knopf für beides: Robo fragt sein eigenes Attribut ab und entscheidet." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Woran erkennst du eine Pixelgrafik, wenn du sie stark vergrößerst?", options: ["Sie wird treppig.", "Sie bleibt scharf.", "Sie wird bunter."], right: 0,
       miss: [null, "Scharf bleibt die Vektorgrafik.", "Die Farben bleiben gleich – nur die Pixel werden sichtbar."],
       why: "Vergrößert werden die einzelnen Pixel sichtbar: treppig." },
@@ -353,6 +353,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: [sm([["costumeto", "blau"]]), sm([["costume"]]), sm([["setsize", 100]])], right: 0,
       miss: [null, "<em>nächstes Kostüm</em> hängt davon ab, was Robo vorher anhatte.", "Das ändert die Größe, nicht das Kostüm."],
       why: "<em>wechsle zu Kostüm blau</em> setzt das Attribut Kostüm immer auf blau." },
+    { q: "Eine Pixelgrafik ist 10 Pixel breit und 10 Pixel hoch. Wie viele Pixel hat sie?",
+      options: ["100", "20", "10", "1000"], right: 0,
+      miss: [null, "Nicht plus rechnen: Es sind 10 Reihen mit je 10 Pixeln.", "Das ist nur eine Reihe.", "Rechne Reihen mal Pixel pro Reihe."],
+      why: "10 Reihen × 10 Pixel = 100 Pixel." },
+    { q: "Du willst ein Logo, das auch riesig groß gedruckt noch scharf ist. Welche Grafik nimmst du?",
+      options: ["Vektorgrafik", "Pixelgrafik", "Das ist egal.", "Ein Foto"], right: 0,
+      miss: [null, "Eine Pixelgrafik wird beim Vergrößern treppig.", "Beim starken Vergrößern sieht man den Unterschied deutlich.", "Ein Foto besteht aus Pixeln. Es wird treppig."],
+      why: "Eine Vektorgrafik speichert Formen. Sie wird bei jeder Größe neu berechnet und bleibt scharf." },
+    { q: "In einer Vektorgrafik willst du nur den Kreis umfärben. Was änderst du?",
+      options: ["das Attribut Füllfarbe des Kreises", "jedes Pixel des Kreises einzeln", "das ganze Bild neu malen", "die Größe des Kreises"], right: 0,
+      miss: [null, "Pixel einzeln umfärben musst du bei einer Pixelgrafik.", "Das ist gar nicht nötig. Der Kreis ist ein eigenes Objekt.", "Dann ändert sich die Größe, nicht die Farbe."],
+      why: "Der Kreis ist ein Objekt mit Attributen. Ändere die Füllfarbe – fertig." },
+    { q: "Robo trägt gerade rot. Welches Kostüm trägt er danach?", html: sm([["costumeto", "gelb"], ["costumeto", "blau"]]),
+      options: ["blau", "gelb", "rot", "grün"], right: 0,
+      miss: [null, "Danach kommt noch ein Block. Er setzt das Kostüm neu.", "Beide Blöcke ändern das Kostüm.", "<em>wechsle zu Kostüm</em> zählt nicht weiter. Es setzt genau das genannte Kostüm."],
+      why: "Der letzte Block bestimmt es: <em>wechsle zu Kostüm blau</em>." },
   ]);
   pick($("predExp"), { right: 1, fb: $("fbExp"),
     miss: ["Das ist 480 + 360. Ein Bild ist ein Rechteck aus Pixeln: Breite mal Höhe.", null, "Rechne Breite mal Höhe: 480 × 360."],

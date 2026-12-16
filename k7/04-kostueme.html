@@ -201,7 +201,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -289,14 +289,14 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Robo geht winkend bis zum Rand und nimmt dann den Arm herunter." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Warum gehört in eine Animations-Schleife ein <em>warte</em>-Block?",
       options: ["Sonst wechseln die Bilder so schnell, dass es flackert.", "Sonst startet die Schleife nicht.", "Sonst wechselt Robo das Kostüm nicht."], right: 0,
       miss: [null, "Die Schleife läuft auch ohne warte – nur viel zu schnell.", "Er wechselt schon – aber so schnell, dass man es kaum sieht."],
       why: "Jedes Bild muss kurz stehen bleiben, sonst sieht das Auge nur Flackern." },
     { q: "Robo hat 3 Kostüme und trägt Kostüm 2. Welches trägt er nach diesem Skript?", html: sm([["repeat", 4, [["costume"]]]]),
       options: ["Kostüm 3", "Kostüm 2", "Kostüm 6"], right: 0,
-      miss: [null, "Zähl mit: 3, 1, 2, … und noch einer.", "Es gibt nur 3 Kostüme – nach dem dritten kommt wieder das erste."],
+      miss: [null, "Zähl mit: Nach jedem Block ein Kostüm weiter. Nach dem dritten kommt wieder das erste.", "Es gibt nur 3 Kostüme – nach dem dritten kommt wieder das erste."],
       why: "2 → 3 → 1 → 2 → 3." },
     { q: "Robo soll jede Animation mit dem Arm unten beginnen. Welcher Block kommt an den Anfang?",
       options: [sm([["costumeto", "Robo-a"]]), sm([["costume"]]), sm([["wait", 1]])], right: 0,
@@ -306,6 +306,22 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["2 Sekunden", "0.2 Sekunden", "10 Sekunden"], right: 0,
       miss: [null, "0.2 Sekunden wartet er nach <strong>jedem</strong> Bild.", "Dann müsste er nach jedem Bild 1 Sekunde warten."],
       why: "10 × 0.2 = 2 Sekunden." },
+    { q: "Was ist eine <strong>Animation</strong>?",
+      options: ["viele Bilder schnell nacheinander", "ein einziges großes Bild", "ein Ton", "eine Figur, die stillsteht"], right: 0,
+      miss: [null, "Ein einziges Bild bewegt sich nicht.", "Ein Ton ist zum Hören. Eine Animation siehst du.", "Bei einer Animation bewegt sich etwas."],
+      why: "Wie beim Daumenkino: Viele Bilder schnell hintereinander sehen aus wie eine Bewegung." },
+    { q: "Robo winkt viel zu hektisch. Was änderst du?", html: sm(["flag", ["repeat", 10, [["costume"], ["wait", 0.05]]]]),
+      options: ["die Wartezeit größer machen, z. B. 0.3", "die Wartezeit kleiner machen, z. B. 0.01", "die 10 größer machen", "den warte-Block löschen"], right: 0,
+      miss: [null, "Dann wechseln die Bilder noch schneller.", "Dann winkt Robo länger – aber genauso hektisch.", "Ohne warte flackert es nur noch."],
+      why: "Längeres Warten → jedes Bild steht länger → ruhigere Bewegung." },
+    { q: "Robo soll beim Gehen die Beine bewegen. Was steht in der Schleife?",
+      options: ["gehe 10 er Schritt · wechsle zum nächsten Kostüm · warte 0.2", "nur gehe 10 er Schritt", "nur wechsle zum nächsten Kostüm", "setze Größe auf 100 %"], right: 0,
+      miss: [null, "Robo rutscht dann nur über die Bühne. Die Beine bewegen sich nicht.", "Robo zappelt dann auf der Stelle. Er kommt nicht vom Fleck.", "Die Größe hat mit Gehen nichts zu tun."],
+      why: "In jeder Runde: ein Stück gehen, nächstes Kostüm, kurz warten." },
+    { q: "Robo hat 2 Kostüme und trägt Kostüm 1. Welches trägt er nach diesem Skript?", html: sm([["repeat", 3, [["costume"]]]]),
+      options: ["Kostüm 2", "Kostüm 1", "Kostüm 3", "Kostüm 4"], right: 0,
+      miss: [null, "Zähl mit: Nach jedem Block ein Kostüm weiter. Bei 2 Kostümen geht es hin und her.", "Robo hat nur 2 Kostüme.", "Robo hat nur 2 Kostüme."],
+      why: "1 → 2 → 1 → 2." },
   ]);
 
   /* Freiwillig · hin und her */

@@ -202,7 +202,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -303,7 +303,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Ab 5 Punkten wird es schwerer – das Spiel passt sich an!" });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welcher Block sorgt dafür, dass Robo jedes Mal woanders auftaucht?", options: [sm([["gotorandom", "zufall"]]), sm([["goto", 0, 0]]), sm([["move", 10]])], right: 0,
       miss: [null, "<em>gehe zu x: 0 y: 0</em> ist immer derselbe Ort.", "<em>gehe 10 er Schritt</em> geht immer ein Stück in dieselbe Richtung."],
       why: "<em>gehe zu Zufallsposition</em> wählt jedes Mal einen neuen Ort." },
@@ -313,6 +313,26 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Zwei Skripte beginnen mit <em>Wenn ⚑ angeklickt wird</em>. Was passiert beim Klick auf ⚑?", options: ["Beide laufen gleichzeitig.", "Nur das obere läuft.", "Erst das eine, dann das andere."], right: 0,
       miss: [null, "Jedes Skript mit Flagge startet.", "Sie warten nicht aufeinander – sie laufen zur selben Zeit."],
       why: "Alle Skripte mit Flagge starten gleichzeitig: Spielschleife und Countdown." },
+    { q: "Man tippt Robo an und bekommt einen Punkt. Welcher Block gehört unter <em>Wenn diese Figur angeklickt wird</em>?",
+      options: [sm([["changevar", "Punkte", 1]]), sm([["setvar", "Punkte", 1]]), sm([["setvar", "Punkte", 0]]), sm([["changevar", "Zeit", 1]])], right: 0,
+      miss: [null, "Dann hast du nach jedem Antippen wieder genau 1 Punkt.", "Dann sind die Punkte nach jedem Antippen weg.", "Die Zeit soll nicht steigen, wenn man Robo trifft."],
+      why: "<em>ändere Punkte um 1</em> zählt bei jedem Treffer einen dazu." },
+    { q: "Wohin gehört <em>setze Punkte auf 0</em>?",
+      options: ["unter <em>Wenn ⚑ angeklickt wird</em>, vor die Spielschleife", "unter <em>Wenn diese Figur angeklickt wird</em>", "in die Spielschleife", "ganz ans Ende, nach <em>stoppe alles</em>"], right: 0,
+      miss: [null, "Dann sind die Punkte bei jedem Treffer wieder weg.", "Dann setzt die Schleife die Punkte immer wieder auf 0.", "Nach <em>stoppe alles</em> läuft nichts mehr."],
+      why: "Der Startwert gehört an den Anfang: Jedes neue Spiel beginnt bei 0 Punkten." },
+    { q: "Zeit startet bei 10. In jeder Runde: <em>warte 1 Sekunde</em>, <em>ändere Zeit um −1</em>. Wann steht Zeit auf 0?",
+      options: ["nach etwa 10 Sekunden", "nach 1 Sekunde", "sofort", "nie"], right: 0,
+      miss: [null, "In jeder Runde geht nur 1 weg.", "Am Anfang steht 10 drin, nicht 0.", "Mit −1 pro Runde wird die Zeit kleiner."],
+      why: "Jede Sekunde 1 weniger: 10 Runden, also etwa 10 Sekunden." },
+    { q: "Welche Schleife lässt den Countdown laufen, bis die Zeit um ist?",
+      options: ["wiederhole bis Zeit = 0", "wiederhole bis Zeit = 10", "wiederhole bis Punkte = 0", "wiederhole 1 mal"], right: 0,
+      miss: [null, "Die Zeit startet bei 10 – die Schleife wäre sofort fertig.", "Die Punkte haben mit dem Countdown nichts zu tun.", "Dann läuft der Countdown nur eine Sekunde."],
+      why: "Die Schleife läuft, bis die Bedingung wahr ist: bis die Zeit bei 0 ist." },
+    { q: "Warum steht <em>warte 1 Sekunde</em> in Robos Spielschleife?", html: sm([["forever", [["gotorandom", "zufall"], ["wait", 1]]]]),
+      options: ["Damit Robo kurz an einer Stelle bleibt und man ihn treffen kann.", "Damit die Punkte zählen.", "Ohne warte startet das Spiel nicht.", "Damit der Countdown läuft."], right: 0,
+      miss: [null, "Die Punkte zählt ein anderes Skript.", "Das Spiel startet auch ohne warte – aber dann springt Robo viel zu schnell.", "Der Countdown hat ein eigenes Skript."],
+      why: "Ohne warte springt Robo blitzschnell herum. Niemand könnte ihn treffen." },
   ]);
 
   /* Freiwillig */

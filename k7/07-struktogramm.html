@@ -211,7 +211,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Countdown mit Warnfarbe: Verzweigung in der Wiederholung." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Welcher Baustein zeigt eine <strong>Verzweigung</strong>?", options: ["das Dreieck mit zwei Spalten", "der eingerückte Kasten", "das einfache Rechteck"], right: 0,
       miss: [null, "Eingerückt ist die Wiederholung.", "Das Rechteck ist eine Anweisung."], why: "Die Verzweigung (falls … sonst) ist das Dreieck." },
     { q: "In einem Struktogramm steht <em>gehe 10</em> eingerückt unter <em>wiederhole 5-mal</em>. Was heißt das?", options: ["Robo geht 5-mal 10 Schritte.", "Robo geht einmal 10 Schritte.", "Robo geht 15 Schritte."], right: 0,
@@ -329,6 +329,22 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Wie ein Skript: oben fängt es an.", "Nur in der Verzweigung gibt es links und rechts – wahr und falsch."], why: "Von oben nach unten – wie das Skript." },
     { q: "Wo steht die Bedingung bei <em>wiederhole bis</em> im Struktogramm?", options: ["oben im Kopf der Schleife", "in einem Dreieck", "ganz unten"], right: 0,
       miss: [null, "Das Dreieck gehört zur Verzweigung.", "Robo fragt vor jeder Runde – darum steht sie oben."], why: "Die Bedingung steht oben: Robo fragt vor jeder Runde." },
+    { q: "Wie oft sagt Robo „Hallo!“?",
+      html: `<div class="nsd" aria-label="Struktogramm: wiederhole 3-mal: sage Hallo. Danach: sage Tschüss."><div class="nsd-loop"><div class="nsd-head">wiederhole 3-mal</div><div class="nsd-body"><div class="nsd-row">sage „Hallo!“</div></div></div><div class="nsd-row">sage „Tschüss!“</div></div>`,
+      options: ["3-mal", "1-mal", "4-mal", "0-mal"], right: 0,
+      miss: [null, "„Hallo!“ steht eingerückt – also in der Schleife.", "„Tschüss!“ steht nicht eingerückt. Es zählt nicht mit.", "Die Schleife läuft. Schau in den Kopf."],
+      why: "Eingerückt = in der Schleife: 3 Runden, 3-mal „Hallo!“. Danach einmal „Tschüss!“." },
+    { q: "Im Struktogramm steht <em>sage Start!</em> unter der Schleife, <strong>nicht</strong> eingerückt. Wann sagt Robo „Start!“?",
+      options: ["einmal, wenn die Schleife fertig ist", "in jeder Runde", "vor der Schleife", "nie"], right: 0,
+      miss: [null, "Nur was eingerückt ist, steckt in der Schleife.", "Es steht darunter – also danach.", "Es steht im Struktogramm, also läuft es auch."],
+      why: "Nicht eingerückt heißt: nach der Schleife, einmal." },
+    { q: "Welcher Baustein ist eine <strong>Anweisung</strong>?", options: ["das einfache Rechteck", "das Dreieck mit zwei Spalten", "der eingerückte Kasten", "der Kopf einer Schleife"], right: 0,
+      miss: [null, "Das Dreieck ist die Verzweigung.", "Eingerückt ist die Wiederholung.", "Der Kopf gehört zur Wiederholung."],
+      why: "Eine Anweisung ist ein einfaches Rechteck, z. B. „gehe 10 Schritte“." },
+    { q: "In einer Verzweigung steht unter <strong>falsch</strong> nur ein Strich „–“. Was heißt das?",
+      options: ["Bei falsch passiert nichts.", "Bei falsch stoppt das Programm.", "Das Struktogramm ist noch nicht fertig.", "Bei falsch läuft die wahr-Spalte."], right: 0,
+      miss: [null, "Stoppen müsste dort stehen. Der Strich heißt etwas anderes.", "Der Strich ist Absicht.", "Jede Spalte gilt nur für ihre Antwort."],
+      why: "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei <em>falls … dann</em> ohne sonst." },
   ]);
 
   /* Freiwillig */
