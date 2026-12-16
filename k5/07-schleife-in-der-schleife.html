@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-07-schleife-in-der-schleife" data-langs="de"></script>
-<script src="../assets/kurs.js?v=9d0116a3a5"></script>
+<script src="../assets/kurs.js?v=2bc282a7a6"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -244,7 +244,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, pick, quiz, hints } = window.Kurs;
+  const { feedback, pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const zahl = (v) => parseFloat(String(v).replace(",", "."));
@@ -371,33 +371,63 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Wie oft läuft der Block <em>gehe 10 er Schritt</em>?",
       html: B.render(["flag", ["repeat", 5, [["repeat", 2, [["move", 10]]]]]], { small: true }),
       options: ["2-mal", "5-mal", "7-mal", "10-mal"], right: 3,
       miss: ["2 ist nur die innere Schleife. Sie läuft aber selbst 5-mal.", "5 ist nur die äußere Schleife. In jeder Runde läuft <em>gehe</em> 2-mal.",
-        "Nicht plus rechnen! In jeder der 5 Runden läuft <em>gehe</em> 2-mal: 2 + 2 + 2 + 2 + 2.", null],
+        "Nicht plus rechnen! In jeder Runde der äußeren Schleife läuft die innere ganz durch.", null],
       why: "außen × innen: 5 × 2 = 10." },
     { q: "Was malt Robo?",
       html: B.render(["flag", ["pendown"], ["repeat", 3, [["repeat", 4, [["move", 50], ["right", 90]]], ["right", 120]]]], { small: true }),
       options: ["ein Quadrat", "3 Quadrate, jedes gedreht", "4 Dreiecke", "12 Quadrate"], right: 1,
-      miss: ["Die äußere Schleife läuft 3 Runden. In jeder malt die innere ein Quadrat.", null,
+      miss: ["Die äußere Schleife läuft mehrere Runden. In jeder Runde malt die innere ein ganzes Quadrat.", null,
         "Die innere Schleife hat 4 Runden und 90 Grad – das ist ein Quadrat, kein Dreieck.",
         "12 ist die Zahl der Linien: 3 × 4. Es sind aber nur 3 Quadrate."],
       why: "Außen 3 Runden, innen ein Quadrat, dazwischen 120 Grad: 3 gedrehte Quadrate." },
     { q: "In der Blume aus Schritt 3: Wie oft läuft <em>drehe dich um 60 Grad</em>?",
       html: B.render(BLUME, { small: true }),
       options: ["1-mal", "4-mal", "6-mal", "24-mal"], right: 2,
-      miss: ["Der Block steht in der äußeren Schleife. Die läuft 6 Runden.",
+      miss: ["Der Block steht in der äußeren Schleife. Schau, wie oft sie läuft.",
         "4 ist die innere Schleife. Der Block steht aber nicht in ihr.", null,
         "24-mal läuft <em>gehe 70</em>, weil es in der inneren Schleife steht. <em>drehe 60</em> steht nur in der äußeren."],
       why: "Der Block steht in der äußeren Schleife, unter der inneren: 6 Runden → 6-mal." },
     { q: "Robo soll eine Blume aus <strong>8 Quadraten</strong> malen. Wie weit dreht er sich nach jedem Quadrat?",
       options: ["8 Grad", "45 Grad", "90 Grad", "360 Grad"], right: 1,
       miss: ["8 ist die Zahl der Quadrate. Sie gehört in die äußere Schleife.", null,
-        "90 Grad sind die Ecken <strong>im</strong> Quadrat. Danach dreht sich Robo 360 : 8.",
+        "90 Grad sind die Ecken <strong>im</strong> Quadrat. Zwischen den Quadraten teilst du 360 durch die Zahl der Quadrate.",
         "Mit 360 Grad dreht Robo einmal ganz herum – alle Quadrate lägen übereinander."],
       why: "360 : 8 = 45 Grad." },
+    { q: "Wie oft sagt Robo „Hallo!“?",
+      html: B.render(["flag", ["repeat", 3, [["repeat", 4, [["say", "Hallo!", 1]]]]]], { small: true }),
+      options: ["3-mal", "4-mal", "7-mal", "12-mal"], right: 3,
+      miss: ["3 ist nur die äußere Schleife. In jeder ihrer Runden läuft die innere ganz durch.",
+        "4 ist nur die innere Schleife – und die läuft mehrmals.",
+        "Nicht plus rechnen! In jeder Runde der äußeren Schleife läuft die innere ganz durch.", null],
+      why: "außen × innen: 3 × 4 = 12." },
+    { q: "Welche Schleife ist die <strong>innere</strong>?",
+      html: B.render(["flag", ["pendown"], ["repeat", 6, [["repeat", 4, [["move", 50], ["right", 90]]], ["right", 60]]]], { small: true }),
+      options: ["wiederhole 4 mal", "wiederhole 6 mal", "Beide sind gleich innen.", "Es gibt keine innere Schleife."], right: 0,
+      miss: [null,
+        "Diese Schleife steht außen – in ihr steckt eine andere.",
+        "Eine Schleife steckt in der anderen. Welche hat die andere im Bauch?",
+        "Schau genau: In einem wiederhole-Block steckt ein zweiter."],
+      why: "Die innere Schleife steckt im C der äußeren. Hier ist es <em>wiederhole 4 mal</em> – sie malt ein Quadrat." },
+    { q: "Kai wollte eine Blume aus 6 Quadraten. Robo malt aber 6-mal dasselbe Quadrat übereinander. Was fehlt?",
+      html: B.render(["flag", ["pendown"], ["repeat", 6, [["repeat", 4, [["move", 70], ["right", 90]]]]]], { small: true }),
+      options: ["<em>drehe dich um 60 Grad</em> in der äußeren Schleife, unter der inneren", "<em>drehe dich um 60 Grad</em> in der inneren Schleife",
+        "noch ein <em>wiederhole 4 mal</em>", "<em>schalte Stift ein</em>"], right: 0,
+      miss: [null,
+        "Dann dreht sich Robo mitten im Quadrat. Die Quadrate gehen kaputt.",
+        "Ein Quadrat malt Robo schon richtig. Es fehlt etwas zwischen den Quadraten.",
+        "Der Stift ist schon an – Robo malt ja."],
+      why: "Nach jedem Quadrat muss sich Robo ein Stück weiterdrehen. Das gehört in die äußere Schleife, unter die innere." },
+    { q: "Robo soll ein Windrad aus <strong>5 Dreiecken</strong> malen. Wie oft läuft die äußere Schleife?",
+      options: ["3-mal", "5-mal", "8-mal", "15-mal"], right: 1,
+      miss: ["3 sind die Ecken eines Dreiecks. Das ist die innere Schleife.", null,
+        "Nicht plus rechnen. Die äußere Schleife zählt die Dreiecke.",
+        "15 ist die Zahl aller Linien zusammen, nicht der Dreiecke."],
+      why: "Die äußere Schleife malt in jeder Runde ein Dreieck: 5 Dreiecke → 5 Runden." },
   ]);
 
   /* Freiwillig */

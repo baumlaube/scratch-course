@@ -183,6 +183,17 @@
     const mem = sitzung("check:" + (el.id || "quiz"));
     let st = mem.get();
     let vorher = null;
+    // Prüfung für den Seitentest (tools/test_seiten.py): Pool groß genug, miss passt zu den Antworten
+    pool.forEach((it, k) => {
+      const f = [];
+      if (!(it.right >= 0 && it.right < it.options.length)) f.push("right außerhalb");
+      const kurz = it.miss && it.miss.length === it.options.length - 1 && it.right === it.options.length - 1;   // letzte richtig: null darf fehlen
+      if (!it.miss || (it.miss.length !== it.options.length && !kurz)) f.push("miss passt nicht zu options");
+      else if (!kurz && it.miss[it.right] !== null) f.push("miss[right] ist nicht null");
+      else if (it.miss.some((m, o) => o !== it.right && !m)) f.push("miss fehlt");
+      if (f.length && window.__fehler) window.__fehler.push(`Kurz-Check Frage ${k + 1}: ${f.join(", ")}`);
+    });
+    if (pool.length < 8 && window.__fehler) window.__fehler.push(`Kurz-Check: nur ${pool.length} Fragen im Pool (mind. 8)`);
     el.classList.add("quiz", "kurz-check");
 
     function neueRunde(scroll) {

@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-01-programmieren" data-langs="de"></script>
-<script src="../assets/kurs.js?v=9d0116a3a5"></script>
+<script src="../assets/kurs.js?v=2bc282a7a6"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 <style>
@@ -279,7 +279,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz } = window.Kurs;
+  const { pick, quiz, kurzCheck } = window.Kurs;
   const $ = (id) => document.getElementById(id);
 
   /* Befehlskarten (eigene Zeichnungen) */
@@ -351,12 +351,12 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Zweimal eine Vierteldrehung ist eine halbe Drehung: Robo schaut nach unten. Zweimal links geht übrigens auch." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was ist ein Algorithmus?",
       options: ["ein Computer", "eine genaue Anleitung, Schritt für Schritt", "ein Roboter", "ein Fehler im Programm"], right: 1,
-      miss: ["Ein Computer <em>führt</em> Algorithmen aus. Der Algorithmus selbst ist die Anleitung.", null,
-        "Robo führt das Programm nur aus. Der Algorithmus ist die Anleitung, die er bekommt.",
-        "Ein Fehler ist etwas, das im Programm nicht stimmt. Der Algorithmus ist die ganze Anleitung."],
+      miss: ["Ein Computer <em>führt</em> Algorithmen aus. Er ist nicht selbst einer.", null,
+        "Robo führt das Programm nur aus. Gefragt ist, was er bekommt.",
+        "Ein Fehler ist etwas, das im Programm nicht stimmt. Gefragt ist etwas anderes."],
       why: "Ein Algorithmus ist eine genaue Anleitung in Schritten. Wer sie befolgt, kommt immer zum gleichen Ergebnis." },
     { q: "Robo schaut nach rechts →. Er bekommt die Karte <em>drehe dich links</em>. Wohin schaut er jetzt?",
       options: ["nach oben ↑", "nach unten ↓", "nach links ←", "weiter nach rechts →"], right: 0,
@@ -367,15 +367,42 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Mia hat eine gehe-Karte vergessen. Was macht Robo?",
       options: ["Er merkt es und geht trotzdem richtig.", "Er bleibt einen Schritt zu früh stehen.", "Er macht gar nichts.", "Er fragt Mia, was sie meint."], right: 1,
       miss: ["Robo denkt nicht mit. Er tut genau das, was dasteht – nicht das, was Mia meint.", null,
-        "Die anderen Karten führt Robo ganz normal aus. Nur ein Schritt fehlt.",
+        "Die anderen Karten führt Robo ganz normal aus.",
         "Ein Computer fragt nicht nach. Er führt einfach aus, was dasteht."],
       why: "Ein Computer tut genau das, was dasteht. Fehlt eine Karte, fehlt ein Schritt." },
     { q: "Kai vertauscht zwei Karten in seinem Programm. Was stimmt?",
       options: ["Das ist egal, die Karten sind ja dieselben.", "Robo sortiert die Karten selbst richtig.", "Robo kann woanders landen.", "Robo läuft dann rückwärts."], right: 2,
-      miss: ["Gleiche Karten, andere Reihenfolge – das kann ein ganz anderer Weg sein. Denk an Jonas in Schritt 4.",
+      miss: ["Gleiche Karten, andere Reihenfolge – denk an Jonas in Schritt 4.",
         "Robo sortiert nichts. Er führt die Karten der Reihe nach aus.", null,
         "Rückwärts gibt es nicht. Robo macht die Karten nur in einer anderen Reihenfolge."],
       why: "Die Reihenfolge ist wichtig. Andere Reihenfolge – anderes Ergebnis." },
+    { q: "Robo schaut nach oben ↑. Er bekommt die Karte <em>drehe dich rechts</em>. Wohin schaut er jetzt?",
+      options: ["weiter nach oben ↑", "nach unten ↓", "nach links ←", "nach rechts →"], right: 3,
+      miss: ["Robo führt jede Karte aus. Er dreht sich also.",
+        "Nach unten schaut er erst nach zwei Vierteldrehungen.",
+        "Links wäre die andere Richtung. Auf der Karte steht <em>rechts</em>.", null],
+      why: "Eine Vierteldrehung nach rechts: von oben ↑ nach rechts →." },
+    { q: "Ein Stern liegt 2 Felder vor Robo. Robo schaut schon zum Stern. Welches Programm holt ihn?",
+      options: ["gehe · gehe · hebe auf", "gehe · hebe auf", "hebe auf · gehe · gehe", "gehe · gehe · gehe · hebe auf"], right: 0,
+      miss: [null,
+        "Nach einem <em>gehe</em> steht Robo erst ein Feld weiter. Der Stern liegt weiter weg.",
+        "Robo hebt auf, bevor er beim Stern ist. Dort liegt noch nichts.",
+        "Zähl die gehe-Karten: Robo läuft über den Stern hinaus."],
+      why: "Zwei Felder → zweimal <em>gehe</em>. Erst dann steht Robo auf dem Stern und kann ihn aufheben." },
+    { q: "Lena sagt zu Robo: „Geh irgendwie zum Stern.“ Warum klappt das nicht?",
+      options: ["Robo braucht genaue Schritte.", "Robo kann keine Sterne aufheben.", "Der Satz ist zu leise.", "Robo ist zu langsam."], right: 0,
+      miss: [null,
+        "Doch, dafür gibt es die Karte <em>hebe auf</em>.",
+        "Robo hört Lena gut. Das Problem ist das Wort <em>irgendwie</em>.",
+        "Langsam ist nicht schlimm. Das Problem ist das Wort <em>irgendwie</em>."],
+      why: "Robo denkt nicht mit. Er braucht eine genaue Anleitung, Schritt für Schritt – einen Algorithmus." },
+    { q: "Robo bekommt morgen genau dasselbe Programm noch einmal. Was passiert?",
+      options: ["Er geht genau denselben Weg.", "Er nimmt diesmal einen kürzeren Weg.", "Er macht es zufällig anders.", "Er hat das Programm vergessen und macht nichts."], right: 0,
+      miss: [null,
+        "Robo denkt sich keine Abkürzung aus. Er führt nur die Karten aus.",
+        "Bei Robo ist nichts zufällig. Er tut immer genau, was dasteht.",
+        "Robo bekommt das Programm ja neu. Er führt es aus."],
+      why: "Gleiche Anleitung – gleiches Ergebnis. Darum ist ein Algorithmus so nützlich." },
   ]);
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */

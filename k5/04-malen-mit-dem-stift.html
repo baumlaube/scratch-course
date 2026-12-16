@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
 <script src="../assets/i18n.js?v=4588e8929d" data-page="k5-04-malen-mit-dem-stift" data-langs="de"></script>
-<script src="../assets/kurs.js?v=9d0116a3a5"></script>
+<script src="../assets/kurs.js?v=2bc282a7a6"></script>
 <script src="../assets/register.js?v=17ff53137a"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
 </head>
@@ -244,7 +244,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { pick, quiz, hints } = window.Kurs;
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   const ops = (tr) => tr.script.map((n) => n.op).filter((o) => o !== "flag");
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Ein Rechteck! Lang – kurz – lang – kurz." });
 
   /* Kurz-Check */
-  quiz($("quiz"), [
+  kurzCheck($("quiz"), [
     { q: "Was malt Robo?",
       html: B.render(["flag", ["move", 100], ["pendown"]], { small: true }),
       options: ["eine Linie mit 100 Schritten", "nichts", "einen Punkt und dann eine Linie"], right: 1,
@@ -374,6 +374,36 @@ document.addEventListener("DOMContentLoaded", () => {
         "3 Seiten sind ein Dreieck oder ein offenes Quadrat. Es fehlt eine Seite.", null,
         "8 wären es mit den drehe-Blöcken zusammen. Gefragt sind nur die gehe-Blöcke."],
       why: "Ein Quadrat hat 4 Seiten. Für jede Seite ein gehe-Block." },
+    { q: "Robo soll einen Strich mit einer Lücke in der Mitte malen. Welche Reihenfolge stimmt?",
+      options: ["Stift ein · gehe 50 · Stift aus · gehe 30 · Stift ein · gehe 50", "Stift ein · gehe 50 · gehe 30 · Stift aus · gehe 50",
+        "Stift aus · gehe 50 · Stift ein · gehe 30 · gehe 50", "Stift ein · gehe 50 · Stift aus · gehe 30 · gehe 50"], right: 0,
+      miss: [null,
+        "Der Stift ist bei den ersten 80 Schritten an. Die Lücke kommt erst am Ende – dort malt Robo gar nicht mehr.",
+        "Am Anfang ist der Stift aus. Das erste Stück fehlt also.",
+        "Nach der Lücke bleibt der Stift aus. Das letzte Stück malt Robo nicht mehr."],
+      why: "Malen – Stift aus – ein Stück gehen – Stift wieder ein – weitermalen." },
+    { q: "Die Bühne ist voller Linien. Welcher Block macht sie wieder sauber?",
+      options: ["lösche alles", "schalte Stift aus", "gehe 0 er Schritt", "drehe dich ↻ um 360 Grad"], right: 0,
+      miss: [null,
+        "Stift aus heißt nur: Ab jetzt malt Robo nicht mehr. Was schon da ist, bleibt.",
+        "Mit 0 Schritten passiert gar nichts.",
+        "Robo dreht sich einmal ganz herum. Die Linien bleiben."],
+      why: "<em>lösche alles</em> wischt alle Linien von der Bühne. Robo bleibt, wo er ist." },
+    { q: "Robo schaut nach rechts →. Was malt er?",
+      html: B.render(["flag", ["pendown"], ["move", 100], ["right", 90], ["move", 50]], { small: true }),
+      options: ["eine Ecke: erst nach rechts, dann nach unten", "eine gerade Linie mit 150 Schritten", "zwei Linien, die nicht zusammenhängen", "nur eine Linie mit 100 Schritten"], right: 0,
+      miss: [null,
+        "Zwischen den gehe-Blöcken dreht sich Robo. Die Linie geht also nicht geradeaus weiter.",
+        "Der Stift bleibt die ganze Zeit an. Robo malt ohne Pause weiter.",
+        "Nach der Drehung geht Robo noch einmal – und der Stift ist noch an."],
+      why: "100 nach rechts, Vierteldrehung ↻, 50 nach unten: eine Ecke." },
+    { q: "Robo soll ein Rechteck malen: 100 breit, 50 hoch. Welche Zahlen stehen der Reihe nach in den gehe-Blöcken?",
+      options: ["100 · 50 · 100 · 50", "100 · 100 · 50 · 50", "100 · 50", "50 · 50 · 50 · 50"], right: 0,
+      miss: [null,
+        "Nach jeder Ecke wechselt die Seite. Zwei lange Seiten liegen nicht nebeneinander.",
+        "Ein Rechteck hat 4 Seiten. So bleibt es offen.",
+        "So sind alle Seiten gleich lang. Das ist ein Quadrat."],
+      why: "Lang und kurz wechseln sich ab: 100, 50, 100, 50." },
   ]);
 
   /* Freiwillig */
