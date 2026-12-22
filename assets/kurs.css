@@ -393,3 +393,19 @@ details.woerter td { text-align: start; }
 .register.reg-zu > :not(.reg-zu-leiste) { display: none !important; }
 .register.reg-zu > .reg-zu-leiste { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap;
   background: var(--ok-bg); color: var(--ok-fg); border: 2px solid var(--basis); border-radius: var(--radius); padding: 10px 16px; font-weight: 700; margin: 16px 0; }
+
+/* Lernbausteine (bausteine.css kommt aus dem Skill – hier nur, was der Scratch-Kurs zusätzlich braucht):
+   gezeichnete Blöcke und Struktogramme als Karten */
+.bs-karte > .sb-stack { zoom: .88; }
+.bs-karte:has(> .sb-stack) { overflow-x: auto; }
+.bs-bildrahmen { margin-top: 24px; }   /* Platz für ein Schild am oberen Bildrand (K5/02) */
+.bs-stelle { width: max-content; }
+.bs-stelle .bs-karte { white-space: nowrap; overflow-wrap: normal; }
+@media (max-width: 640px) {
+  .bs-bildrahmen .bs-stelle { min-width: 26px; }
+  .bs-bildrahmen .bs-stelle .bs-ziel-kopf { padding: 0 5px; font-size: .8em; }
+  .bs-bildrahmen .bs-stelle .bs-karte { padding: 1px 4px; font-size: .74em; border-radius: 7px; }
+}
+.bs-strahl { box-sizing: border-box; margin-left: 0; margin-right: 0; }
+.bs-karte { line-height: 1.35; }
+.bs-ziel-kopf > .nsd { margin: 0; max-width: 100%; overflow-x: auto; }

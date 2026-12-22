@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="sans-serif">
+      <rect x="1" y="1" width="638" height="378" rx="10" fill="#ffffff" stroke="#d5dce4" stroke-width="2"/>
+      <rect x="1" y="1" width="638" height="34" rx="10" fill="#12424f" opacity=".85"/>
+      <text x="16" y="23" font-size="14" font-weight="700" fill="#ffffff">Datei · Bearbeiten</text>
+      <!-- Kategorien -->
+      <g><circle cx="22" cy="62" r="9" fill="#4c97ff"/><circle cx="22" cy="90" r="9" fill="#9966ff"/><circle cx="22" cy="118" r="9" fill="#cf63cf"/><circle cx="22" cy="146" r="9" fill="#ffbf00"/><circle cx="22" cy="174" r="9" fill="#ffab19"/><circle cx="22" cy="202" r="9" fill="#5cb1d6"/></g>
+      <!-- 1 Blockpalette -->
+      <rect x="40" y="44" width="150" height="326" rx="6" fill="#eef2f6"/>
+      <rect x="52" y="62" width="110" height="22" rx="5" fill="#4c97ff"/><rect x="52" y="92" width="125" height="22" rx="5" fill="#4c97ff"/><rect x="52" y="122" width="100" height="22" rx="5" fill="#4c97ff"/>
+      <rect x="52" y="160" width="118" height="22" rx="5" fill="#9966ff"/><rect x="52" y="190" width="90" height="22" rx="5" fill="#9966ff"/>
+      <rect x="52" y="228" width="120" height="26" rx="10" fill="#ffbf00"/><rect x="52" y="264" width="96" height="22" rx="5" fill="#ffab19"/>
+      <!-- 2 Skriptbereich -->
+      <rect x="198" y="44" width="230" height="326" rx="6" fill="#f6f7f9" stroke="#d5dce4" stroke-dasharray="6 5"/>
+      <rect x="226" y="86" width="140" height="28" rx="12" fill="#ffbf00"/><path d="M238 94v14" stroke="#3a8c2f" stroke-width="2.5"/><path d="M239 95c4-2 6 2 10 0v6c-4 2-6-2-10 0z" fill="#4cbf56"/>
+      <rect x="226" y="114" width="130" height="24" rx="5" fill="#4c97ff"/><rect x="226" y="138" width="150" height="24" rx="5" fill="#9966ff"/>
+      <!-- 3 Bühne -->
+      <rect x="436" y="44" width="196" height="26" rx="5" fill="#eef2f6"/>
+      <path d="M452 50v15" stroke="#3a8c2f" stroke-width="2.5"/><path d="M453 51c4-2 6 2 11 0v7c-5 2-7-2-11 0z" fill="#4cbf56"/>
+      <polygon points="478,50 486,50 491,55 491,62 486,67 478,67 473,62 473,55" fill="#e5484d"/>
+      <rect x="436" y="74" width="196" height="148" rx="5" fill="#ffffff" stroke="#1c2733" stroke-width="2"/>
+      <circle cx="520" cy="150" r="16" fill="#ff8c42" stroke="#2b3a55" stroke-width="3"/><path d="M528 146l10 4l-10 4z" fill="#2b3a55"/>
+      <!-- 4 Figuren -->
+      <rect x="436" y="230" width="196" height="140" rx="5" fill="#eef2f6"/>
+      <rect x="450" y="262" width="52" height="52" rx="8" fill="#ffffff" stroke="#4c97ff" stroke-width="3"/><circle cx="476" cy="288" r="13" fill="#ff8c42" stroke="#2b3a55" stroke-width="2.5"/>
+      <path d="M458 30v12m-5-5l5 6l5-6" stroke="#e8590c" stroke-width="3" fill="none"/>
+    </svg>

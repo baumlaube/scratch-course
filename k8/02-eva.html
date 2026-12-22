@@ -22,12 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
+<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
-<script src="../assets/i18n.js?v=4588e8929d" data-page="k8-02-eva" data-langs="de"></script>
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=98c1781304" data-page="k8-02-eva" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
-<script src="../assets/register.js?v=17ff53137a"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/bausteine.js?v=313e0c3830"></script>
 </head>
 <body>
 
@@ -103,24 +105,20 @@
 
   <section class="card" id="lern-3" data-tab="Eingabe, Verarbeitung, Ausgabe">
     <h2><span class="step-no">2</span> Eingabe, Verarbeitung, Ausgabe <span class="chip">5 Minuten</span></h2>
+    <p>Fast jedes Programm arbeitet in drei Schritten – auch ein <strong>Fahrkartenautomat</strong>:</p>
+    <div class="tbl-scroll" id="automat"><table class="plain">
+      <tr><td><strong>E</strong>ingabe</td><td>Du tippst dein Ziel ein.</td></tr>
+      <tr><td><strong>V</strong>erarbeitung</td><td>Der Automat sucht den Preis.</td></tr>
+      <tr><td><strong>A</strong>usgabe</td><td>Er zeigt den Preis an.</td></tr>
+    </table></div>
+    <div id="eva"></div>
+    <div id="evatabelle" hidden>
     <div class="tbl-scroll"><table class="plain">
       <tr><th></th><th>Fahrkartenautomat</th><th>Scratch</th></tr>
       <tr><td><strong>E</strong>ingabe</td><td>Du tippst dein Ziel ein.</td><td><em>frage … und warte</em></td></tr>
       <tr><td><strong>V</strong>erarbeitung</td><td>Der Automat sucht den Preis.</td><td>rechnen, <em>verbinde</em>, <em>falls</em></td></tr>
       <tr><td><strong>A</strong>usgabe</td><td>Er zeigt den Preis an.</td><td><em>sage</em></td></tr>
     </table></div>
-    <p>Robo verdoppelt eine Zahl: <span data-script='[["ask","Gib eine Zahl ein."],["say",["mul",["answer"],2],2]]' data-small class="sb-inline"></span></p>
-    <p><strong>Überleg:</strong> Was ist was?</p>
-    <div class="wf">
-      <p><strong>a)</strong> <span data-script='[["ask","Gib eine Zahl ein."]]' data-small class="sb-inline"></span></p>
-      <div class="choices" id="eva1"><button type="button" class="choice">Eingabe</button><button type="button" class="choice">Verarbeitung</button><button type="button" class="choice">Ausgabe</button></div>
-      <p class="fb" id="fbeva1"></p>
-      <p><strong>b)</strong> <span data-script='[["mul",["answer"],2]]' data-small class="sb-inline"></span></p>
-      <div class="choices" id="eva2"><button type="button" class="choice">Eingabe</button><button type="button" class="choice">Verarbeitung</button><button type="button" class="choice">Ausgabe</button></div>
-      <p class="fb" id="fbeva2"></p>
-      <p><strong>c)</strong> <span data-script='[["say","",2]]' data-small class="sb-inline"></span></p>
-      <div class="choices" id="eva3"><button type="button" class="choice">Eingabe</button><button type="button" class="choice">Verarbeitung</button><button type="button" class="choice">Ausgabe</button></div>
-      <p class="fb" id="fbeva3"></p>
     </div>
   </section>
 
@@ -239,6 +237,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
+  const Bau = window.Bausteine;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
   const S0 = { x: 0, y: 0, dir: 90 };
@@ -263,9 +262,16 @@ document.addEventListener("DOMContentLoaded", () => {
     onDone: () => { $("probe1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
 
   /* 2 · EVA zuordnen */
-  pick($("eva1"), { right: 0, fb: $("fbeva1"), miss: [null, "Hier wird noch nichts gerechnet. Robo holt sich erst etwas.", "Robo zeigt hier nichts an – er wartet auf dich."], why: "Robo holt sich etwas von dir: eine <strong>Eingabe</strong>." });
-  pick($("eva2"), { right: 1, fb: $("fbeva2"), miss: ["Die Eingabe ist schon passiert. Hier wird mit ihr gearbeitet.", null, "Der Block allein zeigt nichts an. Er rechnet nur."], why: "Antwort mal 2 wird gerechnet: <strong>Verarbeitung</strong>." });
-  pick($("eva3"), { right: 2, fb: $("fbeva3"), miss: ["<em>sage</em> holt nichts ab – es zeigt etwas.", "<em>sage</em> rechnet nicht. Es zeigt das Ergebnis.", null], why: "<em>sage</em> zeigt das Ergebnis: <strong>Ausgabe</strong>." });
+  Bau.sortieren($("eva"), { aufgabe: "Und in Scratch? Sortiere die Blöcke.", koerbe: ["Eingabe", "Verarbeitung", "Ausgabe"],
+    karten: [
+      { text: sm([["ask", "Wie heißt du?"]]), korb: 0, tipp: "<em>frage</em>: Wer liefert hier etwas – du oder Robo?" },
+      { text: sm([["ask", "Deine Zahl?"]]), korb: 0, tipp: "<em>frage</em>: Wer liefert hier etwas – du oder Robo?" },
+      { text: sm([["mul", ["answer"], 2]]), korb: 1, tipp: "Der runde Block mit * zeigt noch nichts an. Was tut er mit der Antwort?" },
+      { text: sm([["join", "Hallo ", ["answer"]]]), korb: 1, tipp: "<em>verbinde</em> zeigt noch nichts an. Was tut es mit der Antwort?" },
+      { text: sm([["say", "Fertig!", 2]]), korb: 2, tipp: "<em>sage</em>: Siehst du danach etwas auf der Bühne?" },
+      { text: sm([["saynow", "Hallo!"]]), korb: 2, tipp: "<em>sage</em>: Siehst du danach etwas auf der Bühne?" },
+    ],
+    ok: "✔ Richtig! Robo holt sich etwas von dir, arbeitet damit und zeigt das Ergebnis:", onDone() { $("automat").hidden = true; $("evatabelle").hidden = false; } });
 
   /* 3 · Begrüßungs-Bot */
   function bot(tr) {

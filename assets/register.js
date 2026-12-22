@@ -2,7 +2,7 @@
 
    Register(box)      – LERNBLOCK: Immer nur ein Schritt ist offen, spätere Reiter sind grau.
                         „Weiter“ erscheint, sobald der Schritt bearbeitet ist – das erkennt das Skript selbst:
-                        alle Auswahlfragen beantwortet (.choices), alle prüfbaren Bühnen gelöst (Robo hat die Aufgabe geschafft),
+                        alle Auswahlfragen beantwortet (.choices), alle Lernbausteine gelöst (.schrittweise), alle prüfbaren Bühnen gelöst (Robo hat die Aufgabe geschafft),
                         bei data-richtig zusätzlich der Kurz-Check ganz richtig. Reine Erklärschritte: „Weiter“ sofort.
                         data-wait(="eigener Wartetext") + Register.done(id) für Sonderfälle, data-frei = nie sperren.
                         Erledigte Reiter werden grün und lassen sich wieder öffnen.
@@ -45,12 +45,13 @@
     const store = window.Kurs.store;
     const key = "register:" + (opts.key || location.pathname);
     const panels = Array.from(box.children).filter((e) => e.matches("section"));
-    const aufgabeDrin = (p) => p.querySelector(".choices, .quiz, .diag") || pruefbar(p).length;
+    const aufgabeDrin = (p) => p.querySelector(".choices, .quiz, .diag, .schrittweise") || pruefbar(p).length;
     const auto = new Set(panels.filter((p) => !p.hasAttribute("data-wait") && !p.hasAttribute("data-frei") && aufgabeDrin(p)).map((p) => p.id));
     const wait = new Set(panels.filter((p) => p.hasAttribute("data-wait") || auto.has(p.id)).map((p) => p.id));
     // Quiz/Kurz-Check zeigen eine Frage nach der anderen: dort zählt erst .quiz-fertig, nicht die gerade sichtbaren Knöpfe.
     const erledigt = (p) => [...p.querySelectorAll(".choices")].filter((c) => !c.closest(".quiz")).every((c) => [...c.querySelectorAll(".choice")].every((b) => b.disabled))
       && [...p.querySelectorAll(".quiz")].every((q) => q.classList.contains("quiz-fertig"))
+      && [...p.querySelectorAll(".schrittweise")].every((q) => q.classList.contains("fertig"))   // Lernbausteine (bausteine.js)
       && pruefbar(p).every((b) => b.classList.contains("geloest"))
       && (!p.hasAttribute("data-richtig") || [...p.querySelectorAll(".quiz")].every((q) => q.classList.contains("alle-richtig")))
       && [...p.querySelectorAll(".diag")].every((x) => x.querySelector(".diag-score"));   // Start-Check: erst wenn der Bericht da ist
@@ -107,6 +108,7 @@
         : p.querySelector(".kurz-check") ? "„Weiter“ kommt, wenn du den Kurz-Check geschafft hast."
         : p.hasAttribute("data-richtig") ? "„Weiter“ kommt, wenn alle Antworten richtig sind."
         : pruefbar(p).length ? "„Weiter“ kommt, wenn Robo die Aufgabe geschafft hat."
+        : p.querySelector(".schrittweise") ? (p.querySelector(".choices") ? "„Weiter“ kommt, wenn du alles beantwortet und gelöst hast." : "„Weiter“ kommt, wenn du die Aufgabe gelöst hast.")
         : "„Weiter“ kommt, wenn du alle Fragen beantwortet hast.");
       nav.append(warte, nb);
       p.appendChild(nav);

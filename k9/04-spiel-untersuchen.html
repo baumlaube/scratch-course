@@ -22,12 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
+<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
-<script src="../assets/i18n.js?v=4588e8929d" data-page="k9-04-spiel-untersuchen" data-langs="de"></script>
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=98c1781304" data-page="k9-04-spiel-untersuchen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
-<script src="../assets/register.js?v=17ff53137a"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/bausteine.js?v=313e0c3830"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -99,16 +101,7 @@
     <h2><span class="step-no">2</span> Der Bauplan <span class="chip">5 Minuten</span></h2>
     <p>Das ist das Hauptskript. Mehr steht dort nicht. Lies es wie einen Plan.</p>
     <div id="haupt"></div>
-    <p><strong>Welche Teilmethode ist zuständig?</strong></p>
-    <p>a) Die Drohne fliegt nach links, wenn du ◀ drückst.</p>
-    <div class="choices" id="z1"><button type="button" class="choice">prüfe Ziel</button><button type="button" class="choice">steuere Drohne</button><button type="button" class="choice">starte Spiel</button></div>
-    <p class="fb" id="fbz1"></p>
-    <p>b) Am Anfang hat die Drohne 3 Energie.</p>
-    <div class="choices" id="z2"><button type="button" class="choice">starte Spiel</button><button type="button" class="choice">prüfe Wände</button><button type="button" class="choice">steuere Drohne</button></div>
-    <p class="fb" id="fbz2"></p>
-    <p>c) Mit allen drei Zellen erscheint „Geschafft!“.</p>
-    <div class="choices" id="z3"><button type="button" class="choice">prüfe Wände</button><button type="button" class="choice">starte Spiel</button><button type="button" class="choice">prüfe Ziel</button></div>
-    <p class="fb" id="fbz3"></p>
+    <div id="zustaendig"></div>
   </section>
 
   <section class="card" id="lern-4" data-tab="Ein Blick hinein">
@@ -230,6 +223,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne, H = window.Hoehlenflug;
+  const Bau = window.Bausteine;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
   const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
@@ -263,9 +257,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 2 · Bauplan */
   $("haupt").innerHTML = sm(H.HAUPT(false));
-  pick($("z1"), { right: 1, fb: $("fbz1"), miss: ["<em>prüfe Ziel</em> schaut nur aufs Tor.", null, "<em>starte Spiel</em> läuft nur einmal am Anfang."], why: "<em>steuere Drohne</em> fragt die Pfeiltasten ab." });
-  pick($("z2"), { right: 0, fb: $("fbz2"), miss: [null, "<em>prüfe Wände</em> zieht Energie ab – setzt sie aber nicht am Anfang.", "Steuern hat mit Energie nichts zu tun."], why: "Startwerte setzt <em>starte Spiel</em> – einmal, vor der Spielschleife." });
-  pick($("z3"), { right: 2, fb: $("fbz3"), miss: ["Die Wände kosten Energie, über den Sieg entscheiden sie nicht.", "<em>starte Spiel</em> läuft nur einmal am Anfang."], why: "<em>prüfe Ziel</em>: Tor berührt und alle Zellen? Dann „Geschafft!“." });
+  Bau.sortieren($("zustaendig"), { aufgabe: "Welche Teilmethode ist zuständig?", koerbe: ["starte Spiel", "steuere Drohne", "prüfe Wände", "prüfe Ziel"],
+    karten: [
+      { text: "Am Anfang hat die Drohne 3 Energie.", korb: 0, tipp: "3 Energie am Anfang: Das passiert nur einmal, vor der Schleife." },
+      { text: "Die Drohne steht zu Beginn links in der Höhle.", korb: 0, tipp: "Startplatz: Das passiert nur einmal, vor der Schleife." },
+      { text: "Bei ◀ fliegt die Drohne nach links.", korb: 1, tipp: "◀: Wer fragt die Pfeiltasten ab?" },
+      { text: "Eine Berührung mit Lila kostet 1 Energie.", korb: 2, tipp: "Lila: Was ist in der Höhle lila?" },
+      { text: "Bei 0 Energie kommt „Game over“.", korb: 2, tipp: "Game over: Wo wird Energie abgezogen? Dort wird auch geprüft, ob noch welche da ist." },
+      { text: "Mit allen drei Zellen kommt „Geschafft!“.", korb: 3, tipp: "Geschafft: Wo muss die Drohne hinfliegen, um zu gewinnen?" },
+      { text: "Mit zu wenig Zellen schiebt das Tor die Drohne zurück.", korb: 3, tipp: "Tor: Wo muss die Drohne hinfliegen, um zu gewinnen?" },
+    ],
+    ok: "✔ Richtig! Du musst den Code dafür nicht lesen – die Namen der Teilmethoden zeigen dir den Weg." });
 
   /* 3 · Blick hinein */
   $("nsd3").innerHTML = nsd("Struktogramm: falls Farbe lila berührt, dann: ändere Energie um minus 1, gehe zu x minus 200 y 0, falls Energie gleich 0 dann sage Game over und stoppe alles.",

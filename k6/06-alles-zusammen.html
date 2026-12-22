@@ -22,12 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
+<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
-<script src="../assets/i18n.js?v=4588e8929d" data-page="k6-06-alles-zusammen" data-langs="de"></script>
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=98c1781304" data-page="k6-06-alles-zusammen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
-<script src="../assets/register.js?v=17ff53137a"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/bausteine.js?v=313e0c3830"></script>
 </head>
 <body>
 
@@ -224,6 +226,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
+  const Bau = window.Bausteine;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
   // Wo steht ein Block? → Liste der umgebenden Blöcke; Zweig „sonst“ heißt "ifelse:sonst"
@@ -306,43 +309,26 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Hüpf, hüpf, hüpf! Auf dem Trampolin läuft die Schleife. Daneben (getestet bei x: 160) sagt Robo „Kein Trampolin!“." });
 
   /* 4 · Zuordnen */
-  quiz($("zuordnen"), [
-    { q: "Welches Skript passt zu diesem Struktogramm?",
-      html: nsd("Struktogramm: wiederhole bis Stern berührt: gehe 10 Schritte, dann Verzweigung Rand berührt? Wenn wahr: drehe dich um 180 Grad. Wenn falsch: nichts.",
+  Bau.paare($("zuordnen"), { aufgabe: "Welches Skript gehört zu welchem Struktogramm? Schau genau, was innen steckt.",
+    paare: [
+      [nsd("Struktogramm: wiederhole bis Stern berührt: gehe 10 Schritte, dann Verzweigung Rand berührt? Wenn wahr: drehe dich um 180 Grad. Wenn falsch: nichts.",
         loop("wiederhole bis Stern berührt", row("gehe 10 Schritte") + wenn("Rand berührt?", row("drehe dich um 180°"), leer))),
-      options: [
-        sm([["until", ["touch", "Stern"], [["move", 10], ["if", ["touch", "rand"], [["right", 180]]]]]]),
-        sm([["until", ["touch", "Stern"], [["move", 10]]], ["if", ["touch", "rand"], [["right", 180]]]]),
-        sm([["until", ["touch", "rand"], [["move", 10], ["if", ["touch", "Stern"], [["right", 180]]]]]]),
-      ], right: 0,
-      miss: [null, "Im Struktogramm steht das Dreieck <strong>eingerückt</strong> in der Schleife. Hier steht das falls darunter.",
-        "Die Fragen sind vertauscht. Im Kopf der Schleife steht „bis Stern berührt“."],
-      why: "Das Dreieck ist eingerückt: Das falls steckt in der Schleife." },
-    { q: "Welches Skript passt zu diesem Struktogramm?",
-      html: nsd("Struktogramm: Verzweigung Farbe blau berührt? Wenn wahr: wiederhole 3-mal: ändere y um 40, ändere y um minus 40. Wenn falsch: sage Kein Trampolin.",
-        wenn("Farbe blau berührt?", loop("wiederhole 3-mal", row("ändere y um 40") + row("ändere y um −40")), row("sage „Kein Trampolin!“"))),
-      options: [
-        sm([["repeat", 3, [["ifelse", ["color", "blau"], [["changey", 40], ["changey", -40]], [["say", "Kein Trampolin!", 2]]]]]]),
-        sm([["ifelse", ["color", "blau"], [["repeat", 3, [["changey", 40], ["changey", -40]]]], [["say", "Kein Trampolin!", 2]]]]),
-        sm([["ifelse", ["color", "blau"], [["say", "Kein Trampolin!", 2]], [["repeat", 3, [["changey", 40], ["changey", -40]]]]]]),
-      ], right: 1,
-      miss: ["Hier ist das falls in der Schleife. Im Struktogramm steht aber das Dreieck <strong>außen</strong> – die Schleife steckt in der Spalte „wahr“.", null,
-        "Die Wege sind vertauscht. Die Schleife steht im Struktogramm unter <strong>wahr</strong>."],
-      why: "Außen das Dreieck, in der Spalte „wahr“ die Schleife: Die Schleife steckt im falls." },
-    { q: "Welches Struktogramm passt zu diesem Skript?",
-      html: sm(["flag", ["forever", [["if", ["keypressed", "rechts"], [["changex", 5]]], ["if", ["keypressed", "links"], [["changex", -5]]]]]]),
-      options: [
-        nsd("Struktogramm: zwei Verzweigungen nacheinander, danach wiederhole fortlaufend ohne Inhalt.",
-          wenn("Pfeil rechts?", row("ändere x um 5"), leer) + wenn("Pfeil links?", row("ändere x um −5"), leer) + loop("wiederhole fortlaufend", leer)),
-        nsd("Struktogramm: wiederhole fortlaufend: Verzweigung Pfeil rechts? dann ändere x um 5; Verzweigung Pfeil links? dann ändere x um minus 5.",
-          loop("wiederhole fortlaufend", wenn("Pfeil rechts?", row("ändere x um 5"), leer) + wenn("Pfeil links?", row("ändere x um −5"), leer))),
-        nsd("Struktogramm: Verzweigung Pfeil rechts? Wenn wahr: wiederhole fortlaufend ändere x um 5. Wenn falsch: ändere x um minus 5.",
-          wenn("Pfeil rechts?", loop("wiederhole fortlaufend", row("ändere x um 5")), row("ändere x um −5"))),
-      ], right: 1,
-      miss: ["Hier stehen die Fragen <strong>vor</strong> der Schleife – Robo würde nur einmal fragen. Im Skript stecken sie <strong>in</strong> der Schleife.", null,
-        "Im Skript gibt es kein <em>sonst</em> und keine Schleife im falls. Die Schleife ist ganz außen."],
-      why: "Außen die Schleife, innen zwei Dreiecke untereinander: zwei Fragen in jeder Runde." },
-  ]);
+      sm([["until", ["touch", "Stern"], [["move", 10], ["if", ["touch", "rand"], [["right", 180]]]]]]),
+      "Wo steckt das falls: in der Schleife oder darunter?"],
+      [nsd("Struktogramm: wiederhole bis Stern berührt: gehe 10 Schritte. Danach Verzweigung Rand berührt? Wenn wahr: drehe dich um 180 Grad. Wenn falsch: nichts.",
+        loop("wiederhole bis Stern berührt", row("gehe 10 Schritte")) + wenn("Rand berührt?", row("drehe dich um 180°"), leer)),
+      sm([["until", ["touch", "Stern"], [["move", 10]]], ["if", ["touch", "rand"], [["right", 180]]]]),
+      "Wo steckt das falls: in der Schleife oder darunter?"],
+      [nsd("Struktogramm: Verzweigung Farbe blau berührt? Wenn wahr: wiederhole 3-mal: ändere y um 40. Wenn falsch: sage Schade.",
+        wenn("Farbe blau berührt?", loop("wiederhole 3-mal", row("ändere y um 40")), row("sage „Schade!“"))),
+      sm([["ifelse", ["color", "blau"], [["repeat", 3, [["changey", 40]]]], [["say", "Schade!", 2]]]]),
+      "Was ist ganz außen: die Schleife oder das falls?"],
+      [nsd("Struktogramm: wiederhole 3-mal: Verzweigung Farbe blau berührt? Wenn wahr: ändere y um 40. Wenn falsch: sage Schade.",
+        loop("wiederhole 3-mal", wenn("Farbe blau berührt?", row("ändere y um 40"), row("sage „Schade!“")))),
+      sm([["repeat", 3, [["ifelse", ["color", "blau"], [["changey", 40]], [["say", "Schade!", 2]]]]]]),
+      "Was ist ganz außen: die Schleife oder das falls?"],
+    ],
+    ok: "✔ Richtig! Die Blöcke sind fast gleich. Der Unterschied ist nur, was <strong>innen</strong> steckt – und dann macht Robo etwas anderes." });
 
   /* 5 · Fehlerdetektiv: Tasten-Frage vor der Schleife */
   const taste = (k) => (n) => n.args.b && n.args.b.args.k === k;

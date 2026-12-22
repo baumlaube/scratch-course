@@ -22,12 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
+<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
-<script src="../assets/i18n.js?v=4588e8929d" data-page="k5-07-schleife-in-der-schleife" data-langs="de"></script>
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=98c1781304" data-page="k5-07-schleife-in-der-schleife" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
-<script src="../assets/register.js?v=17ff53137a"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/bausteine.js?v=313e0c3830"></script>
 </head>
 <body>
 
@@ -89,14 +91,7 @@
       <figure><div data-script='["flag",["repeat",4,[["repeat",3,[["say","Hallo!",0.5]]]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
         <p>Hier steckt eine Schleife <strong>in</strong> einer Schleife.</p>
-        <p><strong>Überleg:</strong> Wie oft sagt Robo „Hallo!“? Starte noch nichts!</p>
-        <div class="choices" id="pred1">
-          <button type="button" class="choice">3-mal</button>
-          <button type="button" class="choice">4-mal</button>
-          <button type="button" class="choice">7-mal</button>
-          <button type="button" class="choice">12-mal</button>
-        </div>
-        <p class="fb" id="fb1"></p>
+        <div id="schaetz1"></div>
       </div>
     </div>
     <div id="probe1" hidden>
@@ -246,6 +241,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const { feedback, pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
+  const Bau = window.Bausteine;
   const $ = (id) => document.getElementById(id);
   const zahl = (v) => parseFloat(String(v).replace(",", "."));
   // Wo steht ein Block? Liefert die Liste, in der er steckt, und den Schleifen-Block drumherum (oder null).
@@ -273,11 +269,9 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* 1 · Zählen */
-  pick($("pred1"), { right: 3, fb: $("fb1"),
-    miss: ["3 ist nur die innere Schleife. Aber sie läuft selbst 4-mal – in jeder Runde der äußeren.",
-      "4 ist nur die äußere Schleife. In jeder dieser Runden sagt Robo aber 3-mal Hallo.",
-      "Die Zahlen werden nicht addiert. 4 Runden, in jeder Runde 3-mal Hallo: 3 + 3 + 3 + 3.", null],
-    why: "4 Runden außen, in jeder 3-mal Hallo: 4 × 3 = 12.",
+  Bau.schaetzen($("schaetz1"), { frage: "Überleg: Wie oft sagt Robo „Hallo!“? Starte noch nichts! Deine erste Zahl zählt.",
+    richtig: 12, min: 0, max: 20, einheit: "mal",
+    warum: "Die äußere Schleife läuft 4-mal. In <strong>jeder</strong> Runde sagt Robo 3-mal Hallo: 3 + 3 + 3 + 3 = 4 × 3 = 12.",
     onDone() { $("probe1").hidden = false; } });
   B.create($("b1"), { mode: "lesen", script: ["flag", ["repeat", 4, [["repeat", 3, [["say", "Hallo!", 0.5]]]]]], start: { x: -60, y: -40, dir: 90 } });
 

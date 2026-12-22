@@ -58,7 +58,7 @@
 
   /* ---------- Texte im Dokument ersetzen ---------- */
   const UNIT = new Set(["H1", "H2", "H3", "P", "LI", "TH", "TD", "BUTTON", "LABEL", "SMALL", "FIGCAPTION", "A", "OPTION"]);
-  const SKIP = ".sb, .sb-stack, .buehne-blocks, .buehne-stage, script, style, svg, code.raw, .lang-menu, .wort";
+  const SKIP = ".bs, .sb, .sb-stack, .buehne-blocks, .buehne-stage, script, style, svg, code.raw, .lang-menu, .wort";
   const CONTROLS = "input, select, textarea, [id]";
   const isUnit = (el) => (UNIT.has(el.tagName) || el.classList.contains("t") || el.matches(".chip, .badge, .rule, .calc, .day, .types strong, .types span, .brand span, .builder > span"))
     && !el.querySelector(CONTROLS) && /\p{L}{2}/u.test(el.textContent);

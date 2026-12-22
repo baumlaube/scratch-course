@@ -22,12 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=1cfebdb729">
+<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
 <link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
-<script src="../assets/i18n.js?v=4588e8929d" data-page="k7-02-objekte" data-langs="de"></script>
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=98c1781304" data-page="k7-02-objekte" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
-<script src="../assets/register.js?v=17ff53137a"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/bausteine.js?v=313e0c3830"></script>
 </head>
 <body>
 
@@ -172,6 +174,8 @@
 
   <section class="card" id="lern-7" data-tab="Objekt, Attribut, Methode">
     <h2><span class="step-no">6</span> Objekt, Attribut, Methode <span class="chip">2 Minuten</span></h2>
+    <div id="begriffe"></div>
+    <div id="merksatz" hidden>
     <p class="rule">Ein <strong>Objekt</strong> hat <strong>Attribute</strong>. Jedes Attribut hat einen <strong>Wert</strong>.<br>
       <strong>Methoden</strong> sind das, was das Objekt tun kann. Sie ändern oft einen Attributwert.<br>
       Am Anfang eines Skripts setzt man wichtige Werte auf ihren <strong>Startwert</strong>.</p>
@@ -179,6 +183,7 @@
       <div class="ok-kopf"><span>robo : Figur</span></div>
       <div class="ok-attr">x = 0 · y = 0 · Richtung = 90<br>Größe = 100 · Kostüm = Robo-a · sichtbar = ja</div>
       <div class="ok-meth"><strong>Methoden:</strong> gehe, drehe dich, setze Größe auf, ändere Größe um, zeige dich, verstecke dich, wechsle zu Kostüm …</div>
+    </div>
     </div>
   </section>
 
@@ -244,6 +249,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const { pick, quiz, hints, kurzCheck } = window.Kurs;
   const B = window.Buehne;
+  const Bau = window.Bausteine;
   const $ = (id) => document.getElementById(id);
   const sm = (s) => B.render(s, { small: true });
   const at = (tr, x, y) => Math.hypot(tr.x - x, tr.y - y) < 1;
@@ -256,6 +262,19 @@ document.addEventListener("DOMContentLoaded", () => {
     return null;
   }
   const zeig = (el, text, gut) => { el.className = "fb show " + (gut ? "ok" : "hint"); el.innerHTML = text; };
+
+  /* 6 · Begriffe sortieren, dann erst der Merksatz */
+  Bau.sortieren($("begriffe"), { aufgabe: "Robo ist ein Objekt. Was gehört wohin?", koerbe: ["Attribut", "Wert", "Methode"],
+    karten: [
+      { text: "Größe", korb: 0, tipp: "„Größe“: Steht das in der Objektkarte links oder rechts vom = ?" },
+      { text: "Richtung", korb: 0, tipp: "„Richtung“: Steht das in der Objektkarte links oder rechts vom = ?" },
+      { text: "Kostüm", korb: 0, tipp: "„Kostüm“: Steht das in der Objektkarte links oder rechts vom = ?" },
+      { text: "100", korb: 1, tipp: "„100“: Steht das in der Objektkarte links oder rechts vom = ?" },
+      { text: "Robo-a", korb: 1, tipp: "„Robo-a“: Steht das in der Objektkarte links oder rechts vom = ?" },
+      { text: sm([["hide"]]), korb: 2, tipp: "Ein Block sagt, was Robo tun soll." },
+      { text: sm([["changesize", 25]]), korb: 2, tipp: "Ein Block sagt, was Robo tun soll." },
+    ],
+    ok: "✔ Richtig!", onDone() { $("merksatz").hidden = false; } });
 
   /* Weißt du noch? */
   quiz($("wdh"), [
