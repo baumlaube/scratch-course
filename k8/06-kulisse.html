@@ -87,7 +87,7 @@
     <h2><span class="step-no">1</span> Mal dein Labyrinth <span class="chip">8 Minuten</span></h2>
     <p>Das ist deine Bühne – 12 Kästchen breit, 9 hoch. Robo startet links im gelben Feld <strong>S</strong>.</p>
     <ul>
-      <li>Mal die <strong>Wände</strong> schwarz. Lass Gänge frei, die ein Kästchen breit sind.</li>
+      <li>Mal die <strong>Wände</strong> schwarz. Lass Gänge frei, die ein Kästchen breit sind. Du brauchst mindestens 8 Wand-Kästchen, gern viel mehr.</li>
       <li>Mal das <strong>Ziel</strong> grün – am besten weit weg vom Start.</li>
     </ul>
     <p class="note">💡 Tippen färbt ein Kästchen, Ziehen färbt viele. Keine Idee? Lade den Vorschlag und ändere ihn.</p>
@@ -97,7 +97,7 @@
 
   <section class="card" id="lern-3" data-tab="Robo läuft los">
     <h2><span class="step-no">2</span> Robo läuft los <span class="chip">4 Minuten</span></h2>
-    <p>Mit diesem Skript steuerst du Robo mit den Pfeiltasten. Das <em>wiederhole fortlaufend</em> fragt immer wieder: Welche Taste ist gerade gedrückt?</p>
+    <p>Mit diesem Skript steuerst du Robo mit den Pfeiltasten. Das <em>wiederhole fortlaufend</em> fragt immer wieder: Welche Taste ist gerade gedrückt? Mehr fragt das Skript noch nicht.</p>
     <p><strong>Überleg:</strong> Robo läuft auf eine schwarze Wand zu. Was passiert?</p>
     <div class="choices" id="pred2">
       <button type="button" class="choice">Er bleibt vor der Wand stehen.</button>
@@ -106,7 +106,7 @@
     </div>
     <p class="fb" id="fb2"></p>
     <div id="teil2" hidden>
-      <p><strong>Probier es:</strong> Start, dann die Pfeile unter der Bühne gedrückt halten (oder die Pfeiltasten).</p>
+      <p><strong>Probier es:</strong> Auf der Bühne liegt schon dein Labyrinth. Klick auf Start, dann die Pfeile unter der Bühne gedrückt halten (oder die Pfeiltasten).</p>
       <div id="b2"></div>
     </div>
   </section>
@@ -120,17 +120,17 @@
 
   <section class="card" id="lern-5" data-tab="Das Ziel">
     <h2><span class="step-no">4</span> Das Ziel <span class="chip">5 Minuten</span></h2>
-    <p>Jetzt fehlt nur noch das Ziel. Wähl im gelben Feld die richtige Farbe aus. Dann spiel dein Labyrinth bis zum Ende!</p>
+    <p>Jetzt fehlt nur noch das Ziel. Wähl ganz unten im Skript, im gelben Feld mit dem Fragezeichen, die richtige Farbe aus. Dann spiel dein Labyrinth bis zum Ende!</p>
     <div id="b4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Detektiv" data-wait="Mal alle Wände in einer Farbe.">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Abkürzung <span class="chip">5 Minuten</span></h2>
-    <p>Mia hat ein Labyrinth gemalt. Ihr Bruder schafft es in drei Sekunden – er läuft einfach geradeaus. Probier es aus.</p>
+    <p>Mia hat ein Labyrinth gemalt. Alle dunklen Kästchen sollen Wände sein, auch die blauen. Ihr Bruder schafft es in drei Sekunden – er läuft einfach geradeaus. Probier es aus.</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Durch welche Wände läuft Robo hindurch?</li>
-      <li>Welche Farbe prüft das Skript? Welche Farbe haben diese Wände?</li>
+      <li>Bei welcher Farbe schickt das Skript Robo zurück zum Start? Welche Farbe haben diese Wände?</li>
       <li>Repariere das <strong>Bild</strong>: Mal die falschen Wände in Mias Bühnenbild schwarz.</li>
     </ol>
     <div id="maler5"></div>
@@ -159,7 +159,7 @@
     <section id="ueb-1" data-tab="Plus · Lava und Leben" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Lava und drei Leben <span class="chip">für Schnelle</span></h3>
     <p>In diesem Labyrinth gibt es rote <strong>Lava</strong>. Wer sie berührt, verliert ein Leben und muss zurück zum Start. Ohne Leben: „Game over!“.
-      Bau die Blöcke ein: <em>setze Leben auf 3</em> vor die Schleife, das Lava-<em>falls</em> in die Schleife.</p>
+      Bau die Blöcke ein: <em>setze Leben auf 3</em> vor die Schleife, das Lava-<em>falls</em> in die Schleife. In das Lava-<em>falls</em> gehört auch <em>falls Leben = 0</em>.</p>
     <div id="bplus"></div>
   </section>
 
@@ -261,7 +261,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const KOPF = (g) => ["!flag", ["!goto", -220, 0], ["!setsize", g || 50]];
   const WAND = ["!if", ["!color", "schwarz"], [["!goto", -220, 0]]];
   const ZIEL = ["!if", ["!color", "gruen"], [["!say", "Geschafft!", 2], ["!stop", "alles"]]];
-  const SPIEL = (g) => [KOPF(g), ["!forever", [...BEWEGUNG, WAND, ZIEL]]];
+  const SPIEL = (g) => [...KOPF(g), ["!forever", [...BEWEGUNG, WAND, ZIEL]]];
   const SPALTE = (f) => [[-120, 180, -80, -180, f]];               // Prüf-Wand: eine Spalte quer über die Bühne
   const rechts = (sk, felder, extra) => B.simulateAll(sk, START, Object.assign({ felder, gedrueckt: ["rechts"] }, extra || {}));
   const merk = new WeakMap();
@@ -295,13 +295,13 @@ document.addEventListener("DOMContentLoaded", () => {
       if (w >= 8 && z >= 1) {
         $("fbm1").className = "fb show ok"; $("fbm1").innerHTML = "✔ Dein Labyrinth ist fertig. Im nächsten Schritt läuft Robo los.";
         if (!fertig1) { fertig1 = true; window.Register.done("lern-2"); }
-      } else { $("fbm1").className = "fb show hint"; $("fbm1").innerHTML = `Wand-Kästchen: ${w} von 8 · Ziel: ${z ? "✔" : "fehlt noch"}`; }
+      } else { $("fbm1").className = "fb show hint"; $("fbm1").innerHTML = `Wand-Kästchen: ${w} (mindestens 8) · Ziel: ${z ? "✔" : "fehlt noch"}`; }
     } });
 
   setTimeout(() => m1.laden(gespeichert || LEER), 0);   // nach dem Aufbau der Reiter: Bühnen füllen, ggf. „fertig“ melden
 
   /* 2 · Robo läuft durch Wände */
-  const b2 = B.create($("b2"), { mode: "lesen", felder: FELD, start: START, script: [KOPF(), ["!forever", BEWEGUNG]] });
+  const b2 = B.create($("b2"), { mode: "lesen", felder: FELD, start: START, script: [...KOPF(), ["!forever", BEWEGUNG]] });
   buehnen.push(b2);
   pick($("pred2"), { right: 2, fb: $("fb2"),
     miss: ["Woher soll Robo wissen, dass Schwarz eine Wand ist? Im Skript steht nichts davon.", "Abprallen tut Robo nur am Rand der Bühne – wenn es im Skript steht."],
@@ -319,7 +319,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!wenn.body.some((n) => n.op === "goto")) return "Was soll passieren? Zieh <em>gehe zu x: -220 y: 0</em> in das <em>falls</em>.";
     return "Prüf dein <em>falls</em>: Berührt Robo Schwarz, soll er zum Start springen.";
   }
-  const b3 = B.create($("b3"), { mode: "puzzle", felder: FELD, start: START, script: [KOPF(), ["!forever", BEWEGUNG]],
+  const b3 = B.create($("b3"), { mode: "puzzle", felder: FELD, start: START, script: [...KOPF(), ["!forever", BEWEGUNG]],
     palette: [["goto", -220, 0], ["color", "schwarz"], ["if"]],
     check(tr) {
       const ok = einmal(tr.skripte, wandTest);
@@ -333,7 +333,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 4 · Ziel */
   const b4 = B.create($("b4"), { mode: "frei", edit: "gaps", felder: FELD, start: START,
-    scripts: [[KOPF(), ["!forever", [...BEWEGUNG, WAND, ["!if", ["!color", "?"], [["!say", "Geschafft!", 2], ["!stop", "alles"]]]]]]],
+    scripts: [[...KOPF(), ["!forever", [...BEWEGUNG, WAND, ["!if", ["!color", "?"], [["!say", "Geschafft!", 2], ["!stop", "alles"]]]]]]],
     check(tr) {
       if (tr.live) return null;
       return zielTest(tr.skripte) ? true : "Welche Farbe hat dein Ziel? Genau die muss im gelben Feld stehen.";
@@ -363,7 +363,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Robo soll merken, dass er eine Wand berührt. Welcher Block passt?", options: [sm([["color", "schwarz"]]), sm([["touch", "rand"]]), sm([["keypressed", "rechts"]])], right: 0,
+    { q: "Im Labyrinth sind alle Wände schwarz. Welcher Block merkt, dass Robo eine Wand berührt?", options: [sm([["color", "schwarz"]]), sm([["touch", "rand"]]), sm([["keypressed", "rechts"]])], right: 0,
       miss: [null, "Der Rand ist der Rand der Bühne – nicht die Wände im Bild.", "Der fragt nach einer Taste, nicht nach der Wand."],
       why: "Die Wände sind schwarz gemalt. Also: <em>wird Farbe Schwarz berührt?</em>" },
     { q: "Lea malt das Ziel schwarz – wie die Wände. Was passiert, wenn Robo am Ziel ankommt?", options: ["Er muss zurück zum Start.", "Er gewinnt sofort.", "Nichts – Farben sind egal."], right: 0,
@@ -372,7 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Warum steht das <em>falls</em> in <em>wiederhole fortlaufend</em>?", options: ["Robo soll bei jedem Schritt neu nachsehen.", "Damit Robo schneller läuft.", "Ein <em>falls</em> geht nur in einer Schleife."], right: 0,
       miss: [null, "Schneller wird Robo mit größeren Schritten, nicht mit einer Schleife.", "Ein <em>falls</em> geht auch allein – aber dann prüft es nur einmal."],
       why: "Ohne Schleife prüft Robo nur einmal ganz am Anfang. Dann ist er noch am Start." },
-    { q: "Robo ist so groß, dass er in jedem Gang die Wand berührt. Was hilft?", options: ["<em>setze Größe auf 50 %</em>", "die Wände grün malen", "<em>ändere x um 50</em>"], right: 0,
+    { q: "Robo ist so groß, dass er in jedem Gang die Wand berührt. Die Wände sollen aber gelten. Was hilft?", options: ["<em>setze Größe auf 50 %</em>", "die Wände grün malen", "<em>ändere x um 50</em>"], right: 0,
       miss: [null, "Dann sind es keine Wände mehr – Robo läuft durch.", "Größere Schritte machen Robo nicht schmaler."],
       why: "Eine kleinere Figur passt durch die Gänge." },
     { q: "Robo berührt eine Wand. Welcher Block bringt ihn zurück an den Start?",
@@ -383,7 +383,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: [sm([["color", "gruen"]]), sm([["color", "schwarz"]]), sm([["touch", "rand"]]), sm([["keypressed", "rechts"]])], right: 0,
       miss: [null, "Schwarz sind die Wände.", "Der Rand ist der Rand der Bühne, nicht das Ziel.", "Der fragt nach einer Taste."],
       why: "Robo erkennt das Ziel an seiner Farbe: <em>wird Farbe Grün berührt?</em>" },
-    { q: "Robo soll laufen, bis er im Ziel ist. Welche Schleife passt?",
+    { q: "Das Ziel ist grün, die Wände sind schwarz. Robo soll laufen, bis er im Ziel ist. Welche Schleife passt?",
       options: [sm([["until", ["color", "gruen"], []]]), sm([["repeat", 10, []]]), sm([["until", ["color", "schwarz"], []]])], right: 0,
       miss: [null, "Du weißt nicht, wie viele Runden der Weg braucht.", "Dann ist das Spiel schon bei der ersten Wand zu Ende."],
       why: "<em>wiederhole bis</em> mit der Ziel-Farbe: Das Spiel läuft, bis Robo Grün berührt." },
@@ -408,7 +408,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return "Fehlt noch <em>falls Leben = 0</em> mit „Game over!“ und <em>stoppe alles</em>? Es passt in das Lava-<em>falls</em>.";
   }
   B.create($("bplus"), { mode: "puzzle", felder: alsFelder(raster(LAVA)), variablen: { Leben: 3 }, start: START,
-    script: [KOPF(), ["!forever", [...BEWEGUNG, WAND, ZIEL]]],
+    script: [...KOPF(), ["!forever", [...BEWEGUNG, WAND, ZIEL]]],
     palette: [["changevar", "Leben", -1], ["if", ["eq", ["var", "Leben"], 0]], ["setvar", "Leben", 3], ["stop", "alles"], ["goto", -220, 0], ["say", "Game over!", 2], ["if", ["color", "rot"]]],
     check(tr) {
       const ok = einmal(tr.skripte, lavaTest);

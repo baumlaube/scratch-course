@@ -84,8 +84,6 @@
 
   <section class="card" id="lern-2" data-tab="Ein Speicher mit Namen">
     <h2><span class="step-no">1</span> Ein Speicher mit Namen <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Antippen:</strong> Heute tippst oder klickst du oft auf Robo. Das geht mit Maus und Finger.</p>
-    <p class="note">💡 <strong>Anzeige:</strong> Oben links auf der Bühne steht die Variable mit ihrem Wert – wie in Scratch.</p>
     <p>Robo soll zählen, wie oft er angetippt wurde. Dafür braucht er einen <strong>Speicher</strong>. Stell dir eine Schachtel vor:
       Außen steht ein Name, innen liegt ein Zettel mit einer Zahl. Das ist eine <strong>Variable</strong>.</p>
     <div class="script-row">
@@ -118,6 +116,8 @@
     <p><strong>Probier aus:</strong> Klick auf ⚑ Start. Dann tipp Robo ein paar Mal an. Schau auf die Anzeige oben links.</p>
     <p><strong>Überleg:</strong> Du tippst Robo 5-mal an. Dann klickst du auf ⚑. Was zeigt die Anzeige jetzt?</p>
     <div id="b2"></div>
+    <p class="note">💡 <strong>Antippen:</strong> Heute tippst oder klickst du oft auf Robo. Das geht mit Maus und Finger.</p>
+    <p class="note">💡 <strong>Anzeige:</strong> Oben links auf der Bühne steht die Variable mit ihrem Wert – wie in Scratch.</p>
     <div class="choices" id="pred2">
       <button type="button" class="choice">0</button>
       <button type="button" class="choice">5</button>
@@ -136,7 +136,7 @@
   <section class="card" id="lern-5" data-tab="Punkte oder Leben?">
     <h2><span class="step-no">4</span> Punkte oder Leben? <span class="chip">5 Minuten</span></h2>
     <p>Hier gibt es zwei Variablen: <em>Punkte</em> und <em>Leben</em>. Jedes Antippen soll <strong>2 Punkte</strong> bringen.
-      Wähl im gelben Feld die richtige Variable und schreib die Zahl hinein. Dann: ⚑ und Robo antippen.</p>
+      Wähl im ersten gelben Feld die richtige Variable. In das zweite gelbe Feld schreibst du die Zahl. Dann: ⚑ und Robo antippen.</p>
     <div id="b4"></div>
   </section>
 
@@ -147,7 +147,7 @@
     <ol class="howto">
       <li>Was <strong>soll</strong> nach ⚑ passieren?</li>
       <li>Was <strong>passiert</strong> wirklich mit dem Wert?</li>
-      <li>Welcher Block <strong>fehlt</strong> unter der Flagge?</li>
+      <li>Welcher Block <strong>fehlt</strong> unter der Flagge? Bau ihn ein.</li>
     </ol>
     <div id="hints5"></div>
   </section>
@@ -179,14 +179,14 @@
 
     <section id="ueb-3" data-tab="★ Drei Leben" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Drei Leben</h3>
-    <p>Robo hat am Anfang 3 Leben. Jedes Antippen kostet ein Leben. Sind es 0, sagt Robo „Game over“ und versteckt sich. Bau die beiden Skripte fertig.</p>
+    <p>Robo hat am Anfang 3 Leben. Jedes Antippen kostet ein Leben. Sind es 0, sagt Robo zuerst „Game over“ und versteckt sich dann. Das Skript mit der Flagge ist schon fertig. Bau das zweite Skript fertig.</p>
     <div id="bleben"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Der Rekord" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Der Rekord</h3>
-    <p>Robo zählt in 5 Sekunden deine Klicks. Danach vergleicht er: Ist <em>Klicks</em> größer als der alte <em>Rekord</em>, wird Klicks der neue Rekord.
-      Klick auf ⚑ und tipp, so schnell du kannst. Dann noch einmal – schaffst du einen neuen Rekord?</p>
+    <p>Robo zählt in 5 Sekunden deine Klicks. Danach soll er vergleichen: Ist <em>Klicks</em> größer als der alte <em>Rekord</em>, wird Klicks der neue Rekord. Bau diesen Vergleich ein. Der runde Block <em>Klicks</em> kommt auch in das Feld von <em>setze Rekord auf</em>.
+      Klick dann auf ⚑ und tipp, so schnell du kannst, bis Robo „Stopp!“ sagt. Dann noch einmal – schaffst du einen neuen Rekord?</p>
     <div id="brekord"></div>
     </section>
 
@@ -236,7 +236,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Warum gehört in eine Animations-Schleife ein <em>warte</em>?", options: ["Sonst flackert es.", "Sonst startet sie nicht.", "Sonst wird Robo kleiner."], right: 0,
       miss: [null, "Die Schleife läuft auch ohne – nur viel zu schnell.", "Warten ändert die Größe nicht."],
       why: "Jedes Bild muss kurz stehen bleiben." },
-    { q: "Scratch merkt sich Attributwerte. Was gehört darum an den Anfang eines Skripts?", options: ["ein Startwert", "ein warte-Block", "eine Schleife"], right: 0,
+    { q: "Robo war beim letzten Mal am Ende 200 % groß. Beim nächsten Start ist er immer noch so groß. Was fehlt am Anfang des Skripts?", options: ["ein Startwert", "ein warte-Block", "eine Schleife"], right: 0,
       miss: [null, "Warten setzt keinen Wert zurück.", "Eine Schleife wiederholt – sie setzt keinen Anfangswert."],
       why: "Mit einem Startwert, z. B. <em>setze Größe auf 100 %</em>, beginnt jeder Lauf gleich." },
   ]);

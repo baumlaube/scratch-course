@@ -86,7 +86,7 @@
   <section class="card" id="lern-2" data-tab="Schummeln verboten">
     <h2><span class="step-no">1</span> Schummeln verboten <span class="chip">5 Minuten</span></h2>
     <p>Das ist dein Brett aus der letzten Stunde. Setz ein X. Dann ist O dran – tipp mit O auf das X. Das X ist weg!</p>
-    <p><strong>Überleg:</strong> Welche Frage muss das Feld stellen, bevor es ein Zeichen setzt?</p>
+    <p><strong>Überleg:</strong> Ein besetztes Feld soll niemand überschreiben. Welche Frage muss das Feld stellen, bevor es ein Zeichen setzt?</p>
     <div id="brett1"></div>
     <div class="choices" id="pred1">
       <button type="button" class="choice">Ist X dran?</button>
@@ -98,8 +98,8 @@
 
   <section class="card" id="lern-3" data-tab="Besetzt ist besetzt">
     <h2><span class="step-no">2</span> Besetzt ist besetzt <span class="chip">7 Minuten</span></h2>
-    <p>Das <em>falls</em> umschließt jetzt den ganzen Zug. Zieh die richtige Bedingung in das gelbe Feld. Teste: Tipp das Feld zweimal an – beim zweiten Mal darf sich nichts ändern.</p>
-    <p>Klappt es? Dann probier es auf dem ganzen Brett:</p>
+    <p>Das <em>falls</em> umschließt jetzt den ganzen Zug. Zieh die richtige Bedingung in die gelbe Lücke im Skript. Sie muss für X <strong>und</strong> für O passen. Teste auf der Bühne: Tipp das Spielfeld zweimal an – beim zweiten Mal darf sich nichts ändern.</p>
+    <p>Klappt es? Dann probier es auf dem ganzen Brett unter der Bühne.</p>
     <div id="b2"></div>
     <div id="brett2"></div>
   </section>
@@ -107,7 +107,7 @@
   <section class="card" id="lern-4" data-tab="Züge zählen">
     <h2><span class="step-no">3</span> Züge zählen <span class="chip">6 Minuten</span></h2>
     <p>Wann ist das Spiel vorbei, wenn niemand gewinnt? Nach <strong>9 Zügen</strong> – dann sind alle Felder voll. Dafür zählt die Variable <em>Züge</em> mit. Bei ⚑ steht sie auf 0.</p>
-    <p>Bau die drei Blöcke ein: Bei jedem echten Zug zählt <em>Züge</em> um 1 weiter. Sind es 9, sagt das Feld: „Alle Felder voll – Spielende!“</p>
+    <p>Bau die drei Blöcke ein: Immer wenn ein Zeichen gesetzt wird, zählt <em>Züge</em> um 1 weiter. Sind es 9, sagt das Feld: „Alle Felder voll – Spielende!“ Auf der Bühne liegt nur ein Feld. Bis 9 zählen kannst du auf dem Brett darunter.</p>
     <div id="b3"></div>
     <div id="brett3"></div>
   </section>
@@ -124,7 +124,7 @@
     </div>
     <p class="fb" id="fb4"></p>
     <div id="teil4" hidden>
-      <p>Ein Feld kann bei einem anderen nachsehen: <em>(Kostümname von Feld1)</em> aus <em>Fühlen</em>. So prüft Scratch eine Reihe:</p>
+      <p>Ein Feld kann bei einem anderen nachsehen: <em>(Kostümname von Feld1)</em> aus <em>Fühlen</em>. So prüft Scratch eine Reihe. Alle drei Vergleiche müssen wahr sein:</p>
       <div id="reihe4"></div>
       <p><strong>Überleg:</strong> Welche Reihe prüft diese Bedingung?</p>
       <div class="choices" id="pred4b">
@@ -138,12 +138,12 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Zu früh vorbei <span class="chip">5 Minuten</span></h2>
-    <p>Bei Jonas ist das Spiel manchmal schon nach vier Zeichen „vorbei“. Probier es: Setz ein X und tipp dann ein paarmal auf dieses X.</p>
+    <p>Bei Jonas ist das Spiel manchmal viel zu früh „vorbei“. Probier es: Setz ein X und tipp dann noch 7-mal auf dieses X. Setz danach ein Zeichen auf ein leeres Feld.</p>
     <div id="brett5"></div>
     <div id="b5"></div>
     <ol class="howto">
       <li>Was passiert mit <em>Züge</em>, wenn du auf ein besetztes Feld tippst?</li>
-      <li>Welcher Block läuft auch dann, wenn kein Zeichen gesetzt wird?</li>
+      <li>Welcher Block zählt weiter, obwohl kein Zeichen gesetzt wird?</li>
       <li>Wohin gehört er? Verschieb ihn im Skript unter dem Brett und tipp dort auf das Feld. Das Brett benutzt sofort dein neues Skript.</li>
     </ol>
     <div id="hints5"></div>
@@ -153,8 +153,8 @@
     <h2><span class="step-no">6</span> Regeln sind Bedingungen <span class="chip">2 Minuten</span></h2>
     <p class="rule">Jede Spielregel wird zu einer <strong>Bedingung</strong>:<br>
       Nur leere Felder: <em>falls (Kostüm Name) = leer</em> – um den ganzen Zug.<br>
-      Spielende: Ein <strong>Zähler</strong> <em>Züge</em> – bei ⚑ auf 0, bei jedem <strong>echten</strong> Zug um 1. Bei 9 ist das Brett voll.<br>
-      Gewinnen: Drei Felder einer Reihe haben denselben Kostümnamen. Es gibt 8 Reihen.</p>
+      Spielende: Ein <strong>Zähler</strong> <em>Züge</em> – bei ⚑ auf 0, bei jedem gesetzten Zeichen um 1. Bei 9 ist das Brett voll.<br>
+      Gewinnen: Drei Felder einer Reihe haben alle den Kostümnamen X – oder alle O. Es gibt 8 Reihen.</p>
   </section>
 
   <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
@@ -172,16 +172,16 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Öffne dein Projekt: <em>Datei → Von deinem Computer hochladen</em>. Datei weg? Nimm <a href="../downloads/TicTacToe-Teil1.sb3" download>⬇ TicTacToe-Teil1.sb3</a>.</li>
-      <li>Bau die Regeln nur in <strong>Feld1</strong> ein: das <em>falls (Kostüm Name) = leer</em> und den Zähler <em>Züge</em> (Variable <strong>für alle Figuren</strong>, bei ⚑ auf 0).</li>
-      <li>Lösch Feld2 bis Feld9 (Rechtsklick → <em>Löschen</em>) und dupliziere Feld1 wieder achtmal. So hat jedes Feld das neue Skript – du änderst nur an einer Stelle.</li>
+      <li>Bau die Regeln nur in <strong>Feld1</strong> ein: das <em>falls (Kostüm Name) = leer</em> und den Zähler <em>Züge</em> (Variable <strong>für alle Figuren</strong>) mit seinen drei Teilen: bei ⚑ auf 0, bei jedem gesetzten Zeichen um 1 weiter, bei 9 die Meldung „Spielende!“.</li>
+      <li>Lösch Feld2 bis Feld9 (Rechtsklick → <em>Löschen</em>) und dupliziere Feld1 wieder achtmal. Schieb die Felder wieder zum Brett zusammen. So hat jedes Feld das neue Skript – du änderst nur an einer Stelle.</li>
       <li>Spiel eine Runde zu zweit. 💾 <em>Datei → Auf deinem Computer speichern</em>.</li>
     </ol>
   </section>
 
     <section id="ueb-2" data-tab="Plus · Wer hat gewonnen?" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Wer hat gewonnen? <span class="chip">für Schnelle</span></h3>
-    <p>Robo ist Schiedsrichter. Bau die Bedingung für die <strong>obere Reihe</strong>: Haben Feld1, Feld2 und Feld3 alle den Kostümnamen X, sagt Robo „X gewinnt!“.
-      Die Bühne testet dein Skript mit verschiedenen Brettern.</p>
+    <p>Robo ist Schiedsrichter. Bau die Bedingung für die <strong>obere Reihe</strong>: Haben Feld1, Feld2 und Feld3 alle den Kostümnamen X, sagt Robo „X gewinnt!“. Für drei Vergleiche brauchst du zwei <em>und</em>: Steck das eine in das andere.
+      Beim Start gilt das Brett hier. Danach prüft die Seite dein Skript von selbst noch mit anderen Brettern.</p>
     <div class="brett klein" id="plusbrett" aria-label="Brett: obere Reihe X X X"></div>
     <div id="bplus"></div>
     <p class="note">💡 In Scratch steckt der Schiedsrichter in einer eigenen Figur, in <em>wiederhole fortlaufend</em>. Für alle 8 Reihen und beide Spieler hilft ein eigener Block wie <em>prüfe Reihe</em> – in Klasse 9 lernst du Blöcke mit Eingaben.</p>
@@ -287,7 +287,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Wann setzt du einen Zähler auf 0?", options: ["einmal beim Start (⚑)", "bei jedem Zug", "am Ende des Spiels"], right: 0,
+    { q: "Ein Zähler soll in jedem Spiel richtig zählen. Wann setzt du ihn auf 0?", options: ["einmal beim Start (⚑)", "bei jedem Zug", "gar nicht"], right: 0,
       miss: [null, "Dann käme er nie über 1 hinaus.", "Dann hätte er vorher von irgendwo weitergezählt."],
       why: "Einmal am Anfang auf 0, dann bei jedem Ereignis um 1 weiter." },
     { q: "Welcher Block ist wahr, wenn <em>Punkte</em> genau 9 ist?", options: [sm([["eq", ["var", "Punkte"], 9]]), sm([["gt", ["var", "Punkte"], 9]]), sm([["lt", ["var", "Punkte"], 9]])], right: 0,
@@ -325,14 +325,14 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 4 · Reihen */
   $("nummern").innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button type="button" tabindex="-1" style="font:800 20px system-ui,sans-serif;background:#fffbea;color:#2b3a55;border:3px solid #2b3a55">${n}</button>`).join("");
   const von = (n) => ["eq", ["von", "Kostümname", "Feld" + n], "X"];
-  $("reihe4").innerHTML = sm([["if", ["and", ["and", von(1), von(5)], von(9)], [["say", "X gewinnt!", 2]]]]);
+  $("reihe4").innerHTML = [1, 5, 9].map((n) => `<div>${sm([von(n)])}</div>`).join(`<div><strong>und</strong></div>`);
   pick($("pred4"), { right: 2, fb: $("fb4"),
     miss: ["Waagrecht sind es schon drei – dazu kommen senkrecht und schräg.", "Es gibt 9 Felder, aber nicht 9 Reihen. Zähl: waagrecht, senkrecht, schräg."],
     why: "3 waagrecht + 3 senkrecht + 2 schräg = <strong>8 Reihen</strong>.",
     onDone: () => { $("teil4").hidden = false; } });
   pick($("pred4b"), { right: 2, fb: $("fb4b"),
     miss: ["Die obere Reihe wäre Feld1, Feld2, Feld3.", "Die linke Spalte wäre Feld1, Feld4, Feld7."],
-    why: "Feld1, Feld5, Feld9: schräg von links oben nach rechts unten. Für alle 8 Reihen und beide Spieler wären das 16 solche Bedingungen – darum ist die Gewinnprüfung heute Plus." });
+    why: "Feld1, Feld5, Feld9: schräg von links oben nach rechts unten. Für alle 8 Reihen und beide Spieler wären das 16 solche Bedingungen – darum ist die Gewinnprüfung heute freiwillig: unten beim Üben." });
 
   /* 5 · Detektiv: Züge zählen zu viel */
   const b5 = B.create($("b5"), Object.assign({ detektiv: "Schau genau hin: Was zeigt die Anzeige Züge? Die Fragen und Tipps unter dem Brett helfen dir beim Suchen.", mode: "frei", edit: false, variablen: { Spieler: "X", "Züge": 0 },
@@ -351,13 +351,13 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Auf dem Feld steht ein O. Was liefert der Block?", html: sm([["kostuemnr", "name"]]), options: ["O", "3", "leer"], right: 0,
       miss: [null, "3 wäre die Kostüm-<strong>Nummer</strong>.", "Leer ist das Feld nicht mehr."],
       why: "Mit <em>Name</em> liefert der Block den Namen des Kostüms: O." },
-    { q: "Wohin gehört <em>ändere Züge um 1</em>?", options: ["in das <em>falls (Kostüm Name) = leer</em>", "vor das <em>falls</em>", "in das Skript mit ⚑"], right: 0,
+    { q: "Wohin gehört <em>ändere Züge um 1</em>?", options: ["in das <em>falls (Kostüm Name) = leer</em>", "darüber, vor dieses <em>falls</em>", "in das Skript mit ⚑"], right: 0,
       miss: [null, "Dann zählt auch Tippen auf besetzte Felder.", "Dann zählt es nur einmal beim Start."],
       why: "Gezählt wird nur ein echter Zug – also im <em>falls</em>." },
     { q: "Wie viele Züge hat ein Spiel höchstens?", options: ["9", "8", "18"], right: 0,
       miss: [null, "8 ist die Zahl der Gewinnreihen.", "Jeder Zug füllt ein Feld – und es gibt nur 9."],
       why: "9 Felder, 9 Züge – dann ist das Brett voll." },
-    { q: "Du hast Feld1 verbessert. Wie bekommen die anderen acht Felder das neue Skript am einfachsten?", options: ["Feld2 bis Feld9 löschen und Feld1 neu duplizieren", "Sie bekommen es von selbst.", "Die Variable auf „für alle Figuren“ stellen"], right: 0,
+    { q: "In Scratch ist jedes Feld eine eigene Figur mit eigenem Skript. Du hast Feld1 verbessert. Wie bekommen die anderen acht Felder das neue Skript am einfachsten?", options: ["Feld2 bis Feld9 löschen und Feld1 neu duplizieren", "Sie bekommen es von selbst.", "Die Variable auf „für alle Figuren“ stellen"], right: 0,
       miss: [null, "Kopien sind selbstständig – sie ändern sich nicht mit.", "Das betrifft die Variable, nicht die Skripte."],
       why: "Ein Feld fertig machen, dann neu kopieren – so änderst du nur an einer Stelle." },
     { q: "Welche Regel verhindert, dass man ein besetztes Feld überschreibt?",
@@ -371,7 +371,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["unentschieden", "X hat gewonnen", "O hat gewonnen", "Das Spiel geht weiter."], right: 0,
       miss: [null, "Ohne drei in einer Reihe gewinnt niemand.", "Ohne drei in einer Reihe gewinnt niemand.", "Es gibt kein freies Feld mehr."],
       why: "Brett voll, keine Reihe: unentschieden." },
-    { q: "Jemand tippt auf ein Feld mit X. Was soll passieren?", options: ["nichts", "Das Feld wird O.", "Der Spieler wechselt.", "Züge wird um 1 größer."], right: 0,
+    { q: "Auf einem Feld steht schon ein X. Jemand tippt es an. Was soll passieren?", options: ["nichts", "Das Feld wird O.", "Der Spieler wechselt.", "Züge wird um 1 größer."], right: 0,
       miss: [null, "Dann könnte man den Gegner überschreiben – Schummeln.", "Dann wäre der Zug verschenkt, obwohl nichts gesetzt wurde.", "Es war ja kein echter Zug."],
       why: "Besetzt ist besetzt: Das falls ist falsch, also passiert gar nichts." },
   ]);

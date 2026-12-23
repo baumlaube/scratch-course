@@ -87,8 +87,8 @@
 
   <section class="card" id="lern-2" data-tab="Ganz nah heran">
     <h2><span class="step-no">1</span> Ganz nah heran <span class="chip">6 Minuten</span></h2>
-    <p>Hier ist Robo zweimal: links als <strong>Pixelgrafik</strong>, rechts als <strong>Vektorgrafik</strong>. Beide sehen gleich aus.</p>
-    <p><strong>Überleg:</strong> Was passiert, wenn du ganz nah an Robos Auge heranzoomst?</p>
+    <p>Ein Bild kann man auf zwei Arten speichern. Eine <strong>Pixelgrafik</strong> besteht aus vielen kleinen Farbpunkten (Pixeln). Eine <strong>Vektorgrafik</strong> besteht aus Formen, zum Beispiel Kreisen und Rechtecken. Gleich siehst du Robo in beiden Arten.</p>
+    <p><strong>Überleg:</strong> Was passiert mit den beiden Bildern, wenn du ganz nah an Robos Auge heranzoomst?</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice">Beide bleiben scharf.</button>
       <button type="button" class="choice">Das Pixelbild wird treppig, das Vektorbild bleibt scharf.</button>
@@ -96,7 +96,7 @@
     </div>
     <p class="fb" id="fb1"></p>
     <div id="zoom" hidden>
-      <p><strong>Probier aus:</strong> Schieb den Regler nach rechts.</p>
+      <p><strong>Probier aus:</strong> Schieb den Regler nach rechts und schau auf die Ränder.</p>
       <div class="zoom-paar">
         <figure><canvas id="zPixel" width="400" height="400" aria-label="Robo als Pixelgrafik, vergrößert"></canvas><figcaption>Pixelgrafik (Rastergrafik)</figcaption></figure>
         <figure><canvas id="zVektor" width="400" height="400" aria-label="Robo als Vektorgrafik, vergrößert"></canvas><figcaption>Vektorgrafik</figcaption></figure>
@@ -139,20 +139,21 @@
       <li>Rechtsklick auf das Kostüm <strong>Robo-a</strong> (am iPad: lange drücken) → <strong>Duplizieren</strong>. Gib dem neuen Kostüm oben den Namen <strong>blau</strong>.</li>
       <li>Nimm das Werkzeug <strong>Auswählen</strong> (Pfeil) und klick auf Robos Kopf. Wähl oben bei <strong>Füllfarbe</strong> ein Blau. Nur der Kopf wird blau – es ist ja eine Form.</li>
       <li>Probier zum Vergleich: <strong>In Rastergrafik umwandeln</strong> und mit der Lupe (+) ganz nah heran. Siehst du die Treppen? Mit <strong>Rückgängig</strong> (↶) wird Robo wieder eine Vektorgrafik.</li>
+      <li>💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>. Diesen Robo brauchst du noch: unten beim Üben (Reiter „In Scratch“) und in Lektion 4.</li>
     </ol>
-    <p class="note">Kein Scratch zur Hand? Dann mach gleich mit dem Schritt „Antippen färbt um“ weiter. Den Download brauchst du in Lektion 4 und 8 wieder.</p>
+    <p class="note">Kein Scratch zur Hand? Dann mach gleich mit dem Schritt „Antippen färbt um“ weiter. Die Datei <strong>Robo.sprite3</strong> kannst du auch in Lektion 4 und 8 neu herunterladen.</p>
   </section>
 
   <section class="card" id="lern-5" data-tab="Antippen färbt um">
     <h2><span class="step-no">4</span> Antippen färbt um <span class="chip">5 Minuten</span></h2>
     <p>Robo hat hier zwei Kostüme: <strong>blau</strong> und <strong>rot</strong>. Tippst du Robo an, wird er rot. Drückst du die Leertaste, wird er wieder blau. Bau zwei Skripte.</p>
     <div id="b4"></div>
-    <p class="note">Ein Startblock, der unter das letzte Skript gezogen wird, beginnt ein neues Skript. Danach: Robo antippen und die Leertaste (oder den Knopf) drücken.</p>
+    <p class="note">Ein Startblock, der unter das letzte Skript gezogen wird, beginnt ein neues Skript. In deinen Skripten steht kein <em>Wenn ⚑ angeklickt wird</em>. Darum tut der Knopf „Start“ hier nichts. Zum Testen: Tipp Robo an und drück dann die Leertaste (oder den Knopf).</p>
   </section>
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Ampel hängt <span class="chip">4 Minuten</span></h2>
-    <p>Kais Robo hat drei Kostüme: rot, gelb, grün. Bei jedem Antippen soll er zur nächsten Farbe wechseln. Tipp Robo ein paar Mal an: Er bleibt gelb.</p>
+    <p>Kais Robo hat drei Kostüme: rot, gelb, grün. Bei jedem Antippen soll er zur nächsten Farbe wechseln. Tipp Robo ein paar Mal an: Er bleibt gelb. Repariere das Skript.</p>
     <div id="b5"></div>
     <div id="hints5"></div>
   </section>
@@ -181,16 +182,16 @@
   <section class="card ueben-block" id="ueben">
     <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
 
-    <section id="ueb-1" data-tab="Plus · Ein Knopf für beides" data-stufe="plus">
-    <h3><span class="badge plus">Plus</span> Ein Knopf für beides <span class="chip">für Schnelle</span></h3>
-    <p>Jetzt soll <strong>jedes</strong> Antippen die Farbe wechseln: blau → rot → blau … Nimm <em>falls … sonst</em> und frag nach dem Attribut <em>Kostüm Nummer</em>:
+    <section id="ueb-1" data-tab="Plus · Ein Klick für beides" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Ein Klick für beides <span class="chip">für Schnelle</span></h3>
+    <p>Jetzt soll <strong>jedes</strong> Antippen die Farbe wechseln: blau → rot → blau … Nimm <em>falls … sonst</em> und frag nach dem Attribut <em>Kostüm Nummer</em>. Der runde Block gehört in das leere Feld vor <em>= 1</em>:
       Ist es 1 (blau), dann wechsle zu rot – sonst zu blau.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Mein Farb-Robo in Scratch" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Mein Farb-Robo in Scratch</h3>
-    <p>Mach in Scratch noch mehr Kostüme: grün, lila, gestreift … Ändere auch die <strong>Randfarbe</strong> und die <strong>Randbreite</strong> (die Zahl daneben). Lass Robo dann bei jedem Klick das nächste Kostüm anziehen.</p>
+    <p>Mach in Scratch noch mehr Kostüme: grün, lila, bunt … Ändere auch die <strong>Randfarbe</strong> und die <strong>Randbreite</strong> (die Zahl daneben). Bei jedem Klick auf Robo soll dann das nächste Kostüm kommen. Den Block dafür kennst du aus dem Schritt „Die Ampel hängt“.</p>
     </section>
 
     <section id="ueb-4" data-tab="★ Pixel zählen" data-stufe="frei">
@@ -208,9 +209,9 @@
     <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Nimm deinen Robo mit dem Kostüm <strong>blau</strong> aus dem Schritt „Robo umfärben – im echten Scratch“. Klick auf den Reiter <strong>Skripte</strong>.</li>
+      <li>Nimm deinen Robo mit dem Kostüm <strong>blau</strong> aus dem Schritt „Robo umfärben – im echten Scratch“. Fenster schon zu? Dann in Scratch: <strong>Datei → Von deinem Computer hochladen</strong>. Klick auf den Reiter <strong>Skripte</strong>.</li>
       <li>Bau: <em>Wenn diese Figur angeklickt wird</em> → <em>wechsle zu Kostüm blau</em> und <em>Wenn Taste Leertaste gedrückt wird</em> → <em>wechsle zu Kostüm Robo-a</em>.</li>
-      <li>Klick auf Robo, dann drück die Leertaste. 💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>.</li>
+      <li>Drück zuerst die Leertaste, dann klick auf Robo: Er wird blau. 💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>.</li>
     </ol>
   </section>
   </section>
@@ -266,7 +267,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Was ist ein <strong>Attribut</strong> von Robo?", options: ["Größe", sm([["hide"]]), sm([["move", 10]])], right: 0,
       miss: [null, "<em>verstecke dich</em> ist eine Methode – etwas, das Robo tut.", "<em>gehe</em> ist eine Methode. Sie ändert das Attribut x oder y."],
       why: "Attribute sind Eigenschaften: x, y, Richtung, Größe, Kostüm, sichtbar." },
-    { q: "Warum setzt man am Anfang <em>setze Größe auf 100 %</em>?",
+    { q: "Ganz oben im Skript steht oft <em>setze Größe auf 100 %</em>. Warum?",
       options: ["Damit Robo bei jedem Start gleich groß anfängt.", "Weil Robo sonst nicht startet.", "Damit Robo schneller wird."], right: 0,
       miss: [null, "Gestartet wird mit dem Startblock. Die Größe hat damit nichts zu tun.", "Die Größe ändert nicht das Tempo."],
       why: "Scratch merkt sich Werte. Der Startwert sorgt für einen festen Anfang." },
@@ -354,7 +355,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!gut) return "Bau das Sechseck <em>Kostüm Nummer = 1</em> in das falls … sonst.";
       return "Tipp Robo noch einmal an.";
     },
-    ok: "✔ Ein Knopf für beides: Robo fragt sein eigenes Attribut ab und entscheidet." });
+    ok: "✔ Ein Klick für beides: Robo fragt sein eigenes Attribut ab und entscheidet." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [

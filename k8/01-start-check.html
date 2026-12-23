@@ -148,7 +148,7 @@
 
     <section id="ueb-5" data-tab="Plus · Ab 5 Punkten" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Ab 5 Punkten jubelt Robo <span class="chip">für Schnelle</span></h3>
-    <p>Bei jedem Antippen bekommt Robo einen Punkt. Erst <strong>ab 5 Punkten</strong> wechselt er zum Kostüm <strong>Robo-b</strong> (Arm oben). Bau das Skript ohne Hilfe und tipp Robo an.</p>
+    <p>Bei jedem Antippen bekommt Robo einen Punkt. Erst <strong>ab 5 Punkten</strong> wechselt er zum Kostüm <strong>Robo-b</strong> (Arm oben). Bau ein Skript, das beim Antippen startet. Wenn du willst, bau noch ein zweites mit ⚑: Es setzt alles auf Anfang.</p>
     <div id="bplus"></div>
   </section>
 
@@ -229,9 +229,9 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Er trägt wieder Kostüm 1.", "Nichts – es gibt kein Kostüm 3.", "Er trägt Kostüm 3."], right: 0,
       miss: [null, "Nach dem letzten Kostüm fängt Scratch wieder vorn an.", "Robo hat nur 2 Kostüme."],
       why: "Nach dem letzten Kostüm kommt wieder das erste – wie bei einem Kreis." },
-    { thema: "Kostüme", q: "Warum sieht man Robo hier <strong>nicht</strong> laufen?", html: sm(["flag", ["repeat", 10, [["move", 10], ["costume"]]]]),
-      options: ["Ohne <em>warte</em> wechseln die Kostüme viel zu schnell.", "Robo hat nur ein Kostüm.", "<em>gehe</em> muss unter dem Kostüm-Block stehen."], right: 0,
-      miss: [null, "Er hat zwei Kostüme – der Block wechselt sie ja auch.", "Die Reihenfolge ist egal. Es fehlt eine Pause."],
+    { thema: "Kostüme", q: "Robo hat zwei Lauf-Kostüme. Er kommt vorwärts, aber man sieht die Beinbewegung <strong>nicht</strong>. Warum?", html: sm(["flag", ["repeat", 10, [["move", 10], ["costume"]]]]),
+      options: ["Ohne <em>warte</em> wechseln die Kostüme viel zu schnell.", "<em>gehe</em> verhindert den Kostümwechsel.", "<em>gehe</em> muss unter dem Kostüm-Block stehen."], right: 0,
+      miss: [null, "Gehen und Kostümwechsel stören sich nicht. Beide Blöcke laufen in jeder Runde.", "Die Reihenfolge ist egal. Es fehlt eine Pause."],
       why: "Scratch ist sehr schnell. Erst ein <em>warte</em> in der Schleife macht den Kostümwechsel sichtbar." },
     { thema: "Variablen", q: "Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", 2], ["changevar", "Punkte", 5], ["setvar", "Punkte", 1]]),
       options: ["1", "8", "7"], right: 0,
@@ -249,7 +249,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["25", "7", "2 und 5"], right: 0,
       miss: [null, "<em>verbinde</em> rechnet nicht. Es hängt die Zeichen aneinander.", "Das „und“ gehört zum Block, nicht zum Ergebnis."],
       why: "<em>verbinde</em> hängt an: 2 und 5 ergibt 25." },
-    { thema: "Datentypen", q: "Welchen Datentyp liefert dieser Block?", html: sm([["say", ["gt", 8, 3], 2]]),
+    { thema: "Datentypen", q: "Welchen Datentyp liefert der grüne Block?", html: sm([["say", ["gt", 8, 3], 2]]),
       options: ["Wahrheitswert", "Zahl", "Text"], right: 0,
       miss: [null, "Das Sechseck rechnet nicht. Es prüft, ob etwas stimmt.", "Robo sagt zwar etwas – aber das Sechseck liefert true oder false."],
       why: "Ein Sechseck liefert einen Wahrheitswert: Hier sagt Robo <strong>true</strong>." },

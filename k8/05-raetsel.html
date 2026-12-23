@@ -105,7 +105,7 @@
   <section class="card" id="lern-3" data-tab="Ein Rateversuch">
     <h2><span class="step-no">2</span> Ein Rateversuch <span class="chip">6 Minuten</span></h2>
     <p>Jetzt sagt Robo die Zahl nicht mehr – sie bleibt geheim. Bau das Rätsel: Robo <strong>fragt</strong>, dann prüft er: <em>Ist die Antwort gleich der Zahl?</em></p>
-    <p class="note">💡 Zum Testen kannst du die Zahlen unter der Bühne antippen. Die Variable <em>Zahl</em> ist versteckt – sonst wäre es ja zu leicht.</p>
+    <p class="note">💡 Nach dem Start erscheinen unter der Bühne Zahlen. Die kannst du antippen. Die Variable <em>Zahl</em> ist versteckt – sonst wäre es ja zu leicht.</p>
     <div id="b2"></div>
   </section>
 
@@ -122,7 +122,7 @@
     <div id="teil3" hidden>
       <p>Zieh die passende Bedingung in das gelbe Feld. Dann spiel eine Runde!</p>
       <div id="b3"></div>
-      <p class="note">💡 <em>Antwort</em> ist am Anfang leer. Darum ist die Bedingung vor der ersten Runde falsch – und Robo fragt mindestens einmal.</p>
+      <p class="note">💡 <em>Antwort</em> ist hier am Anfang leer. Darum ist die Bedingung vor der ersten Runde falsch – und Robo fragt mindestens einmal.</p>
     </div>
   </section>
 
@@ -139,10 +139,10 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Immer nur ein Versuch? <span class="chip">5 Minuten</span></h2>
-    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Robo sagt immer „Versuche: 1“. Spiel eine Runde und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle verrät sogar die geheime Zahl – heute darfst du spicken, du bist ja Detektiv.)</p>
+    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Robo sagt immer „Versuche: 1“. Spiel einmal und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle verrät sogar die geheime Zahl – heute darfst du spicken, du bist ja Detektiv.)</p>
     <div id="b5"></div>
     <ol class="howto">
-      <li>Schau in die Werte-Tabelle: Was passiert mit <em>Versuche</em> in jeder Runde?</li>
+      <li>Schau in die Werte-Tabelle: Was passiert mit <em>Versuche</em> bei jedem Raten?</li>
       <li>Welcher Block setzt den Zähler immer wieder zurück?</li>
       <li>Wohin gehört er? Verschieb ihn und teste noch einmal.</li>
     </ol>
@@ -151,7 +151,7 @@
 
   <section class="card" id="lern-7" data-tab="Das Spiel als Plan">
     <h2><span class="step-no">6</span> Das Spiel als Plan <span class="chip">2 Minuten</span></h2>
-    <p class="rule"><em>Zufallszahl von 1 bis 10</em> liefert bei jedem Start eine neue Zahl.<br>
+    <p class="rule"><em>Zufallszahl von 1 bis 10</em> wählt bei jedem Start neu aus. Manchmal kommt dieselbe Zahl noch einmal.<br>
       <em>wiederhole bis</em> prüft <strong>vor</strong> jeder Runde. Ist die Bedingung wahr, ist die Schleife fertig.<br>
       Ein <strong>Zähler</strong> wird <strong>vor</strong> der Schleife auf 0 gesetzt und <strong>in</strong> der Schleife um 1 geändert.</p>
     <p>So sieht dein Spiel als Struktogramm aus:</p>
@@ -168,26 +168,26 @@
   <section class="card ueben-block" id="ueben">
     <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
 
-    <section id="ueb-1" data-tab="Plus · Tipps geben" data-stufe="plus">
+    <section id="ueb-1" data-tab="Plus · Robo gibt Tipps" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Robo gibt Tipps <span class="chip">für Schnelle</span></h3>
-    <p>Jetzt ist die Zahl zwischen 1 und <strong>100</strong>. Ohne Tipps dauert das ewig! Robo soll nach jedem Versuch „Zu groß!“ oder „Zu klein!“ sagen.
-      Bau dafür ein <em>falls</em> in die Schleife – wie in Lektion 4.</p>
+    <p>Jetzt ist die Zahl zwischen 1 und <strong>100</strong>. Ohne Tipps dauert das ewig! Robo soll nach jedem falschen Versuch „Zu groß!“ oder „Zu klein!“ sagen. Beim Treffer gibt er keinen Tipp.
+      Bau die Tipps in die Schleife, unter die Frage. Du brauchst nicht alle Blöcke.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-2" data-tab="★ Die schlaue Strategie" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Die schlaue Strategie</h3>
-    <p>Spiel das Rätsel mit Tipps (1 bis 100). Fang mit 50 an. Ist das zu groß, nimm die Mitte der unteren Hälfte (25), sonst die Mitte der oberen (75) – und so weiter.</p>
+    <p>Stell dir das Rätsel mit Tipps vor (1 bis 100). Du fängst mit 50 an. Ist das zu groß, nimm die Mitte der unteren Hälfte (25), sonst die Mitte der oberen (75) – und so weiter.</p>
     <p><strong>Überleg:</strong> Wie viele Versuche brauchst du mit dieser Strategie <strong>höchstens</strong>?</p>
     <div class="choices" id="predS"><button type="button" class="choice">50</button><button type="button" class="choice">7</button><button type="button" class="choice">100</button></div>
     <p class="fb" id="fbS"></p>
-    <p>Probier die Strategie aus, sobald dein Spiel mit Tipps läuft: <a href="#ueb-1">Plus · Tipps geben</a>.</p>
+    <p>Probier die Strategie aus, sobald dein Spiel mit Tipps läuft: <a href="#ueb-1">Plus · Robo gibt Tipps</a>.</p>
     </section>
 
     <section id="ueb-3" data-tab="★ Nur 5 Versuche" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Nur 5 Versuche</h3>
     <p>Spannender wird es mit einem Limit: Nach 5 Versuchen ist Schluss. Die Schleife endet, wenn du triffst <strong>oder</strong> wenn du 5 Versuche hattest.
-      Zieh die richtige Bedingung in das gelbe Feld. Rate absichtlich falsch: Hört Robo nach genau 5 Versuchen auf?</p>
+      Zieh die richtige Bedingung in das gelbe Feld hinter <em>oder</em>. (Siehst du es nicht? Schieb das Skript nach links.) Rate absichtlich falsch: Hört Robo nach genau 5 Versuchen auf?</p>
     <div id="blimit"></div>
     </section>
 
@@ -197,7 +197,8 @@
     <ol class="howto">
       <li>Unter <em>Variablen</em>: <em>Neue Variable</em> → „Zahl“, dann noch eine: „Versuche“. Den Haken vor „Zahl“ wegklicken – dann ist sie geheim.</li>
       <li><em>Zufallszahl von 1 bis 10</em> findest du bei den <em>Operatoren</em>. Zieh sie in <em>setze Zahl auf</em>.</li>
-      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Spiel gegen jemanden aus deiner Familie!</li>
+      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren; hinein kommen <em>Antwort</em> und <em>Zahl</em>, die 50 fällt weg), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Vergiss den Zähler nicht: <em>setze Versuche auf 0</em> vor die Schleife, <em>ändere Versuche um 1</em> hinein. Spiel gegen jemanden aus deiner Familie!</li>
+      <li>Robo fragt einmal gar nicht? In Scratch behält <em>Antwort</em> den Wert vom letzten Spiel. Ist die neue Zahl zufällig gleich, ist sofort Schluss. Klick dann noch einmal auf ⚑.</li>
     </ol>
   </section>
   </section>
@@ -205,7 +206,7 @@
   <section class="card merke">
     <h2>Merke</h2>
     <ul>
-      <li><em>Zufallszahl von 1 bis 10</em> wählt bei jedem Start eine neue Zahl aus.</li>
+      <li><em>Zufallszahl von 1 bis 10</em> wählt bei jedem Start neu eine Zahl aus.</li>
       <li><em>wiederhole bis Antwort = Zahl</em> fragt so lange, bis die Bedingung wahr ist.</li>
       <li>Zähler: <strong>vor</strong> der Schleife auf 0 setzen, <strong>in</strong> der Schleife um 1 ändern.</li>
       <li>Steht <em>setze … auf 0</em> in der Schleife, fängt der Zähler jede Runde von vorn an.</li>
@@ -334,7 +335,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Am Ende sagt Robo immer „Versuche: 0“. Was fehlt?", options: ["<em>ändere Versuche um 1</em> in der Schleife", "eine größere Zufallszahl", "ein zweites <em>frage … und warte</em>"], right: 0,
       miss: [null, "Die Zufallszahl hat mit dem Zählen nichts zu tun.", "Gefragt wird schon – aber nicht gezählt."],
       why: "Ohne <em>ändere … um 1</em> bleibt der Zähler auf 0." },
-    { q: "Welche Schleife passt für ein Ratespiel?",
+    { q: "Robo soll so lange fragen, bis du die Zahl triffst. Welche Schleife passt?",
       options: ["wiederhole bis Antwort = Zahl", "wiederhole 10 mal", "wiederhole fortlaufend", "gar keine Schleife"], right: 0,
       miss: [null, "Vielleicht rät man schon nach 3 Versuchen richtig – oder braucht mehr als 10.", "Dann hört das Spiel auch nach dem Treffer nicht auf.", "Dann darf man nur einmal raten."],
       why: "Man weiß nicht, wie oft – aber wann Schluss ist: beim Treffer." },
@@ -342,9 +343,9 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Damit sie das ganze Spiel über gleich bleibt.", "Damit sie größer wird.", "Weil Variablen schneller sind.", "Damit Robo sie gleich verrät."], right: 0,
       miss: [null, "Speichern verändert die Zahl nicht.", "Es geht nicht um Tempo.", "Dann wäre das Spiel langweilig."],
       why: "Der Zufallsblock liefert jedes Mal eine neue Zahl. In der Variable bleibt die eine Zahl, die man erraten soll." },
-    { q: "Die geheime Zahl ist 40. Du tippst 25. Was soll ein guter Tipp sagen?",
-      options: ["Größer!", "Kleiner!", "Treffer!", "Nichts."], right: 0,
-      miss: [null, "25 liegt unter 40. In welche Richtung musst du weiterraten?", "25 ist nicht 40.", "Ein Tipp hilft beim nächsten Versuch."],
+    { q: "Die geheime Zahl ist 40. Du rätst 25. Welcher Hinweis hilft dir weiter?",
+      options: ["Rate größer!", "Rate kleiner!", "Treffer!", "Fang von vorn an!"], right: 0,
+      miss: [null, "25 liegt unter 40. In welche Richtung musst du weiterraten?", "25 ist nicht 40.", "Von vorn anfangen hilft nicht: Du weißt schon, dass 25 nicht stimmt."],
       why: "25 &lt; 40: Die gesuchte Zahl ist größer." },
     { q: "<em>Versuche</em> startet bei 0. Du rätst 4-mal, beim 4. Mal richtig. Was zeigt <em>Versuche</em> am Ende?",
       html: sm([["setvar", "Versuche", 0], ["until", ["eq", ["answer"], ["var", "Zahl"]], [["ask", "Rate!"], ["changevar", "Versuche", 1]]]]),

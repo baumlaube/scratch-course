@@ -99,12 +99,12 @@
     <h2><span class="step-no">2</span> Robo springt herum <span class="chip">5 Minuten</span></h2>
     <p>Bau die Spielschleife: Robo springt an eine Zufallsposition, wartet eine Sekunde – und das fortlaufend.</p>
     <div id="b2"></div>
-    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
+    <p class="note">💡 <strong>Testen:</strong> Klick immer auf ⚑ Start, wenn du etwas gebaut hast. Erst wenn es klappt, geht es weiter.</p>
   </section>
 
   <section class="card" id="lern-4" data-tab="Fang mich: Punkte">
     <h2><span class="step-no">3</span> Fang mich: Punkte <span class="chip">6 Minuten</span></h2>
-    <p>Die Spielschleife ist fertig. Bau ein zweites Skript: <em>Wenn diese Figur angeklickt wird</em> → 1 Punkt dazu → Robo springt sofort weg. Dann: ⚑ und fang Robo 3-mal.</p>
+    <p>Die Spielschleife ist fertig. Bau darunter ein zweites Skript: <em>Wenn diese Figur angeklickt wird</em> → 1 Punkt dazu → Robo springt sofort weg. Dann: ⚑ und fang Robo 3-mal.</p>
     <div id="b3"></div>
   </section>
 
@@ -118,7 +118,7 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo flimmert <span class="chip">4 Minuten</span></h2>
-    <p>Bei Ben flimmert Robo nur noch über die Bühne. Niemand kann ihn fangen. Klick auf ⚑ und schau hin – dann drück ⏹.</p>
+    <p>Bei Ben flimmert Robo nur noch über die Bühne. Niemand kann ihn fangen. Klick auf ⚑, schau hin und drück ⏹. Bau dann den Block ein, der fehlt.</p>
     <div id="b5"></div>
     <div id="hints5"></div>
   </section>
@@ -127,7 +127,7 @@
     <h2><span class="step-no">6</span> Dein Robo-Fang: spielen und anpassen <span class="chip">6 Minuten</span></h2>
     <p>Das ist das ganze Spiel – mit einem Kostüm-Paar: Beim Fangen reißt Robo kurz den Arm hoch. Spiel eine Runde. Dann <strong>ändere genau eine Sache</strong> und spiel wieder:</p>
     <ul>
-      <li>Tempo: <em>warte 1 Sekunden</em> → 0.7</li>
+      <li>Tempo: <em>warte 1 Sekunden</em> in der Spielschleife (unter <em>gehe zu Zufallsposition</em>) → 0.7</li>
       <li>Schwierigkeit: <em>setze Größe auf 100 %</em> → 60</li>
       <li>Spieldauer: <em>setze Zeit auf 20</em> → 30</li>
     </ul>
@@ -146,20 +146,20 @@
 
     <section id="ueb-1" data-tab="Plus · Es wird schneller" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Es wird schneller <span class="chip">für Schnelle</span></h3>
-    <p>Ab 5 Punkten soll Robo doppelt so schnell springen. Ersetz in der Spielschleife <em>warte 1 Sekunden</em> durch ein <em>falls … sonst</em>:
+    <p>Ab 5 Punkten soll Robo doppelt so schnell springen. In der Spielschleife fehlt noch das Warten. Bau unter <em>gehe zu Zufallsposition</em> ein <em>falls … sonst</em> ein:
       Ist <em>Punkte &gt; 4</em>, dann <em>warte 0.5</em>, sonst <em>warte 1</em>. Dann spiel und hol mehr als 5 Punkte.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Robo wird kleiner" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Robo wird kleiner</h3>
-    <p>Mit jedem Punkt wird Robo ein bisschen kleiner – und schwerer zu treffen. Bau den Block in das Antipp-Skript. Vergiss den Startwert nicht!</p>
+    <p>Mit jedem Punkt wird Robo ein bisschen kleiner – und schwerer zu treffen. Bau den Block in das Skript <em>Wenn diese Figur angeklickt wird</em>. Der Startwert (100 %) steht schon unter der Flagge.</p>
     <div id="bklein"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Der Rekord" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Der Rekord</h3>
-    <p>Robo merkt sich deinen besten Punktestand in der Variable <em>Rekord</em>. Bau am Spielende ein: falls <em>Punkte &gt; Rekord</em>, dann <em>setze Rekord auf (Punkte)</em>. Spiel zweimal!</p>
+    <p>Robo merkt sich deinen besten Punktestand in der Variable <em>Rekord</em>. Bau am Spielende ein, direkt <strong>vor</strong> <em>stoppe alles</em>: falls <em>Punkte &gt; Rekord</em>, dann <em>setze Rekord auf (Punkte)</em>. Spiel zweimal!</p>
     <div id="brekord"></div>
     </section>
 
@@ -168,9 +168,9 @@
     <p><a class="btn secondary" href="../downloads/Robo.sprite3" download>⬇ Robo.sprite3</a>
       <a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Lade Robo hoch (Figur wählen → <strong>Figur hochladen</strong>). Lösch die Katze (Rechtsklick auf die Katze → <strong>Löschen</strong>).</li>
-      <li><strong>Gestalten:</strong> Zeichne ein eigenes Kostüm-Paar: Dupliziere Robo-a, nenne es <strong>erwischt</strong> und ändere etwas Auffälliges – andere Farbe, große Augen, ein Stern.</li>
-      <li>Leg die Variablen <strong>Punkte</strong> und <strong>Zeit</strong> an und bau die drei Skripte aus dem Schritt „Dein Robo-Fang: spielen und anpassen“ nach. Beim Antippen: <em>wechsle zu Kostüm erwischt</em>, kurz warten, <em>wechsle zu Kostüm Robo-a</em>.</li>
+      <li>Lade <strong>Robo.sprite3</strong> herunter (Knopf oben), öffne Scratch und lade Robo dort hoch (Figur wählen → <strong>Figur hochladen</strong>). Lösch die Katze (Rechtsklick auf die Katze, am iPad lange drücken → <strong>Löschen</strong>).</li>
+      <li><strong>Gestalten:</strong> Robo bekommt ein zweites Kostüm: Dupliziere Robo-a, nenne die Kopie <strong>erwischt</strong> und ändere daran etwas Auffälliges – andere Farbe, große Augen, ein Stern.</li>
+      <li>Leg die Variablen <strong>Punkte</strong> und <strong>Zeit</strong> an und bau die drei Skripte aus dem Schritt „Dein Robo-Fang: spielen und anpassen“ nach. Beim Antippen: <em>wechsle zu Kostüm erwischt</em>, kurz warten, <em>wechsle zu Kostüm Robo-a</em>. Am Ende: Nimm <em>sage … für 2 Sekunden</em>, denn <em>stoppe alles</em> löscht in Scratch auch die Sprechblase.</li>
       <li>💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>. Zu Hause am iPad geht Robo-Fang auch – Antippen statt Klicken.</li>
     </ol>
   </section>
@@ -220,8 +220,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Was zeigt die Anzeige nach dem 3. Antippen?", html: sm([["click"], ["changevar", "Punkte", 1]]) + sm(["flag", ["setvar", "Punkte", 0]]),
-      options: ["3 (nach ⚑ und 3-mal Antippen)", "1", "0"], right: 0,
+    { q: "Du klickst auf ⚑ und tippst Robo dann 3-mal an. Was zeigt die Variable <em>Punkte</em>?", html: sm([["click"], ["changevar", "Punkte", 1]]) + sm(["flag", ["setvar", "Punkte", 0]]),
+      options: ["3", "1", "0"], right: 0,
       miss: [null, "Jedes Antippen zählt 1 dazu – der Startwert steht nur unter der Flagge.", "Gezählt wird bei jedem Antippen."],
       why: "⚑ setzt auf 0, dann 3-mal +1 = 3." },
     { q: "Wann hört diese Schleife auf?", html: sm([["until", ["eq", ["var", "Zeit"], 0], [["wait", 1], ["changevar", "Zeit", -1]]]]),
@@ -304,7 +304,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Welcher Block sorgt dafür, dass Robo jedes Mal woanders auftaucht?", options: [sm([["gotorandom", "zufall"]]), sm([["goto", 0, 0]]), sm([["move", 10]])], right: 0,
+    { q: "Welcher Block sorgt dafür, dass Robo jedes Mal an einem <strong>zufälligen</strong> Ort auftaucht?", options: [sm([["gotorandom", "zufall"]]), sm([["goto", 0, 0]]), sm([["move", 10]])], right: 0,
       miss: [null, "<em>gehe zu x: 0 y: 0</em> ist immer derselbe Ort.", "<em>gehe 10 er Schritt</em> geht immer ein Stück in dieselbe Richtung."],
       why: "<em>gehe zu Zufallsposition</em> wählt jedes Mal einen neuen Ort." },
     { q: "Am Ende des Countdowns steht <em>stoppe alles</em>. Was passiert dann?", options: ["Alle Skripte halten an – auch die Spielschleife.", "Nur der Countdown hält an.", "Das Spiel fängt von vorn an."], right: 0,
@@ -313,7 +313,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Zwei Skripte beginnen mit <em>Wenn ⚑ angeklickt wird</em>. Was passiert beim Klick auf ⚑?", options: ["Beide laufen gleichzeitig.", "Nur das obere läuft.", "Erst das eine, dann das andere."], right: 0,
       miss: [null, "Jedes Skript mit Flagge startet.", "Sie warten nicht aufeinander – sie laufen zur selben Zeit."],
       why: "Alle Skripte mit Flagge starten gleichzeitig: Spielschleife und Countdown." },
-    { q: "Man tippt Robo an und bekommt einen Punkt. Welcher Block gehört unter <em>Wenn diese Figur angeklickt wird</em>?",
+    { q: "Bei <strong>jedem</strong> Antippen soll ein Punkt dazukommen. Welcher Block gehört unter <em>Wenn diese Figur angeklickt wird</em>?",
       options: [sm([["changevar", "Punkte", 1]]), sm([["setvar", "Punkte", 1]]), sm([["setvar", "Punkte", 0]]), sm([["changevar", "Zeit", 1]])], right: 0,
       miss: [null, "Dann hast du nach jedem Antippen wieder genau 1 Punkt.", "Dann sind die Punkte nach jedem Antippen weg.", "Die Zeit soll nicht steigen, wenn man Robo trifft."],
       why: "<em>ändere Punkte um 1</em> zählt bei jedem Treffer einen dazu." },

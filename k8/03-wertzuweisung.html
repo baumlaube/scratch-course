@@ -69,7 +69,7 @@
     <p class="note">Die Scratch-Wörter bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
       <tr><th class="wort">die Wertzuweisung <small>die Wertzuweisungen</small></th><td>Eine Variable bekommt einen Wert: <em>setze Preis auf …</em></td></tr>
-      <tr><th class="wort">der Ausdruck <small>die Ausdrücke</small></th><td>Eine Rechnung im Feld, z. B. <em>(Antwort) * (8)</em>. Scratch rechnet sie aus.</td></tr>
+      <tr><th class="wort">der Ausdruck <small>die Ausdrücke</small></th><td>Was im Feld steht und einen Wert liefert, z. B. die Rechnung <em>(Antwort) * (8)</em>. Auch <em>Antwort</em> allein ist ein Ausdruck.</td></tr>
       <tr><th class="wort">überschreiben <small>es überschreibt</small></th><td>Der neue Wert ersetzt den alten. Der alte ist weg.</td></tr>
       <tr><th class="wort">die Summe <small>die Summen</small></th><td>Das Ergebnis, wenn man Zahlen zusammenzählt.</td></tr>
     </table></div>
@@ -102,13 +102,13 @@
   <section class="card" id="lern-3" data-tab="Die Kino-Kasse">
     <h2><span class="step-no">2</span> Die Kino-Kasse <span class="chip">6 Minuten</span></h2>
     <p>Bau die Kino-Kasse nach. Der Ausdruck <em>(Antwort) * (8)</em> kommt in das Feld von <em>setze Preis auf</em>.</p>
-    <p class="note">💡 Runde Blöcke kommen von innen nach außen zusammen: erst <em>Antwort</em> in das linke Feld von <em>* (8)</em>, dann das Ganze in <em>setze</em>. Unter dem Antwortfeld kannst du eine Zahl auch antippen.</p>
+    <p class="note">💡 Runde Blöcke kommen von innen nach außen zusammen: erst <em>Antwort</em> in das linke Feld von <em>* (8)</em>, dann das Ganze in <em>setze</em>. Nach dem Start erscheint das Antwortfeld. Dort kannst du eine Zahl eintippen oder antippen.</p>
     <div id="b2"></div>
   </section>
 
   <section class="card" id="lern-4" data-tab="Werte verfolgen" data-wait="„Weiter“ kommt, wenn die Tabelle stimmt.">
     <h2><span class="step-no">3</span> Werte verfolgen <span class="chip">6 Minuten</span></h2>
-    <p>Kai und Elif spielen. Ihre Punkte stehen in zwei Variablen. <strong>Überleg:</strong> Welche Werte stehen nach jedem Block da? Rechne immer zuerst die rechte Seite mit den Werten aus der Zeile darüber aus.</p>
+    <p>Kai und Elif spielen. Ihre Punkte stehen in zwei Variablen. <strong>Überleg:</strong> Welche Werte stehen nach jedem Block da? Rechne immer zuerst aus, was im Block hinter „auf“ steht. Nimm dafür die Werte aus der Zeile darüber.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["setvar","Kai",5],["setvar","Elif",["add",["var","Kai"],3]],["setvar","Kai",["mul",["var","Elif"],2]],["setvar","Elif",["sub",["var","Kai"],["var","Elif"]]]]' data-small></div></figure>
       <div style="flex:1;min-width:240px">
@@ -142,7 +142,7 @@
     <ol class="howto">
       <li>Was <strong>soll</strong> Robo bei 2, 5 und 3 sagen?</li>
       <li>Was sagt er <strong>wirklich</strong>? Schau in die Werte-Tabelle: Was passiert mit <em>Summe</em> in jeder Runde?</li>
-      <li>Welcher <strong>Ausdruck</strong> ist falsch?</li>
+      <li>Schau auf <em>setze Summe auf …</em>: Welcher <strong>Ausdruck</strong> muss dort stehen? Repariere ihn und teste noch einmal mit 2, 5 und 3.</li>
     </ol>
     <div id="hints5"></div>
   </section>
@@ -168,7 +168,7 @@
 
     <section id="ueb-1" data-tab="Plus · Der Pizza-Teiler" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Der Pizza-Teiler <span class="chip">für Schnelle</span></h3>
-    <p>Eine große Pizza hat 12 Stücke. Robo fragt, wie viele ihr seid, speichert in <em>Stücke</em>, wie viel jeder bekommt, und sagt es. Bau das Skript ohne Hilfe.</p>
+    <p>Eine große Pizza hat 12 Stücke. Robo fragt, wie viele Personen ihr seid. Er rechnet aus, wie viele Stücke <strong>jede Person</strong> bekommt, speichert das in <em>Stücke</em> und sagt es. Geteilt heißt in Scratch <em>/</em>. Bau das Skript ohne Hilfe.</p>
     <div id="bplus"></div>
   </section>
 
@@ -196,7 +196,7 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Klick bei <strong>Variablen</strong> auf <strong>Neue Variable</strong> und nenn sie <em>Preis</em>.</li>
-      <li>Bau die Kino-Kasse: <em>frage (Wie viele Karten?) und warte</em>, dann <em>setze Preis auf ( )</em> mit <em>( ) * ( )</em> aus den Operatoren, darin <em>Antwort</em> und 8.</li>
+      <li>Bau die Kino-Kasse: oben <em>Wenn ⚑ angeklickt wird</em>, darunter <em>frage (Wie viele Karten?) und warte</em>, dann <em>setze Preis auf ( )</em> mit <em>( ) * ( )</em> aus den Operatoren, darin <em>Antwort</em> und 8.</li>
       <li>Klick auf ⚑ und tipp 4 ein. Auf der Bühne zeigt die Variablen-Anzeige jetzt 32.</li>
     </ol>
   </section>
@@ -266,8 +266,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Robo fragt zweimal. Du tippst 5, dann 8. Was liefert <em>Antwort</em> danach?", options: ["8", "5", "13"], right: 0,
       miss: [null, "5 war die erste Eingabe. Sie ist schon überschrieben.", "<em>Antwort</em> zählt nicht zusammen."],
       why: "<em>Antwort</em> liefert immer die letzte Eingabe." },
-    { q: "Was kommt in einem Programm <strong>zuerst</strong>?", options: ["die Eingabe", "die Ausgabe", "egal"], right: 0,
-      miss: [null, "Ohne Eingabe gibt es noch nichts zum Ausgeben.", "Nein – erst fragen, dann antworten. Sonst sagt Robo „Hallo“ ohne Namen."],
+    { q: "Eingabe, Verarbeitung, Ausgabe: Was kommt beim EVA-Prinzip <strong>zuerst</strong>?", options: ["die Eingabe", "die Ausgabe", "die Verarbeitung"], right: 0,
+      miss: [null, "Ohne Eingabe gibt es noch nichts zum Ausgeben.", "Ohne Eingabe gibt es noch nichts zum Verarbeiten."],
       why: "EVA: Eingabe, Verarbeitung, Ausgabe." },
   ]);
 
@@ -337,7 +337,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "<em>Punkte</em> ist 10. Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", ["sub", ["var", "Punkte"], 3]]]), options: ["7", "3", "13"], right: 0,
       miss: [null, "Es wird nicht auf 3 gesetzt, sondern auf 10 − 3.", "Hier steht ein Minus."],
       why: "Erst rechnen mit dem alten Wert: 10 − 3 = 7." },
-    { q: "Was passiert bei <em>setze</em> mit dem <strong>alten</strong> Wert der Variable?", options: ["Er wird überschrieben.", "Er wird dazugezählt.", "Er bleibt auch gespeichert."], right: 0,
+    { q: "<em>Punkte</em> ist 4. Dann läuft <em>setze Punkte auf 9</em>. Was passiert mit dem <strong>alten</strong> Wert 4?", options: ["Er wird überschrieben.", "Er wird dazugezählt.", "Er bleibt auch gespeichert."], right: 0,
       miss: [null, "Dazuzählen macht nur ein Ausdruck wie <em>(Summe) + (Antwort)</em> – oder <em>ändere</em>.", "Eine Variable speichert immer nur <strong>einen</strong> Wert."],
       why: "Eine Variable hat immer nur einen Wert. Der neue ersetzt den alten." },
     { q: "Vorher: a = 2, b = 5. Welchen Wert hat <em>b</em> danach?", html: sm([["setvar", "a", ["var", "b"]], ["setvar", "b", ["var", "a"]]]), options: ["5", "2", "7"], right: 0,

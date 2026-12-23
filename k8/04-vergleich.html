@@ -100,7 +100,7 @@
       <div class="choices" id="v3"><button type="button" class="choice">wahr</button><button type="button" class="choice">falsch</button></div>
       <p class="fb" id="fbv3"></p>
     </div>
-    <p class="note">💡 Die Spitze zeigt immer auf die <strong>kleinere</strong> Zahl: 8 &lt; 10, 10 &gt; 8.</p>
+    <p class="note">💡 Ist der Vergleich wahr, zeigt die Spitze auf die <strong>kleinere</strong> Zahl: 2 &lt; 5 und 5 &gt; 2.</p>
   </section>
 
   <section class="card" id="lern-3" data-tab="Ab 12 Jahren">
@@ -140,22 +140,22 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Testen statt raten <span class="chip">5 Minuten</span></h2>
-    <p>Mia hat das Ratespiel anders gebaut. Teste es: Klick auf ⚑ und tipp 30 an, dann 50, dann 70.</p>
+    <p>Mia hat das Ratespiel anders gebaut. Teste es dreimal: Klick auf ⚑ und gib 30 ein. Klick wieder auf ⚑ und gib 50 ein, dann genauso 70. Die Spalte „tatsächlich“ füllt sich von selbst.</p>
     <div class="script-row">
       <div id="b5"></div>
       <div style="flex:1;min-width:240px"><div class="tbl-scroll"><table class="plain tt" id="tt5"></table></div></div>
     </div>
     <ol class="howto">
       <li>In welchen Zeilen passen <strong>erwartet</strong> und <strong>tatsächlich</strong> nicht zusammen?</li>
-      <li>Welcher Weg läuft bei 30? Schau mit 👣 zu.</li>
-      <li>Welche zwei <em>sage</em>-Blöcke sind <strong>vertauscht</strong>?</li>
+      <li>Bei 30: Läuft der Teil unter <em>dann</em> oder der unter <em>sonst</em>? Schau mit 👣 zu.</li>
+      <li>Was ist falsch? Repariere das Skript und teste alle drei Zahlen noch einmal.</li>
     </ol>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="So testest du">
     <h2><span class="step-no">6</span> So testest du <span class="chip">2 Minuten</span></h2>
-    <p class="rule"><strong>&gt;</strong> größer, <strong>&lt;</strong> kleiner, <strong>=</strong> gleich. Die Grenze selbst ist bei &gt; und &lt; <strong>falsch</strong>.<br>
+    <p class="rule"><strong>&gt;</strong> größer, <strong>&lt;</strong> kleiner, <strong>=</strong> gleich. Sind beide Zahlen gleich, liefern &gt; und &lt; <strong>falsch</strong>: 12 &gt; 12 ist falsch.<br>
       Teste immer drei Zahlen: <strong>genau die Grenze</strong>, eins darunter, eins darüber.<br>
       Schreib vorher auf, was du <strong>erwartest</strong>. Dann vergleich mit dem, was <strong>tatsächlich</strong> passiert.</p>
   </section>
@@ -172,7 +172,7 @@
 
     <section id="ueb-1" data-tab="Plus · Wer ist älter?" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Wer ist älter? <span class="chip">für Schnelle</span></h3>
-    <p>Robo fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript.
+    <p>Robo fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript. Die Variable <em>Erste</em> merkt sich das Alter der ersten Person. Denn die zweite Frage überschreibt <em>Antwort</em>. Du brauchst nicht alle Blöcke.
       Nach jedem Start testet die Bühne drei Fälle und trägt sie in die Tabelle ein.</p>
     <div class="script-row">
       <div id="bplus"></div>
@@ -189,7 +189,7 @@
 
     <section id="ueb-3" data-tab="★ Kann man Wörter vergleichen?" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Kann man Wörter vergleichen?</h3>
-    <p><strong>Überleg:</strong> Was sagt Robo? <span data-script='[["say",["lt","Apfel","Banane"],2]]' data-small class="sb-inline"></span></p>
+    <p>Robo kann auch das Ergebnis eines Vergleichs sagen. Für wahr sagt Scratch <strong>true</strong>, für falsch <strong>false</strong>. <strong>Überleg:</strong> Was sagt Robo hier? <span data-script='[["say",["lt","Apfel","Banane"],2]]' data-small class="sb-inline"></span></p>
     <div class="choices" id="predExp"><button type="button" class="choice">false</button><button type="button" class="choice">true</button><button type="button" class="choice">Das geht nicht.</button></div>
     <p class="fb" id="fbExp"></p>
     <div id="bexp"></div>
@@ -199,8 +199,8 @@
     <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Bau den Kino-Einlass: <em>frage (Wie alt bist du?) und warte</em>, darunter <em>falls … dann … sonst</em> (Steuerung).</li>
-      <li>Zieh <em>( ) &gt; (50)</em> aus den Operatoren in das Sechseck, darin <em>Antwort</em> und 11.</li>
+      <li>Bau den Kino-Einlass: oben <em>Wenn ⚑ angeklickt wird</em>, darunter <em>frage (Wie alt bist du?) und warte</em>, darunter <em>falls … dann … sonst</em> (Steuerung).</li>
+      <li>Zieh <em>( ) &gt; (50)</em> aus den Operatoren in das Sechseck, darin <em>Antwort</em> und 11. Unter <em>dann</em> sagt Robo „Viel Spaß im Film!“, unter <em>sonst</em> „Leider zu jung.“</li>
       <li>Mach eine Testtabelle in dein Heft: Eingabe 11, 12, 13 – erwartet – tatsächlich. Teste und trag ein.</li>
     </ol>
   </section>
@@ -343,7 +343,7 @@ document.addEventListener("DOMContentLoaded", () => {
   kurzCheck($("quiz"), [
     { q: "Wahr oder falsch?", html: sm([["gt", 5, 5]]), options: ["falsch", "wahr"], right: 0,
       miss: [null, "5 ist gleich 5 – aber nicht größer."],
-      why: "Die Grenze selbst ist bei &gt; falsch." },
+      why: "5 ist nicht größer als 5. Beide sind gleich." },
     { q: "Ein Spiel ist <strong>ab 16</strong>. Welche Bedingung lässt genau die Richtigen spielen?", options: [sm([["gt", ["answer"], 15]]), sm([["gt", ["answer"], 16]]), sm([["lt", ["answer"], 16]])], right: 0,
       miss: [null, "Mit &gt; 16 dürfen 16-Jährige nicht spielen.", "&lt; 16 ist wahr für die, die noch zu jung sind."],
       why: "Antwort &gt; 15 ist wahr für 16, 17, 18 …" },
@@ -365,7 +365,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["eine Frage: Ist die Antwort 7? (wahr/falsch)", "Antwort wird auf 7 gesetzt.", "Antwort plus 7", "Robo sagt 7."], right: 0,
       miss: [null, "Setzen macht <em>setze … auf</em>. Der grüne Block vergleicht nur.", "Plus ist ein anderer Block.", "Der Block zeigt nichts an."],
       why: "Der grüne Sechseck-Block vergleicht. Er liefert wahr oder falsch." },
-    { q: "In der Testtabelle steht: erwartet „Zutritt“, tatsächlich „Zu jung“. Was heißt das?",
+    { q: "Du testest „ab 12“ mit der Eingabe 12. In der Testtabelle steht: erwartet „Zutritt“, tatsächlich „Zu jung“. Was heißt das?",
       options: ["Das Programm hat einen Fehler.", "Der Test ist bestanden.", "Die Eingabe war falsch.", "Der Test ist unwichtig."], right: 0,
       miss: [null, "Bestanden ist ein Test nur, wenn erwartet und tatsächlich gleich sind.", "Die Eingabe hat der Tester mit Absicht gewählt.", "Genau so findet man Fehler."],
       why: "Erwartet und tatsächlich sind verschieden – das Programm macht etwas anderes als geplant." },

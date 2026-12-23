@@ -135,9 +135,9 @@
     <div id="typentabelle" hidden>
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Datentyp</th><th>Beispiel</th><th>Was man damit macht</th></tr>
-      <tr><td><strong>Zahl</strong></td><td>7 · −3 · 0.5</td><td>rechnen: + − * /</td></tr>
-      <tr><td><strong>Text</strong></td><td>Hallo · Robo · 34</td><td>verbinden, sagen</td></tr>
-      <tr><td><strong>Wahrheitswert</strong></td><td>true · false</td><td>entscheiden: falls, wiederhole bis</td></tr>
+      <tr><td><strong>Zahl</strong></td><td>7, −3, 0.5</td><td>rechnen: + − * /</td></tr>
+      <tr><td><strong>Text</strong></td><td>Hallo, Robo, 34 (aus <em>verbinde 3 und 4</em>)</td><td>verbinden, sagen</td></tr>
+      <tr><td><strong>Wahrheitswert</strong></td><td>true, false</td><td>entscheiden: falls, wiederhole bis</td></tr>
     </table></div>
     </div>
   </section>
@@ -145,7 +145,7 @@
   <section class="card" id="lern-5" data-tab="Robo meldet den Spielstand">
     <h2><span class="step-no">4</span> Robo meldet den Spielstand <span class="chip">5 Minuten</span></h2>
     <p>Robo soll nicht nur „7“ sagen, sondern <strong>„Punkte: 7“</strong>. Dafür verbindet er einen Text mit dem Wert der Variable.
-      Zieh <em>verbinde</em> in das Feld von <em>sage</em> und die Variable in das zweite Feld von <em>verbinde</em>.</p>
+      Zieh <em>verbinde</em> in das Feld von <em>sage</em> und die Variable in das zweite Feld von <em>verbinde</em>. <em>verbinde</em> setzt selbst keine Lücke. Darum steht im ersten Feld nach dem Doppelpunkt schon ein Leerzeichen.</p>
     <div id="b4"></div>
   </section>
 
@@ -156,7 +156,7 @@
     <ol class="howto">
       <li>Was <strong>soll</strong> in der Tabelle stehen?</li>
       <li>Was <strong>steht</strong> wirklich da? Welche Zeilen wiederholen sich?</li>
-      <li>Welcher Block steht an der <strong>falschen Stelle</strong>?</li>
+      <li>Welcher Block steht an der <strong>falschen Stelle</strong>? Zieh ihn an die richtige: Er soll nur einmal laufen, bevor Robo zählt.</li>
     </ol>
     <div id="hints5"></div>
   </section>
@@ -165,7 +165,7 @@
     <h2><span class="step-no">6</span> So verfolgst du Variablen <span class="chip">2 Minuten</span></h2>
     <p class="rule">Geh das Skript <strong>Block für Block</strong> durch und schreib nach jedem Block den Wert auf.<br>
       <em>setze</em> überschreibt den alten Wert. <em>ändere</em> rechnet mit dem alten Wert weiter.<br>
-      Ein <em>setze</em> in der Schleife fängt in jeder Runde wieder von vorn an.</p>
+      Steht <em>setze … auf 0</em> in der Schleife, beginnt die Variable in jeder Runde wieder bei 0.</p>
   </section>
 
   <section class="card" id="lern-8" data-tab="Kurz-Check" data-richtig>
@@ -180,7 +180,7 @@
 
     <section id="ueb-1" data-tab="Plus · 1 + 2 + 3 + … + 10" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> 1 + 2 + 3 + … + 10 <span class="chip">für Schnelle</span></h3>
-    <p>Robo soll alle Zahlen von 1 bis 10 zusammenzählen. Dafür braucht er zwei Variablen: <em>Zahl</em> zählt 1, 2, 3 …, <em>Summe</em> sammelt.
+    <p>Robo soll alle Zahlen von 1 bis 10 zusammenzählen. Dafür braucht er zwei Variablen: <em>Zahl</em> wird in jeder Runde um 1 größer. <em>Summe</em> zählt in jeder Runde den Wert von Zahl dazu, von 1 bis 10. Ganz am Ende sagt Robo die Summe einmal.
       Schau in die Werte-Tabelle, wenn es nicht klappt.</p>
     <div id="bplus"></div>
   </section>
@@ -200,7 +200,7 @@
 
     <section id="ueb-4" data-tab="★ Ein Text, der rechnet" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Ein Text, der rechnet</h3>
-    <p><strong>Überleg:</strong> Was sagt Robo? <span data-script='[["say",["add",["join",3,4],1],2]]' data-small class="sb-inline"></span></p>
+    <p>Scratch rechnet auch mit einem Text, wenn er nur aus Ziffern besteht. <strong>Überleg:</strong> Was sagt Robo? <span data-script='[["say",["add",["join",3,4],1],2]]' data-small class="sb-inline"></span></p>
     <div class="choices" id="predExp"><button type="button" class="choice">35</button><button type="button" class="choice">8</button><button type="button" class="choice">341</button></div>
     <p class="fb" id="fbExp"></p>
     </section>
@@ -300,7 +300,7 @@ document.addEventListener("DOMContentLoaded", () => {
     () => { $("probe2").hidden = false; b2.el.dispatchEvent(new Event("resize")); });
 
   /* 3 · Datentypen */
-  Bau.sortieren($("typen"), { aufgabe: "Welchen Datentyp hat der Wert? Bei einem Block: Welchen Datentyp liefert er?", koerbe: ["Zahl", "Text", "Wahrheitswert"],
+  Bau.sortieren($("typen"), { aufgabe: "Zieh jede Karte in den passenden Kasten: Welchen Datentyp hat der Wert? Bei einem Block: Welchen Datentyp liefert er?", koerbe: ["Zahl", "Text", "Wahrheitswert"],
     karten: [
       { text: "−3", korb: 0, tipp: "Kann man mit −3 rechnen?" },
       { text: "Hallo", korb: 1, tipp: "Kann man mit „Hallo“ rechnen?" },
@@ -362,7 +362,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welchen Datentyp hat der Wert <strong>Hallo</strong>?", options: ["Text", "Zahl", "Wahrheitswert"], right: 0,
       miss: [null, "Mit „Hallo“ kann man nicht rechnen.", "Ein Wahrheitswert ist nur true oder false."],
       why: "Buchstaben und Zeichen sind Text." },
-    { q: "Was sagt Robo?", html: sm([["say", ["join", "Robo", 7], 2]]), options: ["Robo7", "Robo 7", "14"], right: 0,
+    { q: "Im ersten Feld steht <em>Robo</em> ohne Leerzeichen dahinter. Was sagt Robo?", html: sm([["say", ["join", "Robo", 7], 2]]), options: ["Robo7", "Robo 7", "14"], right: 0,
       miss: [null, "<em>verbinde</em> fügt kein Leerzeichen ein – das müsste im Text stehen.", "Mit Text kann man nicht rechnen. Hier wird nur angehängt."],
       why: "<em>verbinde</em> hängt direkt an: Robo7." },
     { q: "Startwert x = 0. Welchen Wert hat x nach der <strong>2.</strong> Runde?", html: sm([["repeat", 3, [["changevar", "x", 2]]]]), options: ["4", "2", "6"], right: 0,
@@ -372,7 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["a = 7, b = 4", "a = 3, b = 7", "a = 7, b = 7", "a = 3, b = 4"], right: 0,
       miss: [null, "Der letzte Block ändert <em>a</em>, nicht <em>b</em>.", "<em>b</em> wird nur gelesen. Sein Wert bleibt.", "Der letzte Block ändert noch etwas."],
       why: "a bekommt den Wert von b dazu: 3 + 4 = 7. b bleibt 4." },
-    { q: "Welcher Wert ist eine <strong>Zahl</strong>?", options: ["42", "zweiundvierzig", "true", "Robo"], right: 0,
+    { q: "Welcher Wert hat den Datentyp <strong>Zahl</strong>?", options: ["42", "zweiundvierzig", "true", "Robo"], right: 0,
       miss: [null, "Das sind Buchstaben – also Text. Damit kann Scratch nicht rechnen.", "Das ist ein Wahrheitswert.", "Das ist Text."],
       why: "Mit Zahlen kann man rechnen. 42 ist eine Zahl." },
     { q: "Was sagt Robo?", html: sm([["say", ["add", 3, 4], 2]]), options: ["7", "34", "3 + 4", "12"], right: 0,

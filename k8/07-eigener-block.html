@@ -98,7 +98,7 @@
 
   <section class="card" id="lern-3" data-tab="Der eigene Block">
     <h2><span class="step-no">2</span> Der eigene Block <span class="chip">5 Minuten</span></h2>
-    <p>Elif hat das Quiz anders gebaut. Das Prüfen steht nur <strong>einmal</strong> da – unter dem rosa Hut <em>Definiere prüfe Antwort</em>. Im Quiz steht nur noch der kurze rosa Block <em>prüfe Antwort</em>.</p>
+    <p>Elif hat das Quiz anders gebaut. Das Prüfen steht nur <strong>einmal</strong> da – unter dem rosa Block <em>Definiere prüfe Antwort</em>. So ein Block ganz oben heißt <strong>Hut</strong>. Im Quiz steht nur noch der kurze rosa Block <em>prüfe Antwort</em>.</p>
     <p><strong>Überleg:</strong> Was macht Robo, wenn er zum Block <em>prüfe Antwort</em> kommt?</p>
     <div class="choices" id="pred2">
       <button type="button" class="choice">Nichts – der Block ist nur ein Name.</button>
@@ -107,7 +107,7 @@
     </div>
     <p class="fb" id="fb2"></p>
     <div id="teil2" hidden>
-      <p><strong>Schau zu:</strong> Klick auf 👣 Schritt und tipp eine Antwort an. Wohin springt das Leuchten bei <em>prüfe Antwort</em>?</p>
+      <p><strong>Schau zu:</strong> Klick immer wieder auf 👣 Schritt. Wenn Robo fragt, gib eine Antwort ein. Wohin springt das Leuchten bei <em>prüfe Antwort</em>?</p>
       <div id="b2"></div>
     </div>
   </section>
@@ -130,7 +130,7 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Falsch, obwohl richtig? <span class="chip">5 Minuten</span></h2>
-    <p>Jonas spielt Elifs neues Quiz und rechnet alles richtig. Trotzdem sagt Robo einmal „Leider falsch.“. Spiel es durch und tipp jedes Mal die richtige Antwort an.</p>
+    <p>Jonas spielt Elifs neues Quiz und rechnet alles richtig. Trotzdem sagt Robo einmal „Leider falsch.“. Spiel es durch und gib jedes Mal die richtige Antwort ein.</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Bei welcher Frage sagt Robo „Leider falsch.“?</li>
@@ -172,8 +172,8 @@
 
     <section id="ueb-3" data-tab="★ Blöcke mit Eingabe" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Blöcke mit Eingabe</h3>
-    <p>In Scratch kann ein eigener Block auch eine <strong>Eingabe</strong> haben, wie <em>gehe (10) er Schritt</em>. Dann könnte man schreiben: <em>prüfe Antwort (12)</em>.</p>
-    <p><strong>Überleg:</strong> Welcher Block im Quiz wäre dann überflüssig?</p>
+    <p>In Scratch kann ein eigener Block auch eine <strong>Eingabe</strong> haben, wie <em>gehe (10) er Schritt</em>. Hier heißt Eingabe: Du gibst dem Block einen Wert mit. Bei <em>prüfe Antwort (12)</em> bekommt er die richtige Lösung 12 gleich mit.</p>
+    <p><strong>Überleg:</strong> Welchen Block im Quiz brauchst du dann nicht mehr?</p>
     <div class="choices" id="predE"><button type="button" class="choice"><em>frage … und warte</em></button><button type="button" class="choice"><em>setze Punkte auf 0</em></button><button type="button" class="choice"><em>setze Lösung auf (12)</em></button></div>
     <p class="fb" id="fbE"></p>
     </section>
@@ -183,8 +183,8 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Leg die Variablen „Punkte“ und „Lösung“ an. Dann ganz unten bei den Kategorien: <em>Meine Blöcke</em> → <em>Neuer Block</em>.</li>
-      <li>Schreib als Namen „prüfe Antwort“ und tipp auf <em>OK</em>. Auf der Skriptfläche erscheint der Hut <em>Definiere prüfe Antwort</em> – häng darunter das <em>falls … sonst</em>.</li>
-      <li>Bau das Quiz: Für jede Frage <em>setze Lösung auf …</em>, <em>frage … und warte</em> und der rosa Block <em>prüfe Antwort</em>.</li>
+      <li>Schreib als Namen „prüfe Antwort“ und tipp auf <em>OK</em>. Auf der Skriptfläche erscheint der Hut <em>Definiere prüfe Antwort</em> – häng darunter das <em>falls … sonst</em> aus dem Schritt „Bau den Block“, mit allem, was darin steht.</li>
+      <li>Bau das Quiz unter <em>Wenn ⚑ angeklickt wird</em>: zuerst <em>setze Punkte auf 0</em>. Dann für jede Frage <em>setze Lösung auf …</em>, <em>frage … und warte</em> und der rosa Block <em>prüfe Antwort</em>. Am Ende sagt Robo die Punkte.</li>
     </ol>
   </section>
   </section>
@@ -313,13 +313,13 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wofür baust du einen eigenen Block?", options: ["Damit derselbe Code nur einmal dasteht.", "Damit das Programm bunter aussieht.", "Weil das Programm sonst nicht startet."], right: 0,
       miss: [null, "Rosa ist nur die Farbe – der Nutzen ist ein anderer.", "Das Quiz läuft auch ohne eigenen Block – nur ist der Code dann viel länger."],
       why: "Einmal definieren, oft benutzen, an einer Stelle ändern." },
-    { q: "Was passiert bei diesem Block?", html: sm([["call", "prüfe Antwort"]]), options: ["Robo macht die Blöcke unter <em>Definiere prüfe Antwort</em>.", "Robo fragt nach einer Antwort.", "Nichts, es fehlt <em>Wenn ⚑ angeklickt wird</em>."], right: 0,
+    { q: "In einem laufenden Skript kommt dieser Block an die Reihe. Was passiert?", html: sm([["call", "prüfe Antwort"]]), options: ["Robo macht die Blöcke unter <em>Definiere prüfe Antwort</em>.", "Robo fragt nach einer Antwort.", "Nichts, es fehlt <em>Wenn ⚑ angeklickt wird</em>."], right: 0,
       miss: [null, "Fragen tut <em>frage … und warte</em>. Dieser Block prüft nur.", "Ein eigener Block braucht keinen eigenen Startblock. Er wird aus einem Skript heraus aufgerufen."],
       why: "Der rosa Block ruft die Teilmethode auf." },
     { q: "Ein Quiz hat 10 Fragen und den Block <em>prüfe Antwort</em>. Robo soll „Super!“ statt „Richtig!“ sagen. An wie vielen Stellen änderst du etwas?", options: ["an 1 Stelle", "an 10 Stellen", "an 11 Stellen"], right: 0,
       miss: [null, "Das wäre ohne eigenen Block so.", "Die Aufrufe bleiben gleich – nur die Definition ändert sich."],
       why: "Nur unter <em>Definiere prüfe Antwort</em>." },
-    { q: "Robo sagt bei „4 · 5 = 20“ „Leider falsch.“. Was fehlt wahrscheinlich?", options: ["<em>setze Lösung auf 20</em> vor der Frage", "ein zweiter Hut <em>Definiere prüfe Antwort</em>", "<em>ändere Punkte um 1</em>"], right: 0,
+    { q: "Robo fragt: 4 · 5 = ? Du antwortest 20. Robo sagt: „Leider falsch.“ Was fehlt wahrscheinlich?", options: ["<em>setze Lösung auf 20</em> vor der Frage", "ein zweiter Hut <em>Definiere prüfe Antwort</em>", "<em>ändere Punkte um 1</em>"], right: 0,
       miss: [null, "Ein Block braucht nur eine Definition.", "Die Punkte erklären nicht, warum „falsch“ kommt."],
       why: "Ohne neue Lösung vergleicht Robo mit der alten." },
     { q: "Wo stehen die Blöcke, die ein eigener Block ausführt?",

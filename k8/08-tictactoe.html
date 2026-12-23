@@ -85,7 +85,7 @@
 
   <section class="card" id="lern-2" data-tab="Der Plan">
     <h2><span class="step-no">1</span> Der Plan <span class="chip">3 Minuten</span></h2>
-    <p><strong>Spielregeln:</strong> Zwei spielen an einem Gerät. Wer dran ist, tippt auf ein leeres Feld: Dort erscheint sein Zeichen, X oder O. Dann ist der andere dran. Wer zuerst drei in einer Reihe hat, gewinnt.</p>
+    <p><strong>Spielregeln:</strong> Zwei spielen an einem Gerät. Wer dran ist, tippt auf ein leeres Feld: Dort erscheint sein Zeichen, X oder O. Dann ist der andere dran. Wer zuerst drei in einer Reihe hat, gewinnt. Schräg zählt auch.</p>
     <div class="brett klein" id="vorschau" aria-label="Beispiel: ein Tic-Tac-Toe-Brett"></div>
     <p><strong>Überleg:</strong> Jedes Feld ist in Scratch eine eigene Figur. Wie viele Figuren hat das Spiel?</p>
     <div class="choices" id="pred1">
@@ -99,13 +99,13 @@
 
   <section class="card" id="lern-3" data-tab="Kostüme zeichnen" data-wait="Zeichne die drei Kostüme in Scratch, dann tipp auf „Fertig“.">
     <h2><span class="step-no">2</span> Drei Kostüme zeichnen <span class="chip">8 Minuten</span></h2>
-    <p>Das Feld braucht drei Kostüme. Die Namen müssen <strong>genau</strong> so heißen: <strong>leer</strong>, <strong>X</strong> und <strong>O</strong> (große Buchstaben).</p>
+    <p>Das Feld braucht drei Kostüme. Die Namen müssen <strong>genau</strong> so heißen: <strong>leer</strong> (klein geschrieben), <strong>X</strong> und <strong>O</strong> (große Buchstaben, keine Null). Lass das Scratch-Fenster danach offen.</p>
     <div class="brett klein" id="kostueme" aria-label="Die drei Kostüme: leer, X, O"></div>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Lösch die Katze (Rechtsklick → <em>Löschen</em>). Unten rechts bei <em>Figur wählen</em> auf den Pinsel: <em>Malen</em>.</li>
-      <li>Kostüm <strong>leer</strong>: Mit dem <em>Rechteck</em> ein Quadrat ziehen, etwa so groß wie eine Streichholzschachtel, helle Füllfarbe, dunkler Umriss. Oben das Kostüm „leer“ nennen.</li>
-      <li>Links beim Kostüm: Rechtsklick → <em>duplizieren</em>. Das neue heißt <strong>X</strong>: Mit der <em>Linie</em> zwei Striche über Kreuz.</li>
+      <li>Kostüm <strong>leer</strong>: Mit dem <em>Rechteck</em> ein Quadrat ziehen. Neun davon sollen später auf die Bühne passen, darum nicht größer als ein Viertel der Bühnenhöhe. Helle Füllfarbe, dunkler Umriss. Oben das Kostüm „leer“ nennen.</li>
+      <li>Links beim Kostüm: Rechtsklick → <em>duplizieren</em>. Nenn das neue Kostüm <strong>X</strong>. Mit der <em>Linie</em> zwei Striche über Kreuz.</li>
       <li>Noch einmal <em>leer</em> duplizieren, Name <strong>O</strong>: Mit dem <em>Kreis</em> einen Ring ohne Füllung. Zum Schluss das Kostüm <em>leer</em> anklicken.</li>
     </ol>
     <p><button type="button" class="btn" id="fertig2">✓ Fertig: Meine drei Kostüme heißen leer, X und O</button></p>
@@ -116,14 +116,14 @@
     <h2><span class="step-no">3</span> Ein Feld programmieren <span class="chip">7 Minuten</span></h2>
     <p>Tippt man das Feld an, zeigt es das Zeichen von dem, der dran ist: <em>wechsle zu Kostüm (Spieler)</em>. Das klappt, weil die Kostüme so heißen wie die Werte von <em>Spieler</em>: X und O.
       Danach wechselt der Spieler: Aus X wird O, aus O wird X.</p>
-    <p>Bau das Skript. Dann tipp auf der Bühne auf das Feld – <strong>zweimal</strong>.</p>
+    <p>Bau das Skript. Den Knopf „Start“ brauchst du hier nicht: Tipp auf der Bühne auf das Feld – <strong>zweimal</strong>.</p>
     <div id="b3"></div>
   </section>
 
   <section class="card" id="lern-5" data-tab="Neun Felder">
     <h2><span class="step-no">4</span> Neun Felder, ein Skript <span class="chip">6 Minuten</span></h2>
-    <p>In Scratch duplizierst du das Feld achtmal. Jede Kopie hat <strong>dasselbe Skript</strong> – aber ihr eigenes Kostüm. Hier laufen alle neun Felder mit <strong>deinem Skript</strong> aus dem Schritt „Ein Feld programmieren“. Spiel eine Runde zu zweit!</p>
-    <p><strong>Überleg:</strong> Was passiert, wenn du auf ein Feld tippst, auf dem schon ein X steht?</p>
+    <p>Später duplizierst du das Feld in Scratch achtmal. Jede Kopie hat <strong>dasselbe Skript</strong> – aber ihr eigenes Kostüm. Hier laufen alle neun Felder mit <strong>deinem Skript</strong> aus dem Schritt „Ein Feld programmieren“. Spiel eine Runde zu zweit!</p>
+    <p><strong>Überleg:</strong> <strong>O ist dran</strong> und tippt auf ein Feld, auf dem schon ein X steht. Was passiert?</p>
     <div id="brett4"></div>
     <div class="choices" id="pred4">
       <button type="button" class="choice">Nichts – besetzt ist besetzt.</button>
@@ -135,7 +135,7 @@
 
   <section class="card" id="lern-6" data-tab="Neues Spiel">
     <h2><span class="step-no">5</span> Neues Spiel mit ⚑ <span class="chip">5 Minuten</span></h2>
-    <p>Bei ⚑ soll alles auf Anfang: Jedes Feld wird leer, und X fängt an. Füll die gelben Felder aus und teste: erst das Feld antippen, dann ⚑.</p>
+    <p>Bei ⚑ soll alles auf Anfang: Jedes Feld wird leer, und X fängt an. Füll im Skript die gelben Lücken aus. Dann teste auf der Bühne: erst das Spielfeld antippen, dann ⚑.</p>
     <div id="b5"></div>
   </section>
 
@@ -160,7 +160,7 @@
     <h3><span class="badge basis">Pflicht</span> Dein Brett in Scratch</h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Unter <em>Variablen</em>: <em>Neue Variable</em> → Name „Spieler“, <strong>Für alle Figuren</strong> → <em>OK</em>.</li>
+      <li>Geh zurück in dein Scratch-Fenster mit den drei Kostümen. (Fenster zu? Öffne es oben und zeichne das Feld neu.) Unter <em>Variablen</em>: <em>Neue Variable</em> → Name „Spieler“, <strong>Für alle Figuren</strong> → <em>OK</em>.</li>
       <li>Bau in deinem Feld die zwei Skripte aus den Schritten „Ein Feld programmieren“ und „Neues Spiel mit ⚑“. Teste mit ⚑ und Antippen.</li>
       <li>Erst wenn das eine Feld klappt: Rechtsklick auf die Figur → <em>duplizieren</em>, achtmal. Schieb die Felder auf der Bühne zu einem 3 × 3-Brett zusammen.</li>
       <li>💾 Speichern: <em>Datei → Auf deinem Computer speichern</em>. Nächste Stunde baust du weiter.</li>
@@ -170,7 +170,7 @@
 
     <section id="ueb-2" data-tab="Plus · Wer ist dran?" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Wer ist dran? <span class="chip">für Schnelle</span></h3>
-    <p>Nach jedem Zug soll das Feld kurz sagen, wer jetzt dran ist: „O ist dran“ oder „X ist dran“. Bau ans Ende des Skripts einen <em>sage</em>-Block mit <em>verbinde</em>.</p>
+    <p>Nach jedem Zug soll das Feld kurz sagen, wer jetzt dran ist: „O ist dran“ oder „X ist dran“. Bau ans Ende des Skripts einen <em>sage</em>-Block mit <em>verbinde</em>. Denk an das Leerzeichen vor „ist“.</p>
     <div id="bplus"></div>
   </section>
 
@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Das Feld zeigt X, dann ist O dran.", "Das Feld zeigt O, dann ist X dran.", "Das Feld bleibt leer."], right: 0,
       miss: [null, "Schau, was zuerst passiert: Kostüm wechseln oder Spieler wechseln?", "<em>wechsle zu Kostüm (Spieler)</em> setzt das Zeichen."],
       why: "Erst das Zeichen, dann der Wechsel." },
-    { q: "Welches Kostüm braucht jedes Feld am Anfang?",
+    { q: "Die Kostüme heißen <em>leer</em>, <em>X</em> und <em>O</em>. Welches Kostüm trägt jedes Feld am Anfang?",
       options: ["leer", "X", "O", "gar keins"], right: 0,
       miss: [null, "Dann wäre schon vor dem ersten Zug alles voll mit X.", "Dann wäre schon vor dem ersten Zug alles voll mit O.", "Jede Figur hat immer ein Kostüm."],
       why: "Am Anfang ist jedes Feld leer – erst ein Zug setzt X oder O." },
