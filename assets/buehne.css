@@ -201,6 +201,7 @@ html.buehne-dragging, html.buehne-dragging * { cursor: grabbing !important; }
 /* Schlagzeug: Bühne oben, Blöcke darunter (auch am PC) – sonst ist die Zahl der Schläge abgeschnitten */
 .buehne.buehne-breit { grid-template-columns: minmax(0, 1fr); }
 .buehne-breit .buehne-canvas { max-width: 420px; }
+.buehne-nur .buehne-code { display: none; }
 @media (max-width: 720px) {
   .buehne { grid-template-columns: minmax(0, 1fr); padding: 10px; }
   .buehne-canvas { max-width: 420px; }

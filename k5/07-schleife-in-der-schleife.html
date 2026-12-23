@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
-<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
+<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=7bda92a8cb" data-page="k5-07-schleife-in-der-schleife" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
+<script src="../assets/buehne.js?v=3118fe482a"></script>
 <script src="../assets/bausteine.js?v=7ef14dff02"></script>
 </head>
 <body>
@@ -201,6 +201,15 @@
     <p>Hier malt die innere Schleife fast einen Kreis: Er besteht aus 18 kurzen Linien. Klick auf ⚑ Start. Dann mach immer nur <strong>eine Zahl</strong> ein bisschen <strong>kleiner</strong> und schau, was anders wird. Danach stell sie wieder zurück.
       Bei welcher Zahl werden alle Kreise kleiner? Welche sagt, wie viele Kreise es sind? Welche Blume gefällt dir am besten?</p>
     <div id="bkreis"></div>
+    </section>
+
+    <section id="ueb-5" data-tab="★ Die Uhr" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Die Uhr</h3>
+    <p>Robo malt die 12 Striche einer Uhr. Dafür steht er in der Mitte, geht ohne zu malen nach außen, malt einen Strich und fährt rückwärts wieder in die Mitte: <em>gehe -130 er Schritt</em>.</p>
+    <p><strong>Überleg:</strong> Schau die Vorlage an. Sie besteht aus 4 gleichen Teilen. In jedem Teil kommt zuerst <strong>1 langer</strong> Strich. Wie viele kurze folgen? Und wie weit dreht sich Robo von Strich zu Strich?</p>
+    <p>Füll die vier gelben Felder aus.</p>
+    <div id="buhr"></div>
+    <div id="hintsuhr"></div>
     </section>
 
     <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
@@ -451,6 +460,27 @@ document.addEventListener("DOMContentLoaded", () => {
     "Die innere Schleife malt ein Sechseck: 6 Runden, 360 : 6 = 60 Grad.",
     "Die äußere Schleife sagt: 6 Sechsecke. Danach dreht sich Robo – auch um 60 Grad.",
     "Lösung: <em>wiederhole 6 mal</em> → darin <em>wiederhole 6 mal</em> (<em>gehe 40</em>, <em>drehe dich um 60 Grad</em>) → darunter <em>drehe dich um 60 Grad</em>.",
+  ]);
+  /* ★ Die Uhr: 4 Viertel, je 1 langer und 2 kurze Striche */
+  const strich = (weg, lang, dreh, f = "") => [[f + "move", weg], [f + "pendown"], [f + "move", lang], [f + "penup"], [f + "move", -130], [f + "right", dreh]];
+  B.create($("buhr"), { zielVoll: true, mode: "frei", edit: "gaps", echtzeit: true, start: { x: 0, y: 0, dir: 90 },
+    script: ["!flag", ["!repeat", "?", [...strich(85, 45, "?", "!"), ["!repeat", "?", strich(110, 20, "?", "!")]]]],
+    ziel: ["flag", ["repeat", 4, [...strich(85, 45, 30), ["repeat", 2, strich(110, 20, 30)]]]],
+    check(tr) {
+      const a = tr.script[1], i = a.body.find((n) => n.op === "repeat"), n = zahl(a.args.n), k = zahl(i.args.n), g = zahl(i.body[5].args.g), g1 = zahl(a.body[5].args.g);
+      if (g !== g1) return "Der Abstand ist überall gleich, nach langen und nach kurzen Strichen. In beide Felder für die Drehung gehört dieselbe Zahl.";
+      if (n === 4 && k === 2 && g === 30) return true;
+      if (n === 4 && k === 3) return "Mit 3 kurzen Strichen hat jeder Teil 4 Striche. Zähl in der Vorlage nach, was zwischen zwei langen Strichen steht.";
+      if (n === 12) return "Jetzt malt Robo die Uhr mehrmals übereinander. 12 Striche sind es zusammen. Die äußere Schleife zählt aber die gleichen Teile, nicht die Striche.";
+      if (g !== 30) return "Die Drehung passt noch nicht. Alle 12 Striche haben den gleichen Abstand: einmal ganz herum sind 360 Grad.";
+      if (n !== 4) return "Wie viele gleiche Teile hat die Uhr? Zähl die langen Striche.";
+      return "Die äußere Schleife stimmt. Wie viele kurze Striche stehen zwischen zwei langen?";
+    },
+    ok: "✔ Eine Uhr! Außen 4 Teile, innen 2 kurze Striche. Zusammen: 4 · (1 + 2) = 12." });
+  hints($("hintsuhr"), [
+    "Zähl die langen Striche: So viele gleiche Teile gibt es. Das ist die Zahl der äußeren Schleife.",
+    "Zwischen zwei langen Strichen stehen immer gleich viele kurze. Das ist die Zahl der inneren Schleife.",
+    "Lösung: außen <em>4</em>, innen <em>2</em>, Drehung 360 : 12 = <em>30</em> Grad.",
   ]);
   B.create($("bkreis"), { mode: "frei", edit: true, echtzeit: true, start: { x: 0, y: 0, dir: 90 },
     palette: ["flag", ["pendown"], ["repeat", 10], ["move", 10], ["right", 30]],

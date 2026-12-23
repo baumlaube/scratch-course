@@ -92,6 +92,7 @@
     "var":    { cat: "data",    rep: true, parts: [{ k: "v", d: "", t: "name" }] },
     xpos:     { cat: "motion",  rep: true, parts: ["x-Position"] },
     ypos:     { cat: "motion",  rep: true, parts: ["y-Position"] },
+    mausx:    { cat: "sensing", rep: true, parts: ["Maus x-Position"] },
     richtung: { cat: "motion",  rep: true, parts: ["Richtung"] },
     groesse:  { cat: "looks",   rep: true, parts: ["Größe"] },
     answer:   { cat: "sensing", rep: true, parts: ["Antwort"] },
@@ -505,6 +506,7 @@
       case "var": return a.v in s.vars ? s.vars[a.v] : 0;
       case "param": return s.frame && a.v in s.frame ? s.frame[a.v] : 0;
       case "xpos": return Math.round(s.x * 1e6) / 1e6;
+      case "mausx": return s.maus && s.maus.x !== null ? Math.round(s.maus.x) : 0;
       case "ypos": return Math.round(s.y * 1e6) / 1e6;
       case "richtung": return s.dir;
       case "groesse": return s.size;
@@ -629,7 +631,9 @@
     const r = rr(s);
     if (w === "rand") return Math.abs(s.x) + r > 240 || Math.abs(s.y) + r > 180;
     if (w === "maus") return !!s.maus && s.maus.x !== null && Math.hypot(s.maus.x - s.x, s.maus.y - s.y) < r + 4;
-    return s.obj.some((o) => o.name === w && !o.weg && Math.hypot(o.x - s.x, o.y - s.y) < r + o.r);   // gleiche Namen = Klone
+    const nah = (o) => (o.b ? Math.hypot(clamp(s.x, o.x - o.b / 2, o.x + o.b / 2) - s.x, clamp(s.y, o.y - o.h / 2, o.y + o.h / 2) - s.y) < r - 4   // Rechteck (b × h)
+      : Math.hypot(o.x - s.x, o.y - s.y) < r + o.r);
+    return s.obj.some((o) => o.name === w && !o.weg && nah(o));   // gleiche Namen = Klone
   }
   function farbeBeruehrt(s, f) {
     return (s.welt.felder || []).some(([x1, y1, x2, y2, c]) => {
@@ -800,6 +804,7 @@
   function tick(s) {
     for (const o of s.obj) {
       if (o.weg) continue;
+      if (o.folgt && s.maus && s.maus.x !== null) o.x = clamp(s.maus.x, -240 + o.b / 2, 240 - o.b / 2);   // Schläger folgt Maus oder Finger (wie „setze x auf (Maus x-Position)“)
       if (o.dx || o.dy) {
         o.x += o.dx || 0; o.y += o.dy || 0;
         if (Math.abs(o.x) > 240 - o.r) { o.dx = -o.dx; o.x = clamp(o.x, -240 + o.r, 240 - o.r); }
@@ -994,6 +999,17 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect x="4" y="4" width="72" height="72" rx="10" fill="#fffbea" stroke="#2b3a55" stroke-width="4"/>${z}</svg>`;
   }
   /** Drohne (Klasse 9): Seitenansicht, Pose 0/1 = Rotoren in zwei Stellungen */
+  /** Ball und Landekapsel (Zusatzmodul Spiele); Pose 1 der Kapsel = Bruchlandung */
+  const ballSVG = () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><circle cx="40" cy="40" r="27" fill="#ff8c42" stroke="#2b3a55" stroke-width="4"/>
+      <path d="M22 31 A22 22 0 0 1 35 20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>`;
+  function kapselSVG(pose) {
+    const rumpf = `<path d="M27 40 L34 17 Q40 10 46 17 L53 40 Z" fill="#e4eaf3" stroke="#2b3a55" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="40" cy="28" r="5.5" fill="#7fe3ff" stroke="#2b3a55" stroke-width="2.5"/><rect x="24" y="40" width="32" height="11" rx="3" fill="#ff8c42" stroke="#2b3a55" stroke-width="3"/>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">${pose
+      ? `<g transform="rotate(68 40 48) translate(4 6)">${rumpf}</g><path d="M12 68 L26 60 M58 66 L70 58 M22 44 L14 36 M62 34 L70 26" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/>`
+      : `${rumpf}<path d="M27 51 L18 66 M53 51 L62 66 M12 67 H24 M56 67 H68" stroke="#2b3a55" stroke-width="4" stroke-linecap="round"/>`}</svg>`;
+  }
+  const EIGENE_BILDER = { drohne: drohneSVG, ball: ballSVG, kapsel: kapselSVG };
   function drohneSVG(pose) {
     const rotor = (cx) => pose
       ? `<ellipse cx="${cx}" cy="18" rx="7" ry="3" fill="#7fe3ff"/><ellipse cx="${cx}" cy="18" rx="17" ry="3" fill="#7fe3ff" opacity=".35"/>`
@@ -1009,10 +1025,10 @@
   }
   const roboImgs = {};
   function roboImg(k) {                                   // k: {pose, farbe} oder {art: "feld", zeichen} – Bilder werden einmal erzeugt
-    const key = k.art === "feld" ? "feld|" + (k.zeichen || "") : k.art === "drohne" ? "drohne|" + (k.pose || 0) : (k.pose || 0) + "|" + (k.farbe || "");
+    const key = k.art === "feld" ? "feld|" + (k.zeichen || "") : EIGENE_BILDER[k.art] ? k.art + "|" + (k.pose || 0) : (k.pose || 0) + "|" + (k.farbe || "");
     if (!roboImgs[key]) {
       const img = new Image();
-      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(k.art === "feld" ? feldSVG(k.zeichen) : k.art === "drohne" ? drohneSVG(k.pose || 0) : roboSVG(k.pose || 0, k.farbe));
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(k.art === "feld" ? feldSVG(k.zeichen) : EIGENE_BILDER[k.art] ? EIGENE_BILDER[k.art](k.pose || 0) : roboSVG(k.pose || 0, k.farbe));
       roboImgs[key] = img;
     }
     return roboImgs[key];
@@ -1054,7 +1070,8 @@
     const vorlage = target ? ohneDoppelte(target.segs) : [];
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
-    if (cfg.trommel) el.classList.add("buehne-breit");      // „spiele Schlaginstrument …“ ist sehr lang (siehe buehne.css)
+    if (cfg.nurBuehne) el.classList.add("buehne-breit", "buehne-nur");      // nur spielen, Skript kommt später
+    if (cfg.trommel || cfg.breit) el.classList.add("buehne-breit");      // „spiele Schlaginstrument …“ ist sehr lang (siehe buehne.css)
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
     el.innerHTML = `
       <div class="buehne-stage">
@@ -1128,7 +1145,7 @@
         ctx.strokeStyle = style; ctx.lineWidth = width; ctx.lineCap = "round"; ctx.setLineDash(dash || []);
         ctx.beginPath(); ctx.moveTo(...P(s[0], s[1])); ctx.lineTo(...P(s[2], s[3])); ctx.stroke(); ctx.setLineDash([]);
       };
-      if (target) vorlage.forEach((s) => line(s, "#b3bccb", 7, [10, 9]));
+      if (target) vorlage.forEach((s) => line(s, "#b3bccb", 7, cfg.zielVoll ? null : [10, 9]));
       (cfg.sterne || []).forEach(([sx, sy]) => star(...P(sx, sy), 1));
       S.obj.forEach((o) => { if (!o.weg) objekt(o); });
       segs.forEach((s) => line(s, s[4] || "#3d5afe", s[5] || 3.5));
@@ -1208,6 +1225,9 @@
         ctx.fillStyle = "#ffe14d"; ctx.strokeStyle = "#7a5b00"; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(2, -11); ctx.lineTo(-6, 3); ctx.lineTo(0, 3); ctx.lineTo(-3, 13); ctx.lineTo(7, -2); ctx.lineTo(1, -2); ctx.closePath(); ctx.fill(); ctx.stroke();
         ctx.restore();
+      } else if (o.art === "schlaeger") {                      // Pong
+        ctx.fillStyle = "#3d7cf5"; ctx.strokeStyle = "#1c3d73"; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.roundRect ? ctx.roundRect(cx - o.b / 2, cy - o.h / 2, o.b, o.h, 6) : ctx.rect(cx - o.b / 2, cy - o.h / 2, o.b, o.h); ctx.fill(); ctx.stroke();
       } else if (o.art === "meteor") {                         // Hindernis, das sich bewegt
         ctx.save(); ctx.translate(cx, cy); ctx.scale(k, k);
         ctx.fillStyle = "#8a8f9e"; ctx.strokeStyle = "#4a4f5e"; ctx.lineWidth = 2.5;
@@ -1529,6 +1549,7 @@
       const r = canvas.getBoundingClientRect(), k = r.width / 480;
       return { x: (ev.clientX - r.left) / k - 240, y: 180 - (ev.clientY - r.top) / k };
     }
+    if (welt.objekte.some((o) => o.folgt)) canvas.style.touchAction = "none";       // Finger steuert den Schläger, die Seite scrollt nicht mit
     canvas.addEventListener("pointermove", (ev) => { const p = stageXY(ev); pointer.x = p.x; pointer.y = p.y; });
     canvas.addEventListener("pointerdown", (ev) => {
       const p = stageXY(ev); pointer.x = p.x; pointer.y = p.y;
@@ -1836,7 +1857,7 @@
     // Tempo wie echtes Scratch (bei 🐇): Blöcke ohne Pause, jede Schleifenrunde ein Bild (1/30 s).
     // cfg.echtzeit: true = immer, false = nie; sonst automatisch bei Spielen (Tasten, fortlaufend, Objekte, die sich bewegen).
     function interaktiv() {
-      let ja = welt.objekte.some((o) => o.dx || o.dy || o.fangen);
+      let ja = welt.objekte.some((o) => o.dx || o.dy || o.fangen || o.folgt);
       stacks.forEach((st) => walk(st, (n) => { if (["forever", "key", "click", "keypressed", "waituntil"].includes(n.op)) ja = true; }));
       return ja;
     }
@@ -1958,7 +1979,7 @@
         if (!alive(tok)) { clearInterval(ticker); return; }
         if (stepMode) return;
         tick(S); draw();
-        if (run.forever && cfg.check) {
+        if ((run.forever || cfg.live) && cfg.check) {       // live: true = auch bei „wiederhole bis“ ohne Ende mitprüfen
           const tr = trace(S, stacks); tr.live = true; tr.anlass = run.anlass;
           const res = neutral(cfg.check(tr, api));
           if (res === true) { api.last = tr; finish(tok, cfg.ok || "✔ Geschafft!", "ok", tr); }

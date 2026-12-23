@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pong · Scratch-Kurs Zusatzmodul Spiele</title>
+<meta name="description" content="Zusatzmodul Spiele, Teil 1: Pong allein gegen die Wand. Der Ball prallt am Schläger ab, jeder Treffer zählt, und ein Fehler verdoppelt Punkte.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/spiele-1-pong.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/spiele-1-pong.html">
+<meta property="og:title" content="Pong · Scratch-Kurs Zusatzmodul Spiele">
+<meta property="og:description" content="Zusatzmodul Spiele, Teil 1: Pong allein gegen die Wand. Der Ball prallt am Schläger ab, jeder Treffer zählt, und ein Fehler verdoppelt Punkte.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="extra-spiele-1-pong" data-langs="de,en"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
+<script src="../assets/buehne.js?v=3118fe482a"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Spiele">
+    <strong class="t">★ Spiele:</strong>
+    <ol>
+      <li class="now"><span title="1 · Pong" aria-current="step">1</span></li>
+      <li class="done"><a href="spiele-2-landung.html" title="2 · Weiche Landung">2</a></li>
+      <li class="done"><a href="spiele-3-abenteuer.html" title="3 · Abenteuer">3</a></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Pong</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Spiele · Teil 1</span>
+      <span class="chip">ab Klasse 7</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">Pong war 1972 eines der ersten Videospiele der Welt: zwei Schläger, ein Ball, sonst fast nichts. Du baust eine Fassung für eine Person: Du spielst gegen die Wand. Dafür brauchst du eine Schleife, eine Variable und ein bisschen Zufall. Dabei findest du einen Fehler, der in vielen selbst gebauten Spielen steckt.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für dieses Modul</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">der Schläger <small>die Schläger</small></th><td>Das Brett unten. Damit hältst du den Ball im Spiel.</td></tr>
+      <tr><th class="wort">abprallen <small>er prallt ab</small></th><td>Gegen etwas stoßen und in eine andere Richtung weiterfliegen.</td></tr>
+      <tr><th class="wort">die Richtung <small>die Richtungen</small></th><td>Wohin eine Figur schaut und geht. In Scratch ist das eine Zahl: 0 ist oben, 90 ist rechts.</td></tr>
+      <tr><th class="wort">die Zufallszahl <small>die Zufallszahlen</small></th><td>Eine Zahl, die der Computer wie beim Würfeln auswählt.</td></tr>
+    </table></div>
+  </details>
+
+<!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card" id="lern-1" data-tab="Der Plan">
+    <h2><span class="step-no">1</span> Der Plan</h2>
+    <p>Spiel zuerst eine Runde. Klick auf ⚑ und beweg die Maus (oder den Finger) über die Bühne. Der blaue Schläger folgt dir. Lass den Ball nicht nach unten durch!</p>
+    <div id="b1"></div>
+    <p><strong>Überleg:</strong> Woran kann das Programm merken, dass du den Ball <strong>verpasst</strong> hast?</p>
+    <div class="choices" id="pred1">
+      <button type="button" class="choice">Der Ball berührt den Schläger.</button>
+      <button type="button" class="choice">Der Ball ist tiefer als der Schläger: Sein y-Wert ist sehr klein.</button>
+      <button type="button" class="choice">Der Ball berührt irgendeinen Rand.</button>
+    </div>
+    <p class="fb" id="fb1"></p>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Der Ball fliegt">
+    <h2><span class="step-no">2</span> Der Ball fliegt</h2>
+    <p>Zuerst nur der Ball: Er soll ohne Pause fliegen und an allen Rändern abprallen. Bau das Skript fertig.</p>
+    <div id="b2"></div>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Der Schläger">
+    <h2><span class="step-no">3</span> Der Schläger</h2>
+    <p>Der Schläger ist eine eigene Figur mit einem eigenen Skript. Es ist schon fertig:</p>
+    <div id="p3"></div>
+    <p><strong>Überleg:</strong> Warum steht <strong>in der Schleife</strong> nur <em>setze x auf</em> und nicht auch <em>setze y auf</em>?</p>
+    <div class="choices" id="pred3">
+      <button type="button" class="choice">Der Schläger soll nur nach links und rechts gehen und immer auf derselben Höhe bleiben.</button>
+      <button type="button" class="choice">Einen Block für den y-Wert der Maus gibt es in Scratch nicht.</button>
+      <button type="button" class="choice">Der y-Wert ändert sich von selbst mit.</button>
+    </div>
+    <p class="fb" id="fb3"></p>
+    <div id="teil3" hidden>
+      <div class="kompass-zeile">
+        <svg class="kompass" viewBox="0 0 220 150" role="img" aria-label="Richtungen: 0 ist oben, 90 rechts, 180 unten, −90 links. Zwischen −60 und 60 geht es nach oben.">
+          <path d="M110 80 L49.4 45 A70 70 0 0 1 170.6 45 Z" fill="#ffd54a" opacity=".55"/>
+          <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M110 80 V22 M110 80 H168 M110 80 H52 M110 80 V126"/></g>
+          <g fill="currentColor" font-size="15" font-weight="700" text-anchor="middle"><text x="110" y="16">0</text><text x="184" y="85">90</text><text x="33" y="85">−90</text><text x="110" y="143">180</text><text x="188" y="42">60</text><text x="30" y="42">−60</text></g>
+        </svg>
+        <p>Trifft der Ball den Schläger, soll er wieder <strong>nach oben</strong> fliegen, aber jedes Mal ein bisschen anders. Gelb sind alle Richtungen von −60 bis 60. Eine davon wählt der Zufall aus.</p>
+      </div>
+      <p>Jetzt wieder das Skript vom <strong>Ball</strong>. Bau in die Schleife: Wenn der Ball den Schläger berührt, bekommt er eine neue Richtung. Teste es und triff den Ball mindestens einmal.</p>
+      <div id="b3"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Punkte und Ende">
+    <h2><span class="step-no">4</span> Punkte und Ende</h2>
+    <p>Noch hört das Spiel nie auf. Ändere zwei Dinge:</p>
+    <ul>
+      <li>Jeder Treffer zählt: <em>ändere Punkte um 1</em> gehört zum Treffer.</li>
+      <li>Das Spiel endet, wenn der Ball verpasst ist. Der Schläger liegt bei y = −120, ein verpasster Ball ist noch ein Stück tiefer. Zieh das passende Sechseck in das leere Feld von <em>wiederhole bis</em>.</li>
+    </ul>
+    <p>Spiel danach so lange, bis du mindestens 3 Punkte hast.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Punkte geschenkt</h2>
+    <p>Kai freut sich: Manchmal bekommt er für <strong>einen</strong> Treffer gleich zwei oder drei Punkte. Das Skript ist dasselbe wie eben. Vielleicht ist es dir auch schon passiert.</p>
+    <p>Spiel eine Runde. Unter der Bühne steht jede Änderung von <em>Punkte</em>. Zähl selbst mit, wie oft du triffst. Repariere dann das Skript.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Die Schleife läuft etwa 30-mal pro Sekunde. Jedes Mal fragt sie: Wird der Schläger berührt? Wie oft lautet die Antwort „ja“, wenn der Ball einen Moment lang am Schläger hängt?</li>
+      <li>Wo ist der Ball direkt nach dem Treffer, wenn die Schleife das nächste Mal fragt?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Rückblick">
+    <h2><span class="step-no">6</span> Rückblick</h2>
+    <p>Du hast das Spiel in drei Stufen gebaut: Ball, Schläger, Punkte. Nach jeder Stufe hast du getestet.</p>
+    <p><strong>Überleg:</strong> Der Ball prallt vom Schläger ab, fliegt aber immer genau senkrecht nach oben. Welcher Wert steht dann bei <em>setze Richtung auf</em>?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">90</button>
+      <button type="button" class="choice">180</button>
+      <button type="button" class="choice">0</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p class="rule">Diese Schleife fragt etwa <strong>30-mal pro Sekunde</strong>. Berührt der Ball den Schläger auch nur kurz, ist die Antwort mehrmals „ja“. Unser Trick, damit es nur einmal zählt: Der Ball geht nach dem Treffer sofort ein Stück weg.</p>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Dein Pong in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Lösch die Katze. Hol die Figur <strong>Ball</strong> (<em>Figur wählen</em>). Für den Schläger gehst du bei <em>Figur wählen</em> auf <strong>Malen</strong> und zeichnest ein breites, flaches Rechteck in die Mitte. Nenn die Figur <strong>Schläger</strong>.</li>
+      <li>Skript für den <strong>Schläger</strong>: <em>Wenn ⚑ angeklickt wird</em>, <em>setze y auf -120</em>, <em>wiederhole fortlaufend</em>, darin <em>setze x auf (Maus x-Position)</em>. Den runden Block findest du bei <strong>Fühlen</strong>.</li>
+      <li>Tipp unten auf den <strong>Ball</strong> und bau das Skript aus dem Schritt „Punkte und Ende“, mit deiner Reparatur aus „Punkte geschenkt“. Die Variable <strong>Punkte</strong> legst du vorher an.</li>
+      <li>Speichern: <em>Datei → Auf deinem Computer speichern</em>.</li>
+    </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Dein eigenes Pong</h4>
+      <p>Such dir <strong>eine</strong> Erweiterung aus:</p>
+      <p><strong>A · Zu zweit:</strong> Ein zweiter Schläger oben. Der untere wird mit den Pfeiltasten gesteuert, der obere mit A und D. Verpasst jemand den Ball, bekommt die andere Person einen Punkt.<br><strong>B · Gegen den Computer:</strong> Der Schläger oben folgt dem Ball von selbst, ist aber langsamer als er. Verpasst er ihn, bekommst du einen Punkt.<br><strong>C · Hindernis:</strong> In der Mitte bewegt sich etwas hin und her, von dem der Ball abprallt.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> jemand anderes dein Spiel ohne Erklärung spielen kann und kein Punkt doppelt zählt.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Zweiter Schläger (A und B): Rechtsklick auf die Figur <strong>Schläger</strong> → <em>Duplizieren</em>. Ändere in der Kopie <em>setze y auf -120</em> zu <em>120</em> und nimm <em>setze x auf (Maus x-Position)</em> heraus.</li>
+        <li>Der <strong>Ball</strong> bekommt ein zweites <em>falls</em>: Berührt er den oberen Schläger, dann <em>setze Richtung auf Zufallszahl von 120 bis 240</em> (180 ist genau unten) und <em>gehe 20 er Schritt</em>. So fliegt er nach unten.</li>
+        <li>Bei A steuern Tasten: In <em>wiederhole fortlaufend</em> kommen zwei <em>falls Taste … gedrückt?</em>, mit <em>ändere x um 8</em> und <em>ändere x um -8</em>. Auch der untere Schläger braucht dann kein <em>setze x auf (Maus x-Position)</em> mehr.</li>
+        <li>Punkte bei A: Leg <strong>Punkte unten</strong> und <strong>Punkte oben</strong> an. Der Ball fragt in seiner Schleife: <em>falls y-Position &lt; -140</em>, dann <em>ändere Punkte oben um 1</em> und <em>gehe zu x: 0 y: 0</em>. Für <em>y-Position &gt; 140</em> genauso mit Punkte unten. Das alte <em>ändere Punkte um 1</em> kommt heraus, denn hier gibt es Punkte, wenn der andere verpasst. Statt <em>wiederhole bis</em> nimmst du <em>wiederhole fortlaufend</em>.</li>
+        <li>Bei B fragt der obere Schläger in seiner Schleife: <em>falls (x-Position von Ball) &gt; (x-Position)</em>, dann <em>ändere x um 3</em>, sonst <em>ändere x um -3</em>. Kommt der Ball über <em>y = 140</em>, gibt es einen Punkt für dich, und der Ball startet neu in der Mitte. Den Block <em>… von Ball</em> findest du bei <strong>Fühlen</strong>.</li>
+        <li>Bei C: Das Hindernis bekommt ein eigenes Skript mit <em>wiederhole fortlaufend</em>, darin <em>gehe 3 er Schritt</em> und <em>pralle vom Rand ab</em>. Der Ball fragt: <em>falls wird Hindernis berührt?</em>, dann <em>drehe dich ↻ um 180 Grad</em> und <em>gehe 20 er Schritt</em>.</li>
+      </ul></details>
+    </div>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Immer schneller" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Immer schneller</h3>
+    <p>Mit jedem Treffer soll der Ball ein bisschen schneller werden. Die Variable <em>Tempo</em> gibt es schon, sie startet mit 5. Zwei Dinge fehlen: Der Ball soll mit <em>Tempo</em> gehen, und bei jedem Treffer kommt etwas dazu. Schaffst du 5 Punkte?</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Drei Bälle" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Drei Bälle</h3>
+    <p>Du hast 3 Bälle. Verpasst du einen, kommt der nächste von oben. Erst wenn alle weg sind, ist das Spiel vorbei. Bau das zweite <em>falls</em> fertig: Der Ball ist verpasst → ein Ball weniger → zurück nach oben in die Mitte.</p>
+    <div id="bbaelle"></div>
+    </section>
+  </section>
+
+  <section class="card weiter">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Dein Ball fliegt immer gleich schnell. Beim nächsten Spiel wird die Figur von selbst immer schneller, und du musst rechtzeitig bremsen: <a href="spiele-2-landung.html"><strong>Teil 2: Weiche Landung</strong></a> (ab Klasse 8).</p>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Ein Spiel baut man in <strong>Stufen</strong> und testet nach jeder Stufe.</li>
+      <li>Richtungen: 0 ist oben, 90 rechts, 180 unten, −90 links.</li>
+      <li><em>setze Richtung auf Zufallszahl von -60 bis 60</em> schickt den Ball nach oben, jedes Mal anders.</li>
+      <li>Nach einem Treffer sofort ein Stück weg: Sonst zählt die Schleife denselben Treffer mehrmals.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+  const fest = (x) => (Array.isArray(x) ? (typeof x[0] === "string" ? ["!" + x[0].replace(/^!/, ""), ...x.slice(1).map(fest)] : x.map(fest)) : x);
+  /* Bausteine des Spiels: Robo ist hier ein Ball, der Schläger folgt Maus oder Finger */
+  const PONG = { echtzeit: true, figurName: "Ball", kostueme: [{ name: "Ball", art: "ball" }], start: { x: 0, y: 80, dir: 140 }, hintergrund: "#f2f7ff",
+    objekte: [{ name: "Schläger", art: "schlaeger", x: 0, y: -120, b: 96, h: 14, folgt: "maus-x" }] };
+  const NEUE_RICHTUNG = ["dir", ["random", -60, 60]];
+  const ANFANG = [["goto", 0, 80], ["dir", 140]];
+  const TREFFER = ["touch", "Schläger"], UNTEN = ["lt", ["ypos"], -140];
+  const ENDE = ["saynow", ["join", "Punkte: ", ["var", "Punkte"]]];
+  const spiel = (treffer) => ["flag", ["setvar", "Punkte", 0], ...ANFANG, ["until", UNTEN, [["move", 7], ["bounce"], ["if", TREFFER, treffer]]], ENDE];
+  const wennTreffer = (tr) => alles(tr.skripte).find((n) => n.op === "if" && n.args.b && n.args.b.op === "touch" && n.args.b.args.w === "Schläger");
+  const nachOben = (n) => n.op === "dir" && n.args.g && n.args.g.op === "random";
+
+  /* 1 · Plan */
+  B.create($("b1"), { ...PONG, nurBuehne: true, mode: "lesen", variablen: { Punkte: 0 }, script: spiel([NEUE_RICHTUNG, ["move", 20], ["changevar", "Punkte", 1]]) });
+  pick($("pred1"), { right: 1, fb: $("fb1"),
+    miss: ["Dann hast du ihn ja getroffen.", null, "Den linken, rechten und oberen Rand darf er berühren. Dort prallt er nur ab."],
+    why: "Oben ist y groß, unten ist y klein. Liegt der Ball tiefer als der Schläger, ist er an ihm vorbei." });
+
+  /* 2 · Ball */
+  B.create($("b2"), { ...PONG, objekte: [], mode: "puzzle", script: fest(["flag", ...ANFANG]), palette: [["bounce"], ["forever"], ["move", 7]],
+    check(tr) {
+      const f = alles(tr.skripte).find((n) => n.op === "forever");
+      if (!f) return null;
+      const ops = f.body.map((n) => n.op);
+      if (ops.includes("move") && !ops.includes("bounce")) return "Der Ball bleibt am Rand hängen. In der Schleife fehlt noch ein Block.";
+      return ops.includes("move") && ops.includes("bounce") && Math.hypot(tr.x, tr.y - 80) > 60 ? true : null;
+    }, ok: "✔ Der Ball fliegt und prallt überall ab, auch unten. Das ändern wir gleich." });
+
+  /* 3 · Schläger */
+  $("p3").innerHTML = sm(["flag", ["sety", -120], ["forever", [["setx", ["mausx"]]]]]);
+  let getroffen = false;
+  const b3 = B.create($("b3"), { ...PONG, mode: "puzzle", script: ["!flag", ...fest(ANFANG), ["!forever", [["!move", 7], ["!bounce"]]]],
+    palette: [NEUE_RICHTUNG, ["if"], TREFFER],
+    onChange() { getroffen = false; },
+    check(tr) {
+      const w = wennTreffer(tr), dreht = alles(tr.skripte).some(nachOben);
+      if (tr.beruehrt("Schläger")) getroffen = true;
+      if (dreht && !(w && w.body.some(nachOben))) return "Der Ball zittert nur herum: Er bekommt ständig eine neue Richtung. Das soll nur passieren, <strong>falls</strong> er den Schläger berührt.";
+      if (!w || !w.body.length) return getroffen && tr.y < -130 ? "Der Ball fliegt durch den Schläger hindurch. Was soll passieren, wenn er ihn berührt?" : null;
+      return getroffen && tr.y > -40 ? true : null;
+    }, ok: "✔ Getroffen! Der Ball fliegt nach oben, und niemand weiß vorher, wohin genau." });
+  pick($("pred3"), { right: 0, fb: $("fb3"),
+    miss: [null, "Doch, es gibt den Block <em>Maus y-Position</em>. Hier wird er nur nicht gebraucht.", "<em>setze x auf</em> ändert nur x. Die Höhe bleibt, wie sie ist."],
+    why: "x ist links und rechts, y ist die Höhe. Die Höhe bekommt der Schläger einmal am Anfang: −120.",
+    onDone: () => { $("teil3").hidden = false; b3.el.dispatchEvent(new Event("resize")); } });
+
+  /* 4 · Punkte und Ende */
+  B.create($("b4"), { ...PONG, live: true, mode: "frei", edit: false, variablen: { Punkte: 0 },
+    script: ["!flag", ["!setvar", "Punkte", 0], ...fest(ANFANG), ["!until", "?", [["!move", 7], ["!bounce"], ["!if", fest(TREFFER), [fest(NEUE_RICHTUNG)]]]], fest(ENDE)],
+    palette: [["changevar", "Punkte", 1], ["gt", ["ypos"], -140], UNTEN, ["lt", ["ypos"], -60]],
+    check(tr) {
+      const u = alles(tr.skripte).find((n) => n.op === "until"), b = u && u.args.b, w = wennTreffer(tr);
+      if (!b || !b.op) return "In das leere Feld von <em>wiederhole bis</em> gehört eine Bedingung.";
+      if (tr.live) return null;
+      if (b.op === "gt") return "Das Spiel ist sofort vorbei: Am Anfang ist der Ball weit oben, sein y-Wert ist also schon größer als −140.";
+      if (Number(b.args.b) === -60) return "Zu früh: −60 liegt noch <strong>über</strong> dem Schläger. So kannst du den Ball gar nicht treffen.";
+      const zaehlt = alles(tr.skripte).filter((n) => n.op === "changevar");
+      if (!zaehlt.length) return "Das Ende klappt. Jetzt fehlen noch die Punkte.";
+      if (!w.body.some((n) => n.op === "changevar")) return "Punkte soll es nur für Treffer geben. In welches <em>falls</em> gehört der Block?";
+      return tr.vars.Punkte >= 3 ? true : "Alles richtig gebaut! Spiel noch einmal, bis du mindestens 3 Punkte hast.";
+    }, ok: "✔ Dein Pong ist spielbar: Treffer zählen, und das Spiel hat ein Ende." });
+
+  /* 5 · Detektiv: ein Treffer zählt mehrmals */
+  B.create($("b5"), { ...PONG, detektiv: "Vergleich: Wie oft hast du getroffen, und wie viele Punkte sind es? Die Fragen und Tipps unter der Bühne helfen dir.", mode: "frei", edit: false, variablen: { Punkte: 0 }, wertetabelle: true, seed: 50,      // mit diesem Zufall zählen schon die ersten Treffer doppelt
+    script: fest(spiel([NEUE_RICHTUNG, ["changevar", "Punkte", 1]])), palette: [["move", 20], ["wait", 1], ["setvar", "Punkte", 1]],
+    check(tr) {
+      const w = wennTreffer(tr), i = w.body.findIndex(nachOben), k = w.body.findIndex((n) => n.op === "move");
+      if (alles(tr.skripte).filter((n) => n.op === "setvar").length > 1) return "Jetzt kommst du nie über 1 Punkt hinaus. Der Ball soll jeden Treffer zählen, aber nur einmal.";
+      if (w.body.some((n) => n.op === "wait")) return "Der Ball bleibt stehen und berührt den Schläger danach immer noch. Er muss weg vom Schläger.";
+      if (k < 0) return alles(tr.skripte).filter((n) => n.op === "move").length > 1 ? "Der Ball macht jetzt in jeder Runde einen großen Schritt. Er soll das nur direkt nach einem Treffer tun." : "Schau in die Tabelle: Kommen zwei Punkte direkt hintereinander? Der Ball berührt den Schläger dann noch, wenn die Schleife wieder fragt.";
+      if (k < i) return "Fast! Jetzt macht der Ball den Schritt noch in die <strong>alte</strong> Richtung, tiefer in den Schläger. Erst drehen, dann gehen.";
+      return tr.vars.Punkte >= 3 ? true : "Gut repariert! Spiel noch einmal bis 3 Punkte und prüf: ein Treffer, ein Punkt.";
+    }, ok: "✔ Fall gelöst! Der Ball springt nach dem Treffer 20 Schritte weg. Wenn die Schleife wieder fragt, berührt er den Schläger nicht mehr." });
+  hints($("hints5"), [
+    "Schau in die Tabelle: Zwei Punkte kommen direkt hintereinander, in zwei Schleifenrunden.",
+    "Fliegt der Ball schräg weg, steckt er in der nächsten Runde noch ein Stück im Schläger. Die Antwort ist wieder „ja“, und es gibt noch einen Punkt.",
+    "Lösung: Zieh <em>gehe 20 er Schritt</em> in das <em>falls</em>, unter <em>setze Richtung auf</em>.",
+  ]);
+
+  /* 6 · Rückblick */
+  pick($("r1"), { right: 2, fb: $("fbr1"),
+    miss: ["90 ist rechts. Der Ball würde waagrecht fliegen.", "180 ist unten. Der Ball wäre sofort verpasst.", null],
+    why: "0 ist genau oben. Mit einer Zufallszahl von −60 bis 60 wird daraus jedes Mal ein anderer Weg nach oben." });
+
+  /* Kurz-Check */
+  kurzCheck($("quiz"), [
+    { q: "In welche Richtung fliegt der Ball nach diesem Block?", html: sm([["dir", 90]]), options: ["nach rechts", "nach oben", "nach links", "nach unten"], right: 0,
+      miss: [null, "Oben hat eine andere Zahl. Denk an den Kompass aus dem Schritt „Der Schläger“.", "Links hat ein Minus vor der Zahl.", "Unten ist eine halbe Drehung von oben."],
+      why: "0 ist oben, 90 ist rechts, 180 ist unten, −90 ist links." },
+    { q: "Der Ball bekommt mit <em>setze Richtung auf</em> eine Zufallszahl. Welche Zahlen schicken ihn immer <strong>nach oben</strong>?", options: ["von −60 bis 60", "von 0 bis 360", "von 100 bis 200", "von 60 bis 120"], right: 0,
+      miss: [null, "Da ist jede Richtung dabei, auch nach unten.", "Zwischen 100 und 200 liegt 180. Wohin geht es da?", "In der Mitte liegt 90. Wohin geht es da?"],
+      why: "0 ist genau oben. −60 bis 60 liegt links und rechts davon." },
+    { q: "Der Schläger liegt bei y = −120. Im Skript vom <strong>Ball</strong> soll stehen: Der Ball ist verpasst. Welche Bedingung passt?", options: [sm([["lt", ["ypos"], -140]]), sm([["gt", ["ypos"], -140]]), sm([["touch", "Schläger"]]), sm([["touch", "rand"]])], right: 0,
+      miss: [null, "Das gilt fast immer: Jeder Ball weit oben hat einen größeren y-Wert.", "Dann hast du ihn gerade getroffen.", "Das gilt auch oben und an den Seiten. Dort prallt der Ball nur ab."],
+      why: "Unter dem Schläger ist y kleiner als −120. Mit −140 ist der Ball sicher vorbei." },
+    { q: "Der Schläger soll der Maus folgen, aber nur nach links und rechts. Welcher Block gehört in seine Schleife?", options: [sm([["setx", ["mausx"]]]), sm([["sety", ["mausx"]]]), sm([["gotorandom", "maus"]]), sm([["changex", 10]])], right: 0,
+      miss: [null, "So ändert sich die Höhe des Schlägers.", "So springt er auch nach oben und unten.", "So fährt er von allein nach rechts, egal wo die Maus ist."],
+      why: "x ist links und rechts. Der Wert kommt von der Maus." },
+    { q: "Für einen Treffer gibt es manchmal 2 Punkte. Woran liegt das?", options: ["Der Ball berührt den Schläger in zwei Schleifenrunden hintereinander.", "Die Variable <em>Punkte</em> startet bei 1.", "Der Ball ist zu groß für die Bühne.", "Ein einziges <em>ändere Punkte um 1</em> zählt manchmal 2 dazu."], right: 0,
+      miss: [null, "Dann wäre es nur am Anfang ein Punkt zu viel.", "Mit der Größe der Bühne hat das Zählen nichts zu tun.", "Der Block zählt immer genau 1 dazu. Aber wie oft läuft er?"],
+      why: "Die Schleife fragt etwa 30-mal pro Sekunde. Trennen sich Ball und Schläger nicht sofort, zählt sie noch einmal." },
+    { q: "Der Ball fällt nach unten auf den Schläger. Er soll nach oben wegfliegen, und der Treffer soll nur einmal zählen. Welche Blöcke gehören in das <em>falls</em>?", options: ["erst neue Richtung, dann 20 Schritte gehen", "erst 20 Schritte gehen, dann neue Richtung", "nur 20 Schritte gehen", "erst warten, dann neue Richtung"], right: 0,
+      miss: [null, "Dann geht der Ball noch in die alte Richtung, also nach unten.", "Ohne neue Richtung fliegt er weiter nach unten.", "Beim Warten steckt der Ball im Schläger fest."],
+      why: "Erst drehen, dann weg: So verlässt der Ball den Schläger nach oben." },
+    { q: "Warum steht das <em>falls</em> mit dem Schläger <strong>in</strong> der Schleife?", options: ["Damit nach jedem Schritt vom Ball neu geprüft wird, ob er den Schläger berührt.", "Damit der Ball schneller fliegt.", "Weil jedes <em>falls</em> in einer Schleife stehen muss.", "Damit die Punkte am Anfang 0 sind."], right: 0,
+      miss: [null, "Das Tempo steht im <em>gehe</em>-Block.", "Ein <em>falls</em> darf auch allein stehen. Dann fragt es nur einmal.", "Dafür sorgt <em>setze Punkte auf 0</em>."],
+      why: "Ohne Schleife würde nur ein einziges Mal gefragt, gleich am Anfang." },
+    { q: "Du baust <em>gehe 7 er Schritt</em> zu <em>gehe 14 er Schritt</em> um. Was passiert?", options: ["Der Ball fliegt doppelt so schnell.", "Das Spiel dauert doppelt so lange.", "Der Ball wird größer.", "Der Ball prallt nicht mehr ab."], right: 0,
+      miss: [null, "Wie lange ein Spiel dauert, hängt davon ab, wann du ihn verpasst.", "Die Größe hat einen eigenen Block.", "Das Abprallen ist ein eigener Block."],
+      why: "Pro Schleifenrunde geht der Ball doppelt so weit. Das sieht man als doppeltes Tempo." },
+  ]);
+
+  /* Plus · Tempo */
+  B.create($("bplus"), { ...PONG, mode: "frei", edit: false, variablen: { Punkte: 0, Tempo: 5 },
+    script: ["!flag", ["!setvar", "Punkte", 0], ["!setvar", "Tempo", 5], ...fest(ANFANG), ["!until", fest(UNTEN), [["!move", "?"], ["!bounce"], ["!if", fest(TREFFER), [fest(NEUE_RICHTUNG), ["!move", 20], ["!changevar", "Punkte", 1]]]]], fest(ENDE)],
+    palette: [["var", "Tempo"], ["changevar", "Tempo", 0.5], ["var", "Punkte"]],
+    check(tr) {
+      const u = alles(tr.skripte).find((n) => n.op === "until"), m = u.body.find((n) => n.op === "move"), w = wennTreffer(tr);
+      const mv = m && m.args.n && m.args.n.op === "var" ? m.args.n.args.v : null;
+      if (mv === "Punkte") return "Am Anfang hast du 0 Punkte, also geht der Ball 0 Schritte. Nimm die andere Variable.";
+      if (mv !== "Tempo") return "Zieh den runden Block <em>Tempo</em> in das gelbe Feld von <em>gehe</em>.";
+      if (!alles(tr.skripte).some((n) => n.op === "changevar" && n.args.v === "Tempo")) return "Der Ball fliegt mit <em>Tempo</em>. Aber die Variable bleibt immer 5.";
+      if (!w.body.some((n) => n.op === "changevar" && n.args.v === "Tempo")) return "Schneller soll der Ball nur bei einem Treffer werden.";
+      return tr.vars.Punkte >= 5 ? true : "Richtig gebaut! Schaffst du jetzt 5 Punkte?";
+    }, ok: "✔ 5 Punkte! Und mit jedem Treffer wird es schwerer." });
+
+  /* ★ Drei Bälle */
+  let runden = 0;
+  B.create($("bbaelle"), { ...PONG, live: true, mode: "frei", edit: false, variablen: { Punkte: 0, Bälle: 3 },
+    script: ["!flag", ["!setvar", "Punkte", 0], ["!setvar", "Bälle", 3], ...fest(ANFANG),
+      ["!until", ["!eq", ["!var", "Bälle"], 0], [["!move", 7], ["!bounce"], ["!if", fest(TREFFER), [fest(NEUE_RICHTUNG), ["!move", 20], ["!changevar", "Punkte", 1]]], ["!if", fest(UNTEN), []]]], fest(ENDE)],
+    palette: [["goto", 0, 80], ["changevar", "Bälle", -1], ["setvar", "Bälle", 3]],
+    check(tr) {
+      const f = alles(tr.skripte).find((n) => n.op === "if" && n.args.b && n.args.b.op === "lt"), hat = (op) => f.body.some((n) => n.op === op);
+      if (tr.live && hat("goto") && !hat("changevar") && !hat("setvar")) return ++runden > 150 ? "So hast du unendlich viele Bälle. Bei jedem verpassten Ball soll einer weniger da sein." : null;
+      runden = 0;
+      if (tr.live && tr.y > -140) return null;
+      if (hat("setvar")) return "So hast du immer wieder 3 Bälle, und das Spiel endet nie.";
+      if (!hat("changevar")) return "Verpasst! Aber es wird kein Ball abgezogen.";
+      if (!hat("goto")) return "Alle Bälle sind auf einmal weg: Der Ball bleibt unten, und die Schleife zieht in jeder Runde einen ab. Er muss zurück nach oben.";
+      return !tr.live && tr.vars.Bälle === 0 ? true : null;
+    }, ok: "✔ Drei Bälle, dann ist Schluss. Es ist derselbe Trick wie beim Treffer: Nach dem Zählen sofort weg von der Stelle!" });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei */
+  window.Register(document.getElementById("lernen"), { key: "x-sp-1", after: "ueben", nr: "★ S1" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

@@ -185,5 +185,17 @@
 "berühren": "touch",
 "außen": "outside",
 "ausführen": "run",
-"ändern": "change"
+"ändern": "change",
+"der Schläger": "paddle",
+"abprallen": "to bounce off",
+"die Richtung": "direction",
+"die Landung": "landing",
+"die Schwerkraft": "gravity",
+"der Treibstoff": "fuel",
+"bremsen": "to brake",
+"das Abenteuer": "adventure",
+"der Ort": "place",
+"sich entscheiden": "to decide, to choose",
+"schleichen": "to sneak",
+"aufrufen": "to call (to use a block)"
 }

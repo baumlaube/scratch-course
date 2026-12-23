@@ -141,5 +141,15 @@
 "Robo soll die Zahl sagen, die in Schritte steht.": "Robo should say the number that is in <em>Schritte</em> (steps).",
 "Robo hat jetzt {} Leben. Bei 0 soll Schluss sein – klick auf ⚑ für ein neues Spiel.": "Robo now has {} lives. At 0 the game should end – click ⚑ for a new game.",
 "Leben ist 0 – aber Robo sagt nicht „Game over“ oder versteckt sich nicht.": "Leben (lives) is 0 – but Robo does not say “Game over” or does not hide.",
-"Unter Stopp! fehlt noch: falls Klicks > Rekord, dann setze Rekord auf (Klicks).": "Under <em>Stopp!</em> (stop!) this is still missing: <em>falls Klicks > Rekord, dann setze Rekord auf (Klicks)</em>."
+"Unter Stopp! fehlt noch: falls Klicks > Rekord, dann setze Rekord auf (Klicks).": "Under <em>Stopp!</em> (stop!) this is still missing: <em>falls Klicks > Rekord, dann setze Rekord auf (Klicks)</em>.",
+"In Scratch: Leben als Herzen zeigen": "In Scratch: Show lives as hearts",
+"In vielen Spielen siehst du keine Zahl, sondern Herzen. So geht es: Eine zweite Figur zeigt die Leben mit ihrem Kostüm. Sie bekommt dieses Skript:": "In many games you do not see a number, you see hearts. It works like this: A second sprite shows the lives with its costume. It gets this script:",
+"Mal eine Figur Herzen mit vier Kostümen. Die Reihenfolge ist wichtig: 1. Kostüm ein Herz, 2. zwei Herzen, 3. drei Herzen, 4. ein leeres Herz.": "Draw a sprite <strong>Herzen</strong> (hearts) with four costumes. The order is important: costume 1 is one heart, 2 is two hearts, 3 is three hearts, 4 is an empty heart.",
+"Zieh den runden Block Leben in das Feld von wechsle zu Kostüm. Ist Leben 2, zeigt Scratch das 2. Kostüm.": "Drag the round block <em>Leben</em> (lives) into the field of <em>wechsle zu Kostüm</em>. If Leben is 2, Scratch shows costume 2.",
+"Ein Kostüm Nummer 0 gibt es nicht. Scratch nimmt dann das letzte. Darum steht das leere Herz ganz hinten.": "There is no costume number 0. Scratch then takes the <strong>last</strong> one. That is why the empty heart is at the very end.",
+"Zwei Figuren, eine Variable Punkte: Tippt man die eine an, gibt es einen Punkt. Tippt man die andere an, wird einer abgezogen. Die angetippte Figur springt danach an einen zufälligen Platz.": "Two sprites, one variable <strong>Punkte</strong> (points): If you tap one sprite, you get a point. If you tap the other one, you lose a point. Then the sprite you tapped jumps to a random place.",
+"💾 Speicher es unter dem Namen Fangspiel (Datei → Auf deinem Computer speichern). In den nächsten Lektionen kannst du es Stück für Stück weiterbauen.": "💾 Save it with the name <strong>Fangspiel</strong> (catching game) (<em>Datei → Auf deinem Computer speichern</em>). In the next lessons you can keep building it, piece by piece.",
+"Die Variable Punkte muss für alle Figuren gelten. Sonst kann die zweite Figur sie nicht ändern.": "The variable <strong>Punkte</strong> (points) must be <strong>for all sprites</strong>. If not, the second sprite cannot change it.",
+"Freund: ändere Punkte um 1. Falle: ändere Punkte um -1.": "Friend: <em>ändere Punkte um 1</em>. Trap: <em>ändere Punkte um -1</em>.",
+"Robo ist schon versteckt, wenn er „Game over“ sagt. Dann sieht man die Sprechblase nicht. Tausch die Reihenfolge.": "Robo is already hidden when he says “Game over”. Then you cannot see the speech bubble. Swap the order."
 }

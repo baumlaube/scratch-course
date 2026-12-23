@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
-<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
+<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=7bda92a8cb" data-page="k7-06-variablen-verfolgen" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
+<script src="../assets/buehne.js?v=3118fe482a"></script>
 <script src="../assets/bausteine.js?v=7ef14dff02"></script>
 </head>
 <body>
@@ -216,7 +216,7 @@
     <div class="jetzt-du">
       <h4>🎬 Jetzt du: Die Digitaluhr</h4>
       <p class="note">Fang dafür ein neues Projekt an: <em>Datei → Neu</em>. Sonst läuft dein altes Skript mit.</p>
-      <p>Bau eine Uhr, die wirklich geht. Sie braucht drei Variablen: <strong>Stunde</strong>, <strong>Minute</strong> und <strong>Sekunde</strong>. <strong>Überleg:</strong> Was würde die Uhr zeigen, wenn du <em>wiederhole fortlaufend</em> weglässt?</p>
+      <p>Bau eine Uhr, die wirklich geht. Die Uhrzeit kennt Scratch schon: Bei <strong>Fühlen</strong> gibt es den Block <em>Jahr im Moment</em>, den kannst du umstellen. Sie braucht drei Variablen: <strong>Stunde</strong>, <strong>Minute</strong> und <strong>Sekunde</strong>. <strong>Überleg:</strong> Was würde die Uhr zeigen, wenn du <em>wiederhole fortlaufend</em> weglässt?</p>
       <p class="ziel"><strong>Fertig, wenn</strong> deine Uhr dieselbe Zeit zeigt wie dein Computer und jede Sekunde weiterspringt.</p>
       <details><summary>Hilfe: So kann es gehen</summary><ul>
         <li>Bei <strong>Fühlen</strong> gibt es den runden Block <em>Jahr im Moment</em>. Tipp auf <em>Jahr</em> und wähl <em>Stunde</em>, <em>Minute</em> oder <em>Sekunde</em>.</li>
@@ -224,6 +224,17 @@
         <li>Große Ziffern: Rechtsklick auf die Anzeige auf der Bühne → <em>Großanzeige</em>. Zieh die drei Anzeigen nebeneinander und mal ein Bühnenbild dazu.</li>
         <li>Um 14:05 Uhr zeigt deine Uhr 14 und 5, ohne Null davor. Das ist in Ordnung.</li>
         <li>Ohne die Schleife werden die Werte nur einmal gespeichert: Die Uhr bleibt stehen.</li>
+      </ul></details>
+    </div>
+    <div class="jetzt-du">
+      <h4>🎮 Oder: Dein Fangspiel, Teil 2</h4>
+      <p>Öffne dein <strong>Fangspiel</strong> aus Lektion 5 („Freund und Falle“): <em>Datei → Hochladen von deinem Computer</em>. Keins da? Nimm dieses: <a href="../downloads/Fangspiel-Lektion5.sb3" download>⬇ Fangspiel-Lektion5.sb3</a></p>
+      <p>Bisher warten die Figuren brav, bis man sie antippt. Jetzt springen beide <strong>jede Sekunde</strong> von selbst weg. Und tippt man den Freund an, sagt er den neuen Punktestand, zum Beispiel „Punkte: 3“.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> beide Figuren von selbst springen und der Freund bei jedem Antippen den richtigen Punktestand sagt. Speicher es wieder.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Jede Figur bekommt ein eigenes Skript: <em>Wenn ⚑ angeklickt wird</em>, <em>wiederhole fortlaufend</em>, darin <em>gehe zu Zufallsposition</em> und <em>warte 1 Sekunden</em>.</li>
+        <li>Beim Freund hängst du unter <em>gehe zu Zufallsposition</em> den Block <em>sage … für 1 Sekunden</em> an. In sein Textfeld ziehst du <em>verbinde … und …</em>.</li>
+        <li>Links in <em>verbinde</em> schreibst du „Punkte: “ mit einem Leerzeichen am Ende. Rechts kommt der runde Block <em>Punkte</em> hinein.</li>
       </ul></details>
     </div>
   </section>

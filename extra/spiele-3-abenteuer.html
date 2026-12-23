@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abenteuer · Scratch-Kurs Zusatzmodul Spiele</title>
+<meta name="description" content="Zusatzmodul Spiele, Teil 3: Ein Abenteuer, bei dem deine Antworten entscheiden. Jeder Ort ist ein eigener Block.">
+<link rel="canonical" href="https://scratch.herrseibert.de/extra/spiele-3-abenteuer.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scratch-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://scratch.herrseibert.de/extra/spiele-3-abenteuer.html">
+<meta property="og:title" content="Abenteuer · Scratch-Kurs Zusatzmodul Spiele">
+<meta property="og:description" content="Zusatzmodul Spiele, Teil 3: Ein Abenteuer, bei dem deine Antworten entscheiden. Jeder Ort ist ein eigener Block.">
+<meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scratch-Kurs – Programmieren lernen Schritt für Schritt, mit Übungsbühne">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="extra-spiele-3-abenteuer" data-langs="de,en"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
+<script src="../assets/register.js?v=cbfcd56447"></script>
+<script src="../assets/buehne.js?v=3118fe482a"></script>
+</head>
+<body class="extra">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Scratch-Kurs <span>· Programmieren lernen</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+<nav class="path" aria-label="Zusatzmodul Spiele">
+    <strong class="t">★ Spiele:</strong>
+    <ol>
+      <li class="done"><a href="spiele-1-pong.html" title="1 · Pong">1</a></li>
+      <li class="done"><a href="spiele-2-landung.html" title="2 · Weiche Landung">2</a></li>
+      <li class="now"><span title="3 · Abenteuer" aria-current="step">3</span></li>
+    </ol>
+  </nav>
+
+<section class="hero">
+    <h1>Abenteuer</h1>
+    <div class="meta">
+      <span class="chip">★ Zusatzmodul Spiele · Teil 3</span>
+      <span class="chip">ab Klasse 8</span>
+      <span class="chip">freiwillig · in deinem Tempo</span>
+    </div>
+    <p class="erklaerung">In diesem Spiel erzählst du eine Geschichte, und wer spielt, entscheidet, wie sie weitergeht. Je mehr Orte es gibt, desto unübersichtlicher wird so ein Programm. Die Lösung kennst du schon: eigene Blöcke. Jeder Ort bekommt seinen eigenen Block. So kannst du deine Welt immer weiter ausbauen.</p>
+  </section>
+
+<details class="card woerter">
+    <summary>📖 Wörter für dieses Modul</summary>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th class="wort">das Abenteuer <small>die Abenteuer</small></th><td>Eine spannende Reise, bei der man nicht weiß, was kommt.</td></tr>
+      <tr><th class="wort">der Ort <small>die Orte</small></th><td>Eine Stelle in deiner Geschichte, zum Beispiel ein Wald oder eine Höhle.</td></tr>
+      <tr><th class="wort">sich entscheiden <small>er entscheidet sich</small></th><td>Zwischen mehreren Möglichkeiten eine auswählen.</td></tr>
+      <tr><th class="wort">schleichen <small>er schleicht</small></th><td>Ganz leise gehen, damit niemand etwas hört.</td></tr>
+      <tr><th class="wort">aufrufen <small>er ruft auf</small></th><td>Einen eigenen Block benutzen. Dann läuft alles, was unter seiner Definition steht.</td></tr>
+    </table></div>
+  </details>
+
+<!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
+  <div id="lernen">
+  <section class="card" id="lern-1" data-tab="Die Geschichte">
+    <h2><span class="step-no">1</span> Die Geschichte</h2>
+    <p>Robo sucht einen Schatz. Spiel das Abenteuer: Klick auf ⚑. Zu jeder Frage erscheinen unter der Bühne Knöpfe mit Antworten. Du kannst auch selbst etwas eintippen. Die Geschichte kann auf <strong>zwei</strong> Arten enden. Finde beide!</p>
+    <div id="b1"></div>
+    <p>So sieht der Plan dazu aus. Jede Zeile sagt, wohin eine Antwort führt. Am Fluss gibt es keine Frage, dort geht es einfach weiter:</p>
+    <div class="tbl-scroll"><table class="plain">
+      <tr><th>Ort</th><th>Antwort</th><th>Was passiert?</th></tr>
+      <tr><td><strong>am Waldrand</strong></td><td>links</td><td>weiter: am Fluss</td></tr>
+      <tr><td><strong>am Waldrand</strong></td><td>rechts</td><td>weiter: in der Höhle</td></tr>
+      <tr><td><strong>am Fluss</strong></td><td>(keine Frage)</td><td>zurück: am Waldrand</td></tr>
+      <tr><td><strong>in der Höhle</strong></td><td>schleichen</td><td>Ende: Schatz gefunden</td></tr>
+      <tr><td><strong>in der Höhle</strong></td><td>rufen</td><td>Ende: Drache wacht auf</td></tr>
+    </table></div>
+  </section>
+
+  <section class="card" id="lern-2" data-tab="Ein Ort, ein Block">
+    <h2><span class="step-no">2</span> Ein Ort, ein Block</h2>
+    <p>Das Hauptskript ist winzig. Alles andere steckt in eigenen Blöcken, einer für jeden Ort:</p>
+    <div id="p2"></div>
+    <p><strong>Überleg:</strong> Jemand antwortet am Waldrand mit „rechts“. Was macht das Programm als Nächstes?</p>
+    <div class="choices" id="pred2">
+      <button type="button" class="choice">Es ruft <em>am Fluss</em> auf.</button>
+      <button type="button" class="choice">Es ruft <em>in der Höhle</em> auf.</button>
+      <button type="button" class="choice">Es fängt wieder von vorn an.</button>
+    </div>
+    <p class="fb" id="fb2"></p>
+  </section>
+
+  <section class="card" id="lern-3" data-tab="Der Rückweg">
+    <h2><span class="step-no">3</span> Der Rückweg</h2>
+    <p>Am Fluss gibt es keine Brücke. Robo muss umkehren und darf sich am Waldrand noch einmal entscheiden.</p>
+    <p><strong>Überleg:</strong> Wie geht das <strong>mit möglichst wenig Blöcken</strong>?</p>
+    <div class="choices" id="pred3">
+      <button type="button" class="choice">Alle Blöcke vom Waldrand noch einmal unter <em>am Fluss</em> bauen.</button>
+      <button type="button" class="choice">Das geht nicht. Ein Skript läuft immer nur nach unten.</button>
+      <button type="button" class="choice">Am Ende von <em>am Fluss</em> den Block <em>am Waldrand</em> aufrufen.</button>
+    </div>
+    <p class="fb" id="fb3"></p>
+    <div id="teil3" hidden>
+      <p>Bau den Ort <em>am Fluss</em>: neues Bühnenbild, ein Satz, dann zurück. Achte auf die Reihenfolge: Ein Aufruf läuft erst ganz durch. Was darunter steht, kommt danach. Teste mit der Antwort „links“.</p>
+      <div id="b3"></div>
+    </div>
+  </section>
+
+  <section class="card" id="lern-4" data-tab="Die Höhle">
+    <h2><span class="step-no">4</span> Die Höhle</h2>
+    <p>In der Höhle schläft ein Drache. Die Frage ist schon da. Bau die Entscheidung: Wer „schleichen“ antwortet, findet den Schatz. Bei jeder anderen Antwort wacht der Drache auf.</p>
+    <div id="b4"></div>
+  </section>
+
+  <section class="card" id="lern-5" data-tab="Detektiv">
+    <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die falsche Antwort</h2>
+    <p>Mia testet das Spiel. Am Waldrand tippt sie „oben“ ein und landet in der Höhle. Das wollte sie gar nicht! Probier es selbst aus, den Knopf „oben“ gibt es unter der Bühne.</p>
+    <p>So soll es sein: Bei „links“ zum Fluss, bei „rechts“ in die Höhle. Bei allem anderen kommt <strong>dieselbe Frage noch einmal</strong>. Bau das Skript so um.</p>
+    <div id="b5"></div>
+    <ol class="howto">
+      <li>Wonach fragt das <em>falls</em> am Waldrand? Und was ist mit allen anderen Antworten?</li>
+      <li>Mit welchem Aufruf kommt die Frage vom Waldrand noch einmal?</li>
+    </ol>
+    <div id="hints5"></div>
+  </section>
+
+  <section class="card" id="lern-6" data-tab="Rückblick">
+    <h2><span class="step-no">6</span> Rückblick</h2>
+    <p>Ohne eigene Blöcke müsstest du jeden Ort in das <em>falls … sonst</em> des vorigen Ortes hineinbauen. Bei zehn Orten findet sich da niemand mehr zurecht, und ein Rückweg wäre kaum möglich.</p>
+    <p><strong>Überleg:</strong> Am Fluss soll Robo nicht mehr umkehren, sondern an einen neuen Ort kommen: <em>im Dorf</em>. Was musst du tun?</p>
+    <div class="choices" id="r1">
+      <button type="button" class="choice">Einen Block <em>im Dorf</em> definieren und ihn am Fluss aufrufen, <strong>statt</strong> <em>am Waldrand</em>.</button>
+      <button type="button" class="choice">Das Hauptskript und alle Orte ändern.</button>
+      <button type="button" class="choice">Nur einen Block <em>im Dorf</em> definieren. Robo findet ihn von selbst.</button>
+    </div>
+    <p class="fb" id="fbr1"></p>
+    <p class="rule" id="regel6" hidden><strong>Jeder Ort ist ein Block.</strong> Ein Aufruf bringt dich hin. Ruft ein Ort einen früheren Ort auf, entsteht ein Rückweg. Ruft er sich selbst auf, kommt seine Frage noch einmal.</p>
+  </section>
+
+  <section class="card" id="lern-7" data-tab="Kurz-Check" data-richtig>
+    <h2><span class="step-no">✓</span> Kurz-Check</h2>
+    <div id="quiz"></div>
+  </section>
+  </div>
+
+  <!-- Übungsblock: immer offen, frei springen (register.js, Register.frei) -->
+  <section class="card ueben-block" id="ueben">
+    <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
+
+    <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
+    <h3>⚑ Dein Abenteuer in Scratch</h3>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
+    <ol class="howto">
+      <li>Mach zuerst einen <strong>Plan auf Papier</strong>, mit drei Spalten wie im Schritt „Die Geschichte“: Ort, Antwort, Was passiert? Ideen dafür stehen unten bei „Jetzt du“.</li>
+      <li>Such dir in Scratch eine Figur aus und für jeden Ort ein Bühnenbild.</li>
+      <li><em>Meine Blöcke</em> → <em>Neuer Block</em>. Der Name ist dein erster Ort. Darunter kommen: <em>wechsle zu Bühnenbild …</em>, eine Frage mit <em>frage … und warte</em> und ein <em>falls … sonst</em>. Dort rufst du die nächsten Orte auf. Leg dafür zuerst für jeden Ort einen leeren Block an.</li>
+      <li>Hauptskript: <em>Wenn ⚑ angeklickt wird</em> und darunter der Aufruf deines ersten Ortes. Benutzt du eine Variable, kommt ihr Startwert dazwischen.</li>
+      <li>Teste nach jedem neuen Ort. Speichern: <em>Datei → Auf deinem Computer speichern</em>.</li>
+    </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Deine eigene Welt</h4>
+      <p>Erfinde ein Abenteuer. Wo spielt es: im Weltall, in der Schule bei Nacht, in einem Computerspiel?</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> es mindestens 4 Orte, 2 verschiedene Enden und einen Rückweg gibt und auch eine unsinnige Antwort das Spiel nicht durcheinanderbringt.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Leg zuerst für jeden Ort aus deinem Plan einen eigenen Block an, auch wenn noch nichts darunter steht. Dann kannst du sie überall aufrufen.</li>
+        <li>Schreib die erlaubten Antworten in die Frage: „links oder rechts?“</li>
+        <li>Groß und klein ist egal: „Links“ und „links“ sind für Scratch gleich. Steht aber ein Leerzeichen hinter „links“, erkennt Scratch die Antwort nicht.</li>
+        <li>Einen Gegenstand merkst du dir in einer Variable: am Anfang <em>setze Schlüssel auf 0</em>, beim Finden <em>setze Schlüssel auf 1</em>. Später fragst du <em>falls (Schlüssel) = (1)</em>. Die Übung „Der Schlüssel“ auf dieser Seite zeigt, wie es geht.</li>
+        <li>Zufall macht es spannend: <em>falls (Zufallszahl von 1 bis 3) = (1)</em>, dann wacht der Drache trotzdem auf.</li>
+        <li>Lass jemand anderes spielen und schau still zu. Wo zögert die Person?</li>
+      </ul></details>
+    </div>
+  </section>
+
+    <section id="ueb-2" data-tab="Plus · Der Schlüssel" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Der Schlüssel</h3>
+    <p>Der Fluss bekommt einen Sinn: Dort liegt ein Schlüssel. Der Drache ist ausgezogen. Aber ohne Schlüssel bleibt die Schatzkiste in der Höhle zu, und Robo muss zurück zum Waldrand. Die Variable <em>Schlüssel</em> ist am Anfang 0 und nach dem Fund 1. </p>
+    <p>Es fehlen drei Dinge: die Bedingung in der Höhle, das Merken am Fluss und der Rückweg, wenn die Kiste zu ist. Nach dem Schatz ist das Spiel zu Ende. Bau alles ein und finde den Schatz.</p>
+    <div id="bplus"></div>
+  </section>
+
+    <section id="ueb-3" data-tab="★ Alle Wege testen" data-stufe="frei">
+    <h3><span class="badge expedition">★ Expedition</span> Alle Wege testen</h3>
+    <p>Ein Spiel mit vielen Wegen muss man planvoll testen. Nimm das Spiel aus der Übung „Der Schlüssel“. <strong>Überleg:</strong> Welche Folge von Antworten zeigt, dass die Kiste <strong>ohne</strong> Schlüssel zu bleibt und <strong>mit</strong> Schlüssel aufgeht, in einem einzigen Durchgang?</p>
+    <div class="choices" id="predT">
+      <button type="button" class="choice">links, dann rechts</button>
+      <button type="button" class="choice">rechts, dann links, dann rechts</button>
+      <button type="button" class="choice">rechts, dann rechts</button>
+    </div>
+    <p class="fb" id="fbT"></p>
+    </section>
+  </section>
+
+  <section class="card weiter">
+    <h2><span class="step-no">→</span> So geht es weiter</h2>
+    <p>Geschafft: Das Modul Spiele ist zu Ende. Lust auf Figuren, die ganz von selbst eine Geschichte spielen? Dann schau dir den <a href="trickfilm-1-auftritt.html"><strong>Trickfilm</strong></a> an. Alle Module findest du auf der <a href="../index.html#jg-mehr">Startseite unter „★ Mehr“</a>.</p>
+  </section>
+
+  <section class="card merke">
+    <h2>Merke</h2>
+    <ul>
+      <li>Große Geschichten teilt man auf: <strong>ein Ort, ein eigener Block</strong>.</li>
+      <li>Der Plan ist eine Tabelle: Ort, Antwort, Was passiert?</li>
+      <li>Ruft ein Ort einen früheren Ort auf, gibt es einen <strong>Rückweg</strong>.</li>
+      <li>Menschen tippen auch Unerwartetes. Ein gutes Spiel fragt dann einfach noch einmal.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/scratch-course">Kurs auf GitHub</a></div>
+  <div class="wrap t gh">Scratch ist ein Projekt der Scratch Foundation. Dieser Kurs ist kein offizielles Angebot der Scratch Foundation.</div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { pick, quiz, hints, kurzCheck } = window.Kurs;
+  const B = window.Buehne;
+  const $ = (id) => document.getElementById(id);
+  const sm = (s) => B.render(s, { small: true });
+  const alles = (sk) => { const out = []; const w = (l) => l.forEach((n) => { out.push(n); Object.values(n.args || {}).forEach((a) => { if (a && a.op) w([a]); }); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); sk.forEach(w); return out; };
+  const fest = (x) => (Array.isArray(x) ? (typeof x[0] === "string" ? ["!" + x[0].replace(/^!/, ""), ...x.slice(1).map(fest)] : x.map(fest)) : x);
+  /* Bausteine der Geschichte: jeder Ort ein eigener Block */
+  const WELT = { echtzeit: true, start: { x: -130, y: -90, dir: 90 },
+    buehnenbilder: [{ name: "Waldrand", farbe: "#cfeeff", boden: "#7cc46b", deko: "sonne" }, { name: "Fluss", farbe: "#cfeeff", boden: "#4c97ff" }, { name: "Höhle", farbe: "#3a3f55", boden: "#6b5f55" }] };
+  const KN = ["links", "rechts", "schleichen", "rufen"];
+  const ist = (w) => ["eq", ["answer"], w];
+  const FLAGGE = ["flag", ["call", "am Waldrand"]];
+  const WALD_FRAGE = [["define", "am Waldrand"], ["backdrop", "Waldrand"], ["ask", "Gehst du links oder rechts?"]];
+  const WALD = [...WALD_FRAGE, ["ifelse", ist("links"), [["call", "am Fluss"]], [["call", "in der Höhle"]]]];
+  const FLUSS = [["define", "am Fluss"], ["backdrop", "Fluss"], ["say", "Keine Brücke! Zurück.", 2], ["call", "am Waldrand"]];
+  const HOEHLE_FRAGE = [["define", "in der Höhle"], ["backdrop", "Höhle"], ["ask", "Schleichen oder rufen?"]];
+  const SCHATZ = ["say", "Schatz! Gewonnen!", 2], WACH = ["say", "Drache wach! Verloren.", 2];
+  const HOEHLE = [...HOEHLE_FRAGE, ["ifelse", ist("schleichen"), [SCHATZ], [WACH]]];
+  const sim = (tr, antworten, variablen) => B.simulateAll(tr.skripte, WELT.start, { antworten, variablen, bilder: ["Waldrand", "Fluss", "Höhle"] });
+  const def = (tr, name) => (tr.skripte.find((st) => st[0] && st[0].op === "define" && st[0].args.p === name) || []).slice(1);
+  const ruft = (n, name) => n.op === "call" && n.args.p === name;
+  const gewonnen = (t) => t.says.some((s) => /Gewonnen/.test(s)), verloren = (t) => t.says.some((s) => /Verloren/.test(s));
+
+  /* 1 · Spielen */
+  const enden = new Set();
+  B.create($("b1"), { ...WELT, nurBuehne: true, mode: "lesen", antwortKnoepfe: KN, scripts: [FLAGGE, WALD, FLUSS, HOEHLE],
+    check(tr) {
+      if (gewonnen(tr)) enden.add("gut");
+      if (verloren(tr)) enden.add("schlecht");
+      return enden.size === 2 ? true : enden.size ? "Das war ein Ende. Es gibt noch ein anderes!" : null;
+    }, ok: "✔ Beide Enden gefunden: Schatz und Drache." });
+
+  /* 2 · Ein Ort, ein Block */
+  $("p2").innerHTML = '<div class="script-row">' + [FLAGGE, WALD].map(sm).join("") + "</div>";
+  pick($("pred2"), { right: 1, fb: $("fb2"),
+    miss: ["Dafür müsste die Antwort „links“ sein.", null, "Dafür müsste irgendwo wieder <em>am Waldrand</em> stehen."],
+    why: "„rechts“ ist nicht „links“, also läuft der <em>sonst</em>-Teil. Dort steht der Aufruf von <em>in der Höhle</em>." });
+
+  /* 3 · Rückweg */
+  pick($("pred3"), { right: 2, fb: $("fb3"),
+    miss: ["Das wäre viel Arbeit. Und wenn er noch einmal links geht, bräuchtest du alles ein drittes Mal.", "Ein Aufruf darf überall stehen, auch in einem anderen eigenen Block.", null],
+    why: "<em>am Waldrand</em> gibt es schon. Ein Aufruf genügt, und die Frage kommt noch einmal.",
+    onDone: () => { $("teil3").hidden = false; b3.el.dispatchEvent(new Event("resize")); } });
+  const b3 = B.create($("b3"), { ...WELT, mode: "puzzle", antwortKnoepfe: KN, scripts: [["!flag", ["!call", "am Waldrand"]], fest(WALD), [["!define", "am Fluss"]], fest(HOEHLE_FRAGE)],
+    palette: [["call", "am Waldrand"], ["say", "Keine Brücke! Zurück.", 2], ["backdrop", "Fluss"]],
+    check(tr) {
+      const f = def(tr, "am Fluss"), ops = f.map((n) => n.op);
+      if (!f.length) return "Unter <em>Definiere am Fluss</em> steht noch nichts. Darum endet die Geschichte bei „links“ einfach.";
+      if (!ops.includes("call")) return "Am Fluss ist Schluss. Der Rückweg fehlt noch.";
+      if (ops.indexOf("call") < ops.length - 1) return "Der Aufruf kommt zu früh: Was darunter steht, läuft erst, wenn die ganze übrige Geschichte vorbei ist.";
+      if (!ops.includes("say") || !ops.includes("backdrop")) return "Der Rückweg klappt. Es fehlt noch ein Block für den Ort selbst.";
+      if (ops.indexOf("say") < ops.indexOf("backdrop")) return "Robo sagt den Satz noch am Waldrand. Zuerst soll das Bild vom Fluss kommen.";
+      return tr.eingaben.includes("links") ? true : "Richtig gebaut! Teste jetzt den neuen Ort: Antworte am Waldrand mit „links“.";
+    }, ok: "✔ Robo kehrt um und darf neu wählen, so oft er will." });
+
+  /* 4 · Höhle */
+  B.create($("b4"), { ...WELT, mode: "puzzle", antwortKnoepfe: KN, scripts: [["!flag", ["!call", "am Waldrand"]], fest(WALD), fest(FLUSS), fest(HOEHLE_FRAGE)],
+    palette: [WACH, ["ifelse"], ist("schleichen"), SCHATZ],
+    check(tr) {
+      const gut = sim(tr, ["rechts", "schleichen"]), boese = sim(tr, ["rechts", "rufen"]), w = def(tr, "in der Höhle").find((n) => n.op === "ifelse");
+      if (gewonnen(gut) && !verloren(gut) && verloren(boese) && !gewonnen(boese)) return true;
+      if (!w) return "Unter die Frage gehört <em>falls … sonst</em>: Es gibt zwei Möglichkeiten.";
+      if (!w.args.b) return "Im <em>falls</em> fehlt die Bedingung: Wie lautet die Antwort?";
+      if (gewonnen(boese) && verloren(gut)) return "Vertauscht: Beim Schleichen wacht der Drache auf.";
+      return "Prüf beide Teile: Was passiert bei <em>dann</em>, was bei <em>sonst</em>?";
+    }, ok: "✔ Die Höhle ist fertig. Jeder Ort hat seinen eigenen, kurzen Block." });
+
+  /* 5 · Detektiv: unerwartete Antwort */
+  B.create($("b5"), { ...WELT, detektiv: "Antworte am Waldrand mit „oben“. Wohin geht Robo, und warum? Die Fragen und Tipps unter der Bühne helfen dir.", mode: "frei", edit: false, antwortKnoepfe: ["oben", ...KN],
+    scripts: [["!flag", ["!call", "am Waldrand"]], [...fest(WALD_FRAGE), ["!ifelse", fest(ist("links")), [["!call", "am Fluss"]], [["call", "in der Höhle"]]]], fest(FLUSS), fest(HOEHLE)],
+    palette: [["ifelse"], ist("rechts"), ["call", "am Waldrand"]],
+    check(tr) {
+      const a = sim(tr, ["oben", "rechts", "schleichen"]), b = sim(tr, ["rechts", "schleichen"]), c = sim(tr, ["links", "rechts", "schleichen"]), k = [a, b, c].map((t) => t.fragen.filter((q) => /links/.test(q)).length);
+      if ([a, b, c].every(gewonnen) && k[0] === 2 && k[1] === 1 && k[2] === 2) return true;
+      const w = alles([def(tr, "am Waldrand")]).filter((n) => n.op === "ifelse");
+      if (w.length < 2) return "Noch gibt es nur zwei Möglichkeiten: „links“ und alles andere. Du brauchst eine dritte.";
+      if (!alles([w[0].body2 || []]).includes(w[1])) return "Das neue <em>falls</em> steht noch nicht im <em>sonst</em>-Teil. So läuft es auch nach „links“ noch, wenn Robo zurückkommt.";
+      if (!w[1].args.b) return "Dem neuen <em>falls</em> fehlt noch die Bedingung.";
+      if (!gewonnen(b)) return "Bei „rechts“ kommt Robo nicht mehr in die Höhle. In welchen Teil gehört der Aufruf?";
+      if (k[0] < 2) return "Bei „oben“ kommt die Frage noch nicht noch einmal. Welcher Block stellt sie?";
+      return "Fast! Prüf alle drei Antworten: links, rechts, oben.";
+    }, ok: "✔ Fall gelöst! Der Waldrand ruft sich selbst auf, bis eine gültige Antwort kommt." });
+  hints($("hints5"), [
+    "Das <em>falls</em> fragt nur nach „links“. Der <em>sonst</em>-Teil gilt für <strong>alles</strong> andere: „rechts“, „oben“, „asdf“.",
+    "Der <em>sonst</em>-Teil braucht eine zweite Frage: Ist die Antwort „rechts“?",
+    "Lösung: Setz ein neues <em>falls … sonst</em> in den <em>sonst</em>-Teil, mit der Bedingung <em>Antwort = rechts</em>. In <em>dann</em> kommt <em>in der Höhle</em>, in <em>sonst</em> kommt <em>am Waldrand</em>.",
+  ]);
+
+  /* 6 · Rückblick */
+  pick($("r1"), { right: 0, fb: $("fbr1"),
+    miss: [null, "Die anderen Orte wissen nichts vom Dorf und müssen es auch nicht.", "Eine Definition allein läuft nie. Irgendwo muss der Block aufgerufen werden."],
+    why: "Ein neuer Block, ein geänderter Aufruf. Das Hauptskript und die anderen Orte bleiben, wie sie sind.",
+    onDone: () => { $("regel6").hidden = false; } });
+
+  /* Kurz-Check */
+  kurzCheck($("quiz"), [
+    { q: "Unter <em>Definiere im Dorf</em> stehen 5 Blöcke. Der Block <em>im Dorf</em> wird aber nirgends aufgerufen. Was passiert beim Start?", options: ["Die 5 Blöcke laufen nie.", "Die 5 Blöcke laufen ganz am Anfang.", "Die 5 Blöcke laufen am Ende.", "Scratch meldet einen Fehler."], right: 0,
+      miss: [null, "Am Anfang läuft nur, was unter der Flagge hängt.", "Von allein kommt eine Definition nie an die Reihe.", "Scratch stört das nicht. Man merkt es nur beim Spielen."],
+      why: "Eine Definition ist nur die Anleitung. Erst ein Aufruf startet sie." },
+    { q: "Die Bedingung heißt <em>Antwort = links</em>. Jemand tippt „geradeaus“. Welcher Teil von <em>falls … sonst</em> läuft?", options: ["der <em>sonst</em>-Teil", "der <em>dann</em>-Teil", "keiner von beiden", "beide nacheinander"], right: 0,
+      miss: [null, "Der läuft nur, wenn die Bedingung wahr ist.", "Bei <em>falls … sonst</em> läuft immer einer.", "Es läuft immer nur einer von beiden."],
+      why: "<em>sonst</em> gilt für alles, was nicht „links“ ist." },
+    { q: "Ganz unten in <em>am Fluss</em> steht der Aufruf <em>am Waldrand</em>. Wozu?", options: ["Robo kommt zurück und wird dort wieder gefragt.", "Der Waldrand wird gelöscht.", "Das Spiel ist dann zu Ende.", "Fluss und Waldrand laufen gleichzeitig."], right: 0,
+      miss: [null, "Ein Aufruf löscht nichts.", "Im Gegenteil: Es geht weiter.", "Ein Aufruf wartet, bis der Block fertig ist."],
+      why: "Ein Aufruf eines früheren Ortes ist ein Rückweg." },
+    { q: "Ein Block stellt eine Frage. In seinem <em>sonst</em>-Teil ruft er sich <strong>selbst</strong> auf. Was bewirkt das?", options: ["Seine Frage kommt noch einmal.", "Er läuft doppelt so schnell.", "Das Programm hält an.", "Der Block wird übersprungen."], right: 0,
+      miss: [null, "Mit dem Tempo hat das nichts zu tun.", "Es geht ja gerade weiter, nur wieder von oben.", "Er läuft nicht weniger, sondern noch einmal."],
+      why: "Der Block beginnt von vorn, mit Bild und Frage." },
+    { q: "Was ist der größte Vorteil von einem eigenen Block je Ort?", options: ["Man findet jeden Ort sofort und kann ihn von überall aufrufen.", "Das Spiel hat dann mehr Enden.", "Man braucht keine Fragen mehr.", "Die Bühnenbilder wechseln von selbst."], right: 0,
+      miss: [null, "Wie viele Enden es gibt, bestimmt die Geschichte.", "Ohne Fragen gäbe es nichts zu entscheiden.", "Auch dafür braucht jeder Ort seinen Block <em>wechsle zu Bühnenbild</em>."],
+      why: "Kurze Blöcke mit guten Namen: Das ist übersichtlich, und Rückwege sind leicht." },
+    { q: "Zuerst kommt der Aufruf <em>am Waldrand</em>, darunter <em>sage „Hier ist ein Fluss.“</em> Wann erscheint der Satz?", options: ["Erst, wenn alles, was ab dem Waldrand passiert, fertig ist.", "Sofort, noch vor dem Waldrand.", "Gleichzeitig mit der Frage am Waldrand.", "Nie, denn nach einem Aufruf läuft nichts mehr."], right: 0,
+      miss: [null, "Die Blöcke laufen von oben nach unten.", "Das Skript wartet, bis der aufgerufene Block fertig ist.", "Doch: Nach einem Aufruf geht es darunter weiter."],
+      why: "Ein Aufruf läuft komplett durch. Erst danach kommt der nächste Block." },
+    { q: "An einem Ort liegt ein Schlüssel. Später, an einem anderen Ort, soll das Spiel wissen, ob Robo ihn gefunden hat. Wo merkt es sich das?", options: ["in einer Variable", "in <em>Antwort</em>", "im Bühnenbild", "im Namen des Blocks"], right: 0,
+      miss: [null, "<em>Antwort</em> enthält nur die letzte Eingabe.", "Das Bild wechselt an jedem Ort.", "Der Name bleibt immer gleich."],
+      why: "Eine Variable behält ihren Wert, egal an welchem Ort Robo gerade ist." },
+    { q: "Ein Plan hat 3 Orte. Am ersten Ort gibt es zwei Antworten, sie führen zu Ort 2 und Ort 3. Beide sind Enden. Wie oft musst du <strong>mindestens</strong> spielen, um beide Enden zu sehen?", options: ["2-mal", "1-mal", "3-mal", "6-mal"], right: 0,
+      miss: [null, "In einem Durchgang siehst du nur ein Ende.", "Den ersten Ort siehst du bei jedem Durchgang mit.", "So viele Wege gibt es nicht. Zähl die Enden."],
+      why: "Jeder Durchgang endet an Ort 2 oder Ort 3. Beide zusammen brauchen zwei Durchgänge." },
+  ]);
+
+  /* Plus · Schlüssel */
+  const V0 = { Schlüssel: 0 };
+  B.create($("bplus"), { ...WELT, mode: "frei", edit: false, variablen: V0, antwortKnoepfe: ["links", "rechts"],
+    scripts: [["!flag", ["!setvar", "Schlüssel", 0], ["!call", "am Waldrand"]], fest(WALD),
+      [["!define", "am Fluss"], ["!backdrop", "Fluss"], ["!say", "Hier liegt ein Schlüssel!", 2], ["!call", "am Waldrand"]],
+      [["!define", "in der Höhle"], ["!backdrop", "Höhle"], ["!ifelse", "?", [fest(SCHATZ)], [["!say", "Die Kiste ist zu.", 2]]]]],
+    palette: [["setvar", "Schlüssel", 1], ["call", "am Waldrand"], ["eq", ["var", "Schlüssel"], 1], ["eq", ["var", "Schlüssel"], 0]],
+    check(tr) {
+      const mit = sim(tr, ["links", "rechts"], V0), ohne = sim(tr, ["rechts", "links", "rechts"], V0), h = def(tr, "in der Höhle").find((n) => n.op === "ifelse"), f = def(tr, "am Fluss");
+      if (!h.args.b || !h.args.b.op) return "In der Höhle fehlt die Bedingung: Hat Robo den Schlüssel?";
+      if (Number(h.args.b.args.b) === 0) return "Verkehrt herum: So geht die Kiste nur <strong>ohne</strong> Schlüssel auf.";
+      const i = f.findIndex((n) => n.op === "setvar"), k = f.findIndex((n) => ruft(n, "am Waldrand"));
+      if (i < 0) return "Robo sieht den Schlüssel am Fluss, nimmt ihn aber nicht mit. Die Variable muss sich dort ändern.";
+      if (i > k) return "Robo geht zurück, <strong>bevor</strong> er den Schlüssel nimmt. Prüf die Reihenfolge am Fluss.";
+      if (!alles([h.body2 || []]).some((n) => ruft(n, "am Waldrand")) && !def(tr, "in der Höhle").some((n) => ruft(n, "am Waldrand"))) return "Die Kiste ist zu, und das Spiel ist einfach aus. Robo braucht einen Rückweg.";
+      if (!gewonnen(mit) || !gewonnen(ohne)) return "Fast! Prüf beide Wege: erst links, dann rechts. Und: gleich rechts.";
+      if (sim(tr, ["links", "rechts"], V0).fragen.length > 2) return "Nach dem Schatz soll Schluss sein. Der Rückweg gehört nur in den <em>sonst</em>-Teil.";
+      return gewonnen(tr) ? true : "Richtig gebaut! Hol jetzt den Schatz.";
+    }, ok: "✔ Mit dem Schlüssel geht die Kiste auf. Die Variable merkt ihn sich über alle Orte hinweg." });
+
+  /* ★ Testen */
+  pick($("predT"), { right: 1, fb: $("fbT"),
+    miss: ["So hat Robo den Schlüssel schon, wenn er zur Kiste kommt. Ob sie ohne Schlüssel zu bleibt, siehst du nicht.", null, "Hier holt er den Schlüssel nie. Die Kiste bleibt beide Male zu."],
+    why: "Erst ohne Schlüssel zur Kiste, dann holen, dann noch einmal hin. So prüfst du beide Fälle in einem Durchgang." });
+
+  /* Lernblock als Reiter (gesperrt), Übungsblock frei */
+  window.Register(document.getElementById("lernen"), { key: "x-sp-3", after: "ueben", nr: "★ S3" });
+  window.Register.frei(document.getElementById("ueben"));
+});
+</script>
+</body>
+</html>

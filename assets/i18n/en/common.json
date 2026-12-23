@@ -637,5 +637,14 @@
 "eine Vierteldrehung ↻": "a quarter turn ↻",
 "eine Vierteldrehung ↺": "a quarter turn ↺",
 "hebe auf": "hebe auf (pick up)",
-"nimmt, was auf seinem Feld liegt": "takes what is on his square"
+"nimmt, was auf seinem Feld liegt": "takes what is on his square",
+"Such dir eine Erweiterung aus:": "Choose <strong>one</strong> extension:",
+"★ Spiele:": "★ Games:",
+"1 Der Plan": "<span class=\"step-no\">1</span> The plan",
+"Speichern: Datei → Auf deinem Computer speichern.": "Save: <em>Datei → Auf deinem Computer speichern</em>.",
+"1 · Pong": "1 · Pong",
+"2 · Weiche Landung": "2 · Soft landing",
+"3 · Abenteuer": "3 · Adventure",
+"Zusatzmodul Spiele": "Extra module Games",
+"ab Klasse 8": "Grade 8 and up"
 }

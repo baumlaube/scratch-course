@@ -218,5 +218,6 @@
 "‹1› Ich kann für jede Teilmethode in einem Satz sagen, wofür sie zuständig ist.": "<label>‹1› For each sub-method, I can say in one sentence what it is responsible for.</label>",
 "‹1› Das Projekt ist gespeichert, z. B. als Hoehlenflug-Vorname.sb3, und abgegeben, wie es deine Lehrkraft sagt.": "<label>‹1› The project is saved, for example as <em>Hoehlenflug-Vorname.sb3</em> (Vorname = first name), and handed in the way your teacher tells you.</label>",
 "Was macht man bei einem Regressionstest?": "What do you do in a <strong>regression test</strong>?",
-"nur den Test wiederholen, der vorher durchgefallen ist": "repeat only the test that failed before"
+"nur den Test wiederholen, der vorher durchgefallen ist": "repeat only the test that failed before",
+"Du willst weiterbauen? Im Zusatzmodul ★ Spiele gibt es Pong, eine weiche Landung mit Schwerkraft und ein Abenteuer mit eigenen Blöcken.": "Do you want to keep building? The extra module ★ Games has <a href=\"../extra/spiele-1-pong.html\">Pong</a>, a <a href=\"../extra/spiele-2-landung.html\">soft landing with gravity</a> and an <a href=\"../extra/spiele-3-abenteuer.html\">adventure with your own blocks</a>."
 }

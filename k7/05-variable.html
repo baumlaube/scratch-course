@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
-<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
+<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <script src="../assets/i18n.js?v=7bda92a8cb" data-page="k7-05-variable" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
+<script src="../assets/buehne.js?v=3118fe482a"></script>
 </head>
 <body>
 
@@ -181,6 +181,15 @@
     <h3><span class="badge ueben">Üben</span> Drei Leben</h3>
     <p>Robo hat am Anfang 3 Leben. Jedes Antippen kostet ein Leben. Sind es 0, sagt Robo zuerst „Game over“ und versteckt sich dann. Das Skript mit der Flagge ist schon fertig. Bau das zweite Skript fertig.</p>
     <div id="bleben"></div>
+    <details><summary>In Scratch: Leben als Herzen zeigen</summary>
+      <p>In vielen Spielen siehst du keine Zahl, sondern Herzen. So geht es: Eine zweite Figur zeigt die Leben mit ihrem Kostüm. Sie bekommt dieses Skript:</p>
+      <div class="script-row"><div data-script='["flag",["forever",[["costumeto",["var","Leben"]]]]]' data-small></div></div>
+      <ul>
+        <li>Mal eine Figur <strong>Herzen</strong> mit vier Kostümen. Die Reihenfolge ist wichtig: 1. Kostüm ein Herz, 2. zwei Herzen, 3. drei Herzen, 4. ein leeres Herz.</li>
+        <li>Zieh den runden Block <em>Leben</em> in das Feld von <em>wechsle zu Kostüm</em>. Ist Leben 2, zeigt Scratch das 2. Kostüm.</li>
+        <li>Ein Kostüm Nummer 0 gibt es nicht. Scratch nimmt dann das <strong>letzte</strong>. Darum steht das leere Herz ganz hinten.</li>
+      </ul>
+    </details>
     </section>
 
     <section id="ueb-4" data-tab="★ Der Rekord" data-stufe="frei">
@@ -200,13 +209,15 @@
     </ol>
     <div class="jetzt-du">
       <h4>🎬 Jetzt du: Freund und Falle</h4>
-      <p>Zwei Figuren, ein Zähler: Tippt man die eine an, gibt es einen Punkt. Tippt man die andere an, wird einer abgezogen. Die angetippte Figur springt danach an einen zufälligen Platz.</p>
+      <p class="note">Fang dafür ein neues Projekt an: <em>Datei → Neu</em>. Sonst läuft dein altes Skript mit.</p>
+      <p>Zwei Figuren, eine Variable <strong>Punkte</strong>: Tippt man die eine an, gibt es einen Punkt. Tippt man die andere an, wird einer abgezogen. Die angetippte Figur springt danach an einen zufälligen Platz.</p>
       <p class="ziel"><strong>Fertig, wenn</strong> beide Figuren dieselbe Anzeige verändern und das Spiel bei 0 anfängt.</p>
+      <p>💾 Speicher es unter dem Namen <strong>Fangspiel</strong> (<em>Datei → Auf deinem Computer speichern</em>). In den nächsten Lektionen kannst du es Stück für Stück weiterbauen.</p>
       <details><summary>Hilfe: So kann es gehen</summary><ul>
-        <li>Die Variable muss <strong>Für alle Figuren</strong> gelten. Sonst kann die zweite Figur sie nicht ändern.</li>
-        <li>Freund: <em>ändere Klicks um 1</em>. Falle: <em>ändere Klicks um -1</em>.</li>
+        <li>Die Variable <strong>Punkte</strong> muss <strong>für alle Figuren</strong> gelten. Sonst kann die zweite Figur sie nicht ändern.</li>
+        <li>Freund: <em>ändere Punkte um 1</em>. Falle: <em>ändere Punkte um -1</em>.</li>
         <li>Unter beide kommt <em>gehe zu Zufallsposition</em> (Bewegung).</li>
-        <li><em>setze Klicks auf 0</em> braucht nur eine der beiden Figuren.</li>
+        <li><em>setze Punkte auf 0</em> braucht nur eine der beiden Figuren.</li>
       </ul></details>
     </div>
   </section>
@@ -361,11 +372,13 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Freiwillig · Leben */
   B.create($("bleben"), { mode: "frei", variablen: { Leben: 3 }, start: { x: 0, y: 0, dir: 90 },
     scripts: [["!flag", ["!setvar", "Leben", 3], ["!show"]], [["!click"], ["!changevar", "Leben", -1]]],
-    palette: [["if"], ["eq", "", 0], ["var", "Leben"], ["saynow", "Game over"], ["hide"]],
+    palette: [["if"], ["eq", "", 0], ["var", "Leben"], ["say", "Game over", 1], ["hide"]],
     check(tr) {
       if (tr.anlass !== "click") return null;
       if (tr.vars.Leben < 0) return `Robo hat jetzt ${tr.vars.Leben} Leben. Bei 0 soll Schluss sein – klick auf ⚑ für ein neues Spiel.`;
-      if (tr.vars.Leben === 0) return tr.bubble === "Game over" && !tr.visible ? true : "Leben ist 0 – aber Robo sagt nicht „Game over“ oder versteckt sich nicht.";
+      if (tr.vars.Leben === 0) { const w = allOps(tr.skripte.flat(), "if")[0], ops = w ? w.body.map((n) => n.op) : [];
+        if (ops.includes("say") && ops.includes("hide") && ops.indexOf("hide") < ops.indexOf("say")) return "Robo ist schon versteckt, wenn er „Game over“ sagt. Dann sieht man die Sprechblase nicht. Tausch die Reihenfolge.";
+        return tr.says.includes("Game over") && !tr.visible ? true : "Leben ist 0 – aber Robo sagt nicht „Game over“ oder versteckt sich nicht."; }
       return null;
     },
     ok: "✔ Game over nach 3-mal Antippen. Der Vergleich <em>Leben = 0</em> fragt den Wert der Variable ab." });

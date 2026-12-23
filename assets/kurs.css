@@ -426,3 +426,11 @@ details.woerter td { text-align: start; }
 .wort-x { display: block; }
 .bl-liste td { vertical-align: middle; }
 .bl-b { display: inline-block; }
+/* Zusatzmodul Spiele: Richtungs-Kompass neben dem Text */
+.kompass-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 14px 0; }
+.kompass-zeile p { flex: 1 1 260px; margin: 0; }
+.kompass { width: 200px; height: auto; flex: none; }
+.zahlenstrahl { display: block; width: 100%; max-width: 460px; height: auto; margin: 10px 0 0; }
+.zahlenstrahl-text { margin: 0 0 14px; } .zahlenstrahl-text span { margin-right: 18px; font-weight: 700; }
+.zahlenstrahl-text span::before { content: "■ "; }
+.zahlenstrahl-text .hart::before { color: #e5484d; } .zahlenstrahl-text .sanft::before { color: #2fb344; }
