@@ -98,7 +98,7 @@
 
   <section class="card" id="lern-3" data-tab="Besetzt ist besetzt">
     <h2><span class="step-no">2</span> Besetzt ist besetzt <span class="chip">7 Minuten</span></h2>
-    <p>Das <em>falls</em> umschließt jetzt den ganzen Zug. Zieh die richtige Bedingung in die gelbe Lücke im Skript. Sie muss für X <strong>und</strong> für O passen. Teste auf der Bühne: Tipp das Spielfeld zweimal an – beim zweiten Mal darf sich nichts ändern.</p>
+    <p>Das <em>falls</em> umschließt jetzt den ganzen Zug. Zieh die richtige Bedingung in die gelbe Lücke im Skript. Sie muss auf ein leeres Feld passen – egal, ob X oder O dran ist. Teste auf der Bühne: Tipp das Spielfeld zweimal an – beim zweiten Mal darf sich nichts ändern.</p>
     <p>Klappt es? Dann probier es auf dem ganzen Brett unter der Bühne.</p>
     <div id="b2"></div>
     <div id="brett2"></div>
@@ -332,7 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
     onDone: () => { $("teil4").hidden = false; } });
   pick($("pred4b"), { right: 2, fb: $("fb4b"),
     miss: ["Die obere Reihe wäre Feld1, Feld2, Feld3.", "Die linke Spalte wäre Feld1, Feld4, Feld7."],
-    why: "Feld1, Feld5, Feld9: schräg von links oben nach rechts unten. Für alle 8 Reihen und beide Spieler wären das 16 solche Bedingungen – darum ist die Gewinnprüfung heute freiwillig: unten beim Üben." });
+    why: "Feld1, Feld5, Feld9: schräg von links oben nach rechts unten. Für alle 8 Reihen und beide Spieler wären das 16 solche Bedingungen – darum ist die Gewinnprüfung heute die Plus-Aufgabe unter der Lektion." });
 
   /* 5 · Detektiv: Züge zählen zu viel */
   const b5 = B.create($("b5"), Object.assign({ detektiv: "Schau genau hin: Was zeigt die Anzeige Züge? Die Fragen und Tipps unter dem Brett helfen dir beim Suchen.", mode: "frei", edit: false, variablen: { Spieler: "X", "Züge": 0 },
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Auf dem Feld steht ein O. Was liefert der Block?", html: sm([["kostuemnr", "name"]]), options: ["O", "3", "leer"], right: 0,
       miss: [null, "3 wäre die Kostüm-<strong>Nummer</strong>.", "Leer ist das Feld nicht mehr."],
       why: "Mit <em>Name</em> liefert der Block den Namen des Kostüms: O." },
-    { q: "Wohin gehört <em>ändere Züge um 1</em>?", options: ["in das <em>falls (Kostüm Name) = leer</em>", "darüber, vor dieses <em>falls</em>", "in das Skript mit ⚑"], right: 0,
+    { q: "Jedes Feld fragt beim Antippen: <em>falls (Kostüm Name) = leer</em>. Wohin gehört <em>ändere Züge um 1</em>?", options: ["in dieses <em>falls</em> hinein", "über dieses <em>falls</em>", "in das Skript mit ⚑"], right: 0,
       miss: [null, "Dann zählt auch Tippen auf besetzte Felder.", "Dann zählt es nur einmal beim Start."],
       why: "Gezählt wird nur ein echter Zug – also im <em>falls</em>." },
     { q: "Wie viele Züge hat ein Spiel höchstens?", options: ["9", "8", "18"], right: 0,

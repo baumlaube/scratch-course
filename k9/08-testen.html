@@ -91,7 +91,7 @@
       <button type="button" class="choice">Das Spiel eine Runde spielen und schauen, ob es geht.</button>
     </div>
     <p class="fb" id="fb1"></p>
-    <p><strong>Überleg:</strong> Welcher Testfall prüft einen <strong>Grenzfall</strong> – die Stelle, an der sich etwas ändert?</p>
+    <p><strong>Überleg:</strong> Welcher Testfall prüft einen <strong>Grenzfall</strong> – genau die Stelle, an der das Spiel von „läuft weiter“ zu „vorbei“ wechselt?</p>
     <div class="choices" id="pred1b">
       <button type="button" class="choice">gar nicht gegen eine Wand fliegen</button>
       <button type="button" class="choice">einmal gegen eine Wand fliegen</button>
@@ -102,7 +102,7 @@
 
   <section class="card" id="lern-3" data-tab="Testprotokoll">
     <h2><span class="step-no">2</span> Testprotokoll: Elifs Spiel <span class="chip">7 Minuten</span></h2>
-    <p>Elif gibt dir die neue Version ihres Spiels zum Testen. Geh die Testfälle der Reihe nach durch und trag das Ergebnis ein. Den Code musst du dafür nicht lesen.</p>
+    <p>Elif gibt dir die neue Version ihres Spiels zum Testen. Geh die Testfälle der Reihe nach durch und trag das Ergebnis in die Tabelle unter der Bühne ein. Klick <strong>vor jedem Testfall neu auf ⚑</strong>. Den Code musst du dafür nicht lesen.</p>
     <div id="b2"></div>
     <div class="tbl-scroll"><table class="plain" id="protokoll">
       <tr><th>Nr.</th><th>Ich tue …</th><th>Erwartet</th><th>Ergebnis</th></tr>
@@ -135,7 +135,7 @@
 
   <section class="card" id="lern-5" data-tab="Reparieren">
     <h2><span class="step-no">4</span> Reparieren nach Bericht 🔍 <span class="chip">5 Minuten</span></h2>
-    <p>Jetzt bist du Elif. Du hast nur den Fehlerbericht aus dem Schritt „Der Fehlerbericht“. Finde die zuständige Teilmethode, ändere genau eine Zahl und teste T4 noch einmal.</p>
+    <p>Jetzt bist du Elif. Du hast nur den Fehlerbericht aus dem Schritt „Der Fehlerbericht“. Finde die zuständige Teilmethode, ändere genau eine Zahl und teste T4 noch einmal. Die anderen Testfälle müssen weiter stimmen.</p>
     <div id="b4"></div>
     <div id="hints4"></div>
   </section>
@@ -144,7 +144,7 @@
     <h2><span class="step-no">5</span> In Scratch: Partnertest <span class="chip">8 Minuten</span></h2>
     <ol class="howto">
       <li>Öffne dein Spiel in Scratch. Tausch den Platz mit deinem Partner.</li>
-      <li>Teste sein Spiel mit T1 bis T6 aus dem Schritt „Testprotokoll: Elifs Spiel“. Spiel ehrlich so, wie es im Testfall steht.</li>
+      <li>Teste sein Spiel mit T1 bis T6 aus dem Schritt „Testprotokoll: Elifs Spiel“. Klick vor jedem Testfall neu auf ⚑ und spiel genau so, wie es dort steht.</li>
       <li>Für jeden durchgefallenen Test: Schreib einen Fehlerbericht auf einen Zettel – Testfall, erwartet, tatsächlich.</li>
       <li>Zurück an deinen Platz. Lies die Berichte, repariere, und teste danach <strong>alle</strong> Testfälle noch einmal. Speichern.</li>
     </ol>
@@ -155,11 +155,11 @@
 
   <section class="card" id="lern-7" data-tab="Rückblick und Regressionstest">
     <h2><span class="step-no">6</span> Rückblick und Regressionstest <span class="chip">3 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Reparieren nach Bericht“ wusstest du schnell, wo du suchen musst. Was hat dir geholfen?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Reparieren nach Bericht“ hattest du nur den Bericht zu T4. Wie kommt man damit am schnellsten zur richtigen Stelle?</p>
     <div class="choices" id="r1">
-      <button type="button" class="choice">Der Bericht nannte T4 – und für Wände und Energie ist genau eine Teilmethode zuständig.</button>
-      <button type="button" class="choice">Ich habe alle Blöcke von oben nach unten gelesen.</button>
-      <button type="button" class="choice">Glück.</button>
+      <button type="button" class="choice">T4 handelt von Wand und „Game over“ – also zuerst in <em>prüfe Wände</em> nachsehen.</button>
+      <button type="button" class="choice">Alle Blöcke im ganzen Spiel von oben nach unten lesen.</button>
+      <button type="button" class="choice">Irgendeine Zahl ändern und schauen, was passiert.</button>
     </div>
     <p class="fb" id="fbr1"></p>
     <p><strong>Neu – der Regressionstest:</strong> Elif hat <em>prüfe Wände</em> repariert. Welche Tests macht sie jetzt?</p>
@@ -198,8 +198,8 @@
     <ol class="howto">
       <li>Rechtsklick auf die Drohne → <em>duplizieren</em>. Die Kopie heißt <em>Drohne2</em> und hat alle eigenen Blöcke mit.</li>
       <li>In <em>steuere Drohne</em> von Drohne2: statt der Pfeiltasten <em>w</em>, <em>a</em>, <em>s</em>, <em>d</em> wählen.</li>
-      <li>Gib Drohne2 eine andere Farbe (Kostüme bearbeiten) und einen anderen Start, z. B. x: -200 y: -100.</li>
-      <li>Die Zellen sollen auf beide reagieren: <em>warte bis &lt;&lt;wird Drohne berührt?&gt; oder &lt;wird Drohne2 berührt?&gt;&gt;</em>.</li>
+      <li>Gib Drohne2 eine andere Farbe (Kostüme bearbeiten) und einen anderen Start, z. B. x: -200 y: -100. Der Start steht an zwei Stellen: in <em>starte Spiel</em> und in <em>prüfe Wände</em>.</li>
+      <li>Die Zellen sollen auf beide reagieren: Nimm den Block <em>( ) oder ( )</em> aus <em>Operatoren</em>, setz links <em>wird Drohne berührt?</em> und rechts <em>wird Drohne2 berührt?</em> ein und zieh ihn in <em>warte bis</em>.</li>
     </ol>
     <p><strong>Überleg:</strong> Jede Drohne soll ihre <strong>eigene</strong> Energie haben. Wie legst du <em>Energie</em> an?</p>
     <div class="choices" id="predP">
@@ -212,12 +212,12 @@
 
     <section id="ueb-3" data-tab="★ Eigene Idee" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Deine eigene Idee</h3>
-    <p>Jede neue Idee ist eine neue Teilmethode – und ein neuer Aufruf in der Spielschleife. Ein paar Vorschläge:</p>
+    <p>Überleg bei jeder Idee zuerst, wo sie hingehört: in eine neue Teilmethode mit eigenem Aufruf, in eine Teilmethode, die es schon gibt, oder in eine neue Figur. Ein paar Vorschläge:</p>
     <div class="tbl-scroll"><table class="plain">
-      <tr><th>Idee</th><th>Neue Teilmethode</th><th>Was darin passiert</th></tr>
-      <tr><td>Zeitlimit</td><td><em>prüfe Zeit</em></td><td>Variable <em>Zeit</em> zählt herunter; bei 0 „Zeit um“, <em>stoppe alles</em>. Startwert in <em>starte Spiel</em>!</td></tr>
-      <tr><td>Zweites Level</td><td><em>nächstes Level</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, Zellen wieder zeigen, zurück zum Start.</td></tr>
-      <tr><td>Bewegliche Wand</td><td>(eigene Figur)</td><td>Ein lila Felsen als Figur, der mit <em>gleite</em> auf und ab fährt – <em>prüfe Wände</em> merkt ihn von selbst.</td></tr>
+      <tr><th>Idee</th><th>Wohin?</th><th>Was darin passiert</th></tr>
+      <tr><td>Zeitlimit</td><td>neu: <em>prüfe Zeit</em>, Aufruf in der Spielschleife</td><td>Variable <em>Zeit</em> zählt herunter; bei 0 „Zeit um“, <em>stoppe alles</em>. Startwert in <em>starte Spiel</em>!</td></tr>
+      <tr><td>Zweites Level</td><td>neu: <em>nächstes Level</em>, Aufruf in <em>prüfe Ziel</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, Zellen wieder zeigen, zurück zum Start.</td></tr>
+      <tr><td>Bewegliche Wand</td><td>neue Figur</td><td>Ein lila Felsen als Figur, der mit <em>gleite</em> auf und ab fährt – <em>prüfe Wände</em> merkt ihn von selbst.</td></tr>
       <tr><td>Treffer-Ton</td><td>in <em>prüfe Wände</em></td><td><em>spiele Klang</em> nach der Berührung.</td></tr>
     </table></div>
     <p>Bau eine Idee, schreib zwei Testfälle dafür und lass sie von jemandem testen.</p>
@@ -273,11 +273,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Warum wartet die Zelle mit <em>warte bis</em> statt mit <em>falls</em>?", options: ["<em>falls</em> fragt nur einmal, direkt nach dem Start.", "<em>warte bis</em> zählt doppelt.", "Es ist egal."], right: 0,
+    { q: "Eine Zelle soll zählen, sobald die Drohne sie berührt. Warum nimmt man <em>warte bis</em> und nicht <em>falls</em>?", options: ["<em>falls</em> fragt nur einmal, direkt nach dem Start.", "<em>warte bis</em> zählt doppelt.", "Es ist egal."], right: 0,
       miss: [null, "Gezählt wird genau einmal – danach versteckt sich die Zelle.", "Mit <em>falls</em> würde nie gezählt."],
       why: "<em>warte bis</em> hält das Skript an, bis die Drohne wirklich kommt." },
-    { q: "Warum ist <em>Zellen</em> eine Variable <strong>für alle Figuren</strong>?", options: ["Die Zellen schreiben hinein, die Drohne liest daraus.", "Weil es drei Zellen gibt.", "Damit sie schneller zählt."], right: 0,
-      miss: [null, "Gerade weil es drei sind, braucht es <strong>eine</strong> gemeinsame Variable – nicht drei.", "Mit Tempo hat das nichts zu tun."],
+    { q: "Warum ist <em>Zellen</em> eine Variable <strong>für alle Figuren</strong>?", options: ["Die Zellen schreiben hinein, die Drohne liest daraus.", "Damit man den Wert auf der Bühne sehen kann.", "Damit sie schneller zählt."], right: 0,
+      miss: [null, "Anzeigen kann man auch eine Variable, die nur für eine Figur gilt.", "Mit Tempo hat das nichts zu tun."],
       why: "Zwei verschiedene Figuren benutzen sie – also für alle Figuren." },
   ]);
 
@@ -333,7 +333,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 6 · Rückblick und Regressionstest */
   pick($("r1"), { right: 0, fb: $("fbr1"),
-    miss: [null, "Das hättest du gar nicht gebraucht – der Bericht zeigte schon die Richtung.", "Kein Glück: Testfall und Teilmethoden passen zusammen."],
+    miss: [null, "Das dauert viel länger – der Bericht zeigt schon die Richtung.", "So machst du leicht etwas anderes kaputt. Der Bericht sagt dir, wo du suchen kannst."],
     why: "Ein guter Fehlerbericht und klare Teilmethoden gehören zusammen: Der Testfall sagt, <strong>was</strong> nicht stimmt, die zuständige Teilmethode, <strong>wo</strong> man sucht." });
   pick($("predR"), { right: 1, fb: $("fbR"),
     miss: ["Und wenn die Reparatur etwas anderes kaputt gemacht hat? Im Schritt „Reparieren nach Bericht“ hätte „Energie 4 am Start“ T4 gerettet – und T1 zerstört.", null, "Gerade kleine Änderungen machen oft unbemerkt etwas anderes kaputt."],
@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Was gehört in einen Fehlerbericht?", options: ["Testfall, erwartetes und tatsächliches Ergebnis", "nur „geht nicht“", "wie man den Fehler reparieren soll"], right: 0,
       miss: [null, "Damit weiß niemand, was genau schiefgeht.", "Eine Vermutung kann falsch sein – berichte, was du beobachtet hast."],
       why: "Was du getan hast, was hätte passieren sollen, was passiert ist." },
-    { q: "T5 fällt durch: Mit 2 Zellen kommt „Geschafft!“. Welche Teilmethode öffnest du?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>starte Spiel</em>"], right: 0,
+    { q: "T5 fällt durch: Mit 2 Zellen kommt „Geschafft!“. Welche Teilmethode schaust du dir zuerst an?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>starte Spiel</em>"], right: 0,
       miss: [null, "<em>prüfe Wände</em> kümmert sich um Lila und Energie.", "Möglich, wenn <em>Zellen</em> falsch startet – aber zuständig für „Geschafft!“ ist das Tor."],
       why: "Tor und Zellen-Frage stehen in <em>prüfe Ziel</em> – dort zuerst suchen." },
     { q: "Du hast <em>prüfe Ziel</em> repariert. Welche Tests machst du?", options: ["alle Testfälle noch einmal", "nur T5", "keinen"], right: 0,

@@ -86,7 +86,7 @@
     <h2><span class="step-no">1</span> Die Zelle zählt <span class="chip">4 Minuten</span></h2>
     <p>Jede Energiezelle ist eine eigene Figur mit diesem Skript:</p>
     <div id="zelle1"></div>
-    <p><strong>Überleg:</strong> Die Zelle ändert <em>Zellen</em>. Die Drohne fragt in <em>prüfe Ziel</em> nach <em>Zellen</em>. Wie muss die Variable angelegt sein?</p>
+    <p><strong>Überleg:</strong> Die Zelle ändert <em>Zellen</em>. Die Drohne fragt später in ihrer Teilmethode <em>prüfe Ziel</em>, wie groß <em>Zellen</em> ist. Wie muss die Variable angelegt sein?</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice">Nur für diese Figur – bei der Zelle.</button>
       <button type="button" class="choice">Egal, Scratch findet sie schon.</button>
@@ -104,7 +104,7 @@
 
   <section class="card" id="lern-3" data-tab="Das Tor">
     <h2><span class="step-no">2</span> Das Tor <span class="chip">7 Minuten</span></h2>
-    <p>Jetzt füllst du <em>prüfe Ziel</em>. Am Tor gibt es zwei Fälle: Mit 3 Zellen ist das Spiel gewonnen. Mit weniger wird die Drohne zurückgeschoben und bekommt einen Hinweis. Bau alle Blöcke ein. Dann sammle die drei Zellen und flieg ins Tor.</p>
+    <p>Jetzt füllst du die Definition von <em>prüfe Ziel</em> (ganz unten im Skript). Am Tor gibt es zwei Fälle: Mit 3 Zellen ist das Spiel gewonnen. Mit weniger wird die Drohne zurückgeschoben und bekommt einen Hinweis. Bau alle Blöcke ein. Dann sammle die drei Zellen und flieg ins Tor.</p>
     <div id="b2"></div>
   </section>
 
@@ -115,7 +115,7 @@
       <li><em>Neue Variable</em> „Zellen“, <strong>Für alle Figuren</strong>. In <em>starte Spiel</em>: <em>setze Zellen auf 0</em> ergänzen.</li>
       <li>Neue Figur: <em>Figur wählen</em> → Pinsel <em>Malen</em>. Zeichne eine kleine Energiezelle, etwa halb so groß wie die Drohne. Nimm Gelb oder Orange – <strong>kein Lila und kein Grün</strong>, sonst hält das Spiel die Zelle für Wand oder Tor. Nenn die Figur „Zelle“.</li>
       <li>Bau bei der Zelle das Skript aus dem Schritt „Die Zelle zählt“. In <em>wird ( ) berührt?</em> wählst du <em>Drohne</em>.</li>
-      <li>Rechtsklick auf die Zelle → <em>duplizieren</em>, zweimal. Schieb die drei Zellen in verschiedene Lücken deiner Höhle.</li>
+      <li>Rechtsklick auf die Zelle in der <strong>Figurenliste</strong> unter der Bühne → <em>duplizieren</em>, zweimal (am iPad: lange drücken). Schieb die drei Zellen in verschiedene Lücken deiner Höhle.</li>
       <li>Bei der Drohne: <em>prüfe Ziel</em> füllen wie im Schritt „Das Tor“. Grün mit der Pipette aus dem Tor holen.</li>
       <li>Test: alle Zellen sammeln, ins Tor – „Geschafft!“. Dann speichern.</li>
     </ol>
@@ -125,7 +125,7 @@
 
   <section class="card" id="lern-5" data-tab="Detektiv">
     <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die zweite Runde <span class="chip">6 Minuten</span></h2>
-    <p>Elif ist stolz: Ihr Spiel läuft. Beim ersten Mal stimmt alles. Ihr Bruder spielt danach – und meldet etwas Seltsames.</p>
+    <p>Elif ist stolz: Ihr Spiel läuft. Beim ersten Mal stimmt alles. Ihr Bruder spielt danach – und meldet etwas Seltsames. Finde den Fehler und repariere ihn.</p>
     <div id="b4"></div>
     <ol class="howto">
       <li>Gewinn einmal richtig: drei Zellen, dann ins Tor.</li>
@@ -137,11 +137,11 @@
 
   <section class="card" id="lern-6" data-tab="Rückblick und Struktogramm">
     <h2><span class="step-no">5</span> Rückblick und Struktogramm <span class="chip">3 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Das Tor“ steht die Frage „Zellen = 3?“ <strong>innerhalb</strong> von „Tor berührt?“. Was wäre, wenn sie außerhalb stünde?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Das Tor“ fragt <em>prüfe Ziel</em> erst „Tor berührt?“ und darin „Zellen = 3?“. Jonas lässt die Frage nach dem Tor weg und baut nur: <em>falls Zellen = 3</em>, dann „Geschafft!“ und <em>stoppe alles</em>. Was passiert?</p>
     <div class="choices" id="r1">
-      <button type="button" class="choice">Nichts – es käme dasselbe heraus.</button>
-      <button type="button" class="choice">Das Spiel wäre gewonnen, sobald die dritte Zelle da ist – egal, wo die Drohne ist.</button>
-      <button type="button" class="choice">Man könnte nie gewinnen.</button>
+      <button type="button" class="choice">Das Spiel läuft genau wie vorher.</button>
+      <button type="button" class="choice">Das Spiel ist gewonnen, sobald die dritte Zelle eingesammelt ist – egal, wo die Drohne ist.</button>
+      <button type="button" class="choice">Man kann nie gewinnen.</button>
     </div>
     <p class="fb" id="fbr1"></p>
     <p><strong>Rückblick:</strong> Im Schritt „Fehlerdetektiv: Die zweite Runde“ stand <em>Zellen</em> beim zweiten Spiel noch auf 3. Welche Regel nimmst du für dein eigenes Spiel mit?</p>
@@ -157,7 +157,7 @@
     <div class="choices" id="predS">
       <button type="button" class="choice">Nacheinander: Erst läuft das Skript der Zelle, dann das der Drohne.</button>
       <button type="button" class="choice">Die Drohne ruft das Skript der Zelle auf.</button>
-      <button type="button" class="choice">Gleichzeitig: Beide Skripte laufen nebeneinander und verständigen sich nur über die Variable <em>Zellen</em>.</button>
+      <button type="button" class="choice">Gleichzeitig: Beide Skripte laufen nebeneinander. Die Zelle zählt in <em>Zellen</em> hoch, die Drohne liest den Wert.</button>
     </div>
     <p class="fb" id="fbS"></p>
   </section>
@@ -174,7 +174,7 @@
 
     <section id="ueb-1" data-tab="Pflicht · Stand nach 9.7" data-stufe="pflicht">
     <h3><span class="badge basis">Pflicht</span> Dein Spiel nach dieser Stunde</h3>
-    <p>Zu den Testfällen von letzter Stunde kommen diese dazu:</p>
+    <p>Teste dein Spiel. Zu den Testfällen von letzter Stunde kommen diese dazu:</p>
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Ich tue …</th><th>Erwartet</th></tr>
       <tr><td>⚑ klicken</td><td>Zellen 0, alle drei Zellen sichtbar</td></tr>
@@ -191,19 +191,19 @@
     <h3><span class="badge plus">Plus</span> Ein eigener Block: <em>zurück zum Start</em> <span class="chip">für Schnelle</span></h3>
     <p>Der Startpunkt (x: -200, y: 0) steht an zwei Stellen: in <em>starte Spiel</em> und in <em>prüfe Wände</em>. Soll die Drohne woanders starten, musst du an beide denken – und eine vergisst man leicht. Mach daraus einen eigenen Block:</p>
     <ul>
-      <li>Zieh ein <em>gehe zu x: -200 y: 0</em> in die leere Definition <em>zurück zum Start</em>.</li>
-      <li>Ersetze das andere <em>gehe zu</em> durch einen Aufruf <em>zurück zum Start</em> (alten Block zurück in die Palette ziehen = löschen).</li>
-      <li>Auch in <em>starte Spiel</em> kommt der Aufruf hin. Dann teste: Start und eine Wand.</li>
+      <li>Zieh <em>gehe zu x: -200 y: 0</em> aus <em>starte Spiel</em> in die leere Definition <em>zurück zum Start</em>.</li>
+      <li>In <em>starte Spiel</em> fehlt der Block jetzt. Setz dort den Aufruf <em>zurück zum Start</em> ein.</li>
+      <li>Ersetze auch in <em>prüfe Wände</em> das <em>gehe zu</em> durch den Aufruf (alten Block zurück in die Palette ziehen = löschen). Dann teste: Start und eine Wand.</li>
     </ul>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Zufällige Zellen" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Jedes Spiel anders</h3>
-    <p>Jonas will, dass die Zellen bei jedem Start woanders liegen: <em>gehe zu (Zufallsposition)</em> im Skript der Zelle. <strong>Überleg:</strong> Was kann dabei schiefgehen?</p>
+    <p>Jonas will, dass die Zellen bei jedem Start woanders liegen: <em>gehe zu (Zufallsposition)</em> im Skript der Zelle. <strong>Überleg:</strong> Welches Problem kann dabei entstehen?</p>
     <div class="choices" id="predZ">
       <button type="button" class="choice">Nichts – Zufall ist immer fair.</button>
-      <button type="button" class="choice">Die Zellen verschwinden.</button>
+      <button type="button" class="choice">Jede Zelle zählt doppelt.</button>
       <button type="button" class="choice">Eine Zelle landet in einer Wand – dann kann man sie nicht holen, ohne Energie zu verlieren.</button>
     </div>
     <p class="fb" id="fbZ"></p>
@@ -290,7 +290,7 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       const { tor, ie } = torAuswertung(tr);
       if (!ie) return null;
-      if (tor && !tor.body.includes(ie)) return "Die Frage nach den Zellen steht außerhalb von „Tor berührt?“. Dann ist das Spiel gewonnen, sobald die dritte Zelle da ist – mitten in der Höhle.";
+      if (tor && !tor.body.includes(ie)) return "Die Frage nach den Zellen steht außerhalb von „Tor berührt?“. Dann fragt das Spiel überall in der Höhle danach, nicht nur am Tor.";
       const ja = ie.body || [], nein = ie.body2 || [];
       if (sagt(nein, "Geschafft!") || sagt(ja, "Erst alle Zellen einsammeln.")) return "Die Zweige sind vertauscht: Wenn <em>Zellen = 3</em> wahr ist, kommt „Geschafft!“.";
       if (nein.some((n) => n.op === "stop")) return "<em>stoppe alles</em> steht im Nein-Zweig – dann endet das Spiel auch ohne alle Zellen.";
@@ -364,9 +364,9 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Dann verschwindet die Zelle, aber sie wird nicht gezählt.", "Dann bleibt die Zelle sichtbar – und man weiß nicht, dass sie eingesammelt ist.", "Dann ist das ganze Spiel aus."],
       why: "Zählen und verschwinden: Die Zelle ist eingesammelt." },
     { q: "Warum muss <em>Zellen</em> „für alle Figuren“ sein?",
-      options: ["Alle Zellen zählen in dieselbe Variable, und das Tor liest sie.", "Sonst kann man sie nicht anzeigen.", "Sonst gibt es einen Fehler beim Start.", "Das ist egal."], right: 0,
+      options: ["Alle Zellen zählen in dieselbe Variable, und die Drohne liest sie am Tor.", "Sonst kann man sie nicht anzeigen.", "Sonst gibt es einen Fehler beim Start.", "Das ist egal."], right: 0,
       miss: [null, "Anzeigen kann man beides.", "Scratch meldet keinen Fehler – es zählt nur falsch.", "Nicht egal: Sonst hätte jede Zelle ihren eigenen Zähler."],
-      why: "Nur eine gemeinsame Variable sammelt alle drei Zellen – und das Tor sieht das Ergebnis." },
+      why: "Nur eine gemeinsame Variable sammelt alle drei Zellen – und die Drohne sieht das Ergebnis." },
     { q: "Drohne und Zellen haben je ein Skript mit ⚑. Wie laufen sie?",
       options: ["gleichzeitig", "erst die Drohne, dann die Zellen", "nur das erste Skript", "erst die Zellen, dann die Drohne"], right: 0,
       miss: [null, "Sie warten nicht aufeinander.", "Jedes Skript mit Flagge startet.", "Sie warten nicht aufeinander."],
@@ -394,7 +394,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Freiwillig · Zufällige Zellen */
   pick($("predZ"), { right: 2, fb: $("fbZ"),
-    miss: ["Zufall weiß nichts von deiner Höhle.", "Die Zellen werden nur woanders hingesetzt – sichtbar bleiben sie."],
+    miss: ["Zufall weiß nichts von deiner Höhle.", "Das Zählen bleibt gleich: berühren, 1 dazu, verstecken."],
     why: "Lösung in Scratch: nach <em>gehe zu (Zufallsposition)</em> so lange neu würfeln, wie die Zelle Lila berührt – <em>wiederhole bis &lt;nicht &lt;wird Farbe lila berührt?&gt;&gt;</em>, darin wieder <em>gehe zu (Zufallsposition)</em>. Probier es aus!" });
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */

@@ -118,14 +118,14 @@
 
     <section class="station" id="st-eva" data-tab="A · Eingabe und Rechnen" data-stufe="pflicht">
     <h3>Eine Kassen-App <span class="chip">4 Minuten</span></h3>
-    <p>Die App fragt nach zwei Preisen und zeigt die Summe. Bring die Blöcke in die richtige Reihenfolge. Zum Testen tippst du unter der Bühne die Preise an.</p>
+    <p>Die App fragt nach zwei Preisen und zeigt die Summe. Bring die Blöcke in die richtige Reihenfolge. Zum Testen klickst du auf ⚑ Start – dann erscheinen unter der Bühne Preise zum Antippen. Mit 4 und 6 muss „Gesamt: 10“ herauskommen.</p>
     <div id="bA"></div>
     <p class="note">Nachlesen: <a href="../k8/02-eva.html">Klasse 8 · Lektion 2: Robo fragt, du antwortest</a> und <a href="../k8/03-wertzuweisung.html">Lektion 3: Wertzuweisung</a></p>
   </section>
 
     <section class="station" id="st-vergleich" data-tab="B · Vergleich" data-stufe="pflicht">
     <h3>Freigegeben ab 16 <span class="chip">4 Minuten</span></h3>
-    <p>Ein Spiel ist <strong>ab 16</strong> freigegeben. Trag die richtige Zahl ein. Teste danach alle drei Fälle: 15, 16 und 17.</p>
+    <p>Ein Spiel ist <strong>ab 16</strong> freigegeben. Trag die richtige Zahl ein. Teste danach alle drei Fälle: 15, 16 und 17. Die Tabelle unter der Bühne füllt sich dabei von selbst.</p>
     <div id="bB"></div>
     <div class="tbl-scroll"><table class="plain tt" id="ttB"></table></div>
     <p class="note">Nachlesen: <a href="../k8/04-vergleich.html">Klasse 8 · Lektion 4: Größer, kleiner, gleich</a></p>
@@ -133,7 +133,7 @@
 
     <section class="station" id="st-farbe" data-tab="C · Farbe erkennen" data-stufe="pflicht">
     <h3>Fehlerdetektiv: Die Drohne fliegt durch die Wand <span class="chip">4 Minuten</span></h3>
-    <p>Die Drohne soll vor der lila Wand anhalten. Klick auf ⚑ Start: Sie fliegt einfach durch.</p>
+    <p>Die Drohne soll anhalten, sobald sie die lila Wand berührt. Klick auf ⚑ Start: Sie fliegt einfach durch. Finde den Fehler im Skript und repariere ihn.</p>
     <div id="bC"></div>
     <div id="hintsC"></div>
     <p class="note">Nachlesen: <a href="../k8/06-kulisse.html">Klasse 8 · Lektion 6: Die Kulisse als Spielfeld</a></p>
@@ -148,7 +148,7 @@
 
     <section id="ueb-5" data-tab="Plus · Code-Sperre" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Code-Sperre mit drei Versuchen <span class="chip">für Schnelle</span></h3>
-    <p>Wie beim Handy: Wer den richtigen Code <strong>2580</strong> eingibt, sieht „Entsperrt“. Nach <strong>drei</strong> falschen Versuchen kommt „Gesperrt“ und es geht nicht weiter. Bau das Skript.</p>
+    <p>Wie beim Handy: Wer den richtigen Code <strong>2580</strong> eingibt, sieht „Entsperrt“. Nach <strong>drei</strong> falschen Versuchen kommt „Gesperrt“ und es geht nicht weiter. Bau das Skript. <em>Versuche</em> zählt jede Eingabe mit. Der Block <em>( ) oder ( )</em> ist wahr, wenn mindestens eine der beiden Bedingungen stimmt.</p>
     <div id="bplus"></div>
   </section>
 
@@ -239,7 +239,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["25", "15", "2"], right: 0,
       miss: [null, "Die Zeile in der Mitte verdoppelt: Punkte · 2 = 20.", "<em>setze</em> rechnet erst rechts: 10 · 2 – und speichert dann das Ergebnis."],
       why: "10, dann 10 · 2 = 20, dann 20 + 5 = 25." },
-    { thema: "Wertzuweisung", q: "Die App soll zwei Preise addieren. Zieh den richtigen Block an beide gelben Stellen. Teste mit 4 und 6.",
+    { thema: "Wertzuweisung", q: "Die App soll zwei Preise addieren. Unter jeder Frage fehlt ein Block. Zieh ihn dorthin, unter „Preis 1?“ und unter „Preis 2?“. Teste mit 4 und 6.",
       buehne: { mode: "frei", ...DR, variablen: { Summe: 0 }, antwortKnoepfe: ["4", "6"], start: S0,
         script: ["!flag", ["!setvar", "Summe", 0], ["!ask", "Preis 1?"], ["!ask", "Preis 2?"], ["!say", ["!join", "Summe: ", ["!var", "Summe"]], 2]],
         palette: [["changevar", "Summe", ["answer"]], ["setvar", "Summe", ["answer"]]],
@@ -253,7 +253,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Zu jung", "Freigegeben", "nichts"], right: 0,
       miss: [null, "Rechne genau: Ist 16 &gt; 16? Nein, beide sind gleich groß.", "<em>falls … sonst</em> zeigt immer eins von beiden."],
       why: "16 &gt; 16 ist falsch – Jonas landet im sonst-Teil. Ein Fehler genau an der Grenze." },
-    { thema: "Vergleich", q: "Welche Eingaben solltest du bei „ab 16“ unbedingt testen?",
+    { thema: "Vergleich", q: "Welche Eingaben prüfen die Grenze „ab 16“ am besten?",
       options: ["15, 16 und 17", "10, 20 und 30", "nur 16"], right: 0,
       miss: [null, "Diese Werte liegen weit weg von der Grenze. Ein Fehler bei 16 fällt so nicht auf.", "Ein Test reicht nicht: Auch knapp darunter und darüber muss es stimmen."],
       why: "Grenze, eins darunter, eins darüber – dort stecken die Fehler." },

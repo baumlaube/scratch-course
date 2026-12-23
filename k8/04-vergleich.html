@@ -148,7 +148,7 @@
     <ol class="howto">
       <li>In welchen Zeilen passen <strong>erwartet</strong> und <strong>tatsächlich</strong> nicht zusammen?</li>
       <li>Bei 30: Läuft der Teil unter <em>dann</em> oder der unter <em>sonst</em>? Schau mit 👣 zu.</li>
-      <li>Was ist falsch? Repariere das Skript und teste alle drei Zahlen noch einmal.</li>
+      <li>Was ist falsch? Repariere das Skript: Zieh Blöcke um oder ändere das Zeichen. Teste dann alle drei Zahlen noch einmal.</li>
     </ol>
     <div id="hints5"></div>
   </section>
@@ -189,8 +189,8 @@
 
     <section id="ueb-3" data-tab="★ Kann man Wörter vergleichen?" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Kann man Wörter vergleichen?</h3>
-    <p>Robo kann auch das Ergebnis eines Vergleichs sagen. Für wahr sagt Scratch <strong>true</strong>, für falsch <strong>false</strong>. <strong>Überleg:</strong> Was sagt Robo hier? <span data-script='[["say",["lt","Apfel","Banane"],2]]' data-small class="sb-inline"></span></p>
-    <div class="choices" id="predExp"><button type="button" class="choice">false</button><button type="button" class="choice">true</button><button type="button" class="choice">Das geht nicht.</button></div>
+    <p>Robo kann auch das Ergebnis eines Vergleichs sagen. Für wahr sagt Scratch <strong>true</strong>, für falsch <strong>false</strong>. Bei Wörtern vergleicht Scratch, was im Alphabet zuerst kommt: Das frühere Wort ist „kleiner“. <strong>Überleg:</strong> Was sagt Robo hier? <span data-script='[["say",["lt","Apfel","Banane"],2]]' data-small class="sb-inline"></span></p>
+    <div class="choices" id="predExp"><button type="button" class="choice">false</button><button type="button" class="choice">true</button><button type="button" class="choice">nichts</button></div>
     <p class="fb" id="fbExp"></p>
     <div id="bexp"></div>
     </section>
@@ -273,7 +273,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "<em>Punkte</em> ist 6. Welchen Wert hat <em>Punkte</em> danach?", html: sm([["setvar", "Punkte", ["mul", ["var", "Punkte"], 2]]]), options: ["12", "2", "62"], right: 0,
       miss: [null, "Gesetzt wird nicht auf 2, sondern auf <em>Punkte · 2</em>.", "Das Mal-Zeichen rechnet – es hängt nichts an."],
       why: "Erst rechnen mit dem alten Wert: 6 · 2 = 12. Dann speichern." },
-    { q: "Welcher Block passt in das Feld von <em>falls</em>?", options: [sm([["touch", "rand"]]), sm([["answer"]]), sm([["say", "Hallo!", 2]])], right: 0,
+    { q: "Welcher Block passt in das <strong>sechseckige</strong> Feld von <em>falls</em>?", options: [sm([["touch", "rand"]]), sm([["answer"]]), sm([["say", "Hallo!", 2]])], right: 0,
       miss: [null, "<em>Antwort</em> ist rund – sie liefert einen Wert, aber kein wahr oder falsch.", "<em>sage</em> ist ein Befehl, keine Frage."],
       why: "In <em>falls</em> passt nur ein Sechseck: Es liefert wahr oder falsch." },
   ]);

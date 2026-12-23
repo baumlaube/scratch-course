@@ -105,7 +105,7 @@
 
   <section class="card" id="lern-4" data-tab="Game over">
     <h2><span class="step-no">3</span> Game over <span class="chip">5 Minuten</span></h2>
-    <p>Bei 0 Energie soll das Spiel enden. Der Block dafür ist fertig – aber wohin gehört er? Zieh ihn an die richtige Stelle in <em>prüfe Wände</em> und spiel, bis „Game over“ kommt.</p>
+    <p>Bei 0 Energie soll das Spiel enden. Der Block dafür ist fertig – aber wohin gehört er? Überleg, wann die Energie 0 wird, und zieh ihn in <em>prüfe Wände</em> an eine passende Stelle. Dann spiel, bis „Game over“ kommt.</p>
     <div id="b3"></div>
   </section>
 
@@ -124,26 +124,26 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Das Tor tut weh <span class="chip">5 Minuten</span></h2>
-    <p>Kai hat die Teilmethoden genauso gebaut wie du. Trotzdem stimmt bei ihm etwas nicht. Spiel sein Spiel und beobachte.</p>
+    <p>Kai hat sein Spiel nachgebaut, aber etwas stimmt nicht. Spiel es und beobachte. Dann repariere es. (<em>prüfe Ziel</em> ist bei Kai schon fertig – das baust du nächste Stunde.)</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Flieg gegen eine Wand. Was passiert mit der Energie?</li>
       <li>Flieg ins grüne Tor. Was passiert jetzt mit der Energie?</li>
-      <li>Welche Teilmethode ist zuständig – und nach welcher Farbe fragt sie? Repariere sie und teste noch einmal.</li>
+      <li>Welche Teilmethode zieht Energie ab – und nach welcher Farbe fragt sie? Repariere sie und teste noch einmal. Am Tor darf die Drohne danach zurückgeschoben werden, aber keine Energie verlieren.</li>
     </ol>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="Rückblick und Testfälle">
     <h2><span class="step-no">6</span> Rückblick und Testfälle <span class="chip">3 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Game over“ gehört das Game-over-<em>falls</em> <strong>hinter</strong> <em>ändere Energie um -1</em>. Warum?</p>
+    <p><strong>Rückblick:</strong> Bei einer Berührung wird erst 1 Energie abgezogen, direkt danach kommt die Frage „Energie = 0?“. Was wäre, wenn diese beiden vertauscht wären?</p>
     <div class="choices" id="r1">
-      <button type="button" class="choice">Erst abziehen, dann prüfen – sonst wird die 0 erst bei der nächsten Berührung bemerkt.</button>
-      <button type="button" class="choice">Scratch führt Blöcke von unten nach oben aus.</button>
-      <button type="button" class="choice">Die Reihenfolge ist egal, Hauptsache, es steht in <em>prüfe Wände</em>.</button>
+      <button type="button" class="choice">„Game over“ käme erst bei der vierten Berührung.</button>
+      <button type="button" class="choice">„Game over“ käme schon bei der zweiten Berührung.</button>
+      <button type="button" class="choice">Nichts – die Reihenfolge ist egal.</button>
     </div>
     <p class="fb" id="fbr1"></p>
-    <p><strong>Rückblick:</strong> Im Schritt „Startwerte“ kam ohne Startwert nie „Game over“, egal wie oft du gegen die Wand geflogen bist. Warum?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Startwerte“ stand die Energie noch auf 0. Lässt man <em>starte Spiel</em> leer, kommt nie „Game over“ – egal, wie oft man gegen die Wand fliegt. Warum?</p>
     <div class="choices" id="r2">
       <button type="button" class="choice">Weil die Wand nur einmal zählt.</button>
       <button type="button" class="choice">Die Energie fing bei 0 an und fiel auf -1, -2 … – die Frage „Energie = 0?“ traf nie zu.</button>
@@ -156,7 +156,7 @@
       <tr><td>einmal gegen eine Wand fliegen</td><td>Energie 2, Drohne am Start</td></tr>
       <tr><td>dreimal gegen eine Wand fliegen</td><td>beim dritten Mal „Game over“, alles stoppt</td></tr>
     </table></div>
-    <p>Mit seinem Fehler aus dem Schritt „Fehlerdetektiv: Das Tor tut weh“ wären beide Tests durchgefallen. Aber angenommen, er hätte nur das Tor falsch gemalt – in Lila. Welcher Testfall fehlt in der Liste, damit auch das auffällt?</p>
+    <p>Ein anderer Fehler: Lena hat <em>prüfe Wände</em> richtig gebaut, aber ihr Tor aus Versehen lila gemalt. Mit diesen zwei Testfällen merkt sie das nicht. Welcher Testfall fehlt noch?</p>
     <div class="choices" id="predT">
       <button type="button" class="choice">viermal gegen eine Wand fliegen – erwartet: Game over</button>
       <button type="button" class="choice">das Spiel starten – erwartet: Energie 3</button>
@@ -177,7 +177,7 @@
 
     <section id="ueb-1" data-tab="Pflicht · Stand nach 9.6" data-stufe="pflicht">
     <h3><span class="badge basis">Pflicht</span> Dein Spiel nach dieser Stunde</h3>
-    <p>Teste dein Projekt in Scratch mit diesen Testfällen:</p>
+    <p>Teste dein Projekt in Scratch mit diesen Testfällen. Klick vor jedem Testfall neu auf ⚑, damit die Energie wieder bei 3 beginnt.</p>
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Ich tue …</th><th>Erwartet</th></tr>
       <tr><td>⚑ klicken</td><td>Energie 3, Drohne links am Start</td></tr>
@@ -256,7 +256,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Das Hauptskript ruft <em>prüfe Wände</em> auf, die Definition ist leer. Was passiert an einer Wand?", options: ["Nichts – die Drohne fliegt durch.", "Scratch meldet einen Fehler.", "Das Spiel stoppt."], right: 0,
       miss: [null, "Eine leere Teilmethode ist erlaubt.", "Gestoppt wird nur mit <em>stoppe alles</em> – und das steht noch nirgends."],
       why: "Ein Platzhalter tut nichts. Heute füllst du ihn." },
-    { q: "Die Drohne fliegt bei ▼ nach <strong>oben</strong>. Was steht im <em>falls</em> für unten?", options: ["ändere y um (Tempo)", "ändere y um ((Tempo) * (-1))", "ändere x um (Tempo)"], right: 0,
+    { q: "Die Drohne fliegt bei ▼ nach <strong>oben</strong>. Welcher falsche Block steht wohl im <em>falls</em> für unten?", options: ["ändere y um (Tempo)", "ändere y um ((Tempo) * (-1))", "ändere x um (Tempo)"], right: 0,
       miss: [null, "Damit fliegt sie richtig nach unten.", "Dann flöge sie bei ▼ nach rechts."],
       why: "Nach unten muss y kleiner werden – mit <em>(Tempo) * (-1)</em>." },
   ]);
@@ -341,39 +341,39 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 6 · Rückblick und Testfälle */
   pick($("r1"), { right: 0, fb: $("fbr1"),
-    miss: [null, "Scratch arbeitet von oben nach unten – genau darum zählt die Reihenfolge.", "Probier es aus: Mit der Frage oben kommt Game over erst bei der vierten Berührung."],
-    why: "Bei der dritten Berührung wird aus 1 eine 0 – und die Frage direkt danach sieht die 0 sofort." });
+    miss: [null, "Bei der zweiten Berührung ist noch Energie da. Zähl mit: 3, 2, 1 …", "Scratch arbeitet von oben nach unten. Welchen Wert sieht die Frage, wenn sie vor dem Abziehen kommt?"],
+    why: "Erst abziehen, dann prüfen: Bei der dritten Berührung wird aus 1 eine 0 – und die Frage direkt danach sieht die 0 sofort." });
   pick($("r2"), { right: 1, fb: $("fbr2"),
     miss: ["Jede Berührung hat gezählt – die Energie wurde ja immer weniger.", null, "<em>prüfe Wände</em> war im Schritt „Startwerte“ schon fertig."],
     why: "Ohne Startwert ging es bei 0 los, und „= 0“ prüft nur genau eine Zahl. Startwerte gehören an den Anfang jedes Spiels." });
   pick($("predT"), { right: 2, fb: $("fbT"),
     miss: ["Wer beim dritten Mal Game over hat, kommt nicht zum vierten Mal.", "Ein guter Testfall – aber er fliegt nie zum Tor."],
-    why: "Ein Testfall prüft auch, was <strong>nicht</strong> passieren darf: Das Tor darf keine Energie kosten. Kais Fehler wäre damit sofort aufgefallen." });
+    why: "Ein Testfall prüft auch, was <strong>nicht</strong> passieren darf: Das Tor darf keine Energie kosten. Lenas Fehler fällt damit sofort auf – und Kais Fehler auch." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
     { q: "Wohin gehört <em>setze Energie auf 3</em>?", options: ["in <em>starte Spiel</em>", "in <em>prüfe Wände</em>", "ins Hauptskript in die Schleife"], right: 0,
       miss: [null, "Dann würde die Energie bei jeder Wandberührung wieder 3.", "Dann würde die Energie 30-mal pro Sekunde wieder 3 – man könnte nie verlieren."],
       why: "Startwerte setzt <em>starte Spiel</em> – einmal vor der Spielschleife." },
-    { q: "Was passiert mit diesem <em>prüfe Wände</em> bei einer Berührung?", html: sm([["def:hf_waende"], ["if", ["color", "lila"], [["changevar", "Energie", -1]]]]),
+    { q: "Die Spielschleife ruft dieses <em>prüfe Wände</em> etwa 30-mal pro Sekunde auf. Was passiert, wenn die Drohne gegen eine Wand fliegt?", html: sm([["def:hf_waende"], ["if", ["color", "lila"], [["changevar", "Energie", -1]]]]),
       options: ["Die Energie fällt in einem Augenblick auf 0 und weiter.", "Die Energie sinkt genau um 1.", "Nichts – es fehlt ein Block."], right: 0,
-      miss: [null, "Die Drohne bleibt in der Wand – jedes Bild zählt neu.", "Abgezogen wird – nur zu oft."],
-      why: "Ohne <em>gehe zu</em> bleibt die Drohne in der Wand. 30 Bilder pro Sekunde, jedes kostet 1." },
-    { q: "Warum stellst du die Farbe in <em>wird Farbe ◼ berührt?</em> mit der Pipette ein?", options: ["Damit es genau die Farbe der Wand ist.", "Weil man sie anders nicht ändern kann.", "Damit die Wand heller wird."], right: 0,
-      miss: [null, "Man kann sie auch mit Reglern einstellen – aber dann stimmt sie selten genau.", "Die Pipette ändert nichts am Bild."],
+      miss: [null, "Die Drohne bleibt in der Wand – jede Runde zählt neu.", "Abgezogen wird – nur zu oft."],
+      why: "Ohne <em>gehe zu</em> bleibt die Drohne in der Wand. 30 Runden pro Sekunde, jede kostet 1." },
+    { q: "Warum stellst du die Farbe in <em>wird Farbe ◼ berührt?</em> mit der Pipette ein?", options: ["Damit es genau die Farbe der Wand ist.", "Damit das Spiel schneller läuft.", "Damit die Wand heller wird."], right: 0,
+      miss: [null, "Auf das Tempo hat die Farbe keinen Einfluss.", "Die Pipette ändert nichts am Bild."],
       why: "Schon ein etwas anderes Lila zählt nicht. Die Pipette übernimmt genau die Farbe aus dem Bild." },
-    { q: "In <em>prüfe Wände</em> steht „falls Energie = 0“ <strong>über</strong> „ändere Energie um -1“. Bei welcher Berührung kommt Game over?", options: ["bei der vierten", "bei der dritten", "nie"], right: 0,
+    { q: "Energie startet bei 3. Bei jeder Berührung fragt <em>prüfe Wände</em> zuerst „Energie = 0?“ und zieht erst <strong>danach</strong> 1 ab. Bei welcher Berührung kommt Game over?", options: ["bei der vierten", "bei der dritten", "nie"], right: 0,
       miss: [null, "Bei der dritten wird zuerst gefragt (Energie ist noch 1), dann erst abgezogen.", "Irgendwann ist die Energie 0, wenn gefragt wird. Zähl die Berührungen mit."],
       why: "Die Frage sieht die 0 erst bei der nächsten Berührung – eine Runde zu spät." },
     { q: "Warum braucht <em>prüfe Wände</em> nach einer Berührung <em>gehe zu</em> (Startplatz)?",
-      options: ["Sonst bleibt die Drohne in der Wand und verliert jedes Bild Energie.", "Damit die Drohne schneller wird.", "Damit die Wand verschwindet.", "Das braucht es nicht."], right: 0,
+      options: ["Sonst bleibt die Drohne in der Wand und verliert immer weiter Energie.", "Damit die Drohne schneller wird.", "Damit die Wand verschwindet.", "Das braucht es nicht."], right: 0,
       miss: [null, "Mit dem Tempo hat das nichts zu tun.", "Die Wand bleibt. Die Drohne muss weg.", "Ohne den Block passiert etwas Unerwartetes mit der Energie."],
-      why: "Die Spielschleife fragt etwa 30-mal pro Sekunde. Steckt die Drohne in der Wand, kostet jedes Bild Energie." },
+      why: "Die Spielschleife fragt etwa 30-mal pro Sekunde. Steckt die Drohne in der Wand, kostet jede Runde Energie." },
     { q: "Welcher Testfall prüft „Game over“?",
       options: ["so oft gegen die Wand fliegen, bis die Energie 0 ist", "einmal kurz die Wand berühren", "nur ins Ziel fliegen", "gar nicht spielen"], right: 0,
       miss: [null, "Damit testest du nur, ob die Energie sinkt.", "Dabei kommt man nie an Game over.", "Ohne Spielen kein Test."],
       why: "Ein Testfall muss genau die Situation herbeiführen, die er prüft: Energie bis 0." },
-    { q: "Energie startet bei 3. Die Drohne berührt zweimal die Wand (und wird jedes Mal zurückgesetzt). Welchen Wert hat Energie?",
+    { q: "Energie startet bei 3. Die Drohne berührt zweimal die Wand und springt jedes Mal zurück an den Startplatz. Welchen Wert hat Energie?",
       options: ["1", "2", "3", "0"], right: 0,
       miss: [null, "Es gab zwei Berührungen, nicht eine.", "Jede Berührung zieht etwas ab.", "Es gab nur zwei Berührungen."],
       why: "3 − 1 − 1 = 1." },

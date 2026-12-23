@@ -85,7 +85,7 @@
 
   <section class="card" id="lern-2" data-tab="Die Zufallszahl">
     <h2><span class="step-no">1</span> Die Zufallszahl <span class="chip">5 Minuten</span></h2>
-    <p>Bisher hat Robo sich die Zahl 50 gedacht – nach einem Spiel kennt jeder sie. Mit diesem Block denkt Robo sich jedes Mal eine neue aus:</p>
+    <p>Bisher hat Robo sich die Zahl 50 gedacht – nach einem Spiel kennt jeder sie. Mit diesem Block sucht Robo die Zahl zufällig aus:</p>
     <div data-script='[["random",1,10]]' data-small></div>
     <p>Im Skript speichert Robo die Zahl in der Variable <em>Zahl</em> und sagt sie:</p>
     <div data-script='["flag",["setvar","Zahl",["random",1,10]],["say",["var","Zahl"],2]]' data-small></div>
@@ -197,8 +197,8 @@
     <ol class="howto">
       <li>Unter <em>Variablen</em>: <em>Neue Variable</em> → „Zahl“, dann noch eine: „Versuche“. Den Haken vor „Zahl“ wegklicken – dann ist sie geheim.</li>
       <li><em>Zufallszahl von 1 bis 10</em> findest du bei den <em>Operatoren</em>. Zieh sie in <em>setze Zahl auf</em>.</li>
-      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren; hinein kommen <em>Antwort</em> und <em>Zahl</em>, die 50 fällt weg), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Vergiss den Zähler nicht: <em>setze Versuche auf 0</em> vor die Schleife, <em>ändere Versuche um 1</em> hinein. Spiel gegen jemanden aus deiner Familie!</li>
-      <li>Robo fragt einmal gar nicht? In Scratch behält <em>Antwort</em> den Wert vom letzten Spiel. Ist die neue Zahl zufällig gleich, ist sofort Schluss. Klick dann noch einmal auf ⚑.</li>
+      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren; hinein kommen <em>Antwort</em> und <em>Zahl</em>, die 50 fällt weg), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Vergiss den Zähler nicht: <em>setze Versuche auf 0</em> vor die Schleife, <em>ändere Versuche um 1</em> hinein, <em>sage Geschafft!</em> dahinter. Spiel gegen jemanden aus deiner Familie!</li>
+      <li>Falls Robo einmal gar nicht fragt: Das ist kein Fehler von dir. In Scratch behält <em>Antwort</em> den Wert vom letzten Spiel. Ist die neue Zahl zufällig gleich, ist sofort Schluss. Klick dann noch einmal auf ⚑.</li>
     </ol>
   </section>
   </section>

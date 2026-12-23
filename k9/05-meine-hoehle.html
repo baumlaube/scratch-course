@@ -103,7 +103,7 @@
 
   <section class="card" id="lern-3" data-tab="Der Plan als Skript">
     <h2><span class="step-no">2</span> Der Plan als Skript <span class="chip">4 Minuten</span></h2>
-    <p>Die vier Teilmethoden sind angelegt. Nur <em>steuere Drohne</em> ist schon gefüllt, die anderen drei sind Platzhalter. Bau das Hauptskript aus der Palette – genau wie im fertigen Spiel aus Lektion 4. Dann starte und flieg ein Stück.</p>
+    <p>Die vier Teilmethoden sind angelegt. Nur <em>steuere Drohne</em> ist schon gefüllt, die anderen drei sind Platzhalter. Bau das Hauptskript aus der Palette – genau wie im fertigen Spiel aus <a href="04-spiel-untersuchen.html">Lektion 4</a>: Was läuft nur einmal, was immer wieder? Dann starte und flieg ein Stück.</p>
     <div id="b2"></div>
   </section>
 
@@ -137,8 +137,8 @@
       <li>In Scratch: <em>Datei → Von deinem Computer hochladen</em> → <em>Hoehlenflug-Start.sb3</em>. Die Drohne ist schon da.</li>
       <li>Tipp rechts unten auf die <em>Bühne</em>, dann oben auf <em>Bühnenbilder</em>. Das Bild <em>Höhle</em> ist dunkel und leer.</li>
       <li>Wähl das <em>Rechteck</em> und eine lila <em>Füllfarbe</em>. Mal Decke und Boden, dann zwei oder drei Felsen. Tipp: Mal einen Felsen, dann <em>Kopieren</em> und <em>Einfügen</em> – so bleibt die Farbe gleich.</li>
-      <li>Ganz rechts am Rand: das <strong>Tor</strong> als grünes Rechteck, etwas höher als die Drohne.</li>
-      <li>Lass links Platz zum Starten. Jede Lücke muss breiter sein als die Drohne.</li>
+      <li>Ganz rechts am Rand: das <strong>Tor</strong> als grünes Rechteck – so groß, dass die Drohne gut hineinpasst.</li>
+      <li>Lass links Platz zum Starten. Überall, wo die Drohne durchfliegen soll, muss mehr Platz sein, als sie hoch und breit ist.</li>
     </ol>
     <p><button type="button" class="btn" id="fertig4">✓ Fertig: Meine Höhle hat lila Wände und ein grünes Tor</button></p>
     <p class="fb" id="fbf4"></p>
@@ -150,7 +150,7 @@
       <li>Tipp auf die Figur <em>Drohne</em>. <em>Meine Blöcke</em> → <em>Neuer Block</em>: <em>starte Spiel</em>, <em>prüfe Wände</em>, <em>prüfe Ziel</em> – jeweils nur Name, <em>OK</em>.</li>
       <li>Noch ein <em>Neuer Block</em>: Name „steuere Drohne“, dann <em>Eingabefeld hinzufügen (Zahl oder Text)</em>, die Eingabe „Tempo“ nennen, <em>OK</em>.</li>
       <li>Bau das Hauptskript wie im Schritt „Der Plan als Skript“.</li>
-      <li>Füll <em>Definiere steuere Drohne (Tempo)</em> wie im Schritt „Die Steuerung“: vier <em>falls Taste … gedrückt?</em>. Den rosa Block <em>Tempo</em> ziehst du aus dem Hut. Für links und unten: <em>( ) * ( )</em> aus <em>Operatoren</em>, rechts davon -1.</li>
+      <li>Füll <em>Definiere steuere Drohne (Tempo)</em> wie im Schritt „Die Steuerung“: vier <em>falls Taste … gedrückt?</em>. Den rosa Block <em>Tempo</em> ziehst du oben aus <em>Definiere steuere Drohne</em> heraus. Für links und unten: <em>( ) * ( )</em> aus <em>Operatoren</em> – ins erste Feld <em>Tempo</em>, ins zweite -1.</li>
       <li>Test: ⚑ und alle vier Pfeiltasten. Dann <em>Datei → Auf deinem Computer speichern</em>.</li>
     </ol>
     <p class="note">💡 Die Drohne fliegt noch durch die Wände. Das ist richtig so: <em>prüfe Wände</em> ist ja noch ein Platzhalter.</p>
@@ -174,7 +174,7 @@
       <button type="button" class="choice">Weil Scratch keine negativen Zahlen im Feld erlaubt.</button>
     </div>
     <p class="fb" id="fbr2"></p>
-    <p><strong>Neu – vier Fragen hintereinander:</strong> Welches Struktogramm passt zu <em>steuere Drohne</em>?</p>
+    <p><strong>Neu – das Struktogramm:</strong> Welches Struktogramm zeigt genau die Blöcke unter <em>Definiere steuere Drohne</em>?</p>
     <div class="choices" id="predS"><button type="button" class="choice"></button><button type="button" class="choice"></button><button type="button" class="choice"></button></div>
     <p class="fb" id="fbS"></p>
   </section>
@@ -205,12 +205,12 @@
     <h3><span class="badge plus">Plus</span> Die Rotoren drehen sich <span class="chip">für Schnelle</span></h3>
     <p>Die Drohne hat zwei Kostüme: <em>Drohne-a</em> und <em>Drohne-b</em>, die Rotoren stehen verschieden. Wechseln sie schnell, sieht es aus, als drehten sie sich. Bau dafür ein <strong>zweites Skript</strong> für die Drohne: Bei ⚑ wechselt sie fortlaufend zum nächsten Kostüm und wartet jedes Mal 0.1 Sekunden.</p>
     <div id="bplus"></div>
-    <p class="note">💡 Warum ein eigenes Skript und nicht in <em>steuere Drohne</em>? Die Rotoren sollen sich auch drehen, wenn niemand eine Taste drückt – und das <em>warte</em> würde sonst jede Runde der Spielschleife bremsen.</p>
+    <p class="note">💡 Warum ein eigenes Skript und nicht in <em>steuere Drohne</em>? Das <em>warte</em> würde dort jede Runde der Spielschleife bremsen – die Drohne würde ruckeln.</p>
   </section>
 
     <section id="ueb-3" data-tab="★ Eigene Drohne" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Deine eigene Drohne</h3>
-    <p>In Scratch kannst du die Kostüme der Drohne umgestalten: andere Farben, eigene Form. <strong>Überleg vorher:</strong> Du malst die Drohne doppelt so groß. Was ändert sich im Spiel?</p>
+    <p>In Scratch kannst du die Kostüme der Drohne umgestalten: andere Farben, eigene Form. <strong>Überleg vorher:</strong> Du malst die Drohne doppelt so groß. Was ändert sich im fertigen Spiel, wenn die Wände Energie kosten?</p>
     <div class="choices" id="predE">
       <button type="button" class="choice">Nichts – nur das Aussehen.</button>
       <button type="button" class="choice">Sie berührt die Wände früher – die Höhle wird schwerer.</button>
@@ -276,7 +276,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welche Teilmethode setzt im Höhlenflug die Startwerte?", options: ["<em>starte Spiel</em>", "<em>prüfe Wände</em>", "<em>steuere Drohne</em>"], right: 0,
       miss: [null, "<em>prüfe Wände</em> ändert die Energie bei einer Berührung – den Startwert setzt sie nicht.", "<em>steuere Drohne</em> fragt nur die Pfeiltasten ab."],
       why: "<em>starte Spiel</em> läuft einmal vor der Spielschleife und setzt die Startwerte." },
-    { q: "Das Hauptskript ruft <em>steuere Drohne (6)</em> auf. Wie weit fliegt die Drohne pro Bild, wenn ▶ gedrückt ist?", html: sm([["!def:hf_steuere"], ["!if", ["!keypressed", "rechts"], [["!changex", ["!param", "Tempo"]]]]]),
+    { q: "Das Hauptskript ruft <em>steuere Drohne (6)</em> auf. Wie weit fliegt die Drohne bei einem Aufruf, wenn ▶ gedrückt ist?", html: sm([["!def:hf_steuere"], ["!if", ["!keypressed", "rechts"], [["!changex", ["!param", "Tempo"]]]]]),
       options: ["6 Schritte", "4 Schritte", "1 Schritt"], right: 0,
       miss: [null, "4 war der Wert im fertigen Spiel. Hier übergibt der Aufruf 6.", "Die Eingabe <em>Tempo</em> bekommt den Wert aus dem Aufruf."],
       why: "<em>Tempo</em> bekommt beim Aufruf den Wert 6 – also <em>ändere x um 6</em>." },
@@ -367,14 +367,14 @@ document.addEventListener("DOMContentLoaded", () => {
   pick($("predS"), { right: 1, fb: $("fbS"),
     miss: ["Geschachtelt wird nur gefragt, wenn die Frage davor „falsch“ war. Dann ginge nie zwei Richtungen zugleich – und unten bräuchte gar keine Taste.", null,
       "Die Schleife steht im Hauptskript, nicht in der Teilmethode. Sonst käme die Spielschleife nie zu <em>prüfe Wände</em>."],
-    why: "Vier Verzweigungen <strong>untereinander</strong>, jede mit leerem Nein-Zweig. Jede wird in jedem Bild geprüft – darum fliegt die Drohne schräg, wenn du ▶ und ▲ zugleich drückst." });
+    why: "Vier Verzweigungen <strong>untereinander</strong>, jede mit leerem „falsch“-Zweig. Bei jedem Aufruf werden alle vier geprüft – darum fliegt die Drohne schräg, wenn du ▶ und ▲ zugleich drückst." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
     { q: "Du drückst ▶ und ▲ gleichzeitig. Was macht die Drohne?", options: ["Sie fliegt schräg nach rechts oben.", "Sie fliegt nur nach rechts.", "Sie bleibt stehen."], right: 0,
       miss: [null, "Auch das <em>falls</em> für oben wird geprüft – jedes für sich.", "Beide Bewegungen kommen dazu, keine hebt die andere auf."],
       why: "Vier <em>falls</em> untereinander: Beide passenden werden ausgeführt – x und y ändern sich." },
-    { q: "Die Drohne fliegt bei ◀ nach <strong>rechts</strong>. Was steht im <em>falls</em> für links?", options: ["ändere x um (Tempo)", "ändere x um ((Tempo) * (-1))", "ändere y um (Tempo)"], right: 0,
+    { q: "Die Drohne fliegt bei ◀ nach <strong>rechts</strong>. Welcher falsche Block steht wohl im <em>falls</em> für links?", options: ["ändere x um (Tempo)", "ändere x um ((Tempo) * (-1))", "ändere y um (Tempo)"], right: 0,
       miss: [null, "Damit fliegt sie richtig nach links.", "Dann flöge sie bei ◀ nach oben."],
       why: "Ohne mal -1 wird x größer – die Drohne fliegt nach rechts." },
     { q: "Warum ruft das Hauptskript <em>prüfe Wände</em> schon heute auf, obwohl die Definition leer ist?", options: ["Der Plan steht fertig da – später wird nur noch die Definition gefüllt.", "Sonst lässt Scratch das Spiel nicht starten.", "Damit die Drohne nicht durch Wände fliegt."], right: 0,
@@ -383,18 +383,18 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Im Hauptskript steht <em>steuere Drohne (8)</em> statt (4). Was ändert sich?", options: ["Die Drohne fliegt doppelt so schnell.", "Die Drohne hat 8 Energie.", "Es gibt doppelt so viele Tasten."], right: 0,
       miss: [null, "Die Energie setzt <em>starte Spiel</em>, nicht die Steuerung.", "Die Tasten stehen in der Definition. Die 8 ist der Wert für <em>Tempo</em>."],
       why: "8 Schritte pro Bild statt 4: Die Eingabe <em>Tempo</em> bekommt den Wert 8." },
-    { q: "Was ist ein <strong>Platzhalter</strong> im Hauptskript?",
-      options: ["ein Aufruf, dessen Definition noch leer ist", "ein Block, der gelöscht werden soll", "eine Variable ohne Wert", "ein Fehler"], right: 0,
+    { q: "Was ist beim Programmieren ein <strong>Platzhalter</strong>?",
+      options: ["eine Teilmethode, deren Definition noch leer ist", "ein Block, der gelöscht werden soll", "eine Variable ohne Wert", "ein Fehler"], right: 0,
       miss: [null, "Ein Platzhalter bleibt – er wird später gefüllt.", "Es geht um eine Teilmethode, nicht um eine Variable.", "Er ist Absicht: Der Plan steht schon, die Arbeit kommt später."],
       why: "Der Aufruf steht schon an der richtigen Stelle. Die Definition füllt man später." },
-    { q: "Warum malt man die Höhlenwände in einer eigenen Farbe, z. B. Lila?",
+    { q: "Warum malt man die Höhlenwände in einer Farbe, die sonst nirgends vorkommt, z. B. Lila?",
       options: ["Damit <em>prüfe Wände</em> sie mit <em>wird Farbe ◼ berührt?</em> erkennt.", "Damit die Höhle schöner aussieht.", "Weil Scratch nur Lila erlaubt.", "Damit die Drohne schneller fliegt."], right: 0,
       miss: [null, "Aussehen ist schön – aber die Farbe hat einen Zweck im Programm.", "Scratch erlaubt jede Farbe.", "Die Farbe ändert das Tempo nicht."],
       why: "Die Wandfarbe darf sonst nirgends vorkommen – dann erkennt das Programm die Wand sicher." },
-    { q: "Tempo ist 4. Um wie viel ändert sich x, wenn man ◀ drückt?", html: sm([["changex", ["mul", ["var", "Tempo"], -1]]]),
-      options: ["um −4", "um 4", "um 0", "um −1"], right: 0,
-      miss: [null, "Hier wird mal −1 gerechnet.", "Tempo ist 4, nicht 0.", "−1 ist nur der Faktor. Gerechnet wird mit Tempo."],
-      why: "4 · (−1) = −4: Die Drohne fliegt 4 nach links." },
+    { q: "Bei ◀ läuft dieser Block, <em>Tempo</em> ist 4. x war 10. Welchen Wert hat x danach?", html: sm([["changex", ["mul", ["param", "Tempo"], -1]]]),
+      options: ["6", "14", "10", "9"], right: 0,
+      miss: [null, "Hier wird mal −1 gerechnet: x wird kleiner.", "Der Block ändert x – es bleibt nicht gleich.", "−1 ist nur der Faktor. Gerechnet wird mit Tempo."],
+      why: "4 · (−1) = −4, also 10 − 4 = 6: Die Drohne fliegt 4 nach links." },
     { q: "In <em>steuere Drohne</em> stehen vier <em>falls</em> untereinander, nicht ineinander. Warum?",
       options: ["Jede Taste wird für sich geprüft – auch zwei gleichzeitig.", "Ineinander geht in Scratch nicht.", "Untereinander ist schneller.", "Das ist egal."], right: 0,
       miss: [null, "Ineinander geht – aber dann würde ein falls nur geprüft, wenn das äußere wahr ist.", "Mit Tempo hat das nichts zu tun.", "Ineinander würde z. B. ▲ nur prüfen, wenn auch ▶ gedrückt ist."],

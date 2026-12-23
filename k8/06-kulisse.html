@@ -126,11 +126,11 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv" data-wait="Mal alle Wände in einer Farbe.">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Die Abkürzung <span class="chip">5 Minuten</span></h2>
-    <p>Mia hat ein Labyrinth gemalt. Alle dunklen Kästchen sollen Wände sein, auch die blauen. Ihr Bruder schafft es in drei Sekunden – er läuft einfach geradeaus. Probier es aus.</p>
+    <p>Mia hat ein Labyrinth gemalt. Alle Kästchen, die schwarzen und die blauen, sollen Wände sein. Ihr Bruder schafft es in drei Sekunden – er läuft einfach geradeaus. Probier es aus.</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Durch welche Wände läuft Robo hindurch?</li>
-      <li>Bei welcher Farbe schickt das Skript Robo zurück zum Start? Welche Farbe haben diese Wände?</li>
+      <li>Bei welcher Farbe schickt das Skript Robo zurück zum Start? Und welche Farbe haben die Wände, durch die er hindurchläuft?</li>
       <li>Repariere das <strong>Bild</strong>: Mal die falschen Wände in Mias Bühnenbild schwarz.</li>
     </ol>
     <div id="maler5"></div>
@@ -372,7 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Warum steht das <em>falls</em> in <em>wiederhole fortlaufend</em>?", options: ["Robo soll bei jedem Schritt neu nachsehen.", "Damit Robo schneller läuft.", "Ein <em>falls</em> geht nur in einer Schleife."], right: 0,
       miss: [null, "Schneller wird Robo mit größeren Schritten, nicht mit einer Schleife.", "Ein <em>falls</em> geht auch allein – aber dann prüft es nur einmal."],
       why: "Ohne Schleife prüft Robo nur einmal ganz am Anfang. Dann ist er noch am Start." },
-    { q: "Robo ist so groß, dass er in jedem Gang die Wand berührt. Die Wände sollen aber gelten. Was hilft?", options: ["<em>setze Größe auf 50 %</em>", "die Wände grün malen", "<em>ändere x um 50</em>"], right: 0,
+    { q: "Robo ist so groß, dass er in jedem Gang die Wand berührt. Er soll durch die Gänge passen, und die Wände sollen ihn weiter zurückschicken. Was hilft?", options: ["<em>setze Größe auf 50 %</em>", "die Wände grün malen", "<em>ändere x um 50</em>"], right: 0,
       miss: [null, "Dann sind es keine Wände mehr – Robo läuft durch.", "Größere Schritte machen Robo nicht schmaler."],
       why: "Eine kleinere Figur passt durch die Gänge." },
     { q: "Robo berührt eine Wand. Welcher Block bringt ihn zurück an den Start?",

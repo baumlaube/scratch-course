@@ -87,6 +87,7 @@
   <section class="card" id="lern-2" data-tab="Spielen">
     <h2><span class="step-no">1</span> Spielen <span class="chip">5 Minuten</span></h2>
     <p>Klick auf ⚑ Start und flieg mit den Pfeiltasten (am iPad: Knöpfe unter der Bühne). Sammle alle drei Energiezellen und flieg dann ins grüne Tor. Berühr ruhig auch einmal eine Wand.</p>
+    <p class="note">💡 Neben der Bühne siehst du das Skript der Drohne. Die Energiezellen haben ein eigenes kleines Skript, das die Variable <em>Zellen</em> hochzählt – das baust du in Lektion 7.</p>
     <p><strong>Beobachte:</strong> Was passiert, wenn die Drohne eine Wand berührt?</p>
     <div id="b1"></div>
     <div class="choices" id="pred1">
@@ -112,7 +113,7 @@
     <div class="choices" id="pred3"><button type="button" class="choice">prüfe Ziel</button><button type="button" class="choice">steuere Drohne</button><button type="button" class="choice">prüfe Wände</button></div>
     <p class="fb" id="fb3"></p>
     <p><strong>Überleg:</strong> Im Hauptskript steht <em>steuere Drohne (4)</em>. Was bedeutet die 4?</p>
-    <div class="choices" id="pred3b"><button type="button" class="choice">Die Drohne fliegt 4 Schritte pro Bild – das Tempo.</button><button type="button" class="choice">Die Drohne hat 4 Leben.</button><button type="button" class="choice">Es gibt 4 Pfeiltasten.</button></div>
+    <div class="choices" id="pred3b"><button type="button" class="choice">Das Tempo: Bei jedem Aufruf fliegt die Drohne 4 Schritte.</button><button type="button" class="choice">Die Drohne hat 4 Leben.</button><button type="button" class="choice">Die Drohne lässt sich nur 4-mal steuern.</button></div>
     <p class="fb" id="fb3b"></p>
   </section>
 
@@ -124,30 +125,30 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Game over in einer Sekunde <span class="chip">6 Minuten</span></h2>
-    <p>Jonas hat am Spiel gearbeitet. Jetzt ist nach einer einzigen Wandberührung alles vorbei. Spiel es und flieg gegen eine Wand.</p>
+    <p>Jonas hat am Spiel gearbeitet. Jetzt ist nach einer einzigen Wandberührung alles vorbei. Spiel es und flieg gegen eine Wand. Finde dann den Fehler und repariere ihn.</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Schau auf die Anzeige <em>Energie</em>: Wie schnell fällt sie auf 0?</li>
       <li>Welche Teilmethode ist zuständig? Vergleich sie mit dem Original aus dem Schritt „Spielen“.</li>
-      <li>Was fehlt? Zieh den Block an die richtige Stelle.</li>
+      <li>Was fehlt? Zieh den Block dorthin, wo er im Original steht.</li>
     </ol>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="Rückblick und Struktogramm">
     <h2><span class="step-no">6</span> Rückblick und Struktogramm <span class="chip">4 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Ändere genau eine Sache“ solltest du die Energie ändern – in einem Spiel mit fast 50 Blöcken. Welcher Weg führt am schnellsten zur richtigen Stelle?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Ändere genau eine Sache“ hast du in einem Spiel mit fast 50 Blöcken eine einzige Zahl gesucht. Welcher Weg führt bei jeder Änderung schnell zur richtigen Stelle?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Alle Definitionen von oben nach unten lesen.</button>
       <button type="button" class="choice">Zahlen ändern, bis das Spiel passt.</button>
-      <button type="button" class="choice">Erst das Hauptskript lesen, dann nur die zuständige Teilmethode öffnen.</button>
+      <button type="button" class="choice">Erst das Hauptskript lesen, dann nur die zuständige Teilmethode ansehen.</button>
     </div>
     <p class="fb" id="fbr1"></p>
-    <p><strong>Rückblick:</strong> Im Schritt „Fehlerdetektiv: Game over in einer Sekunde“ hast du zuerst gespielt und auf die Energie geschaut – und erst dann in den Code. Was hat dir das Beobachten gebracht?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Fehlerdetektiv: Game over in einer Sekunde“ hast du zuerst gespielt und auf die Energie geschaut – und erst dann in den Code. Was verrät das Beobachten?</p>
     <div class="choices" id="r2">
-      <button type="button" class="choice">Es hat gezeigt, welche Teilmethode zuständig ist: die für die Wände.</button>
-      <button type="button" class="choice">Nichts – im Code hätte ich es genauso schnell gefunden.</button>
-      <button type="button" class="choice">Es hat den Fehler von selbst behoben.</button>
+      <button type="button" class="choice">Welche Teilmethode zuständig ist: die für die Wände.</button>
+      <button type="button" class="choice">Nichts – man muss immer den ganzen Code lesen.</button>
+      <button type="button" class="choice">Welcher Block genau fehlt.</button>
     </div>
     <p class="fb" id="fbr2"></p>
     <p><strong>Neu – das Struktogramm eines Spiels:</strong> Ein Spiel hat fast immer denselben Plan: einmal die Startwerte setzen, dann eine Schleife ohne Ende, die Runde für Runde dieselben Teilmethoden aufruft – die <strong>Spielschleife</strong>. Welches Struktogramm zeigt diesen Plan für Höhlenflug?</p>
@@ -169,9 +170,9 @@
     <h3><span class="badge plus">Plus</span> Jede Wand macht langsamer <span class="chip">für Schnelle</span></h3>
     <p>Die Drohne soll mit Tempo 6 starten und bei jeder Wandberührung um 1 langsamer werden. Dafür gibt es die Variable <em>Tempo</em>.</p>
     <ul>
-      <li><em>starte Spiel</em>: Tempo auf 6 setzen.</li>
+      <li><em>starte Spiel</em>: Tempo auf 6 setzen, damit jedes Spiel wieder mit 6 beginnt.</li>
       <li><em>prüfe Wände</em>: bei jeder Berührung Tempo um -1 ändern.</li>
-      <li>Hauptskript: Statt der festen 4 bekommt <em>steuere Drohne</em> die Variable <em>Tempo</em> übergeben.</li>
+      <li>Hauptskript: Zieh die orange Variable <em>Tempo</em> in den Aufruf <em>steuere Drohne (4)</em>, anstelle der 4. Die rosa Eingabe in der Definition bleibt, wie sie ist.</li>
     </ul>
     <p>Wenn alles eingebaut ist: Spiel und berühr eine Wand.</p>
     <div id="bplus"></div>
@@ -199,7 +200,7 @@
     <h2>Merke</h2>
     <ul>
       <li>Der Plan fast jedes Spiels: Startwerte einmal, dann die <strong>Spielschleife</strong>, die Runde für Runde die Teilmethoden aufruft.</li>
-      <li>Erst beobachten, dann die zuständige Teilmethode öffnen.</li>
+      <li>Erst beobachten, dann die zuständige Teilmethode ansehen.</li>
       <li>Jede Teilmethode ist für eine Aufgabe zuständig – dort ändert man und dort sucht man Fehler.</li>
       <li>Ändere genau eine Sache und teste sofort.</li>
       <li>Eingaben machen einen Baustein einstellbar, z. B. das Tempo der Drohne.</li>
@@ -244,7 +245,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welchen Wert hat <em>Höhe</em> beim zweiten Aufruf?", html: sm(["flag", ["hh", 80], ["hh", 140]]), options: ["140", "80", "220"], right: 0,
       miss: [null, "80 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert."],
       why: "Jeder Aufruf übergibt seinen eigenen Wert." },
-    { q: "Wo steht der rosa Block <em>Höhe</em>?", options: ["in der Definition, wo der Wert gebraucht wird", "im Hauptskript", "in der Variablen-Liste"], right: 0,
+    { q: "Der Block <em>zeichne Hochhaus (Höhe)</em> hat eine Eingabe. Wo benutzt man den rosa Block <em>Höhe</em>?", options: ["in der Definition, wo der Wert gebraucht wird", "im Hauptskript", "in der Variablen-Liste"], right: 0,
       miss: [null, "Im Hauptskript steht der Wert, z. B. 80 – nicht der rosa Block.", "Eine Eingabe ist keine Variable."],
       why: "Die Definition benutzt den übergebenen Wert über den rosa Block." },
   ]);
@@ -272,12 +273,12 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 3 · Blick hinein */
   $("nsd3").innerHTML = nsd("Struktogramm: falls Farbe lila berührt, dann: ändere Energie um minus 1, gehe zu x minus 200 y 0, falls Energie gleich 0 dann sage Game over und stoppe alles.",
     wenn("Farbe lila berührt?",
-      row("ändere Energie um -1") + row("gehe zu x: -200 y: 0") + wenn("Energie = 0?", row("sage Game over") + row("stoppe alles"), leer), leer));
+      row("ändere Energie um -1") + row("gehe zu x: -200 y: 0") + wenn("Energie = 0?", row("sage Game over für 2 Sek.") + row("stoppe alles"), leer), leer));
   pick($("pred3"), { right: 2, fb: $("fb3"),
     miss: ["<em>prüfe Ziel</em> fragt nach Grün und nach den Zellen.", "<em>steuere Drohne</em> fragt Tasten ab, keine Farben."],
     why: "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: <em>prüfe Wände</em>." });
   pick($("pred3b"), { right: 0, fb: $("fb3b"),
-    miss: [null, "Leben heißen hier Energie – und die werden in <em>starte Spiel</em> gesetzt.", "Die Eingabe heißt <em>Tempo</em>, nicht Tasten."],
+    miss: [null, "Leben heißen hier Energie – und die werden in <em>starte Spiel</em> gesetzt.", "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: <em>Tempo</em>."],
     why: "Die 4 wird an die Eingabe <em>Tempo</em> übergeben: In der Definition steht <em>ändere x um (Tempo)</em>." });
 
   /* 4 · Ändere eine Sache */
@@ -320,7 +321,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Die Drohne reagiert nicht mehr auf ▶. Wo suchst du zuerst?", options: ["in <em>steuere Drohne</em>", "in <em>prüfe Ziel</em>", "in <em>starte Spiel</em>"], right: 0,
+    { q: "Die Drohne fliegt nicht mehr los, wenn du die Pfeiltaste ▶ drückst. Wo suchst du zuerst?", options: ["in <em>steuere Drohne</em>", "in <em>prüfe Ziel</em>", "in <em>starte Spiel</em>"], right: 0,
       miss: [null, "<em>prüfe Ziel</em> ist fürs Tor zuständig.", "<em>starte Spiel</em> setzt nur die Startwerte."],
       why: "Die Tasten fragt <em>steuere Drohne</em> ab – dort ist der Fehler." },
     { q: "Warum steht <em>starte Spiel</em> <strong>vor</strong> der Spielschleife?", options: ["Die Startwerte sollen nur einmal gesetzt werden.", "Weil Scratch es sonst nicht startet.", "Damit die Drohne schneller fliegt."], right: 0,
@@ -329,14 +330,14 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Was macht <em>wiederhole fortlaufend</em> im Hauptskript?", options: ["Es ruft die drei Teilmethoden immer wieder auf, bis das Spiel stoppt.", "Es startet das Spiel dreimal.", "Es wiederholt nur <em>steuere Drohne</em>."], right: 0,
       miss: [null, "Gestartet wird einmal. Die Schleife läuft danach ohne Ende.", "In der Schleife stehen alle drei Aufrufe."],
       why: "Die Spielschleife: steuern, Wände prüfen, Ziel prüfen – etwa 30-mal pro Sekunde." },
-    { q: "Das Tor lässt dich nie durch, auch mit drei Zellen. Welche Teilmethode öffnest du?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>steuere Drohne</em>"], right: 0,
+    { q: "Das Tor lässt dich nie durch, auch mit drei Zellen. Welche Teilmethode schaust du dir zuerst an?", options: ["<em>prüfe Ziel</em>", "<em>prüfe Wände</em>", "<em>steuere Drohne</em>"], right: 0,
       miss: [null, "<em>prüfe Wände</em> ist für die lila Wände zuständig.", "Steuern funktioniert ja – du kommst bis zum Tor."],
       why: "Ob das Tor zählt, entscheidet <em>prüfe Ziel</em>." },
     { q: "Was hilft ein Hauptskript aus Aufrufen bei der Fehlersuche?",
       options: ["Man sieht sofort, welche Teilmethode wofür zuständig ist.", "Fehler können gar nicht mehr passieren.", "Scratch zeigt Fehler dann rot an.", "Gar nichts."], right: 0,
       miss: [null, "Fehler passieren trotzdem – man findet sie nur schneller.", "Scratch markiert keine Fehler.", "Doch: Die Namen zeigen, wo man suchen muss."],
       why: "Die Namen im Plan sagen, wo man nachsehen muss." },
-    { q: "Die Drohne fliegt durch lila Wände, ohne dass etwas passiert. Welche Teilmethode öffnest du?",
+    { q: "Die Drohne fliegt durch lila Wände, ohne dass etwas passiert. Welche Teilmethode schaust du dir zuerst an?",
       options: ["<em>prüfe Wände</em>", "<em>prüfe Ziel</em>", "<em>steuere Drohne</em>", "<em>starte Spiel</em>"], right: 0,
       miss: [null, "<em>prüfe Ziel</em> ist fürs Tor zuständig.", "Die Steuerung funktioniert ja – die Drohne fliegt.", "<em>starte Spiel</em> setzt nur die Startwerte."],
       why: "Die Wände prüft <em>prüfe Wände</em> – dort steckt der Fehler." },
@@ -371,9 +372,9 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 6 · Rückblick und Struktogramm der Spielschleife */
   pick($("r1"), { right: 2, fb: $("fbr1"),
     miss: ["Das geht – dauert bei 50 Blöcken aber lange. Und bei 500?", "Raten kann viel kaputt machen, und du weißt nachher nicht, was du geändert hast."],
-    why: "Das Hauptskript zeigt den Plan. Danach öffnest du nur die Teilmethode, die <strong>zuständig</strong> ist – hier <em>starte Spiel</em> für die Startwerte." });
+    why: "Das Hauptskript zeigt den Plan. Danach brauchst du nur die Teilmethode, die <strong>zuständig</strong> ist – hier <em>starte Spiel</em> für die Startwerte." });
   pick($("r2"), { right: 0, fb: $("fbr2"),
-    miss: [null, "Ohne Beobachtung weißt du nicht, wo du suchen sollst – du müsstest alles lesen.", "Beobachten repariert nichts, es zeigt nur die Richtung."],
+    miss: [null, "Ohne Beobachtung weißt du nicht, wo du suchen sollst – du müsstest alles lesen.", "Den fehlenden Block siehst du beim Spielen nicht – das Beobachten zeigt dir nur, wo du suchen musst."],
     why: "Erst beobachten, dann suchen: Die Energie fiel bei der Wand – also war <em>prüfe Wände</em> zuständig. Dort hast du Block für Block verglichen." });
   const sA = nsd("Struktogramm: starte Spiel, dann wiederhole fortlaufend: steuere Drohne 4, prüfe Wände, prüfe Ziel.",
     row("starte Spiel", 1) + loop("wiederhole fortlaufend", row("steuere Drohne (4)", 1) + row("prüfe Wände", 1) + row("prüfe Ziel", 1)));

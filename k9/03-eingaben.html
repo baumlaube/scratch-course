@@ -85,7 +85,7 @@
     <h2><span class="step-no">1</span> Das Problem <span class="chip">3 Minuten</span></h2>
     <p>Leon hat jetzt <em>zeichne Hochhaus</em> (120 hoch) und <em>zeichne Turm</em> (200 hoch). Die beiden Definitionen unterscheiden sich nur in einer Zahl.</p>
     <div class="script-row" id="zwei"></div>
-    <p><strong>Überleg:</strong> Sein Level braucht Häuser in <strong>10</strong> verschiedenen Höhen. Wie viele Teilmethoden bräuchte er mit dieser Technik?</p>
+    <p><strong>Überleg:</strong> Sein Level braucht Häuser in <strong>10</strong> verschiedenen Höhen. Wie viele Teilmethoden bräuchte er, wenn er so weitermacht?</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice">1</button>
       <button type="button" class="choice">10</button>
@@ -106,7 +106,7 @@
     </div>
     <p class="fb" id="fb2"></p>
     <div id="teil2" hidden>
-      <p><strong>Schau zu:</strong> Das Hauptskript ruft den Block dreimal auf, mit 120, 60 und 160. Klick auf 👣 Schritt und verfolg, wie die Drohne bei jedem Aufruf in die Definition springt.</p>
+      <p><strong>Schau zu:</strong> Das Hauptskript ruft den Block dreimal auf, mit 120, 60 und 160. Klick auf 👣 Schritt und verfolg im Skript, wie die Markierung bei jedem Aufruf in die Definition springt.</p>
       <div id="b2"></div>
     </div>
   </section>
@@ -120,17 +120,17 @@
   <section class="card" id="lern-5" data-tab="Eingabe benutzen">
     <h2><span class="step-no">4</span> Die Eingabe benutzen <span class="chip">6 Minuten</span></h2>
     <p>Jetzt baust du die Definition fertig. Noch stehen in den Blöcken feste Zahlen – darum sind alle Hochhäuser gleich hoch. Zieh den rosa Block <em>Höhe</em> in die richtigen weißen Felder.</p>
-    <p class="note">💡 Den rosa Block bekommst du links bei den Blöcken. In Scratch ziehst du ihn direkt aus dem Hut <em>Definiere …</em>.</p>
+    <p class="note">💡 Den rosa Block findest du bei den Blöcken über dem Skript. In Scratch ziehst du ihn direkt aus dem Hut <em>Definiere …</em>.</p>
     <div id="b4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Offene Hochhäuser <span class="chip">5 Minuten</span></h2>
-    <p>Bei Jonas schließen sich die Hochhäuser nicht – nur das mittlere stimmt. Klick auf ⚑ Start.</p>
+    <p>Jonas’ Skyline passt nicht zur Vorlage – nur das erste Hochhaus stimmt. Klick auf ⚑ Start. Finde den Fehler und repariere ihn.</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Welche Höhen übergibt das Hauptskript? Welches Hochhaus ist richtig?</li>
-      <li>Geh die Definition Seite für Seite durch: Welche Seite ist immer gleich lang – egal, welche Höhe übergeben wird?</li>
+      <li>Geh die Definition Seite für Seite durch: Welche <strong>senkrechte</strong> Seite ist immer gleich lang – egal, welche Höhe übergeben wird?</li>
       <li>Repariere die Definition.</li>
     </ol>
     <div id="hints5"></div>
@@ -148,7 +148,7 @@
     <p><strong>Rückblick:</strong> Im Schritt „Fehlerdetektiv: Offene Hochhäuser“ war das Hochhaus mit 120 richtig – obwohl die Definition einen Fehler hatte. Warum gerade dieses?</p>
     <div class="choices" id="r2">
       <button type="button" class="choice">Weil die feste Zahl in der Definition zufällig auch 120 war.</button>
-      <button type="button" class="choice">Weil das mittlere Hochhaus immer richtig ist.</button>
+      <button type="button" class="choice">Weil das erste Hochhaus immer richtig ist.</button>
       <button type="button" class="choice">Weil 120 die größte Höhe war.</button>
     </div>
     <p class="fb" id="fbr2"></p>
@@ -192,7 +192,8 @@
     <ol class="howto">
       <li>Erweiterung <strong>Malstift</strong> hinzufügen. <em>Meine Blöcke</em> → <em>Neuer Block</em>, Name „zeichne Hochhaus“.</li>
       <li>Klick auf <em>Eingabefeld hinzufügen</em> (Zahl oder Text), schreib „Höhe“ in das neue Feld und tipp auf <em>OK</em>.</li>
-      <li>Bau das Rechteck unter <em>Definiere zeichne Hochhaus (Höhe)</em>. Zieh das rosa <em>Höhe</em> aus dem Hut in die beiden senkrechten <em>gehe</em>-Blöcke. Ruf den Block mit drei verschiedenen Höhen auf.</li>
+      <li>Bau das Rechteck unter <em>Definiere zeichne Hochhaus (Höhe)</em>. Zieh das rosa <em>Höhe</em> aus dem Hut in das erste und das dritte <em>gehe</em>.</li>
+      <li>Hauptskript: <em>Wenn ⚑ angeklickt wird</em>, <em>lösche alles</em>, <em>gehe zu x: -200 y: -140</em>, <em>setze Richtung auf 0 Grad</em>. Dann dreimal <em>zeichne Hochhaus</em> mit verschiedenen Höhen, dazwischen jeweils <em>ändere x um 80</em>.</li>
     </ol>
   </section>
   </section>
@@ -258,8 +259,8 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "<em>rücke weiter</em> zeichnet nichts, es verschiebt nur.", "Zähl die Aufrufe von <em>zeichne Hochhaus</em>."],
       why: "Drei Aufrufe von <em>zeichne Hochhaus</em>." },
     { q: "Alle Hochhäuser einer Skyline sind schief. Wo suchst du den Fehler zuerst?",
-      options: ["in der Definition von <em>zeichne Hochhaus</em>", "im Startblock", "bei <em>rücke weiter</em>"], right: 0,
-      miss: [null, "Der Startblock zeichnet nichts.", "<em>rücke weiter</em> verschiebt nur – die Form der Häuser kommt aus ihrer Definition."],
+      options: ["in der Definition von <em>zeichne Hochhaus</em>", "im Block <em>Wenn ⚑ angeklickt wird</em>", "bei <em>rücke weiter</em>"], right: 0,
+      miss: [null, "Dieser Block startet nur – er zeichnet nichts.", "<em>rücke weiter</em> verschiebt nur – die Form der Häuser kommt aus ihrer Definition."],
       why: "Alle Hochhäuser kommen aus derselben Definition – also steckt der Fehler dort." },
   ]);
 
@@ -305,18 +306,18 @@ document.addEventListener("DOMContentLoaded", () => {
   /** Fingerabdruck eines Skripts – zum Erkennen „noch nichts geändert“ (Detektiv: beim ersten Start nichts verraten) */
   const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
   /* 5 · Detektiv */
-  const b5 = B.create($("b5"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE([80, 120, 160]),
-    scripts: [HAUPT([80, 120, 160]), [["!def:hh"], ...SEITEN(H, 120, 40).map((b, i) => (i === 1 ? ["!move", Hl] : b))], WEITER()],
+  const b5 = B.create($("b5"), { mode: "frei", edit: false, ...DR, start: S0, ziel: VORLAGE([120, 80, 160]),
+    scripts: [HAUPT([120, 80, 160]), [["!def:hh"], ...SEITEN(H, 120, 40).map((b, i) => (i === 1 ? ["!move", Hl] : b))], WEITER()],
     palette: [["param", "Höhe"]],
     check(tr) {
-      if (sig(tr.skripte) === sig5) return "Vergleich mit der grauen Vorlage: Welche Hochhäuser schließen sich nicht? Die Fragen unter der Bühne helfen dir beim Suchen.";
+      if (sig(tr.skripte) === sig5) return "Vergleich mit der grauen Vorlage: Welche Hochhäuser stimmen nicht? Die Fragen unter der Bühne helfen dir beim Suchen.";
       const m = moves(defOf(tr, "hh"));
       if (m[2] && !istParam(m[2].args.n, "Höhe")) return "Die zweite senkrechte Seite ist immer 120 lang – egal, was übergeben wird.";
       return null;
     }, ok: "✔ Fall gelöst: Beide senkrechten Seiten benutzen die Höhe." });
   const sig5 = sig(b5.scripts);
   hints($("hints5"), [
-    "Das Hauptskript übergibt 80, 120 und 160. Richtig ist nur das Hochhaus mit 120.",
+    "Das Hauptskript übergibt 120, 80 und 160. Richtig ist nur das Hochhaus mit 120.",
     "Die Drohne fährt hoch (Höhe), nach rechts (40), wieder runter – aber wie weit? Schau ins zweite senkrechte <em>gehe</em>.",
     "Lösung: Zieh <em>Höhe</em> in das dritte <em>gehe</em> der Definition, statt der festen 120.",
   ]);
@@ -347,8 +348,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welchen Wert hat <em>Höhe</em> beim <strong>zweiten</strong> Aufruf?", html: sm(["flag", ["hh", 50], ["call", "rücke weiter"], ["hh", 90]]), options: ["90", "50", "140"], right: 0,
       miss: [null, "50 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert – jeder Aufruf hat seinen eigenen."],
       why: "Jeder Aufruf übergibt seinen eigenen Wert: beim zweiten 90." },
-    { q: "Wo steht der Wert, mit dem die Teilmethode rechnen soll?", options: ["im weißen Feld des Aufrufs", "im Hut <em>Definiere …</em>", "in einer Variable mit dem Namen des Blocks"], right: 0,
-      miss: [null, "Im Hut steht nur der Name der Eingabe (<em>Höhe</em>), nicht der Wert.", "Eingaben sind keine Variablen. Der Wert kommt direkt aus dem Aufruf."],
+    { q: "Wo steht die Zahl, mit der die Teilmethode rechnen soll?", options: ["im weißen Feld des Aufrufs", "im Hut <em>Definiere …</em>", "in einer Variable mit dem Namen des Blocks"], right: 0,
+      miss: [null, "Im Hut steht nur der Name der Eingabe (<em>Höhe</em>), keine Zahl.", "Eingaben sind keine Variablen. Der Wert kommt direkt aus dem Aufruf."],
       why: "Der Aufruf übergibt den Wert, die Definition benutzt ihn über den rosa Block." },
     { q: "In der Definition steht <em>gehe (120) er Schritt</em> statt <em>gehe (Höhe) er Schritt</em>. Was passiert bei <em>zeichne Hochhaus (60)</em>?",
       options: ["Die Seite wird trotzdem 120 lang.", "Die Seite wird 60 lang.", "Scratch meldet einen Fehler."], right: 0,
@@ -366,9 +367,9 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["dort, wo der rosa Block <em>Höhe</em> in einem Feld steckt", "überall in der Definition automatisch", "nur im Hut <em>Definiere …</em>", "nirgends – er wird nur angezeigt"], right: 0,
       miss: [null, "Feste Zahlen bleiben fest. Der Wert landet nur, wo <em>Höhe</em> steht.", "Im Hut steht nur der Name der Eingabe.", "Der Wert verändert, was der Block zeichnet."],
       why: "Den rosa Block <em>Höhe</em> zieht man aus dem Hut in die Felder, die sich ändern sollen." },
-    { q: "Ein Block soll beliebige Vielecke zeichnen: <em>zeichne Vieleck (Ecken)</em>. Um wie viel Grad dreht er sich an jeder Ecke?",
+    { q: "Ein Block soll beliebige Vielecke zeichnen: <em>zeichne Vieleck (Ecken)</em>. Um wie viel Grad dreht sich die Drohne an jeder Ecke? (Klasse 5: Alle Drehungen zusammen sind 360 Grad.)",
       options: ["360 / Ecken", "Ecken · 360", "immer 90", "Ecken"], right: 0,
-      miss: [null, "Dann dreht er sich viel zu weit – mehrmals im Kreis.", "90 Grad passen nur zum Viereck.", "Die Zahl der Ecken ist kein Winkel."],
+      miss: [null, "Dann dreht sie sich viel zu weit – mehrmals im Kreis.", "90 Grad passen nur zum Viereck.", "Die Zahl der Ecken ist kein Winkel."],
       why: "Alle Drehungen zusammen ergeben eine volle Umdrehung: 360 geteilt durch die Zahl der Ecken." },
   ]);
 
