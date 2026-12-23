@@ -50,7 +50,7 @@
     for (const p of patterns) {
       const m = p.re.exec(key);
       if (!m) continue;
-      const vals = m.slice(1).map((v) => (Object.prototype.hasOwnProperty.call(dict, v.trim()) ? dict[v.trim()] : v));   // eingesetzte Tipps mitübersetzen
+      const vals = m.slice(1).map((v) => (!p.roh && Object.prototype.hasOwnProperty.call(dict, v.trim()) ? dict[v.trim()] : v));   // eingesetzte Tipps mitübersetzen, Variablennamen (roh) nicht
       let i = 0;
       return glossiere(p.value.replace(/\{(\d*)\}/g, (_, n) => (n !== "" ? vals[+n] : vals[i++]) ?? ""));
     }
@@ -270,11 +270,13 @@
       werte = bl.w || {};
       eigene = page["@werte"] || {};
       delete page["@werte"];
-      bloecke = (bl.m || []).map(([de, x]) => ({ de, x, roh: (de.match(/\{\d!?\}/g) || []).map((s) => s.includes("!")), re: new RegExp("^" + de.split(/\{\d!?\}/).map(escRe).join("(.+?)") + "$") }));
+      // Heißt eine Variable der Seite wie ein Wort aus einem Block („Tempo“ in der Musik), gilt der Variablen-Block
+      bloecke = (bl.m || []).filter(([de]) => !Object.keys(eigene).some((k) => de.includes(k))).map(([de, x]) => ({ de, x, roh: (de.match(/\{\d!?\}/g) || []).map((s) => s.includes("!")), re: new RegExp("^" + de.split(/\{\d!?\}/).map(escRe).join("(.+?)") + "$") }));
       dict = Object.assign({}, common, page);
       patterns = Object.keys(dict).filter((k) => k.includes("{")).map((k) => ({
         re: new RegExp("^" + k.split(/\{\d*\}/).map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("(.*?)") + "$"),
         value: dict[k],
+        roh: /^(setze|ändere) \{/.test(k),
         fest: k.replace(/\{\d*\}/g, "").length,
       })).sort((a, b) => b.fest - a.fest);   // genaueste Muster zuerst
       waiting.splice(0).forEach((fn) => { try { fn(new Event("DOMContentLoaded")); } catch (e) { console.error(e); } });

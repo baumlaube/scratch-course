@@ -1,0 +1,1414 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Файл → Вивантажити на ваш комп’ютер"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Файл → Завантажити з комп’ютера"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"коли спрайт натиснуто"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"наступне тло"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"коли сцену натиснуто"
+],
+[
+"wechsle zum nächsten Kostüm",
+"наступний образ"
+],
+[
+"Wenn ich als Klon entstehe",
+"коли я починаю як клон"
+],
+[
+"schalte Grafikeffekte aus",
+"очистити графічні ефекти"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Правка → Турбо-режим"
+],
+[
+"schalte Klangeffekte aus",
+"очистити звукові ефекти"
+],
+[
+"Beschriftung hinzufügen",
+"Додати напис"
+],
+[
+"spiele Schlaginstrument",
+"програти на барабані"
+],
+[
+"falls … , dann … sonst",
+"якщо … то … інакше"
+],
+[
+"wird der Rand berührt?",
+"торкається межі?"
+],
+[
+"Wird der Rand berührt?",
+"торкається межі?"
+],
+[
+"Eingabefeld hinzufügen",
+"Додати поле введення"
+],
+[
+"Erweiterung hinzufügen",
+"Додати розширення"
+],
+[
+"wiederhole fortlaufend",
+"завжди"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"коли ⚑ натиснуто"
+],
+[
+"Alle Figuren verbergen",
+"сховати усі спрайти"
+],
+[
+"Wenn das Bühnenbild zu",
+"коли тло зміниться на"
+],
+[
+"wird Farbe … berührt?",
+"торкається кольору …?"
+],
+[
+"vorheriges Bühnenbild",
+"попереднє тло"
+],
+[
+"zufälliges Bühnenbild",
+"випадкове тло"
+],
+[
+"setze Stoppuhr zurück",
+"перезапустити таймер"
+],
+[
+"wechsle zu Bühnenbild",
+"змінити тло на"
+],
+[
+"setze Ziehbarkeit auf",
+"перетягувати"
+],
+[
+"falls … dann … sonst",
+"якщо … то … інакше"
+],
+[
+"stoppe dieses Skript",
+"зупинити цей скрипт"
+],
+[
+"ändere Lautstärke um",
+"змінити гучність на"
+],
+[
+"setze Lautstärke auf",
+"встановити гучність"
+],
+[
+"setze Instrument auf",
+"грати інструментом"
+],
+[
+"ändere Stiftfarbe um",
+"змінити колір олівця на"
+],
+[
+"ändere Farbstärke um",
+"змінити тінь олівця на"
+],
+[
+"ändere Stiftdicke um",
+"змінити розмір олівця на"
+],
+[
+"setze Stiftfarbe auf",
+"надати олівцю колір"
+],
+[
+"setze Farbstärke auf",
+"задати тінь олівця"
+],
+[
+"setze Stiftdicke auf",
+"задати розмір олівця"
+],
+[
+"nächstes Bühnenbild",
+"наступне тло"
+],
+[
+"Maustaste gedrückt?",
+"мишку натиснуто?"
+],
+[
+"hinterlasse Abdruck",
+"штамп"
+],
+[
+"ändere Stift Farbe",
+"змінити колір олівця"
+],
+[
+"wird Rand berührt?",
+"торкається межі?"
+],
+[
+"Klänge → Aufnehmen",
+"Звуки → Записати"
+],
+[
+"lösche diesen Klon",
+"вилучити цей клон"
+],
+[
+"pralle vom Rand ab",
+"якщо на межі, відбити"
+],
+[
+"stoppe alle Klänge",
+"зупинити всі звуки"
+],
+[
+"setze Richtung auf",
+"повернути в напрямку"
+],
+[
+"drehe dich rechts",
+"поворот праворуч ↻"
+],
+[
+"gehe 10er Schritt",
+"перемістити на 10 кроків"
+],
+[
+"Bühnenbild wählen",
+"Обрати тло"
+],
+[
+"sende … und warte",
+"оповістити … і чекати"
+],
+[
+"schalte Stift ein",
+"опустити олівець"
+],
+[
+"schalte Stift aus",
+"підняти олівець"
+],
+[
+"ändere Dehnung um",
+"змінити розтяг на"
+],
+[
+"setze Dehnung auf",
+"задати розтяг"
+],
+[
+"wechsle zu Kostüm",
+"змінити образ на"
+],
+[
+"setze Drehtyp auf",
+"стиль обертання"
+],
+[
+"drehe dich links",
+"поворот ліворуч ↺"
+],
+[
+"Stunde im Moment",
+"поточна година"
+],
+[
+"Für alle Figuren",
+"Для усіх спрайтів"
+],
+[
+"für alle Figuren",
+"Для усіх спрайтів"
+],
+[
+"erzeuge Klon von",
+"створити клон з"
+],
+[
+"Wenn diese Figur",
+"коли цей спрайт торкнеться"
+],
+[
+"warte 1 Sekunde",
+"чекати 1 секунду"
+],
+[
+"Zufallsposition",
+"випадкова позиція"
+],
+[
+"nächstes Kostüm",
+"наступний образ"
+],
+[
+"Maus x-Position",
+"мишка x"
+],
+[
+"Maus y-Position",
+"мишка y"
+],
+[
+"ändere Größe um",
+"змінити розмір на"
+],
+[
+"setze Größe auf",
+"задати розмір"
+],
+[
+"drehe dich ↺ um",
+"поворот ↺ на"
+],
+[
+"drehe dich ↻ um",
+"поворот ↻ на"
+],
+[
+"Zufallszahl von",
+"випадкове від"
+],
+[
+"ändere Tempo um",
+"змінити темп на"
+],
+[
+"setze Tempo auf",
+"встановити темп в"
+],
+[
+"setze Richtung",
+"повернути в напрямку"
+],
+[
+"Jahr im Moment",
+"поточний рік"
+],
+[
+"Neue Nachricht",
+"Нове повідомлення"
+],
+[
+"verstecke dich",
+"сховати"
+],
+[
+"Tage seit 2000",
+"днів після 2000"
+],
+[
+"wiederhole bis",
+"повторити до"
+],
+[
+"Entfernung von",
+"відстань до"
+],
+[
+"falls … sonst",
+"якщо … інакше"
+],
+[
+"Kostüm wählen",
+"Обрати образ"
+],
+[
+"Neue Variable",
+"Створити змінну"
+],
+[
+"Vollbildmodus",
+"повноекранний режим"
+],
+[
+"drehe dich zu",
+"повернутися до"
+],
+[
+"ändere Effekt",
+"змінити ефект"
+],
+[
+"falls … dann",
+"якщо … то"
+],
+[
+"stoppe alles",
+"зупинити все"
+],
+[
+"drehe dich ↻",
+"поворот ↻"
+],
+[
+"drehe dich ↺",
+"поворот ↺"
+],
+[
+"Meine Blöcke",
+"Мої блоки"
+],
+[
+"Figur wählen",
+"Обрати спрайт"
+],
+[
+"Klang wählen",
+"Обрати звук"
+],
+[
+"Bühnenbilder",
+"Тло"
+],
+[
+"Benutzername",
+"користувач"
+],
+[
+"lösche alles",
+"очистити все"
+],
+[
+"setze Effekt",
+"встановити ефект"
+],
+[
+"spiele Klang",
+"відтворити звук"
+],
+[
+"ändere Stift",
+"змінити"
+],
+[
+"Zufallszahl",
+"випадкове"
+],
+[
+"Duplizieren",
+"Дублювати"
+],
+[
+"setze … auf",
+"надати … значення"
+],
+[
+"ändere … um",
+"змінити … на"
+],
+[
+"setze Größe",
+"задати розмір"
+],
+[
+"Datei → Neu",
+"Файл → Новий"
+],
+[
+"Neuer Block",
+"Створити блок"
+],
+[
+"duplizieren",
+"дублювати"
+],
+[
+"Großanzeige",
+"тільки дані"
+],
+[
+"ist online?",
+"online?"
+],
+[
+"Benutzer-ID",
+"користувач ID"
+],
+[
+"ändere x um",
+"змінити x на"
+],
+[
+"setze x auf",
+"задати x"
+],
+[
+"ändere y um",
+"змінити y на"
+],
+[
+"setze y auf",
+"задати y"
+],
+[
+"setze Stift",
+"надати"
+],
+[
+"drehe dich",
+"поворот"
+],
+[
+"Stiftdicke",
+"розмір олівця"
+],
+[
+"wiederhole",
+"повторити"
+],
+[
+"Operatoren",
+"Оператори"
+],
+[
+"Ereignisse",
+"Події"
+],
+[
+"Mauszeiger",
+"вказівник"
+],
+[
+"zeige dich",
+"показати"
+],
+[
+"x-Position",
+"значення x"
+],
+[
+"y-Position",
+"значення y"
+],
+[
+"Lautstärke",
+"гучність"
+],
+[
+"Wenn Taste",
+"коли клавішу"
+],
+[
+"wird Farbe",
+"торкається кольору"
+],
+[
+"spiele Ton",
+"програти ноту"
+],
+[
+"Definiere",
+"визначити"
+],
+[
+"Variablen",
+"Змінні"
+],
+[
+"Steuerung",
+"Керування"
+],
+[
+"Aufnehmen",
+"Записати"
+],
+[
+"Füllfarbe",
+"Заповнення"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"warte bis",
+"чекати поки"
+],
+[
+"gleite in",
+"ковзати"
+],
+[
+"Länge von",
+"довжина"
+],
+[
+"Kopieren",
+"Копія"
+],
+[
+"Einfügen",
+"Вставити"
+],
+[
+"ändere x",
+"змінити x"
+],
+[
+"ändere y",
+"змінити y"
+],
+[
+"hebe auf",
+"підняти"
+],
+[
+"Aussehen",
+"Вигляд"
+],
+[
+"Bewegung",
+"Рух"
+],
+[
+"Malstift",
+"Олівець"
+],
+[
+"Rechteck",
+"Прямокутник"
+],
+[
+"Richtung",
+"напрям"
+],
+[
+"Stoppuhr",
+"таймер"
+],
+[
+"Malstift",
+"Олівець"
+],
+[
+"Wenn ich",
+"коли я отримую"
+],
+[
+"verbinde",
+"з'єднати"
+],
+[
+"pausiere",
+"пауза"
+],
+[
+"Löschen",
+"Вилучити"
+],
+[
+"setze x",
+"задати x"
+],
+[
+"löschen",
+"вилучити"
+],
+[
+"Kostüme",
+"Образи"
+],
+[
+"Antwort",
+"відповідь"
+],
+[
+"gehe zu",
+"перейти до"
+],
+[
+"Zeichen",
+"символ"
+],
+[
+"gleite",
+"ковзати"
+],
+[
+"Fühlen",
+"Датчики"
+],
+[
+"Klänge",
+"Звуки"
+],
+[
+"stoppe",
+"зупинити"
+],
+[
+"ändere",
+"змінити"
+],
+[
+"nicht",
+"не"
+],
+[
+"Klang",
+"Звук"
+],
+[
+"Malen",
+"Малювати"
+],
+[
+"Bühne",
+"Сцена"
+],
+[
+"Kreis",
+"Коло"
+],
+[
+"Linie",
+"Лінія"
+],
+[
+"sonst",
+"інакше"
+],
+[
+"Größe",
+"розмір"
+],
+[
+"laut?",
+"гучно?"
+],
+[
+"Musik",
+"Музика"
+],
+[
+"Tempo",
+"темп"
+],
+[
+"falls",
+"якщо"
+],
+[
+"warte",
+"чекати"
+],
+[
+"sende",
+"оповістити"
+],
+[
+"denke",
+"подумати"
+],
+[
+"Farbe",
+"колір"
+],
+[
+"frage",
+"запитати"
+],
+[
+"Taste",
+"клавішу"
+],
+[
+"setze",
+"задати"
+],
+[
+"dann",
+"то"
+],
+[
+"oder",
+"або"
+],
+[
+"sage",
+"говорити"
+],
+[
+"gehe",
+"перемістити на"
+],
+[
+"wird",
+"торкається"
+],
+[
+"und",
+"і"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"програти на барабані {0} {1} ударів"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"коли тло зміниться на {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"змінити тло на {0} та чекати"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"замінити елемент {0} в {1} на {2}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"коли цей спрайт торкнеться {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"коли клавішу {0} натиснуто"
+],
+[
+"setze Richtung auf {0} Grad",
+"повернути в напрямку {0}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"програти ноту {0} {1} ударів"
+],
+[
+"sende {0} an alle und warte",
+"оповістити {0} і чекати"
+],
+[
+"setze Richtung auf {0} Grad",
+"повернути в напрямку {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"ковзати {0} сек до x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"програти ноту {0} {1} тактів"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"коли тло зміниться на {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"якщо {0} то … інакше …"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"змінити тло на {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"перетягувати {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"встановити гучність {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"поворот ↺ на {0} градусів"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"поворот ↻ на {0} градусів"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"випадкове від {0} до {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"змінити гучність на {0}"
+],
+[
+"setze Instrument auf {0}",
+"грати інструментом {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"змінити колір олівця на {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"змінити тінь олівця на {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"змінити розмір олівця на {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"надати олівцю колір {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"задати колір олівця {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"задати тінь олівця {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"задати розмір олівця {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"встановити гучність {0}"
+],
+[
+"denke {0} für {1} Sekunden",
+"подумати {0} {1} сек"
+],
+[
+"setze Dehnung auf {0} %",
+"задати розтяг {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"торкається кольору {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"поворот на {0} градусів"
+],
+[
+"setze Richtung auf {0}",
+"повернути в напрямку {0}"
+],
+[
+"verstecke Variable {0!}",
+"сховати змінну {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"говорити {0} {1} сек"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"ковзати {0} сек до {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"вставити {0} на місці {1} списку {2}"
+],
+[
+"Wenn ich {0} empfange",
+"коли я отримую {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"змінити ефект {0} на {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"встановити ефект {0} в {1}"
+],
+[
+"ändere Dehnung um {0}",
+"змінити розтяг на {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"змінити образ на {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"стиль обертання {0}"
+],
+[
+"spiele Klang {0} ganz",
+"відтворити звук {0} до кінця"
+],
+[
+"setze Dehnung auf {0}",
+"задати розтяг {0}"
+],
+[
+"pausiere {0} Schläge",
+"пауза {0} ударів"
+],
+[
+"erzeuge Klon von {0}",
+"створити клон з {0}"
+],
+[
+"lösche alles aus {0!}",
+"вилучити все з {0}"
+],
+[
+"pausiere {0} Schläge",
+"пауза {0} тактів"
+],
+[
+"ändere Stift {0} um {1}",
+"змінити {0} олівця на {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"надати {0} олівця значення {1}"
+],
+[
+"Wenn diese Figur {0}",
+"коли цей спрайт торкнеться {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"образ номер = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"клавішу {0} натиснуто?"
+],
+[
+"verstecke Liste {0!}",
+"сховати список {0}"
+],
+[
+"ändere Größe um {0}",
+"змінити розмір на {0}"
+],
+[
+"setze Größe auf {0}",
+"задати розмір {0}"
+],
+[
+"gehe {0} er Schritt",
+"перемістити на {0} кроків"
+],
+[
+"Farbe {0} berührt {1}?",
+"колір {0} торкається {1}?"
+],
+[
+"frage {0} und warte",
+"запитати {0} і чекати"
+],
+[
+"Taste {0} gedrückt?",
+"клавішу {0} натиснуто?"
+],
+[
+"ändere Tempo um {0}",
+"змінити темп на {0}"
+],
+[
+"setze Tempo auf {0}",
+"встановити темп в {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"поворот ↺ на {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"поворот ↻ на {0}"
+],
+[
+"wiederhole {0}-mal",
+"повторити {0}"
+],
+[
+"wiederhole {0} mal",
+"повторити {0}"
+],
+[
+"warte {0} Sekunden",
+"чекати {0} секунд"
+],
+[
+"wiederhole bis {0}",
+"повторити до {0}"
+],
+[
+"zeige Variable {0!}",
+"показати змінну {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"додати {0} до {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"елемент # {0} з {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"перемістити в x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"відстань до {0}"
+],
+[
+"drehe dich um {0}",
+"поворот на {0}"
+],
+[
+"gehe {0} Schritte",
+"перемістити на {0} кроків"
+],
+[
+"drehe dich zu {0}",
+"повернутися до {0}"
+],
+[
+"sende {0} an alle",
+"оповістити {0}"
+],
+[
+"drehe dich zu {0}",
+"слідувати за {0}"
+],
+[
+"verbinde {0} und {1}",
+"з'єднати {0} {1}"
+],
+[
+"wird {0} berührt?",
+"торкається {0}?"
+],
+[
+"falls {0} , dann",
+"якщо {0} то"
+],
+[
+"falls {0}, dann {1}",
+"якщо {0} то {1}"
+],
+[
+"Element {0!} von {1}",
+"елемент {0} з {1}"
+],
+[
+"Zeichen {0} von {1}",
+"символ {0} у {1}"
+],
+[
+"spiele Klang {0}",
+"відтворити звук {0}"
+],
+[
+"falls {0}, dann",
+"якщо {0} то"
+],
+[
+"lösche {0!} aus {1}",
+"вилучити {0} з {1}"
+],
+[
+"zeige Liste {0!}",
+"показати список {0}"
+],
+[
+"ändere x um {0}",
+"змінити x на {0}"
+],
+[
+"setze x auf {0}",
+"задати x {0}"
+],
+[
+"ändere y um {0}",
+"змінити y на {0}"
+],
+[
+"setze y auf {0}",
+"задати y {0}"
+],
+[
+"drehe dich {0}",
+"поворот {0}"
+],
+[
+"spiele Ton {0}",
+"програти ноту {0}"
+],
+[
+"setze {0!} auf {1}",
+"надати {0} значення {1}"
+],
+[
+"ändere {0!} um {1}",
+"змінити {0} на {1}"
+],
+[
+"Bühnenbild {0}",
+"тло {0}"
+],
+[
+"wiederhole {0}",
+"повторити {0}"
+],
+[
+"Wenn Taste {0}",
+"коли клавішу {0}"
+],
+[
+"wird Farbe {0}",
+"торкається кольору {0}"
+],
+[
+"Definiere {0}",
+"визначити {0}"
+],
+[
+"setze {0!} auf",
+"надати {0} значення"
+],
+[
+"ändere {0!} um",
+"змінити {0} на"
+],
+[
+"ändere um {0}",
+"змінити на {0}"
+],
+[
+"setze auf {0}",
+"надати значення {0}"
+],
+[
+"warte bis {0}",
+"чекати поки {0}"
+],
+[
+"Länge von {0!}",
+"довжина {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} містить {1}?"
+],
+[
+"Länge von {0}",
+"довжина {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} містить {1}?"
+],
+[
+"{0} im Moment",
+"сьогодні {0}"
+],
+[
+"{0} gerundet",
+"округлити {0}"
+],
+[
+"Wenn ich {0}",
+"коли я отримую {0}"
+],
+[
+"pausiere {0}",
+"пауза {0}"
+],
+[
+"drehe ↻ {0}",
+"поворот ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"поворот ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"коли {0} > {1}"
+],
+[
+"gehe zu {0}",
+"перейти до {0}"
+],
+[
+"Kostüm {0}",
+"образ {0}"
+],
+[
+"drehe {0}",
+"поворот {0}"
+],
+[
+"denke {0}",
+"подумати {0}"
+],
+[
+"{0} oder {1}",
+"{0} або {1}"
+],
+[
+"nicht {0}",
+"не {0}"
+],
+[
+"falls {0}",
+"якщо {0}"
+],
+[
+"warte {0}",
+"чекати {0}"
+],
+[
+"sende {0}",
+"оповістити {0}"
+],
+[
+"frage {0}",
+"запитати {0}"
+],
+[
+"Taste {0}",
+"клавішу {0}"
+],
+[
+"sage {0}",
+"говорити {0}"
+],
+[
+"{0} und {1}",
+"{0} і {1}"
+],
+[
+"{0} mod {1}",
+"остача {0} на {1}"
+],
+[
+"{0} von {1}",
+"{0} з {1}"
+],
+[
+"gehe {0}",
+"перемістити на {0}"
+],
+[
+"wird {0}",
+"торкається {0}"
+]
+],
+"w": {
+"alles": "все",
+"dieses Skript": "цей скрипт",
+"andere Skripte der Figur": "інші скрипти цього спрайту",
+"mir selbst": "мене",
+"Stoppuhr": "таймер",
+"Lautstärke": "гучність",
+"Leertaste": "пробіл",
+"Pfeil nach links": "стрілка ліворуч",
+"Pfeil nach rechts": "стрілка праворуч",
+"Pfeil nach unten": "стрілка вниз",
+"Pfeil nach oben": "стрілка вгору",
+"beliebiges": "будь-яка",
+"Farbe": "колір",
+"Fischauge": "роздуття",
+"Wirbel": "закручування",
+"Pixel": "пікселями",
+"Mosaik": "мозаїка",
+"Helligkeit": "яскравість",
+"Durchsichtigkeit": "привид",
+"Nummer": "номер",
+"links": "ліворуч",
+"rechts": "праворуч",
+"Mauszeiger": "вказівник",
+"Zufallsrichtung": "випадковий напрям",
+"Zufallsposition": "випадкова позиція",
+"links-rechts": "зліва-направо",
+"nicht drehen": "не обертати",
+"rundherum": "навколо",
+"Rand": "межа",
+"ziehbar": "дозволено",
+"nicht ziehbar": "не дозволено",
+"Jahr": "рік",
+"Monat": "місяць",
+"Datum": "дата",
+"Wochentag": "день тижня",
+"Stunde": "година",
+"Minute": "хвилина",
+"Sekunde": "секунда",
+"Basstrommel": "Великий басовий барабан",
+"Bongo": "Бонго",
+"Cabasa": "Кабаса",
+"Klangstäbe": "Клавеси (дві палички)",
+"Geschlossene Hi-Hat": "Закритий хет",
+"Konga": "Конга",
+"Kuhglocke": "Дзвіночок",
+"Crash-Becken": "Удар тарілок",
+"Cuíca": "Куїка",
+"Güiro": "Гуїро",
+"Klatschen": "Плескіт долонь",
+"Offene Hi-Hat": "Відкритий високий хет",
+"Side-Stick": "Удар по ободу",
+"Snare-Drum": "Малий барабан",
+"Tamburin": "Тамбурин",
+"Triangel": "Трикутник",
+"Vibraslap": "Вібруючий слеп",
+"Holzblock": "Дерев’яна коробка",
+"Bass-Gitarre": "Бас",
+"Fagott": "Фагот",
+"Cello": "Віолончель",
+"Chor": "Хор",
+"Klarinette": "Кларнет",
+"E-Gitarre": "Електрогітара",
+"E-Piano": "Електропіаніно",
+"Querflöte": "Флейта",
+"Gitarre": "Гітара",
+"Marimba": "Марімба",
+"Musikbox": "Музична скринька",
+"Orgel": "Орган",
+"Klavier": "Піаніно",
+"Pizzicato": "Піцикато",
+"Saxophon": "Саксофон",
+"Steel-Drum": "Стальний барабан",
+"Lead-Synthesizer": "Ведучий синтезатор",
+"Pad-Synthesizer": "Синтезатор Pad",
+"Posaune": "Тромбон",
+"Vibraphon": "Вібрафон",
+"Blockflöte": "Дерев’яна флейта",
+"Sättigung": "насиченість",
+"Transparenz": "прозорість",
+"rot": "червоний",
+"grün": "зелений",
+"blau": "синій",
+"gelb": "жовтий",
+"lila": "фіолетовий",
+"orange": "помаранчевий",
+"schwarz": "чорний",
+"weiß": "білий",
+"Schwarz": "чорний",
+"Rot": "червоний",
+"Grün": "зелений",
+"Pfeil …": "стрілка …",
+"Antwort": "відповідь"
+}
+}

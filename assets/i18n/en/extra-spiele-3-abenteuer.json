@@ -34,7 +34,7 @@
 "Es fängt wieder von vorn an.": "It starts again from the beginning.",
 "3 Der Rückweg": "<span class=\"step-no\">3</span> The way back",
 "Am Fluss gibt es keine Brücke. Robo muss umkehren und darf sich am Waldrand noch einmal entscheiden.": "There is no bridge at the river. Robo must turn around and can choose again at the edge of the forest.",
-"Überleg: Wie geht das mit möglichst wenig Blöcken?": "<strong>Think:</strong> How can you do that <strong>with as few blocks as possible</strong>?",
+"Überleg: Wie geht das mit möglichst wenigen Blöcken?": "<strong>Think:</strong> How can you do that <strong>with as few blocks as possible</strong>?",
 "Alle Blöcke vom Waldrand noch einmal unter am Fluss bauen.": "Build all blocks from the edge of the forest again under <em>am Fluss</em> (at the river).",
 "Das geht nicht. Ein Skript läuft immer nur nach unten.": "That is not possible. A script always runs only downward.",
 "Am Ende von am Fluss den Block am Waldrand aufrufen.": "At the end of <em>am Fluss</em> (at the river), call the block <em>am Waldrand</em> (at the edge of the forest).",

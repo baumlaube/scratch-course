@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k9-05-meine-hoehle" data-langs="de,en"></script>
+<script src="../assets/i18n.js?v=68f3b2f306" data-page="k9-05-meine-hoehle" data-langs="de,en,uk"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -378,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const bS = $("predS").querySelectorAll(".choice");
   [sB, sA, sC].forEach((h, i) => { bS[i].innerHTML = h; });
   pick($("predS"), { right: 1, fb: $("fbS"),
-    miss: ["Geschachtelt wird nur gefragt, wenn die Frage davor „falsch“ war. Dann ginge nie zwei Richtungen zugleich – und unten bräuchte gar keine Taste.", null,
+    miss: ["Geschachtelt wird nur gefragt, wenn die Frage davor „falsch“ war. Dann gingen nie zwei Richtungen zugleich – und unten bräuchte gar keine Taste.", null,
       "Die Schleife steht im Hauptskript, nicht in der Teilmethode. Sonst käme die Spielschleife nie zu <em>prüfe Wände</em>."],
     why: "Vier Verzweigungen <strong>untereinander</strong>, jede mit leerem „falsch“-Zweig. Bei jedem Aufruf werden alle vier geprüft – darum fliegt die Drohne schräg, wenn du ▶ und ▲ zugleich drückst." });
 

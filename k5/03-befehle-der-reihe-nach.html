@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k5-03-befehle-der-reihe-nach" data-langs="de,en"></script>
+<script src="../assets/i18n.js?v=68f3b2f306" data-page="k5-03-befehle-der-reihe-nach" data-langs="de,en,uk"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -169,7 +169,7 @@
       <li>Was <strong>passiert</strong> wirklich?</li>
       <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
     </ol>
-    <p>Repariere Jonas' Skript. Du musst nur <strong>einen Block verschieben</strong>.</p>
+    <p>Repariere Jonas’ Skript. Du musst nur <strong>einen Block verschieben</strong>.</p>
     <div id="hints6"></div>
   </section>
 
@@ -340,7 +340,7 @@ document.addEventListener("DOMContentLoaded", () => {
   B.create($("b6"), { detektiv: true, mode: "frei", edit: false, start: { x: -120, y: -80, dir: 90 }, sterne: [[0, 0]],
     script: ["!flag", ["left", 90], ["move", 120], ["move", 80]],
     check(tr) {
-      if (ops(tr).length < 3) return "Es fehlt ein Block. Mit ↺ Von vorn holst du Jonas' Skript zurück.";
+      if (ops(tr).length < 3) return "Es fehlt ein Block. Mit ↺ Von vorn holst du Jonas’ Skript zurück.";
       if (at(tr, 0, 0)) return true;
       if (ops(tr)[0] === "left") return "Robo dreht sich gleich am Anfang und läuft nach oben. Wann soll er sich drehen?";
       return "Fast! Robo dreht sich jetzt an einer anderen Stelle. Er soll erst 120 Schritte gehen, dann abbiegen.";

@@ -142,7 +142,7 @@
 "✔ Mit Tipps ist es fair – jetzt kannst du schlau raten!": "✔ With hints it is fair – now you can guess in a clever way!",
 "So viele brauchst du, wenn du nur der Reihe nach rätst. Mit der Mitte geht es viel schneller.": "You need that many if you just guess in order. With the middle it is much faster.",
 "Das wäre der schlimmste Fall ohne Tipps.": "That would be the worst case without hints.",
-"Jeder Versuch halbiert die Zahlen, die noch übrig sind: 100 → 50 → 25 → 13 → 7 → 4 → 2 → 1. Nach höchstens 7 Versuchen hast du sie.": "Every try halves the numbers that are left: 100 → 50 → 25 → 13 → 7 → 4 → 2 → 1. After <strong>7</strong> tries at most, you have it.",
+"Jeder Versuch halbiert die Zahlen, die noch übrig sind: 100 → 50 → 25 → 12 → 6 → 3 → 1. Nach höchstens 7 Versuchen hast du sie.": "Every try halves the numbers that are left: 100 → 50 → 25 → 12 → 6 → 3 → 1. After <strong>7</strong> tries at most, you have it.",
 "✔ Nach 5 Versuchen ist Schluss – jetzt wird es spannend!": "✔ After 5 tries it is over – now it gets exciting!",
 "Rate meine Zahl von 1 bis 10!": "Rate meine Zahl von 1 bis 10! (Guess my number from 1 to 10!)",
 "Robo muss zuerst fragen.": "Robo must <strong>ask</strong> first.",

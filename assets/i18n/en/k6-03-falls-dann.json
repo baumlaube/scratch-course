@@ -167,7 +167,7 @@
 "Robo dreht sich nach jedem Schritt: hin, zurück, hin, zurück. Der drehe-Block läuft immer – egal, was die Bedingung sagt.": "Robo turns after <strong>every</strong> step: there, back, there, back. The <em>drehe dich</em> block always runs – it does not matter what the condition says.",
 "Robo dreht sich jetzt gar nicht mehr. Wo muss der drehe-Block stehen, damit er nur an der Wand läuft?": "Now Robo does not turn at all. Where must the <em>drehe dich</em> block be so that it only runs at the wall?",
 "Schau mit 👣 zu: Wann dreht sich Robo zum ersten Mal? Berührt er da schon die blaue Wand?": "Watch with 👣: When does Robo turn for the first time? Does he already touch the blue wall then?",
-"Der drehe-Block steht unter dem falls. Er gehört aber nicht zur Entscheidung.": "The <em>drehe dich</em> block is <strong>below</strong> the <em>falls</em> block. So it is not part of the decision.",
+"Der drehe-Block steht unter dem falls. Er gehört also nicht zur Entscheidung.": "The <em>drehe dich</em> block is <strong>below</strong> the <em>falls</em> block. So it is not part of the decision.",
 "Lösung: Zieh drehe dich ↻ um 180 Grad in das falls, in die Lücke unter falls wird Farbe … berührt?, dann.": "Solution: Drag <em>drehe dich ↻ um 180 Grad</em> <strong>into</strong> the <em>falls</em> block, into the gap below <em>falls wird Farbe … berührt?, dann</em>.",
 "Robo läuft durch eine Wand. Für jede Wand braucht er eine eigene Frage.": "Robo walks through a wall. He needs a separate question for each wall.",
 "Robo dreht noch nicht an beiden Wänden um. Schau mit 🐢 zu.": "Robo does not turn around at both walls yet. Watch with 🐢.",

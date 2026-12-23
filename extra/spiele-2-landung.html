@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=7bda92a8cb" data-page="extra-spiele-2-landung" data-langs="de,en"></script>
+<script src="../assets/i18n.js?v=68f3b2f306" data-page="extra-spiele-2-landung" data-langs="de,en,uk"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -410,7 +410,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (b.op === "or") return "Bei <em>oder</em> reicht eins von beiden. Dann ist auch eine sanfte Landung auf den Felsen erlaubt.";
       if (b.op !== "and") return "Das ist nur eine der beiden Bedingungen. Es muss <strong>beides</strong> stimmen.";
       if (!hat("gt") || !hat("color", "gruen")) return "Prüf die beiden Felder von <em>und</em>: Ist das Tempo dabei? Und die richtige Farbe?";
-      return tr.bubble === "Sanft gelandet!" ? true : `Richtig gebaut! Aber: ${tr.farbe("gruen") ? "Platz getroffen, nur zu schnell" : "auf den Felsen gelandet"}. Tempo ${rund(tr.vars.Tempo)}. Versuch es noch einmal.`;
+      return tr.bubble === "Sanft gelandet!" ? true : tr.farbe("gruen") ? `Richtig gebaut! Aber: Platz getroffen, nur zu schnell. Tempo ${rund(tr.vars.Tempo)}. Versuch es noch einmal.`
+        : `Richtig gebaut! Aber: auf den Felsen gelandet. Tempo ${rund(tr.vars.Tempo)}. Versuch es noch einmal.`;
     }, ok: "✔ Sanft und auf dem Punkt gelandet!" });
 
   /* ★ Planeten */
