@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
+<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
-<script src="../assets/i18n.js?v=98c1781304" data-page="k5-07-schleife-in-der-schleife" data-langs="de"></script>
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k5-07-schleife-in-der-schleife" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f2b068b0d"></script>
+<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
 <script src="../assets/bausteine.js?v=7ef14dff02"></script>
 </head>
 <body>
@@ -184,7 +184,7 @@
 
     <section id="ueb-1" data-tab="Plus · Die große Blume" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Die große Blume <span class="chip">für Schnelle</span></h3>
-    <p>Diese Blume hat <strong>12 Quadrate</strong>. Bau zuerst aus den Blöcken eine Blume mit 6 Quadraten, wie bei „Die Blume“. Die Zahlen in den Blöcken passen dafür schon. Dann mach daraus 12 Quadrate: Du musst nur zwei Zahlen ändern.</p>
+    <p>Diese Blume hat <strong>12 Quadrate</strong>. Bau zuerst aus den Blöcken eine Blume mit 6 Quadraten, wie bei „Die Blume aus Quadraten“. Die Zahlen in den Blöcken passen dafür schon. Dann mach daraus 12 Quadrate: Du musst nur zwei Zahlen ändern.</p>
     <div id="bplus"></div>
     <div id="hintsplus"></div>
   </section>
@@ -349,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", "!pendown", ["!repeat", 4, [["!repeat", 4, [["!move", 40], ["!right", 90], ["move", 60]]]]]],
     check(tr) {
       const s = tr.script, outer = loops(s)[0], inner = loops(outer.body)[0], m = where(s, isMove(60));
-      if (m.parent === inner) return "<em>gehe 60</em> steht noch in der <strong>inneren</strong> Schleife. Dort läuft er 16-mal – in jeder Ecke!";
+      if (m.parent === inner) return "<em>gehe 60</em> steht noch in der <strong>inneren</strong> Schleife. Dort läuft der Block 16-mal – in jeder Ecke!";
       if (m.parent === null) return "Jetzt steht <em>gehe 60</em> außerhalb der Schleifen und läuft nur einmal. Alle Fahnen liegen übereinander. Er muss in die <strong>äußere</strong> Schleife.";
       if (outer.body.indexOf(m.node) < outer.body.indexOf(inner)) return "Fast! Robo geht jetzt <strong>vor</strong> jeder Fahne weiter. Zieh <em>gehe 60</em> <strong>unter</strong> die innere Schleife.";
       return null;

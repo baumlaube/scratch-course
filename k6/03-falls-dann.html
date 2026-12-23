@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
+<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
-<script src="../assets/i18n.js?v=98c1781304" data-page="k6-03-falls-dann" data-langs="de"></script>
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k6-03-falls-dann" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f2b068b0d"></script>
+<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
 <script src="../assets/bausteine.js?v=7ef14dff02"></script>
 </head>
 <body>
@@ -319,7 +319,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "Robo prüft die Bedingung in jeder Runde. Wahr ist sie nur einmal: ganz am Rand. Danach läuft er weg vom Rand – dann ist sie wieder falsch." });
 
   /* 3 · wahr oder falsch */
-  const karte = (wo, bed) => `${wo}${sm([bed])}`;
+  const karte = (wo, bed) => `${T(wo)}${sm([bed])}`;
   Bau.sortieren($("wf"), { aufgabe: "Ist die Bedingung wahr oder falsch? Lies auf jeder Karte zuerst, wo Robo steht.", koerbe: ["wahr", "falsch"],
     karten: [
       { text: karte("Robo steht bei x: 230 y: 0.", ["touch", "rand"]), korb: 0, tipp: "x: 230 ist ganz nah am Rand (240). Und Robo ist breit." },

@@ -420,3 +420,9 @@ details.woerter td { text-align: start; }
 .jetzt-du details ul { margin: 4px 0 0; padding-inline-start: 22px; }
 .jetzt-du details li { margin: 6px 0; line-height: 1.6; }
 .jd-bild { display: block; width: min(100%, 380px); margin: 8px 0; color: var(--text); }
+
+/* Sprachhilfe: amtlicher Blockname hinter dem deutschen, Wort im Wörter-Kasten, Blockliste */
+.bl-x { color: var(--muted); font-weight: 400; font-style: normal; font-size: .9em; }
+.wort-x { display: block; }
+.bl-liste td { vertical-align: middle; }
+.bl-b { display: inline-block; }

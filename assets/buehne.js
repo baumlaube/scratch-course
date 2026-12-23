@@ -423,7 +423,7 @@
       if (typeof p === "string") return `<span>${esc(p)}</span>`;
       if (p.flag) return FLAG;
       if (p.icon) return `<span class="sb-ico">${p.icon}</span>`;
-      if (p.fix) return `<span class="sb-dd">${esc(T(p.fix))}<i>▾</i></span>`;      // Auswahl mit nur einer Möglichkeit (Stift [Farbe ▾])
+      if (p.fix) return `<span class="sb-dd">${esc(p.fix)}<i>▾</i></span>`;      // Auswahl mit nur einer Möglichkeit (Stift [Farbe ▾])
       if (p.proto) return `<span class="sb-proto">${p.proto.map((q) => (typeof q === "string" ? esc(q) : `<span class="sb-arg">${esc(q.k)}</span>`)).join(" ")}</span>`;
       const v = n.args[p.k];
       const gap = n.gaps && n.gaps[p.k];
@@ -441,11 +441,11 @@
         const cls = "sb-dd" + (isC ? " sb-color" : "") + (gap ? " sb-gap" : "");
         if (editable) {
           const o = (gap ? `<option value=""${v === "" ? " selected" : ""}>?</option>` : "")
-            + ddOptions(p, opt.welt).map(([val, lab]) => `<option value="${esc(val)}"${val === v ? " selected" : ""}>${esc(T(lab))}</option>`).join("");
+            + ddOptions(p, opt.welt).map(([val, lab]) => `<option value="${esc(val)}"${val === v ? " selected" : ""}>${esc(lab)}</option>`).join("");
           return `<select class="${cls}" data-k="${p.k}"${sw} aria-label="${esc(T(isC ? "Farbe" : "Auswahl"))}">${o}</select>`;
         }
         if (isC) return `<span class="${cls}"${sw} title="${esc(ddLabel(p, v))}"></span>`;
-        return `<span class="${cls}">${v === "" ? "&nbsp;?&nbsp;" : esc(T(ddLabel(p, v)))}<i>▾</i></span>`;
+        return `<span class="${cls}">${v === "" ? "&nbsp;?&nbsp;" : esc(ddLabel(p, v))}<i>▾</i></span>`;
       }
       const cls = "sb-in" + (p.t === "text" ? " sb-txt" : "") + (gap ? " sb-gap" : "");
       const rs = ` data-rs="${n.id}" data-k="${p.k}"`;                // hier passt ein Werte-Block hinein

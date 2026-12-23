@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
+<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
-<script src="../assets/i18n.js?v=98c1781304" data-page="k8-09-tictactoe" data-langs="de"></script>
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k8-09-tictactoe" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f2b068b0d"></script>
+<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
 </head>
 <body>
 
@@ -325,7 +325,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 4 · Reihen */
   $("nummern").innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button type="button" tabindex="-1" style="font:800 20px system-ui,sans-serif;background:#fffbea;color:#2b3a55;border:3px solid #2b3a55">${n}</button>`).join("");
   const von = (n) => ["eq", ["von", "Kostümname", "Feld" + n], "X"];
-  $("reihe4").innerHTML = [1, 5, 9].map((n) => `<div>${sm([von(n)])}</div>`).join(`<div><strong>und</strong></div>`);
+  $("reihe4").innerHTML = [1, 5, 9].map((n) => `<div>${sm([von(n)])}</div>`).join(`<div><strong>${T("und")}</strong></div>`);
   pick($("pred4"), { right: 2, fb: $("fb4"),
     miss: ["Waagrecht sind es schon drei – dazu kommen senkrecht und schräg.", "Es gibt 9 Felder, aber nicht 9 Reihen. Zähl: waagrecht, senkrecht, schräg."],
     why: "3 waagrecht + 3 senkrecht + 2 schräg = <strong>8 Reihen</strong>.",

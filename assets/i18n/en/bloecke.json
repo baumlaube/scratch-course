@@ -1,0 +1,1398 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"File → Save to your computer"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"File → Load from your computer"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"when this sprite clicked"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"next backdrop"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"when stage clicked"
+],
+[
+"wechsle zum nächsten Kostüm",
+"next costume"
+],
+[
+"Wenn ich als Klon entstehe",
+"when I start as a clone"
+],
+[
+"schalte Grafikeffekte aus",
+"clear graphic effects"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Edit → Turbo Mode"
+],
+[
+"schalte Klangeffekte aus",
+"clear sound effects"
+],
+[
+"Beschriftung hinzufügen",
+"Add a label"
+],
+[
+"spiele Schlaginstrument",
+"play drum"
+],
+[
+"falls … , dann … sonst",
+"if … then … else"
+],
+[
+"wird der Rand berührt?",
+"touching edge?"
+],
+[
+"Wird der Rand berührt?",
+"touching edge?"
+],
+[
+"Eingabefeld hinzufügen",
+"Add an input"
+],
+[
+"Erweiterung hinzufügen",
+"Add Extension"
+],
+[
+"wiederhole fortlaufend",
+"forever"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"when ⚑ clicked"
+],
+[
+"Alle Figuren verbergen",
+"hide all sprites"
+],
+[
+"Wenn das Bühnenbild zu",
+"when backdrop switches to"
+],
+[
+"wird Farbe … berührt?",
+"touching color …?"
+],
+[
+"vorheriges Bühnenbild",
+"previous backdrop"
+],
+[
+"zufälliges Bühnenbild",
+"random backdrop"
+],
+[
+"setze Stoppuhr zurück",
+"reset timer"
+],
+[
+"wechsle zu Bühnenbild",
+"switch backdrop to"
+],
+[
+"setze Ziehbarkeit auf",
+"set drag mode"
+],
+[
+"falls … dann … sonst",
+"if … then … else"
+],
+[
+"stoppe dieses Skript",
+"stop this script"
+],
+[
+"ändere Lautstärke um",
+"change volume by"
+],
+[
+"setze Lautstärke auf",
+"set volume to"
+],
+[
+"setze Instrument auf",
+"set instrument to"
+],
+[
+"ändere Stiftfarbe um",
+"change pen color by"
+],
+[
+"ändere Farbstärke um",
+"change pen shade by"
+],
+[
+"ändere Stiftdicke um",
+"change pen size by"
+],
+[
+"setze Stiftfarbe auf",
+"set pen color to"
+],
+[
+"setze Farbstärke auf",
+"set pen shade to"
+],
+[
+"setze Stiftdicke auf",
+"set pen size to"
+],
+[
+"nächstes Bühnenbild",
+"next backdrop"
+],
+[
+"Maustaste gedrückt?",
+"mouse down?"
+],
+[
+"hinterlasse Abdruck",
+"stamp"
+],
+[
+"ändere Stift Farbe",
+"change pen color"
+],
+[
+"Klänge → Aufnehmen",
+"Sounds → Record"
+],
+[
+"lösche diesen Klon",
+"delete this clone"
+],
+[
+"pralle vom Rand ab",
+"if on edge, bounce"
+],
+[
+"stoppe alle Klänge",
+"stop all sounds"
+],
+[
+"setze Richtung auf",
+"point in direction"
+],
+[
+"drehe dich rechts",
+"turn right ↻"
+],
+[
+"gehe 10er Schritt",
+"move 10 steps"
+],
+[
+"Bühnenbild wählen",
+"Choose a Backdrop"
+],
+[
+"sende … und warte",
+"broadcast … and wait"
+],
+[
+"schalte Stift ein",
+"pen down"
+],
+[
+"schalte Stift aus",
+"pen up"
+],
+[
+"ändere Dehnung um",
+"change stretch by"
+],
+[
+"setze Dehnung auf",
+"set stretch to"
+],
+[
+"wechsle zu Kostüm",
+"switch costume to"
+],
+[
+"setze Drehtyp auf",
+"set rotation style"
+],
+[
+"drehe dich links",
+"turn left ↺"
+],
+[
+"Stunde im Moment",
+"current hour"
+],
+[
+"Für alle Figuren",
+"For all sprites"
+],
+[
+"für alle Figuren",
+"For all sprites"
+],
+[
+"erzeuge Klon von",
+"create clone of"
+],
+[
+"Wenn diese Figur",
+"when this sprite touches"
+],
+[
+"warte 1 Sekunde",
+"wait 1 second"
+],
+[
+"Zufallsposition",
+"random position"
+],
+[
+"nächstes Kostüm",
+"next costume"
+],
+[
+"Maus x-Position",
+"mouse x"
+],
+[
+"Maus y-Position",
+"mouse y"
+],
+[
+"ändere Größe um",
+"change size by"
+],
+[
+"setze Größe auf",
+"set size to"
+],
+[
+"drehe dich ↺ um",
+"turn ↺"
+],
+[
+"drehe dich ↻ um",
+"turn ↻"
+],
+[
+"Zufallszahl von",
+"pick random"
+],
+[
+"ändere Tempo um",
+"change tempo by"
+],
+[
+"setze Tempo auf",
+"set tempo to"
+],
+[
+"setze Richtung",
+"point in direction"
+],
+[
+"Jahr im Moment",
+"current year"
+],
+[
+"Neue Nachricht",
+"New message"
+],
+[
+"verstecke dich",
+"hide"
+],
+[
+"Tage seit 2000",
+"days since 2000"
+],
+[
+"wiederhole bis",
+"repeat until"
+],
+[
+"Entfernung von",
+"distance to"
+],
+[
+"falls … sonst",
+"if … else"
+],
+[
+"Kostüm wählen",
+"Choose a Costume"
+],
+[
+"Neue Variable",
+"Make a Variable"
+],
+[
+"Vollbildmodus",
+"Full screen"
+],
+[
+"ändere Effekt",
+"change"
+],
+[
+"drehe dich zu",
+"point towards"
+],
+[
+"falls … dann",
+"if … then"
+],
+[
+"stoppe alles",
+"stop all"
+],
+[
+"drehe dich ↻",
+"turn ↻"
+],
+[
+"drehe dich ↺",
+"turn ↺"
+],
+[
+"Meine Blöcke",
+"My Blocks"
+],
+[
+"Figur wählen",
+"Choose a Sprite"
+],
+[
+"Klang wählen",
+"Choose a Sound"
+],
+[
+"Bühnenbilder",
+"Backdrops"
+],
+[
+"Benutzername",
+"username"
+],
+[
+"lösche alles",
+"erase all"
+],
+[
+"setze Effekt",
+"set"
+],
+[
+"spiele Klang",
+"start sound"
+],
+[
+"ändere Stift",
+"change pen"
+],
+[
+"Zufallszahl",
+"pick random"
+],
+[
+"Duplizieren",
+"Duplicate"
+],
+[
+"setze … auf",
+"set … to"
+],
+[
+"ändere … um",
+"change … by"
+],
+[
+"setze Größe",
+"set size"
+],
+[
+"Datei → Neu",
+"File → New"
+],
+[
+"Neuer Block",
+"Make a Block"
+],
+[
+"duplizieren",
+"duplicate"
+],
+[
+"Großanzeige",
+"large readout"
+],
+[
+"ist online?",
+"online?"
+],
+[
+"Benutzer-ID",
+"user id"
+],
+[
+"ändere x um",
+"change x by"
+],
+[
+"setze x auf",
+"set x to"
+],
+[
+"ändere y um",
+"change y by"
+],
+[
+"setze y auf",
+"set y to"
+],
+[
+"setze Stift",
+"set pen"
+],
+[
+"drehe dich",
+"turn"
+],
+[
+"Stiftdicke",
+"pen size"
+],
+[
+"wiederhole",
+"repeat"
+],
+[
+"Operatoren",
+"Operators"
+],
+[
+"Ereignisse",
+"Events"
+],
+[
+"Mauszeiger",
+"mouse-pointer"
+],
+[
+"zeige dich",
+"show"
+],
+[
+"x-Position",
+"x position"
+],
+[
+"y-Position",
+"y position"
+],
+[
+"Lautstärke",
+"loudness"
+],
+[
+"Lautstärke",
+"volume"
+],
+[
+"Wenn Taste",
+"when"
+],
+[
+"wird Farbe",
+"touching color"
+],
+[
+"spiele Ton",
+"play note"
+],
+[
+"Definiere",
+"define"
+],
+[
+"Variablen",
+"Variables"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"Aufnehmen",
+"Record"
+],
+[
+"Füllfarbe",
+"Fill"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"warte bis",
+"wait until"
+],
+[
+"gleite in",
+"glide"
+],
+[
+"Länge von",
+"length of"
+],
+[
+"Kopieren",
+"Copy"
+],
+[
+"Einfügen",
+"Paste"
+],
+[
+"ändere x",
+"change x"
+],
+[
+"ändere y",
+"change y"
+],
+[
+"hebe auf",
+"pick up"
+],
+[
+"Aussehen",
+"Looks"
+],
+[
+"Bewegung",
+"Motion"
+],
+[
+"Malstift",
+"Pen"
+],
+[
+"Rechteck",
+"Rectangle"
+],
+[
+"Richtung",
+"direction"
+],
+[
+"Stoppuhr",
+"timer"
+],
+[
+"Malstift",
+"Pen"
+],
+[
+"Wenn ich",
+"when I receive"
+],
+[
+"verbinde",
+"join"
+],
+[
+"pausiere",
+"rest for"
+],
+[
+"Löschen",
+"Delete"
+],
+[
+"setze x",
+"set x"
+],
+[
+"löschen",
+"delete"
+],
+[
+"Kostüme",
+"Costumes"
+],
+[
+"Antwort",
+"answer"
+],
+[
+"gehe zu",
+"go to"
+],
+[
+"Zeichen",
+"letter"
+],
+[
+"gleite",
+"glide"
+],
+[
+"Fühlen",
+"Sensing"
+],
+[
+"Klänge",
+"Sounds"
+],
+[
+"stoppe",
+"stop"
+],
+[
+"ändere",
+"change"
+],
+[
+"nicht",
+"not"
+],
+[
+"Klang",
+"Sound"
+],
+[
+"Malen",
+"Paint"
+],
+[
+"Bühne",
+"Stage"
+],
+[
+"Kreis",
+"Circle"
+],
+[
+"Linie",
+"Line"
+],
+[
+"sonst",
+"else"
+],
+[
+"Größe",
+"size"
+],
+[
+"laut?",
+"loud?"
+],
+[
+"Musik",
+"Music"
+],
+[
+"Tempo",
+"tempo"
+],
+[
+"falls",
+"if"
+],
+[
+"warte",
+"wait"
+],
+[
+"sende",
+"broadcast"
+],
+[
+"denke",
+"think"
+],
+[
+"Farbe",
+"color"
+],
+[
+"frage",
+"ask"
+],
+[
+"Taste",
+"key"
+],
+[
+"setze",
+"set"
+],
+[
+"dann",
+"then"
+],
+[
+"oder",
+"or"
+],
+[
+"sage",
+"say"
+],
+[
+"gehe",
+"move"
+],
+[
+"wird",
+"touching"
+],
+[
+"und",
+"and"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"play drum {0} for {1} beats"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"when backdrop switches to {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"switch backdrop to {0} and wait"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"replace item {0} of {1} with {2}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"when this sprite touches {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"when {0} key pressed"
+],
+[
+"setze Richtung auf {0} Grad",
+"point in direction {0}"
+],
+[
+"sende {0} an alle und warte",
+"broadcast {0} and wait"
+],
+[
+"setze Richtung auf {0} Grad",
+"point in direction {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"glide {0} secs to x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"play note {0} for {1} beats"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"when backdrop switches to {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"if {0} then … else …"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"switch backdrop to {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"set drag mode {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"set volume to {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"turn ↺ {0} degrees"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"turn ↻ {0} degrees"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"pick random {0} to {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"change volume by {0}"
+],
+[
+"setze Instrument auf {0}",
+"set instrument to {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"change pen color by {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"change pen shade by {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"change pen size by {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"set pen color to {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"set pen shade to {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"set pen size to {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"set volume to {0}"
+],
+[
+"denke {0} für {1} Sekunden",
+"think {0} for {1} seconds"
+],
+[
+"setze Dehnung auf {0} %",
+"set stretch to {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"touching color {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"turn {0} degrees"
+],
+[
+"setze Richtung auf {0}",
+"point in direction {0}"
+],
+[
+"verstecke Variable {0!}",
+"hide variable {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"say {0} for {1} seconds"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"glide {0} secs to {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"insert {0} at {1} of {2}"
+],
+[
+"Wenn ich {0} empfange",
+"when I receive {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"change {0} effect by {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"set {0} effect to {1}"
+],
+[
+"ändere Dehnung um {0}",
+"change stretch by {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"switch costume to {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"set rotation style {0}"
+],
+[
+"spiele Klang {0} ganz",
+"play sound {0} until done"
+],
+[
+"setze Dehnung auf {0}",
+"set stretch to {0}"
+],
+[
+"erzeuge Klon von {0}",
+"create clone of {0}"
+],
+[
+"lösche alles aus {0!}",
+"delete all of {0}"
+],
+[
+"pausiere {0} Schläge",
+"rest for {0} beats"
+],
+[
+"ändere Stift {0} um {1}",
+"change pen {0} by {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"set pen {0} to {1}"
+],
+[
+"Wenn diese Figur {0}",
+"when this sprite touches {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"costume number = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"key {0} pressed?"
+],
+[
+"verstecke Liste {0!}",
+"hide list {0}"
+],
+[
+"ändere Größe um {0}",
+"change size by {0}"
+],
+[
+"setze Größe auf {0}",
+"set size to {0}"
+],
+[
+"gehe {0} er Schritt",
+"move {0} steps"
+],
+[
+"Farbe {0} berührt {1}?",
+"color {0} is touching {1}?"
+],
+[
+"frage {0} und warte",
+"ask {0} and wait"
+],
+[
+"Taste {0} gedrückt?",
+"key {0} pressed?"
+],
+[
+"ändere Tempo um {0}",
+"change tempo by {0}"
+],
+[
+"setze Tempo auf {0}",
+"set tempo to {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"turn ↺ {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"turn ↻ {0}"
+],
+[
+"wiederhole {0}-mal",
+"repeat {0}"
+],
+[
+"wiederhole {0} mal",
+"repeat {0}"
+],
+[
+"warte {0} Sekunden",
+"wait {0} seconds"
+],
+[
+"wiederhole bis {0}",
+"repeat until {0}"
+],
+[
+"zeige Variable {0!}",
+"show variable {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"add {0} to {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"item # of {0} in {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"go to x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"distance to {0}"
+],
+[
+"drehe dich um {0}",
+"turn {0}"
+],
+[
+"gehe {0} Schritte",
+"move {0} steps"
+],
+[
+"sende {0} an alle",
+"broadcast {0}"
+],
+[
+"drehe dich zu {0}",
+"point towards {0}"
+],
+[
+"verbinde {0} und {1}",
+"join {0} {1}"
+],
+[
+"wird {0} berührt?",
+"touching {0}?"
+],
+[
+"falls {0} , dann",
+"if {0} then"
+],
+[
+"falls {0}, dann {1}",
+"if {0} then {1}"
+],
+[
+"Element {0!} von {1}",
+"item {0} of {1}"
+],
+[
+"Zeichen {0} von {1}",
+"letter {0} of {1}"
+],
+[
+"spiele Klang {0}",
+"start sound {0}"
+],
+[
+"falls {0}, dann",
+"if {0} then"
+],
+[
+"lösche {0!} aus {1}",
+"delete {0} of {1}"
+],
+[
+"zeige Liste {0!}",
+"show list {0}"
+],
+[
+"ändere x um {0}",
+"change x by {0}"
+],
+[
+"setze x auf {0}",
+"set x to {0}"
+],
+[
+"ändere y um {0}",
+"change y by {0}"
+],
+[
+"setze y auf {0}",
+"set y to {0}"
+],
+[
+"drehe dich {0}",
+"turn {0}"
+],
+[
+"spiele Ton {0}",
+"play note {0}"
+],
+[
+"setze {0!} auf {1}",
+"set {0} to {1}"
+],
+[
+"ändere {0!} um {1}",
+"change {0} by {1}"
+],
+[
+"Bühnenbild {0}",
+"backdrop {0}"
+],
+[
+"wiederhole {0}",
+"repeat {0}"
+],
+[
+"Wenn Taste {0}",
+"when {0}"
+],
+[
+"wird Farbe {0}",
+"touching color {0}"
+],
+[
+"Definiere {0}",
+"define {0}"
+],
+[
+"setze {0!} auf",
+"set {0} to"
+],
+[
+"ändere {0!} um",
+"change {0} by"
+],
+[
+"ändere um {0}",
+"change by {0}"
+],
+[
+"setze auf {0}",
+"set to {0}"
+],
+[
+"warte bis {0}",
+"wait until {0}"
+],
+[
+"Länge von {0!}",
+"length of {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} contains {1}?"
+],
+[
+"Länge von {0}",
+"length of {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} contains {1}?"
+],
+[
+"{0} im Moment",
+"current {0}"
+],
+[
+"{0} gerundet",
+"round {0}"
+],
+[
+"Wenn ich {0}",
+"when I receive {0}"
+],
+[
+"pausiere {0}",
+"rest for {0}"
+],
+[
+"drehe ↻ {0}",
+"turn ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"turn ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"when {0} > {1}"
+],
+[
+"gehe zu {0}",
+"go to {0}"
+],
+[
+"Kostüm {0}",
+"costume {0}"
+],
+[
+"drehe {0}",
+"turn {0}"
+],
+[
+"denke {0}",
+"think {0}"
+],
+[
+"{0} oder {1}",
+"{0} or {1}"
+],
+[
+"nicht {0}",
+"not {0}"
+],
+[
+"falls {0}",
+"if {0}"
+],
+[
+"warte {0}",
+"wait {0}"
+],
+[
+"sende {0}",
+"broadcast {0}"
+],
+[
+"frage {0}",
+"ask {0}"
+],
+[
+"Taste {0}",
+"key {0}"
+],
+[
+"sage {0}",
+"say {0}"
+],
+[
+"{0} und {1}",
+"{0} and {1}"
+],
+[
+"{0} mod {1}",
+"{0} mod {1}"
+],
+[
+"{0} von {1}",
+"{0} of {1}"
+],
+[
+"gehe {0}",
+"move {0}"
+],
+[
+"wird {0}",
+"touching {0}"
+]
+],
+"w": {
+"alles": "all",
+"dieses Skript": "this script",
+"andere Skripte der Figur": "other scripts in sprite",
+"mir selbst": "myself",
+"Stoppuhr": "timer",
+"Lautstärke": "loudness",
+"Leertaste": "space",
+"Pfeil nach links": "left arrow",
+"Pfeil nach rechts": "right arrow",
+"Pfeil nach unten": "down arrow",
+"Pfeil nach oben": "up arrow",
+"beliebiges": "any",
+"Farbe": "color",
+"Fischauge": "fisheye",
+"Wirbel": "whirl",
+"Pixel": "pixelate",
+"Mosaik": "mosaic",
+"Helligkeit": "brightness",
+"Durchsichtigkeit": "ghost",
+"Nummer": "number",
+"links": "left",
+"rechts": "right",
+"Mauszeiger": "mouse-pointer",
+"Zufallsrichtung": "random direction",
+"Zufallsposition": "random position",
+"links-rechts": "left-right",
+"nicht drehen": "don't rotate",
+"rundherum": "all around",
+"Rand": "edge",
+"ziehbar": "draggable",
+"nicht ziehbar": "not draggable",
+"Jahr": "year",
+"Monat": "month",
+"Datum": "date",
+"Wochentag": "day of week",
+"Stunde": "hour",
+"Minute": "minute",
+"Sekunde": "second",
+"Basstrommel": "Bass Drum",
+"Bongo": "Bongo",
+"Cabasa": "Cabasa",
+"Klangstäbe": "Claves",
+"Geschlossene Hi-Hat": "Closed Hi-Hat",
+"Konga": "Conga",
+"Kuhglocke": "Cowbell",
+"Crash-Becken": "Crash Cymbal",
+"Cuíca": "Cuica",
+"Güiro": "Guiro",
+"Klatschen": "Hand Clap",
+"Offene Hi-Hat": "Open Hi-Hat",
+"Side-Stick": "Side Stick",
+"Snare-Drum": "Snare Drum",
+"Tamburin": "Tambourine",
+"Triangel": "Triangle",
+"Vibraslap": "Vibraslap",
+"Holzblock": "Wood Block",
+"Bass-Gitarre": "Bass",
+"Fagott": "Bassoon",
+"Cello": "Cello",
+"Chor": "Choir",
+"Klarinette": "Clarinet",
+"E-Gitarre": "Electric Guitar",
+"E-Piano": "Electric Piano",
+"Querflöte": "Flute",
+"Gitarre": "Guitar",
+"Marimba": "Marimba",
+"Musikbox": "Music Box",
+"Orgel": "Organ",
+"Klavier": "Piano",
+"Pizzicato": "Pizzicato",
+"Saxophon": "Saxophone",
+"Steel-Drum": "Steel Drum",
+"Lead-Synthesizer": "Synth Lead",
+"Pad-Synthesizer": "Synth Pad",
+"Posaune": "Trombone",
+"Vibraphon": "Vibraphone",
+"Blockflöte": "Wooden Flute",
+"Sättigung": "saturation",
+"Transparenz": "transparency",
+"rot": "red",
+"grün": "green",
+"blau": "blue",
+"gelb": "yellow",
+"lila": "purple",
+"orange": "orange",
+"schwarz": "black",
+"weiß": "white",
+"Schwarz": "black",
+"Rot": "red",
+"Grün": "green",
+"Pfeil …": "… arrow",
+"Antwort": "answer"
+}
+}

@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
+<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
-<script src="../assets/i18n.js?v=98c1781304" data-page="k7-04-kostueme" data-langs="de"></script>
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k7-04-kostueme" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f2b068b0d"></script>
+<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
 </head>
 <body>
 
@@ -332,7 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const r = tr.script.find((n) => n.op === "repeat");
       if (!r) return "Nimm <em>wiederhole 3 mal</em> außen herum.";
       const folge = r.body.filter((n) => n.op === "costumeto").map((n) => n.args.c).join(",");
-      if (folge !== "Robo-a,Robo-c,Robo-b,Robo-c") return "In der Schleife soll die Folge stehen: Robo-a, Robo-c, Robo-b, Robo-c (jeweils mit warte dazwischen).";
+      if (!["Robo-c,Robo-b,Robo-c,Robo-a", "Robo-a,Robo-c,Robo-b,Robo-c"].includes(folge)) return "In der Schleife sollen vier Wechsel stehen: Robo-c, Robo-b, Robo-c, Robo-a – und nach jedem ein warte.";
       return r.body.filter((n) => n.op === "wait").length >= 4 ? true : "Nach jedem Kostüm kurz warten – sonst flackert es.";
     },
     ok: "✔ Hoch und wieder runter – wie ein richtiges Winken." });

@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
+<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
-<script src="../assets/i18n.js?v=98c1781304" data-page="k5-03-befehle-der-reihe-nach" data-langs="de"></script>
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k5-03-befehle-der-reihe-nach" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f2b068b0d"></script>
+<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
 </head>
 <body>
 
@@ -381,7 +381,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Man kann so oft wechseln, wie man will.", "Winken geht auch im Stehen."],
       why: "Ohne warte wechselt Robo das Kostüm zweimal blitzschnell. Am Ende sieht er wieder aus wie vorher." },
     { q: "Kai und Elif haben dieselben Blöcke, aber anders sortiert. Robo startet beide Male am selben Platz und schaut nach rechts. Hört er auch am selben Platz auf?",
-      html: "<p><strong>Kais Skript:</strong></p>" + B.render(["flag", ["move", 100], ["right", 90], ["move", 50]], { small: true }) + "<p><strong>Elifs Skript:</strong></p>" + B.render(["flag", ["right", 90], ["move", 100], ["move", 50]], { small: true }),
+      html: "<p><strong class=\"t\">Kais Skript:</strong></p>" + B.render(["flag", ["move", 100], ["right", 90], ["move", 50]], { small: true }) + "<p><strong class=\"t\">Elifs Skript:</strong></p>" + B.render(["flag", ["right", 90], ["move", 100], ["move", 50]], { small: true }),
       options: ["Ja, es sind dieselben Blöcke.", "Nein, er steht am Ende woanders.", "Das kann man nicht sagen."], right: 1,
       miss: ["Gleiche Blöcke heißen nicht gleiches Ergebnis. Schau, wann sich Robo bei Elif dreht.", null,
         "Doch: Lies beide Skripte von oben nach unten und geh den Weg mit dem Finger nach."],

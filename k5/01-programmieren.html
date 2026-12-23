@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
+<link rel="stylesheet" href="../assets/kurs.css?v=bbafb173e9">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
-<script src="../assets/i18n.js?v=98c1781304" data-page="k5-01-programmieren" data-langs="de"></script>
+<script src="../assets/i18n.js?v=7bda92a8cb" data-page="k5-01-programmieren" data-langs="de,en"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f2b068b0d"></script>
+<script src="../assets/buehne.js?v=b7fd2cb1b9"></script>
 <style>
   /* Befehlskarten und Raster – nur in dieser Lektion (unplugged) */
   .karten { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
@@ -314,7 +314,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ["dreh", "rechts", "drehe dich rechts", "eine Vierteldrehung ↻"],
     ["dreh", "links", "drehe dich links", "eine Vierteldrehung ↺"],
     ["hebe", "hebe", "hebe auf", "nimmt, was auf seinem Feld liegt"],
-  ].map(([cls, ico, t, s]) => `<div class="bk ${cls}">${ICON[ico]}${t}<small>${s}</small></div>`).join("");
+  ].map(([cls, ico, t, s]) => `<div class="bk ${cls}">${ICON[ico]}<span class="bk-t">${T(t)}</span><small>${T(s)}</small></div>`).join("");
 
   /* Raster mit Robo (Kreis mit Pfeil), Apfel und grauen Feldern */
   const ROT = { N: 0, O: 90, S: 180, W: 270 };
