@@ -146,6 +146,6 @@
 "Wer fängt an? Trag bei setze Spieler auf ein X ein.": "Хто починає? Впиши X у <em>setze Spieler auf</em>.",
 "O ist dran!": "O ist dran! (Черга O!)",
 "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.": "Перед «ist» бракує пробілу: « ist dran».",
-"Robo nennt den, der gerade gesetzt hat. Steht der sage-Block ganz am Ende – nach dem Wechsel?": "Робо називає того, хто щойно зробив хід. Чи блок <em>sage</em> стоїть у самому кінці – після зміни гравця?",
+"Das Feld nennt den, der gerade gesetzt hat. Steht der sage-Block ganz am Ende – nach dem Wechsel?": "Поле називає того, хто щойно зробив хід. Чи блок <em>sage</em> стоїть у самому кінці – після зміни гравця?",
 "Bau sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden ans Ende des Skripts.": "Постав <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> у кінець скрипта."
 }

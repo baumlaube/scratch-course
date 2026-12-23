@@ -1,0 +1,1438 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"ملف ← الحفظ إلى حاسوبك"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"ملف ← التحميل من حاسوبك"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"عند نقر هذه الشخصية"
+],
+[
+"stoppe andere Skripte der Figur",
+"أوقف المقاطع الأخرى للشخصية"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"الخلفية التالية"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"عند نقر المنصة"
+],
+[
+"wechsle zum nächsten Kostüm",
+"المظهر التالي"
+],
+[
+"Wenn ich als Klon entstehe",
+"عندما تبدأ نسخةً مني"
+],
+[
+"schalte Grafikeffekte aus",
+"أزل المؤثرات الرسومية"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"تحرير ← الوضعية السريعة"
+],
+[
+"schalte Klangeffekte aus",
+"أزل المؤثرات الصوتية"
+],
+[
+"Beschriftung hinzufügen",
+"إضافة تسمية"
+],
+[
+"spiele Schlaginstrument",
+"اقرع آلة الإيقاع"
+],
+[
+"falls … , dann … sonst",
+"إذا … عندئذٍ … وإلا"
+],
+[
+"wird der Rand berührt?",
+"تلامس الحافة؟"
+],
+[
+"Wird der Rand berührt?",
+"تلامس الحافة؟"
+],
+[
+"Eingabefeld hinzufügen",
+"إضافة حقل إدخال"
+],
+[
+"Erweiterung hinzufügen",
+"إدراج إضافة"
+],
+[
+"wiederhole fortlaufend",
+"كرِّر باستمرار"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"عند نقر ⚑"
+],
+[
+"Alle Figuren verbergen",
+"أخفِ كل الشخصيات"
+],
+[
+"Wenn das Bühnenbild zu",
+"عندما تتبدل الخلفية إلى"
+],
+[
+"wird Farbe … berührt?",
+"تلامس اللون …؟"
+],
+[
+"vorheriges Bühnenbild",
+"الخلفية السابقة"
+],
+[
+"zufälliges Bühnenbild",
+"خلفية عشوائية"
+],
+[
+"setze Stoppuhr zurück",
+"صفِّر المؤقت"
+],
+[
+"wechsle zu Bühnenbild",
+"غيِّر الخلفية إلى"
+],
+[
+"setze Ziehbarkeit auf",
+"اجعل السحب"
+],
+[
+"falls … dann … sonst",
+"إذا … عندئذٍ … وإلا"
+],
+[
+"stoppe dieses Skript",
+"أوقف هذا المقطع البرمجي"
+],
+[
+"ändere Lautstärke um",
+"غيّر شدة الصوت بمقدار"
+],
+[
+"setze Lautstärke auf",
+"اجعل شدة الصوت مساويةً"
+],
+[
+"setze Instrument auf",
+"اجعل الآلة"
+],
+[
+"ändere Stiftfarbe um",
+"غيّر لون القلم بمقدار"
+],
+[
+"ändere Farbstärke um",
+"غيّر تظليل القلم بمقدار"
+],
+[
+"ändere Stiftdicke um",
+"غيّر حجم القلم بمقدار"
+],
+[
+"setze Stiftfarbe auf",
+"اجعل لون القلم مساويًا"
+],
+[
+"setze Farbstärke auf",
+"اجعل تظليل القلم مساويًا"
+],
+[
+"setze Stiftdicke auf",
+"اجعل حجم القلم مساويًا"
+],
+[
+"nächstes Bühnenbild",
+"الخلفية التالية"
+],
+[
+"Maustaste gedrückt?",
+"زر الفأرة مضغوط؟"
+],
+[
+"hinterlasse Abdruck",
+"اطبع"
+],
+[
+"ändere Stift Farbe",
+"غيّر لون القلم"
+],
+[
+"wird Rand berührt?",
+"تلامس الحافة؟"
+],
+[
+"Klänge → Aufnehmen",
+"الأصوات ← تسجيل"
+],
+[
+"lösche diesen Klon",
+"احذف هذه النسخة"
+],
+[
+"pralle vom Rand ab",
+"ارتد إذا كنت عند الحافة"
+],
+[
+"stoppe alle Klänge",
+"أوقف كل الأصوات"
+],
+[
+"setze Richtung auf",
+"اتجه نحو الاتجاه"
+],
+[
+"drehe dich rechts",
+"استدر إلى اليمين ↻"
+],
+[
+"gehe 10er Schritt",
+"تحرك 10 خطوات"
+],
+[
+"Bühnenbild wählen",
+"اختيار خلفية"
+],
+[
+"sende … und warte",
+"بث … وانتظر"
+],
+[
+"schalte Stift ein",
+"أنزل القلم"
+],
+[
+"schalte Stift aus",
+"ارفع القلم"
+],
+[
+"ändere Dehnung um",
+"غيّر المط بمقدار"
+],
+[
+"setze Dehnung auf",
+"اجعل المط مساويًا"
+],
+[
+"wechsle zu Kostüm",
+"غيِّر المظهر إلى"
+],
+[
+"setze Drehtyp auf",
+"اجعل نمط الدوران"
+],
+[
+"drehe dich links",
+"استدر إلى اليسار ↺"
+],
+[
+"Stunde im Moment",
+"الساعة الآن"
+],
+[
+"Für alle Figuren",
+"لكل الشخصيات"
+],
+[
+"für alle Figuren",
+"لكل الشخصيات"
+],
+[
+"erzeuge Klon von",
+"أنشئ نسخةً من"
+],
+[
+"Wenn diese Figur",
+"عندما تلامس هذه الشخصية"
+],
+[
+"warte 1 Sekunde",
+"انتظر ثانية واحدة"
+],
+[
+"Zufallsposition",
+"موضع عشوائي"
+],
+[
+"nächstes Kostüm",
+"المظهر التالي"
+],
+[
+"Maus x-Position",
+"الموضع x للفأرة"
+],
+[
+"Maus y-Position",
+"الموضع y للفأرة"
+],
+[
+"ändere Größe um",
+"غيّر الحجم بمقدار"
+],
+[
+"setze Größe auf",
+"اجعل الحجم مساويًا"
+],
+[
+"drehe dich ↺ um",
+"استدر ↺"
+],
+[
+"drehe dich ↻ um",
+"استدر ↻"
+],
+[
+"Zufallszahl von",
+"عدد عشوائي بين"
+],
+[
+"ändere Tempo um",
+"غيّر سرعة الأداء بمقدار"
+],
+[
+"setze Tempo auf",
+"اجعل سرعة الأداء مساويةً"
+],
+[
+"setze Richtung",
+"اتجه نحو الاتجاه"
+],
+[
+"Jahr im Moment",
+"السنة الآن"
+],
+[
+"Neue Nachricht",
+"رسالة جديدة"
+],
+[
+"verstecke dich",
+"اختفِ"
+],
+[
+"Tage seit 2000",
+"الأيام منذ عام 2000"
+],
+[
+"wiederhole bis",
+"كرِّر حتى"
+],
+[
+"Entfernung von",
+"المسافة إلى"
+],
+[
+"falls … sonst",
+"إذا … وإلا"
+],
+[
+"Kostüm wählen",
+"اختيار مظهر"
+],
+[
+"Neue Variable",
+"إنشاء متغير"
+],
+[
+"Vollbildmodus",
+"ملء الشاشة"
+],
+[
+"ändere Effekt",
+"غيّر مؤثر"
+],
+[
+"drehe dich zu",
+"اتجه نحو"
+],
+[
+"falls … dann",
+"إذا … عندئذٍ"
+],
+[
+"stoppe alles",
+"أوقف الكل"
+],
+[
+"drehe dich ↻",
+"استدر ↻"
+],
+[
+"drehe dich ↺",
+"استدر ↺"
+],
+[
+"Meine Blöcke",
+"لبناتي"
+],
+[
+"Figur wählen",
+"اختيار شخصية"
+],
+[
+"Klang wählen",
+"اختيار صوت"
+],
+[
+"Bühnenbilder",
+"الخلفيات"
+],
+[
+"ändere Stift",
+"غيّر القلم"
+],
+[
+"Benutzername",
+"اسم المستخدم"
+],
+[
+"lösche alles",
+"امسح كل شيء"
+],
+[
+"setze Effekt",
+"اجعل مؤثر"
+],
+[
+"spiele Klang",
+"شغِّل الصوت"
+],
+[
+"Zufallszahl",
+"عدد عشوائي"
+],
+[
+"Duplizieren",
+"مضاعفة"
+],
+[
+"setze … auf",
+"اجعل … مساويًا"
+],
+[
+"ändere … um",
+"غيّر … بمقدار"
+],
+[
+"setze Größe",
+"اجعل الحجم"
+],
+[
+"Datei → Neu",
+"ملف ← جديد"
+],
+[
+"Neuer Block",
+"إنشاء لبنة"
+],
+[
+"duplizieren",
+"مضاعفة"
+],
+[
+"Großanzeige",
+"عرض كبير"
+],
+[
+"setze Stift",
+"اضبط القلم"
+],
+[
+"ist online?",
+"هل هو متصل بالإنترنت؟"
+],
+[
+"Benutzer-ID",
+"رقم المستخدم"
+],
+[
+"ändere x um",
+"غيّر الموضع x بمقدار"
+],
+[
+"setze x auf",
+"اجعل الموضع x مساويًا"
+],
+[
+"ändere y um",
+"غيّر الموضع y بمقدار"
+],
+[
+"setze y auf",
+"اجعل الموضع y مساويًا"
+],
+[
+"drehe dich",
+"استدر"
+],
+[
+"Stiftdicke",
+"حجم القلم"
+],
+[
+"wiederhole",
+"كرِّر"
+],
+[
+"Operatoren",
+"العمليات"
+],
+[
+"Ereignisse",
+"الأحداث"
+],
+[
+"spiele Ton",
+"اعزف النغمة"
+],
+[
+"wird Farbe",
+"تلامس اللون"
+],
+[
+"Lautstärke",
+"شدة الصوت"
+],
+[
+"Mauszeiger",
+"مؤشر الفأرة"
+],
+[
+"zeige dich",
+"اظهر"
+],
+[
+"x-Position",
+"الموضع x"
+],
+[
+"y-Position",
+"الموضع y"
+],
+[
+"Lautstärke",
+"الضجيج"
+],
+[
+"Lautstärke",
+"شدة الصوت"
+],
+[
+"Wenn Taste",
+"عند ضغط مفتاح"
+],
+[
+"Definiere",
+"عرّف"
+],
+[
+"Variablen",
+"المتغيرات"
+],
+[
+"Steuerung",
+"التحكم"
+],
+[
+"Aufnehmen",
+"تسجيل"
+],
+[
+"Füllfarbe",
+"لون التعبئة"
+],
+[
+"Steuerung",
+"التحكم"
+],
+[
+"warte bis",
+"انتظر حتى"
+],
+[
+"gleite in",
+"انزلق خلال"
+],
+[
+"Länge von",
+"طول"
+],
+[
+"Kopieren",
+"نسخ"
+],
+[
+"Einfügen",
+"لصق"
+],
+[
+"ändere x",
+"غيّر الموضع x"
+],
+[
+"ändere y",
+"غيّر الموضع y"
+],
+[
+"hebe auf",
+"التقط"
+],
+[
+"Aussehen",
+"الهيئة"
+],
+[
+"Bewegung",
+"الحركة"
+],
+[
+"Malstift",
+"القلم"
+],
+[
+"Rechteck",
+"مستطيل"
+],
+[
+"pausiere",
+"استرح"
+],
+[
+"Richtung",
+"الاتجاه"
+],
+[
+"Stoppuhr",
+"المؤقت"
+],
+[
+"Malstift",
+"القلم"
+],
+[
+"Wenn ich",
+"عندما أتلقى"
+],
+[
+"verbinde",
+"اربط"
+],
+[
+"Löschen",
+"حذف"
+],
+[
+"setze x",
+"اجعل الموضع x"
+],
+[
+"löschen",
+"حذف"
+],
+[
+"Kostüme",
+"المظاهر"
+],
+[
+"Antwort",
+"الإجابة"
+],
+[
+"gehe zu",
+"اذهب إلى"
+],
+[
+"Zeichen",
+"الحرف"
+],
+[
+"gleite",
+"انزلق"
+],
+[
+"Fühlen",
+"الاستشعار"
+],
+[
+"Klänge",
+"الأصوات"
+],
+[
+"stoppe",
+"أوقف"
+],
+[
+"ändere",
+"غيّر"
+],
+[
+"nicht",
+"ليس"
+],
+[
+"Klang",
+"الصوت"
+],
+[
+"Malen",
+"رسم"
+],
+[
+"Bühne",
+"المنصة"
+],
+[
+"Kreis",
+"دائرة"
+],
+[
+"Linie",
+"خط"
+],
+[
+"sonst",
+"وإلا"
+],
+[
+"Größe",
+"الحجم"
+],
+[
+"laut?",
+"الصوت مرتفع؟"
+],
+[
+"Musik",
+"الموسيقى"
+],
+[
+"Tempo",
+"سرعة الأداء"
+],
+[
+"falls",
+"إذا"
+],
+[
+"warte",
+"انتظر"
+],
+[
+"sende",
+"بث"
+],
+[
+"denke",
+"فكِّر"
+],
+[
+"Farbe",
+"اللون"
+],
+[
+"frage",
+"اسأل"
+],
+[
+"Taste",
+"مفتاح"
+],
+[
+"setze",
+"اجعل"
+],
+[
+"dann",
+"عندئذٍ"
+],
+[
+"oder",
+"أو"
+],
+[
+"wird",
+"تلامس"
+],
+[
+"sage",
+"قل"
+],
+[
+"gehe",
+"تحرك"
+],
+[
+"und",
+"و"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"اقرع آلة الإيقاع {0}، عدد الضربات: {1}"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"اقرع {0} مدة {1} وحدة إيقاع"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"عندما تتبدل الخلفية إلى {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"غيِّر الخلفية إلى {0} وانتظر"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"استبدل {2} بالعنصر {0} من {1}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"عندما تلامس هذه الشخصية {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"عند ضغط مفتاح {0}"
+],
+[
+"setze Richtung auf {0} Grad",
+"اتجه نحو الاتجاه {0}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"اعزف النغمة {0}، عدد الضربات: {1}"
+],
+[
+"sende {0} an alle und warte",
+"بث {0} وانتظر"
+],
+[
+"setze Richtung auf {0} Grad",
+"اتجه نحو الاتجاه {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"انزلق خلال {0} ثانية إلى x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"اعزف النغمة {0} مدة {1} وحدة إيقاع"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"عندما تتبدل الخلفية إلى {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"إذا {0} عندئذٍ … وإلا …"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"غيِّر الخلفية إلى {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"اجعل السحب {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"اجعل شدة الصوت مساويةً {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"استدر ↺ {0} درجة"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"استدر ↻ {0} درجة"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"عدد عشوائي بين {0} و {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"غيّر شدة الصوت بمقدار {0}"
+],
+[
+"setze Instrument auf {0}",
+"اجعل الآلة {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"غيّر لون القلم بمقدار {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"غيّر تظليل القلم بمقدار {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"غيّر حجم القلم بمقدار {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"اجعل لون القلم مساويًا {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"اجعل تظليل القلم مساويًا {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"اجعل حجم القلم مساويًا {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"اجعل شدة الصوت مساويةً {0}"
+],
+[
+"wird Farbe {0} berührt?",
+"تلامس اللون {0}؟"
+],
+[
+"denke {0} für {1} Sekunden",
+"فكِّر {0} لمدة {1} ثانية"
+],
+[
+"setze Dehnung auf {0} %",
+"اجعل المط مساويًا {0}"
+],
+[
+"wird Farbe {0} berührt?",
+"ملامس للون {0}؟"
+],
+[
+"drehe dich um {0} Grad",
+"استدر {0} درجة"
+],
+[
+"setze Richtung auf {0}",
+"اتجه نحو الاتجاه {0}"
+],
+[
+"verstecke Variable {0!}",
+"أخفِ المتغير {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"قل {0} لمدة {1} ثانية"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"انزلق خلال {0} ثانية إلى {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"أدرج {0} في الموقع {1} من {2}"
+],
+[
+"Wenn ich {0} empfange",
+"عندما أتلقى {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"غيّر مؤثر {0} بمقدار {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"اجعل مؤثر {0} مساويًا {1}"
+],
+[
+"ändere Dehnung um {0}",
+"غيّر المط بمقدار {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"غيِّر المظهر إلى {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"اجعل نمط الدوران {0}"
+],
+[
+"spiele Klang {0} ganz",
+"شغِّل الصوت {0} وانتظر انتهاءه"
+],
+[
+"setze Dehnung auf {0}",
+"اجعل المط مساويًا {0}"
+],
+[
+"pausiere {0} Schläge",
+"استرح، عدد الضربات: {0}"
+],
+[
+"erzeuge Klon von {0}",
+"أنشئ نسخةً من {0}"
+],
+[
+"lösche alles aus {0!}",
+"احذف كل العناصر في {0}"
+],
+[
+"pausiere {0} Schläge",
+"استرح مدة {0} وحدة إيقاع"
+],
+[
+"ändere Stift {0} um {1}",
+"غيّر {0} القلم بمقدار {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"اجعل {0} القلم مساويًا {1}"
+],
+[
+"Wenn diese Figur {0}",
+"عندما تلامس هذه الشخصية {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"رقم المظهر = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"مفتاح {0} مضغوط؟"
+],
+[
+"setze Tempo auf {0}",
+"اجعل سرعة الأداء {0}"
+],
+[
+"verstecke Liste {0!}",
+"أخفِ اللائحة {0}"
+],
+[
+"ändere Größe um {0}",
+"غيّر الحجم بمقدار {0}"
+],
+[
+"setze Größe auf {0}",
+"اجعل الحجم مساويًا {0}"
+],
+[
+"gehe {0} er Schritt",
+"تحرك {0} خطوة"
+],
+[
+"Farbe {0} berührt {1}?",
+"اللون {0} ملامس للون {1}؟"
+],
+[
+"frage {0} und warte",
+"اسأل {0} وانتظر"
+],
+[
+"Taste {0} gedrückt?",
+"مفتاح {0} مضغوط؟"
+],
+[
+"ändere Tempo um {0}",
+"غيّر سرعة الأداء بمقدار {0}"
+],
+[
+"setze Tempo auf {0}",
+"اجعل سرعة الأداء مساويةً {0} وحدة إيقاع في الدقيقة"
+],
+[
+"drehe dich ↺ um {0}",
+"استدر ↺ {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"استدر ↻ {0}"
+],
+[
+"wiederhole {0}-mal",
+"كرِّر {0} مرة"
+],
+[
+"wiederhole {0} mal",
+"كرِّر {0} مرة"
+],
+[
+"warte {0} Sekunden",
+"انتظر {0} ثانية"
+],
+[
+"wiederhole bis {0}",
+"كرِّر حتى {0}"
+],
+[
+"zeige Variable {0!}",
+"أظهر المتغير {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"أضف {0} إلى {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"رقم العنصر ذي القيمة {0} في {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"اذهب إلى x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"المسافة إلى {0}"
+],
+[
+"drehe dich um {0}",
+"استدر {0}"
+],
+[
+"gehe {0} Schritte",
+"تحرك {0} خطوة"
+],
+[
+"wird {0} berührt?",
+"تلامس {0}؟"
+],
+[
+"sende {0} an alle",
+"بث {0}"
+],
+[
+"drehe dich zu {0}",
+"اتجه نحو {0}"
+],
+[
+"verbinde {0} und {1}",
+"اربط {0} {1}"
+],
+[
+"wird {0} berührt?",
+"ملامس لـ {0}؟"
+],
+[
+"falls {0} , dann",
+"إذا {0} عندئذٍ"
+],
+[
+"falls {0}, dann {1}",
+"إذا {0} عندئذٍ {1}"
+],
+[
+"Element {0!} von {1}",
+"العنصر {0} من {1}"
+],
+[
+"Zeichen {0} von {1}",
+"الحرف {0} من {1}"
+],
+[
+"spiele Klang {0}",
+"شغِّل الصوت {0}"
+],
+[
+"falls {0}, dann",
+"إذا {0} عندئذٍ"
+],
+[
+"falls {0}, dann",
+"إذا {0}"
+],
+[
+"lösche {0!} aus {1}",
+"احذف {0} من {1}"
+],
+[
+"zeige Liste {0!}",
+"أظهر اللائحة {0}"
+],
+[
+"ändere x um {0}",
+"غيّر الموضع x بمقدار {0}"
+],
+[
+"setze x auf {0}",
+"اجعل الموضع x مساويًا {0}"
+],
+[
+"ändere y um {0}",
+"غيّر الموضع y بمقدار {0}"
+],
+[
+"setze y auf {0}",
+"اجعل الموضع y مساويًا {0}"
+],
+[
+"drehe dich {0}",
+"استدر {0}"
+],
+[
+"spiele Ton {0}",
+"اعزف النغمة {0}"
+],
+[
+"wird Farbe {0}",
+"تلامس اللون {0}"
+],
+[
+"setze {0!} auf {1}",
+"اجعل {0} مساويًا {1}"
+],
+[
+"ändere {0!} um {1}",
+"غيّر {0} بمقدار {1}"
+],
+[
+"Bühnenbild {0}",
+"{0} الخلفية"
+],
+[
+"wiederhole {0}",
+"كرِّر {0}"
+],
+[
+"Wenn Taste {0}",
+"عند ضغط مفتاح {0}"
+],
+[
+"Definiere {0}",
+"عرّف {0}"
+],
+[
+"setze {0!} auf",
+"اجعل {0} مساويًا"
+],
+[
+"ändere {0!} um",
+"غيّر {0} بمقدار"
+],
+[
+"ändere um {0}",
+"غيّر بمقدار {0}"
+],
+[
+"setze auf {0}",
+"اجعل القيمة {0}"
+],
+[
+"warte bis {0}",
+"انتظر حتى {0}"
+],
+[
+"Länge von {0!}",
+"طول {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} تحتوي {1}؟"
+],
+[
+"Länge von {0}",
+"طول {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} تحتوي {1}؟"
+],
+[
+"{0} im Moment",
+"{0} الآن"
+],
+[
+"pausiere {0}",
+"استرح {0}"
+],
+[
+"{0} gerundet",
+"تقريب {0}"
+],
+[
+"Wenn ich {0}",
+"عندما أتلقى {0}"
+],
+[
+"drehe ↻ {0}",
+"استدر ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"استدر ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"عندما {0} > {1}"
+],
+[
+"gehe zu {0}",
+"اذهب إلى {0}"
+],
+[
+"Kostüm {0}",
+"{0} المظهر"
+],
+[
+"drehe {0}",
+"استدر {0}"
+],
+[
+"denke {0}",
+"فكِّر {0}"
+],
+[
+"{0} oder {1}",
+"{0} أو {1}"
+],
+[
+"nicht {0}",
+"ليس {0}"
+],
+[
+"falls {0}",
+"إذا {0}"
+],
+[
+"warte {0}",
+"انتظر {0}"
+],
+[
+"sende {0}",
+"بث {0}"
+],
+[
+"frage {0}",
+"اسأل {0}"
+],
+[
+"Taste {0}",
+"مفتاح {0}"
+],
+[
+"wird {0}",
+"تلامس {0}"
+],
+[
+"sage {0}",
+"قل {0}"
+],
+[
+"{0} und {1}",
+"{0} و {1}"
+],
+[
+"{0} mod {1}",
+"باقي قسمة {0} على {1}"
+],
+[
+"{0} von {1}",
+"{0} الخاص بـ {1}"
+],
+[
+"gehe {0}",
+"تحرك {0}"
+]
+],
+"w": {
+"alles": "الكل",
+"dieses Skript": "هذا المقطع البرمجي",
+"andere Skripte der Figur": "المقاطع الأخرى للشخصية",
+"mir selbst": "نفسي",
+"Stoppuhr": "المؤقت",
+"Lautstärke": "شدة الصوت",
+"Leertaste": "المسافة",
+"Pfeil nach links": "السهم الأيسر",
+"Pfeil nach rechts": "السهم الأيمن",
+"Pfeil nach unten": "السهم السفلي",
+"Pfeil nach oben": "السهم العلوي",
+"beliebiges": "أي مفتاح",
+"Farbe": "لون",
+"Fischauge": "عين السمكة",
+"Wirbel": "الدوامة",
+"Pixel": "البكسلة",
+"Mosaik": "الموزاييك",
+"Helligkeit": "السطوع",
+"Durchsichtigkeit": "الشبح",
+"Nummer": "رقم",
+"links": "يسار",
+"rechts": "يمين",
+"Mauszeiger": "مؤشر الفأرة",
+"Zufallsrichtung": "اتجاه عشوائي",
+"Zufallsposition": "موضع عشوائي",
+"links-rechts": "يمين - يسار",
+"nicht drehen": "لا دوران",
+"rundherum": "في جميع الاتجاهات",
+"Rand": "الحافة",
+"ziehbar": "ممكنًا",
+"nicht ziehbar": "غير ممكن",
+"Jahr": "السنة",
+"Monat": "الشهر",
+"Datum": "تاريخ اليوم",
+"Wochentag": "يوم الأسبوع",
+"Stunde": "الساعة",
+"Minute": "الدقيقة",
+"Sekunde": "الثانية",
+"Basstrommel": "طبل كبير",
+"Bongo": "بونغو",
+"Cabasa": "كاباسا",
+"Klangstäbe": "عصوان خشبيتان",
+"Geschlossene Hi-Hat": "هاي هات مغلق",
+"Konga": "كونغا",
+"Kuhglocke": "جرس",
+"Crash-Becken": "صنج",
+"Cuíca": "كويكا",
+"Güiro": "غويرو",
+"Klatschen": "تصفيق",
+"Offene Hi-Hat": "هاي هات مفتوح",
+"Side-Stick": "عصا جانبية",
+"Snare-Drum": "طبل جانبي",
+"Tamburin": "دف",
+"Triangel": "المثلث (آلة إيقاع)",
+"Vibraslap": "فيبراسلاب",
+"Holzblock": "قطعة خشبية",
+"Bass-Gitarre": "باس",
+"Fagott": "باسون",
+"Cello": "تشيلو",
+"Chor": "جوقة",
+"Klarinette": "كلارينيت",
+"E-Gitarre": "غيتار كهربائي",
+"E-Piano": "بيانو كهربائي",
+"Querflöte": "ناي",
+"Gitarre": "غيتار",
+"Marimba": "ماريمبا",
+"Musikbox": "صندوق موسيقى",
+"Orgel": "أورغن",
+"Klavier": "بيانو",
+"Pizzicato": "بتسيكاتو",
+"Saxophon": "ساكسفون",
+"Steel-Drum": "طبل معدني",
+"Lead-Synthesizer": "Synth Lead",
+"Pad-Synthesizer": "Synth Pad",
+"Posaune": "ترومبون",
+"Vibraphon": "فيبرافون",
+"Blockflöte": "ناي خشبي",
+"Sättigung": "إشباع لون",
+"Transparenz": "شفافية",
+"rot": "أحمر",
+"grün": "أخضر",
+"blau": "أزرق",
+"gelb": "أصفر",
+"lila": "بنفسجي",
+"orange": "برتقالي",
+"schwarz": "أسود",
+"weiß": "أبيض",
+"Schwarz": "أسود",
+"Rot": "أحمر",
+"Grün": "أخضر",
+"Pfeil …": "السهم …",
+"Antwort": "الإجابة"
+}
+}

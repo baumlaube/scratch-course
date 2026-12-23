@@ -22,9 +22,9 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=68f3b2f306" data-page="k8-09-tictactoe" data-langs="de,en,uk,ru"></script>
+<script src="../assets/i18n.js?v=b84f754dbe" data-page="k8-09-tictactoe" data-langs="de,en,uk,ru,ar"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -289,7 +289,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Weißt du noch? */
   quiz($("wdh"), [
     { q: "Ein Zähler soll in jedem Spiel richtig zählen. Wann setzt du ihn auf 0?", options: ["einmal beim Start (⚑)", "bei jedem Zug", "gar nicht"], right: 0,
-      miss: [null, "Dann käme er nie über 1 hinaus.", "Dann hätte er vorher von irgendwo weitergezählt."],
+      miss: [null, "Dann käme er nie über 1 hinaus.", "Dann würde er vom alten Wert aus weiterzählen."],
       why: "Einmal am Anfang auf 0, dann bei jedem Ereignis um 1 weiter." },
     { q: "Welcher Block ist wahr, wenn <em>Punkte</em> genau 9 ist?", options: [sm([["eq", ["var", "Punkte"], 9]]), sm([["gt", ["var", "Punkte"], 9]]), sm([["lt", ["var", "Punkte"], 9]])], right: 0,
       miss: [null, "9 &gt; 9 ist falsch.", "9 &lt; 9 ist auch falsch."],
@@ -363,7 +363,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Ein Feld fertig machen, dann neu kopieren – so änderst du nur an einer Stelle." },
     { q: "Welche Regel verhindert, dass man ein besetztes Feld überschreibt?",
       options: [sm([["if", ["eq", ["kostuemnr", "name"], "leer"], []]]), sm([["if", ["eq", ["var", "Spieler"], "X"], []]]), sm([["repeat", 9, []]])], right: 0,
-      miss: [null, "Diese Frage prüft, wer dran ist – nicht, ob das Feld frei ist.", "Eine Schleife prüft gar nichts."],
+      miss: [null, "Diese Frage prüft, wer dran ist – nicht, ob das Feld frei ist.", "Diese Schleife wiederholt nur. Sie prüft nichts."],
       why: "Nur wenn das Feld leer ist, darf gesetzt werden." },
     { q: "Wie viele Gewinnreihen gibt es beim Tic-Tac-Toe?", options: ["8", "3", "6", "9"], right: 0,
       miss: [null, "Das sind nur die waagrechten Reihen.", "Waagrecht und senkrecht – aber die Schrägen fehlen.", "9 ist die Zahl der Felder."],

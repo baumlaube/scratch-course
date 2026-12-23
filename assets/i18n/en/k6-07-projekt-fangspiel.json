@@ -114,7 +114,7 @@
 "In jeder Runde fragt Robo beide Tasten. Ist beides wahr, ändert er x und y.": "In every round Robo asks about both keys. If both are true, he changes x <strong>and</strong> y.",
 "Du hältst ▶ gedrückt. Was macht Robo?": "You hold down ▶. What does Robo do?",
 "Er fliegt immer weiter nach rechts.": "He flies on and on to the right.",
-"Er macht genau einen Schritt nach rechts.": "He takes exactly one step to the right.",
+"Er bewegt sich nur einmal nach rechts.": "He moves to the right only once.",
 "Das falls steckt in der Schleife. Robo fragt immer wieder – und die Taste ist immer noch gedrückt.": "The <em>falls</em> block is inside the loop. Robo asks again and again – and the key is still pressed.",
 "Plus bei x heißt: nach rechts.": "Plus with x means: to the right.",
 "Die Taste ist gedrückt. Die Bedingung ist wahr.": "The key is pressed. The condition is true.",

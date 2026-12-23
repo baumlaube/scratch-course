@@ -146,6 +146,6 @@
 "Wer fängt an? Trag bei setze Spieler auf ein X ein.": "Who begins? Write an X into <em>setze Spieler auf</em>.",
 "O ist dran!": "O ist dran! (It is O’s turn!)",
 "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.": "There is a space missing before “ist”: “ ist dran”.",
-"Robo nennt den, der gerade gesetzt hat. Steht der sage-Block ganz am Ende – nach dem Wechsel?": "Robo names the player who has just made a move. Is the <em>sage</em> block at the very end – after the change?",
+"Das Feld nennt den, der gerade gesetzt hat. Steht der sage-Block ganz am Ende – nach dem Wechsel?": "The field names the player who has just made a move. Is the <em>sage</em> block at the very end – after the change?",
 "Bau sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden ans Ende des Skripts.": "Put <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> at the end of the script."
 }

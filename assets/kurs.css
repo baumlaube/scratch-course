@@ -271,11 +271,28 @@ footer .legal a { color: inherit; }
 .lang-menu ul a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--text); text-decoration: none; font-weight: 400; }
 .lang-menu ul a:hover, .lang-menu ul a[aria-current] { background: var(--surface-2); }
 .lang-note { margin: 16px 0 0; padding: 8px 14px; border-radius: 10px; background: var(--fix-bg); font-size: 15px; }
-/* Arabisch/Persisch: Seite von rechts nach links – Scratch-Blöcke und Bühne bleiben links nach rechts wie in Scratch */
-[dir="rtl"] .compare code, [dir="rtl"] .sb-stack, [dir="rtl"] .buehne { direction: ltr; unicode-bidi: isolate; }
+/* Arabisch/Persisch: Seite von rechts nach links – Scratch-Blöcke, Bühne, Struktogramme und Zeichnungen bleiben links nach rechts wie in Scratch */
+[dir="rtl"] .sb, [dir="rtl"] .sb-stack, [dir="rtl"] .sb-inline, [dir="rtl"] .bl-b, [dir="rtl"] .buehne, [dir="rtl"] .nsd, [dir="rtl"] svg, [dir="rtl"] .compare code,
+[dir="rtl"] .brett, [dir="rtl"] .maler, [dir="rtl"] .objektkarte, [dir="rtl"] .farbband, [dir="rtl"] .farbband-zahlen, [dir="rtl"] .bs-skala, [dir="rtl"] .bs-bildrahmen, [dir="rtl"] input:not([type="checkbox"]):not([type="radio"]), [dir="rtl"] select { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] em, [dir="rtl"] code, [dir="rtl"] kbd { unicode-bidi: plaintext; }          /* deutscher Blockname im arabischen Satz: eigene Richtung */
+[dir="rtl"] .sb-static { width: max-content; }                                            /* Skript im Text beginnt rechts, breite Skripte bleiben scrollbar */
+[dir="rtl"] .bl-x { direction: rtl; unicode-bidi: isolate; }
+/* Text rund um die Bühne in Leserichtung */
+[dir="rtl"] .buehne :is(.buehne-fb, .buehne-label, .buehne-oft, .buehne-empty, .buehne-tip, .pad-tip, .buehne-studio, .buehne-tools, .btn) { direction: rtl; }
+[dir="rtl"] .buehne :is(.buehne-fb, .buehne-label, .buehne-empty, .buehne-tip, .pad-tip) { text-align: right; }
+[dir="rtl"] .buehne-figur b, [dir="rtl"] .buehne-werte :is(th, td) { unicode-bidi: isolate; }
+[dir="rtl"] .buehne-label { letter-spacing: 0; }                                         /* sonst reißen die verbundenen Buchstaben auseinander */
+[dir="rtl"] :is(.choice, table.plain th, table.plain td) { text-align: start; }
+[dir="rtl"] .buehne-werte :is(th, td) { text-align: left; }
 [dir="rtl"] .merke ul { padding: 0 20px 0 0; }
+[dir="rtl"] .merke { border-left: 0; border-right: 6px solid var(--basis); }
+[dir="rtl"] .mb-heute { border-left: 0; border-right: 4px solid var(--basis); }
+[dir="rtl"] .bs-fb.info { border-left: 0; border-right: 4px solid var(--accent); }
+[dir="rtl"] .card.weiter { border-left-width: 2px; border-right-width: 8px; }
+[dir="rtl"] .register > .reg-panel { border-top-left-radius: var(--radius); border-top-right-radius: 0; }
+[dir="rtl"] .reg-nr { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .bs-paare .bs-ziel-kopf { border-radius: 0 var(--radius, 12px) var(--radius, 12px) 0; }
 [dir="rtl"] .lang-menu ul { right: auto; left: 0; }
-[dir="rtl"] .choice { text-align: right; }
 
 
 /* Scratch-Wörter – aufklappbare Wortliste je Baustein (DaZ) */

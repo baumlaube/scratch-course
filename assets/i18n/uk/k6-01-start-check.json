@@ -42,7 +42,7 @@
 "Ganz oben steht ein Startblock. Ohne ihn läuft nichts.": "На самому верху стоїть <strong>початковий блок</strong>. Без нього нічого не працює.",
 "Scratch macht die Blöcke der Reihe nach – von oben nach unten.": "Scratch виконує блоки <strong>по черзі</strong> – згори вниз.",
 "Robo malt nur, wenn der Stift eingeschaltet ist.": "Робо малює лише тоді, коли <strong>олівець опущено</strong>.",
-"Eine Schleife wiederholt, was in ihr steht. Schleife in Schleife: innen × außen.": "<strong>Цикл</strong> повторює те, що стоїть у ньому. Цикл у циклі: <strong>усередині × зовні</strong>.",
+"Eine Schleife wiederholt, was in ihr steht. Schleife in Schleife: außen × innen.": "<strong>Цикл</strong> повторює те, що стоїть у ньому. Цикл у циклі: <strong>зовні × усередині</strong>.",
 "Der Bericht bleibt nur auf dem Gerät des Kindes (im Browser gespeichert), es wird nichts gesendet. Für einen schnellen Überblick in der Klasse: Kinder zeigen per Handzeichen, welche Station markiert ist – daraus lassen sich Tischgruppen für die Stationen bilden. „↺ Start-Check noch einmal machen“ setzt den Bericht zurück, z. B. für das nächste Kind am selben Gerät.": "Звіт залишається лише на пристрої дитини (зберігається в браузері), нічого не надсилається. Щоб швидко побачити загальну картину в класі, діти можуть підняттям руки показати, яку станцію в них позначено, – так можна утворити групи для станцій. «↺ Пройти стартову перевірку ще раз» скидає звіт, наприклад для наступної дитини на тому самому пристрої.",
 "Ausblick: Robo lernt Entscheiden": "Що буде далі: Робо вчиться вирішувати",
 "A · Fehlerdetektiv": "A · Детектив помилок",

@@ -139,7 +139,7 @@
 "wiederhole bis wird Stern berührt?": "wiederhole bis wird Stern berührt? (повторять, пока не касается звезды)",
 "Du weißt nicht, ob genau 10 Runden passen. Vielleicht ist der Stern näher oder weiter weg.": "Ты не знаешь, хватит ли ровно 10 повторов. Может быть, звезда ближе или дальше.",
 "Diese Schleife hört nie auf – auch nicht am Stern.": "Этот цикл никогда не останавливается – даже у звезды.",
-"Ohne Schleife macht Robo nur einen Schritt.": "Без цикла Робо идёт только один раз.",
+"Ohne Schleife bewegt sich Robo nur einmal.": "Без цикла Робо идёт только один раз.",
 "Du weißt nicht, wie oft – aber wann Schluss ist: wenn der Stern berührt wird.": "Ты не знаешь, сколько раз, но знаешь, когда закончить: когда Робо коснётся звезды.",
 "✔ Um die Ecke! Zwei Schleifen nacheinander – jede mit ihrer eigenen Bedingung.": "✔ За угол! Два цикла друг за другом – у каждого своё условие.",
 "✔ Raus aus dem See! „bis nicht Blau berührt“ heißt: bis Robo trocken ist.": "✔ Робо выбрался из озера! Условие остановки – «<strong>не</strong> касается синего». Это значит: Робо идёт, пока не окажется на суше.",

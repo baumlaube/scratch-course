@@ -150,5 +150,6 @@
 "Wie alt ist die zweite Person?": "Wie alt ist die zweite Person? (How old is the second person?)",
 "Robo soll zwei Personen fragen.": "Robo should ask two people.",
 "Schau in die Tabelle, welcher Fall noch nicht stimmt.": "Look at the table to see which case is not correct yet.",
-"Robo kann auch das Ergebnis eines Vergleichs sagen. Für wahr sagt Scratch true, für falsch false. Bei Wörtern vergleicht Scratch, was im Alphabet zuerst kommt: Das frühere Wort ist „kleiner“. Überleg: Was sagt Robo hier? ‹1›": "Robo can also say the result of a comparison. For wahr (true), Scratch says <strong>true</strong>, for falsch (false) <strong>false</strong>. With words, Scratch compares what comes first in the alphabet: The earlier word is “less”. <strong>Think:</strong> What does Robo say here? ‹1›"
+"Robo kann auch das Ergebnis eines Vergleichs sagen. Für wahr sagt Scratch true, für falsch false. Bei Wörtern vergleicht Scratch, was im Alphabet zuerst kommt: Das frühere Wort ist „kleiner“. Überleg: Was sagt Robo hier? ‹1›": "Robo can also say the result of a comparison. For wahr (true), Scratch says <strong>true</strong>, for falsch (false) <strong>false</strong>. With words, Scratch compares what comes first in the alphabet: The earlier word is “less”. <strong>Think:</strong> What does Robo say here? ‹1›",
+"Name": "Name"
 }

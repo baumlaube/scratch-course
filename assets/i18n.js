@@ -41,20 +41,47 @@
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
   let dict = null, patterns = [];
 
+  /* ---------- Arabisch, Persisch: Deutsches, Zahlen und Rechnungen im Satz bleiben von links nach rechts ----------
+     Ohne diese Klammern (unsichtbare Zeichen U+2066 … U+2069) stünde dort „50-“ statt „-50“ und „!Hallo“ statt „Hallo!“. */
+  const RTL = LANGS[lang].dir === "rtl";
+  const DRIN = String.raw`(?:[\p{Script=Latin}\d\s.,:=<>\uE000-\uE002+\-−*×÷/%°()\[\]…!?'’"#_→≠≤≥²³]|\d\s?–(?=\s?\d)|·(?=\s?[-−(])|\d\s?·(?=\s?\d+\s?=))*[\p{Script=Latin}\d%°)\]!?…²³]`;
+  const LAUF = new RegExp(String.raw`[-+−(\[#]*(?:\d+\s?–\s?(?=\d)|\d+\s?·\s?(?=\d+\s?=))*[\p{Script=Latin}\d](?:${DRIN}\.(?=[»”"])|\.(?=[»”"])|${DRIN})?`, "gu");
+  const isoliert = (s) => `\u2066${s}\u2069`;
+  function ltrLauf(m, pos, ganz) {
+    let a = "", b = "";
+    const zahl = (re) => (m.match(re) || []).length, ende = pos + m.length;
+    if (/[!?]$/.test(m) && /[\u0600-\u06FF]/.test(ganz) && /^\s*($|[\u0600-\u06FF])/.test(ganz.slice(ende))) { b = m.slice(-1); m = m.slice(0, -1); }     // „!“ gehört zum arabischen Satz
+    if (/^[a-z\d]\)$/i.test(m)) return isoliert(m) + b;                                    // „a)“, „1)“
+    while (/\)$/.test(m) && zahl(/\)/g) > zahl(/\(/g)) { b = ")" + b; m = m.slice(0, -1); }
+    while (/^\(/.test(m) && zahl(/\(/g) > zahl(/\)/g)) { a += "("; m = m.slice(1); }
+    for (let i = m.length - 1, z = 0; i > 0; i--) {                                      // „0 (8 mindestens)“: an der offenen Klammer teilen
+      if (m[i] === ")") z++; else if (m[i] === "(" && --z < 0) return a + ltrLauf(m.slice(0, i).trimEnd(), 0, "") + m.slice(m.slice(0, i).trimEnd().length, i + 1) + ltrLauf(m.slice(i + 1), 0, "") + b;
+    }
+    return /[^\p{L}\d]/u.test(m) ? a + isoliert(m) + b : a + m + b;
+  }
+  /** Richtungsklammern um alles Lateinische; HTML-Tags bleiben unberührt */
+  function ltr(html) {
+    if (!RTL || typeof html !== "string" || html.includes("\u2066")) return html;
+    return html.split(/(<[^>]*>)/).map((s, i) => (i % 2 ? s : s.replace(/&lt;/g, "\uE000").replace(/&gt;/g, "\uE001").replace(/&amp;/g, "\uE002")
+      .replace(LAUF, ltrLauf).replace(/[■□→←↑↓](?:\s?[■□→←↑↓]){2,}/g, isoliert).replace(/\uE000/g, "&lt;").replace(/\uE001/g, "&gt;").replace(/\uE002/g, "&amp;"))).join("");
+  }
+  /** Text ohne Übersetzung (deutsch oder nur Zahlen): als Ganzes von links nach rechts */
+  const ltrRest = (html) => (RTL && typeof html === "string" && !/[<\u2066\u0600-\u06FF]/.test(html) && /[\p{L}\d]/u.test(html) && /[^\p{L}\d\s]/u.test(html) ? isoliert(html.trim()) : html);
+
   /** Übersetzt einen Text oder HTML-Schnipsel. Unbekanntes bleibt deutsch. */
   function T(html) {
     if (!dict || html === null || html === undefined) return html;
     const key = norm(html);
     if (!key) return html;
-    if (Object.prototype.hasOwnProperty.call(dict, key)) return glossiere(dict[key]);
+    if (Object.prototype.hasOwnProperty.call(dict, key)) return ltr(glossiere(dict[key]));
     for (const p of patterns) {
       const m = p.re.exec(key);
       if (!m) continue;
       const vals = m.slice(1).map((v) => (!p.roh && Object.prototype.hasOwnProperty.call(dict, v.trim()) ? dict[v.trim()] : v));   // eingesetzte Tipps mitübersetzen, Variablennamen (roh) nicht
       let i = 0;
-      return glossiere(p.value.replace(/\{(\d*)\}/g, (_, n) => (n !== "" ? vals[+n] : vals[i++]) ?? ""));
+      return ltr(glossiere(p.value.replace(/\{(\d*)\}/g, (_, n) => (n !== "" ? vals[+n] : vals[i++]) ?? "")));
     }
-    return html;
+    return ltrRest(html);
   }
 
   /* ---------- Blocknamen: deutsch lassen, amtlichen Namen der Sprache dazuschreiben ---------- */
@@ -112,7 +139,7 @@
   // Inseln: gezeichnete Blöcke, Eingabefelder, vom Skript gefüllte Stellen mitten im Satz. Im Schlüssel stehen sie als ‹1›, ‹2› …
   const INSEL = ".sb-inline, .sb-stack, input, select, textarea, [id]";
   const isUnit = (el) => (UNIT.has(el.tagName) || el.classList.contains("t") || el.matches(".chip, .badge, .rule, .calc, .day, .fb, .note, .merke-t, .quiz-q, .choice, .legende > *, .ok-attr, .ok-meth, .ok-kopf > span, .bk-t, .brand span"))
-    && !el.querySelector(INSEL) && /\p{L}{2}/u.test(el.textContent);
+    && !el.querySelector(INSEL) && (/\p{L}{2}/u.test(el.textContent) || (RTL && !el.children.length && /\d/.test(el.textContent)));
   /** Satz mit Inseln übersetzen, ohne die Inseln anzufassen (Listener bleiben) */
   function inselSatz(el) {
     if (!(UNIT.has(el.tagName) || el.matches(".t, .fb, .note, .choice")) || !el.querySelector(INSEL)) return false;
@@ -138,7 +165,7 @@
         el.innerHTML = t; el.querySelectorAll("img").forEach((i, n) => src[n] && i.setAttribute("src", src[n]));      // Bildpfad der Seite behalten
         el.__tr = el.innerHTML; el.setAttribute("data-tr", ""); return; }
       const x = el.tagName === "TD" && !el.children.length && blockName(el.textContent);      // Block-Zeile in einer Werte-Tabelle
-      if (x) { el.insertAdjacentHTML("beforeend", ` <span class="bl-x" lang="${lang}">(${escH(x)})</span>`); el.__tr = el.innerHTML; return; }
+      if (x) { el.insertAdjacentHTML("beforeend", ` <span class="bl-x" lang="${lang}">(${ltr(escH(x))})</span>`); el.__tr = el.innerHTML; return; }
     }
     if (!el.hasAttribute("data-tr") && inselSatz(el)) return;
     for (const c of Array.from(el.children)) walk(c);
@@ -173,11 +200,11 @@
   }
   const zeigBlock = (sb) => {
     const x = blockName(sbText(sb));
-    if (x) sb.title = x; else sb.removeAttribute("title");
+    if (x) sb.title = ltr(x); else sb.removeAttribute("title");
   };
   document.addEventListener("mouseover", (ev) => { const sb = lang !== "de" && ev.target.closest && ev.target.closest(".sb"); if (sb) zeigBlock(sb);
     const st = !sb && lang !== "de" && ev.target.closest && ev.target.closest(".nsd *"), x = st && !st.children.length && blockName(st.textContent);
-    if (x) st.title = x; });
+    if (x) st.title = ltr(x); });
 
   function blockListe() {
     const da = new Map();
@@ -200,7 +227,7 @@
     d.innerHTML = `<summary>🧩 ${T("Die Blöcke dieser Seite in deiner Sprache")}</summary><div class="tbl-scroll"><table class="plain"></table></div>`;
     d.addEventListener("toggle", () => {
       if (d.open) d.querySelector("table").innerHTML = blockListe().map(([de, b]) =>
-        `<tr><td lang="de"><span class="${b.farbe ? "sb " + b.farbe + " " : ""}bl-b">${escH(de)}</span></td><td>${escH(b.x)}</td></tr>`).join("");
+        `<tr><td lang="de"><span class="${b.farbe ? "sb " + b.farbe + " " : ""}bl-b">${escH(de)}</span></td><td>${ltr(escH(b.x))}</td></tr>`).join("");
     });
     vor.after(d);
   }
@@ -286,7 +313,7 @@
         attribute(document.body);
         document.querySelectorAll(".wort").forEach((el) => {     // Wörter-Kasten: deutsches Wort bleibt, Übersetzung darunter
           const w = wo[norm((el.firstChild && el.firstChild.data) || "")];
-          if (w) el.insertAdjacentHTML("beforeend", `<span class="bl-x wort-x" lang="${lang}">${escH(w)}</span>`);
+          if (w) el.insertAdjacentHTML("beforeend", `<span class="bl-x wort-x" lang="${lang}">${ltr(escH(w))}</span>`);
         });
         // Was Seitenskripte später einsetzen (Rückmeldungen, Tabellen), übersetzt der Beobachter
         new MutationObserver((liste) => {

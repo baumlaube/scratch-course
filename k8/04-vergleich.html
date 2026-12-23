@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
-<script src="../assets/i18n.js?v=68f3b2f306" data-page="k8-04-vergleich" data-langs="de,en,uk,ru"></script>
+<script src="../assets/i18n.js?v=b84f754dbe" data-page="k8-04-vergleich" data-langs="de,en,uk,ru,ar"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -301,7 +301,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const b2 = B.create($("b2"), { mode: "lesen", antwortKnoepfe: ["11", "12", "13"], start: S0, script: KINO_FALSCH,
     onRun: (tr) => { if (tr.eingaben.length) tt2.eintragen([tr.eingaben[0].trim()], tr.says.join(" ")); } });
   Bau.anklicken($("einlass"), { aufgabe: "Überleg: Zu wem sagt Robo „Viel Spaß im Film!“? Lies das Skript genau und klick alle passenden Zeilen an.",
-    kopf: ["Name", "Alter"], zeilen: [["Mia", 9], ["Jonas", 11], ["Elif", 12], ["Paul", 13], ["Lena", 15]], richtig: [3, 4],
+    kopf: [T("Name"), T("Alter")], zeilen: [["Mia", 9], ["Jonas", 11], ["Elif", 12], ["Paul", 13], ["Lena", 15]], richtig: [3, 4],
     ok: "✔ Richtig: nur Paul und Lena. Bei Elif prüft Robo 12 &gt; 12 – das ist <strong>falsch</strong>. Elif muss draußen bleiben, obwohl der Film ab 12 ist! Das ist ein Fehler genau an der Grenze.",
     onDone: () => { $("teil2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
 

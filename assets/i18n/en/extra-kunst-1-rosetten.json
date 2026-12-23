@@ -15,7 +15,7 @@
 "3 Die Rosette": "<span class=\"step-no\">3</span> The rosette",
 "Eine Rosette: Robo malt ein Quadrat, dreht sich ein Stück und malt das nächste. Die Quadrate sollen gleichmäßig einmal rundherum verteilt sein.": "A rosette: Robo draws a square, turns a bit and draws the next one. The squares should be spread <strong>evenly, once all the way around</strong>.",
 "Überleg zuerst: Wie viele Quadrate willst du – und um wie viel Grad muss Robo sich dann jedes Mal drehen? Trag beide Zahlen ein. Es gibt mehrere richtige Paare.": "<strong>Think first:</strong> How many squares do you want – and how many degrees must Robo then turn each time? Enter both numbers. There are several correct pairs.",
-"4 Fehlerdetektiv 🔍: Die graue Rosette": "<span class=\"step-no\">4</span> Bug detective 🔍: The gray rosette",
+"4 Fehlerdetektiv 🔍: Die einfarbige Rosette": "<span class=\"step-no\">4</span> Bug detective 🔍: The one-color rosette",
 "Mia wollte eine bunte Rosette. Herausgekommen ist eine einfarbige. Starte, finde den Fehler und repariere ihn.": "Mia wanted a colorful rosette. But the result has only one color. Start it, find the bug and fix it.",
 "Wie oft ändert sich die Farbe, während Robo malt?": "How often does the color change while Robo is drawing?",
 "Wo steht ändere Stift Farbe – in einer Schleife oder nach der Schleife? Zieh den Block so, dass jedes Quadrat eine neue Farbe bekommt.": "Where is <em>ändere Stift Farbe</em> – in a loop or after the loop? Drag the block so that every square gets a new color.",

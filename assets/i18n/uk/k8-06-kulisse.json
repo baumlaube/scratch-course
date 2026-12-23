@@ -148,5 +148,6 @@
 "Das Lava-falls (wird Farbe Rot berührt?) gehört in die Schleife.": "Місце блока <em>falls</em> для лави (<em>wird Farbe Rot berührt?</em>) – у циклі.",
 "Bei Lava soll Robo ein Leben verlieren: ändere Leben um -1.": "Через лаву Робо має втрачати одне життя: <em>ändere Leben um -1</em>.",
 "Nach der Lava soll Robo zurück zum Start: gehe zu x: -220 y: 0.": "Після лави Робо має повернутися на старт: <em>gehe zu x: -220 y: 0</em>.",
-"Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "Ще бракує <em>falls Leben = 0</em> із «Game over!» і <em>stoppe alles</em>? Він має стояти в блоці <em>falls</em> для лави."
+"Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "Ще бракує <em>falls Leben = 0</em> із «Game over!» і <em>stoppe alles</em>? Він має стояти в блоці <em>falls</em> для лави.",
+"fehlt noch": "ще немає"
 }

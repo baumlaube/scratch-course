@@ -22,9 +22,9 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=68f3b2f306" data-page="k6-07-projekt-fangspiel" data-langs="de,en,uk,ru"></script>
+<script src="../assets/i18n.js?v=b84f754dbe" data-page="k6-07-projekt-fangspiel" data-langs="de,en,uk,ru,ar"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -392,7 +392,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Robo sucht sich nichts aus. Er führt genau aus, was im Skript steht."],
       why: "In jeder Runde fragt Robo beide Tasten. Ist beides wahr, ändert er x <strong>und</strong> y." },
     { q: "Du hältst ▶ gedrückt. Was macht Robo?", html: sm(["flag", ["forever", [["if", ["keypressed", "rechts"], [["changex", 5]]]]]]),
-      options: ["Er fliegt immer weiter nach rechts.", "Er macht genau einen Schritt nach rechts.", "Er fliegt nach links.", "Nichts."], right: 0,
+      options: ["Er fliegt immer weiter nach rechts.", "Er bewegt sich nur einmal nach rechts.", "Er fliegt nach links.", "Nichts."], right: 0,
       miss: [null, "Das falls steckt in der Schleife. Robo fragt immer wieder – und die Taste ist immer noch gedrückt.",
         "Plus bei x heißt: nach rechts.", "Die Taste ist gedrückt. Die Bedingung ist wahr."],
       why: "In jeder Runde ist die Taste noch gedrückt: Robo rückt immer wieder 5 nach rechts." },

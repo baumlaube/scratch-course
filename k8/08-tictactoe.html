@@ -22,9 +22,9 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
+<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=68f3b2f306" data-page="k8-08-tictactoe" data-langs="de,en,uk,ru"></script>
+<script src="../assets/i18n.js?v=b84f754dbe" data-page="k8-08-tictactoe" data-langs="de,en,uk,ru,ar"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -345,7 +345,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const t = klick(tr.skripte, 0, "X"), s = (t.says[0] || "").replace(/\s+/g, " ").trim();
       if (s === "O ist dran" || s === "O ist dran!") return true;
       if (/^Oist/.test(s)) return "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.";
-      if (/^X/.test(s)) return "Robo nennt den, der gerade gesetzt hat. Steht der <em>sage</em>-Block ganz am Ende – nach dem Wechsel?";
+      if (/^X/.test(s)) return "Das Feld nennt den, der gerade gesetzt hat. Steht der <em>sage</em>-Block ganz am Ende – nach dem Wechsel?";
       return "Bau <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> ans Ende des Skripts.";
     }, ok: "✔ Jetzt weiß jeder, wer dran ist!" }, BUEHNE));
 

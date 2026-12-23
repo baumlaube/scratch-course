@@ -114,7 +114,7 @@
 "In jeder Runde fragt Robo beide Tasten. Ist beides wahr, ändert er x und y.": "В каждом повторе Робо спрашивает об обеих клавишах. Если оба ответа истинны, он меняет x <strong>и</strong> y.",
 "Du hältst ▶ gedrückt. Was macht Robo?": "Ты держишь ▶ нажатой. Что делает Робо?",
 "Er fliegt immer weiter nach rechts.": "Он летит всё дальше и дальше вправо.",
-"Er macht genau einen Schritt nach rechts.": "Он делает ровно один шаг вправо.",
+"Er bewegt sich nur einmal nach rechts.": "Он сдвигается вправо только один раз.",
 "Das falls steckt in der Schleife. Robo fragt immer wieder – und die Taste ist immer noch gedrückt.": "Блок <em>falls</em> стоит в цикле. Робо спрашивает снова и снова – а клавиша всё ещё нажата.",
 "Plus bei x heißt: nach rechts.": "Плюс для x значит: вправо.",
 "Die Taste ist gedrückt. Die Bedingung ist wahr.": "Клавиша нажата. Условие истинно.",

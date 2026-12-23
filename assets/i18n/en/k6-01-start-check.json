@@ -42,7 +42,7 @@
 "Ganz oben steht ein Startblock. Ohne ihn läuft nichts.": "At the very top there is a <strong>start block</strong>. Without it, nothing runs.",
 "Scratch macht die Blöcke der Reihe nach – von oben nach unten.": "Scratch runs the blocks <strong>in order</strong> – from top to bottom.",
 "Robo malt nur, wenn der Stift eingeschaltet ist.": "Robo only draws when the <strong>pen is switched on</strong>.",
-"Eine Schleife wiederholt, was in ihr steht. Schleife in Schleife: innen × außen.": "A <strong>loop</strong> repeats what is inside it. Loop inside a loop: <strong>inside × outside</strong>.",
+"Eine Schleife wiederholt, was in ihr steht. Schleife in Schleife: außen × innen.": "A <strong>loop</strong> repeats what is inside it. Loop inside a loop: <strong>outside × inside</strong>.",
 "Der Bericht bleibt nur auf dem Gerät des Kindes (im Browser gespeichert), es wird nichts gesendet. Für einen schnellen Überblick in der Klasse: Kinder zeigen per Handzeichen, welche Station markiert ist – daraus lassen sich Tischgruppen für die Stationen bilden. „↺ Start-Check noch einmal machen“ setzt den Bericht zurück, z. B. für das nächste Kind am selben Gerät.": "The report stays only on the student's device (saved in the browser). Nothing is sent. For a quick overview in class: students show by raising their hands which station is marked – you can use this to form table groups for the stations. “↺ Do the start check again” resets the report, for example for the next student on the same device.",
 "Ausblick: Robo lernt Entscheiden": "Coming next: Robo learns to decide",
 "A · Fehlerdetektiv": "A · Bug detective",
