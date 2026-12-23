@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k5-07-schleife-in-der-schleife" data-langs="de"></script>
@@ -214,6 +214,18 @@
     <div data-script='["flag",["clear"],["goto",0,0],["dir",90],["pendown"],["repeat",6,[["repeat",4,[["move",70],["right",90]]],["right",60]]]]' data-small></div>
     <p class="note">In Scratch malt eine Katze statt Robo. Die drei Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt:
       <em>lösche alles</em> wischt alte Linien weg, <em>gehe zu x: 0 y: 0</em> schickt sie in die Mitte, <em>setze Richtung auf 90 Grad</em> heißt: nach rechts schauen.</p>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Der Salto</h4>
+      <p class="note">Fang dafür ein neues Projekt an: <em>Datei → Neu</em>. Sonst läuft dein altes Skript mit.</p>
+      <p>Die Katze macht 3 Saltos auf dem Weg über die Bühne. Ein Salto: Sie dreht sich in <strong>12 kleinen Schritten</strong> einmal ganz herum, dann geht sie ein Stück weiter. Für diese Aufgabe brauchst du keinen Malstift.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> sie nach jedem Salto wieder auf den Füßen steht.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Einmal ganz herum sind 360 Grad. Verteilt auf 12 Schritte sind das jedes Mal 30 Grad.</li>
+        <li>Innere Schleife: <em>wiederhole 12 mal</em>, darin <em>drehe dich ↻ um 30 Grad</em> und <em>warte 0.05 Sekunden</em>.</li>
+        <li>Äußere Schleife: <em>wiederhole 3 mal</em>. Darin die innere Schleife und <strong>danach</strong> <em>gehe 80 er Schritt</em>.</li>
+        <li>Ganz oben: <em>gehe zu x: -160 y: 0</em> und <em>setze Richtung auf 90 Grad</em>.</li>
+      </ul></details>
+    </div>
   </section>
   </section>
 

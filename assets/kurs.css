@@ -409,3 +409,14 @@ details.woerter td { text-align: start; }
 .bs-strahl { box-sizing: border-box; margin-left: 0; margin-right: 0; }
 .bs-karte { line-height: 1.35; }
 .bs-ziel-kopf > .nsd { margin: 0; max-width: 100%; overflow-x: auto; }
+
+/* „Jetzt du“: Auftrag mit Ziel nach dem Nachbauen in „In Scratch“ (docs/lektion-bauen.md) */
+.jetzt-du { margin: 20px 0 4px; padding: 14px 18px; border: 2px solid var(--basis); border-radius: 12px; background: var(--surface); }
+.jetzt-du h4 { margin: 0 0 6px; font-size: 19px; color: var(--basis); }
+.jetzt-du p { margin: 6px 0; }
+.jetzt-du .ziel { padding: 8px 12px; border-radius: 8px; background: var(--surface-2); }
+.jetzt-du details { margin-top: 8px; }
+.jetzt-du summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+.jetzt-du details ul { margin: 4px 0 0; padding-inline-start: 22px; }
+.jetzt-du details li { margin: 6px 0; line-height: 1.6; }
+.jd-bild { display: block; width: min(100%, 380px); margin: 8px 0; color: var(--text); }

@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k7-08-robo-fang" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
@@ -173,6 +173,20 @@
       <li>Leg die Variablen <strong>Punkte</strong> und <strong>Zeit</strong> an und bau die drei Skripte aus dem Schritt „Dein Robo-Fang: spielen und anpassen“ nach. Beim Antippen: <em>wechsle zu Kostüm erwischt</em>, kurz warten, <em>wechsle zu Kostüm Robo-a</em>. Am Ende: Nimm <em>sage … für 2 Sekunden</em>, denn <em>stoppe alles</em> löscht in Scratch auch die Sprechblase.</li>
       <li>💾 Speichern: <strong>Datei → Auf deinem Computer speichern</strong>. Zu Hause am iPad geht Robo-Fang auch – Antippen statt Klicken.</li>
     </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Mach dein eigenes Spiel daraus</h4>
+      <p>Such dir <strong>eine</strong> Erweiterung aus:</p>
+      <p><strong>A · Level 2:</strong> Bei 10 Punkten wechselt das Bühnenbild, und Robo springt schneller.<br><strong>B · Bonuszeit:</strong> Bei 5 Punkten gibt es einmal 5 Sekunden dazu.<br><strong>C · Falle:</strong> Eine zweite Figur springt herum. Wer sie antippt, verliert einen Punkt.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> deine Erweiterung klappt <strong>und</strong> das Spiel nach ⚑ wieder ganz von vorn beginnt: Punkte, Zeit und Bühnenbild wie am Anfang.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>A und B gehören in Robos Skript <em>Wenn diese Figur angeklickt wird</em>, unter <em>ändere Punkte um 1</em>: ein <em>falls</em> mit <em>Punkte = 10</em> oder <em>Punkte = 5</em>.</li>
+        <li>Bei A brauchst du zwei Bühnenbilder. Hol das zweite über <em>Bühnenbild wählen</em>. In das <em>falls</em> kommt <em>wechsle zu Bühnenbild …</em>.</li>
+        <li>Schneller bei A: Leg eine Variable <strong>Tempo</strong> an und zieh sie in das <em>warte</em> beim Herumspringen. Am Anfang 1, in Level 2 nur noch 0.5.</li>
+        <li>Bonus bei B: <em>ändere Zeit um 5</em>.</li>
+        <li>Bei C bekommt die zweite Figur dieselben Skripte wie Robo beim Springen und Antippen, aber mit <em>ändere Punkte um -1</em> und ohne den Kostümwechsel. Den Countdown braucht sie nicht.</li>
+        <li>Alles, was sich im Spiel ändert, braucht einen Startwert unter <em>Wenn ⚑ angeklickt wird</em>.</li>
+      </ul></details>
+    </div>
   </section>
   </section>
 

@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-02-teilmethoden" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
@@ -184,6 +184,17 @@
       <li>Häng unter <em>Definiere zeichne Hochhaus</em>: <em>schalte Stift ein</em>, <em>wiederhole 2 mal</em> (gehe 120, drehe ↻ 90, gehe 40, drehe ↻ 90), <em>schalte Stift aus</em>. Leg genauso <em>rücke weiter</em> an (<em>ändere x um 80</em>).</li>
       <li>Hauptskript: <em>Wenn ⚑ angeklickt wird</em>, <em>lösche alles</em>, <em>gehe zu x: -200 y: -140</em>, <em>setze Richtung auf 0</em> – dann nur noch rosa Blöcke: <em>zeichne Hochhaus</em>, <em>rücke weiter</em>, <em>zeichne Hochhaus</em> … bis drei Hochhäuser dastehen.</li>
     </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Etwas zwischen den Häusern</h4>
+      <p>Eine Straße hat mehr als Hochhäuser. Entwirf eine eigene Teilmethode, zum Beispiel <em>zeichne Laterne</em>, <em>zeichne Baum</em> oder <em>zeichne Zaun</em>, und rufe sie im Hauptskript zwischen den Häusern auf.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> die Häuser nach deiner Zeichnung noch gerade stehen und auf derselben Höhe beginnen.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Mach zuerst eine Skizze auf Papier und schreib die Strecken dazu.</li>
+        <li>Jede Teilmethode, die etwas zeichnet, muss so aufhören, wie sie angefangen hat: am selben Punkt, Richtung 0, Stift aus. Sonst verschiebt sich alles danach.</li>
+        <li>Reihenfolge im Hauptskript: <em>zeichne Hochhaus</em>, <em>rücke weiter</em>, <em>zeichne Laterne</em>, <em>rücke weiter</em>, <em>zeichne Hochhaus</em>. Ohne das <em>rücke weiter</em> dazwischen steht die Laterne auf der Hauswand.</li>
+        <li>Laterne, zwischen <em>schalte Stift ein</em> und <em>schalte Stift aus</em>: <em>gehe 80</em>, <em>drehe ↻ 90</em>, <em>gehe 20</em>. Zurück: <em>gehe -20</em>, <em>drehe ↺ 90</em>, <em>gehe -80</em>.</li>
+      </ul></details>
+    </div>
   </section>
   </section>
 

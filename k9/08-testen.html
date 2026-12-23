@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-08-testen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
@@ -215,12 +215,15 @@
     <p>Überleg bei jeder Idee zuerst, wo sie hingehört: in eine neue Teilmethode mit eigenem Aufruf, in eine Teilmethode, die es schon gibt, oder in eine neue Figur. Ein paar Vorschläge:</p>
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Idee</th><th>Wohin?</th><th>Was darin passiert</th></tr>
-      <tr><td>Zeitlimit</td><td>neu: <em>prüfe Zeit</em>, Aufruf in der Spielschleife</td><td>Variable <em>Zeit</em> zählt herunter; bei 0 „Zeit um“, <em>stoppe alles</em>. Startwert in <em>starte Spiel</em>!</td></tr>
-      <tr><td>Zweites Level</td><td>neu: <em>nächstes Level</em>, Aufruf in <em>prüfe Ziel</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, <em>setze Zellen auf 0</em>, Zellen-Figuren wieder zeigen und zählen lassen, zurück zum Start.</td></tr>
+      <tr><td>Zeitlimit</td><td>neu: <em>prüfe Zeit</em>, Aufruf in der Spielschleife</td><td>Scratch hat eine eigene <em>Stoppuhr</em> (Fühlen). In <em>starte Spiel</em>: <em>setze Stoppuhr zurück</em>. In <em>prüfe Zeit</em>: <em>falls Stoppuhr &gt; 60</em>, dann „Zeit um!“ und <em>stoppe alles</em>.</td></tr>
+      <tr><td>Zweites Level</td><td>neu: <em>nächstes Level</em>, Aufruf in <em>prüfe Ziel</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, <em>setze Zellen auf 0</em>, zurück zum Start. Die Zellen sind eigene Figuren: Sag ihnen mit <em>sende Level 2 an alle</em>, dass sie wieder erscheinen und zählen sollen. Beim zweiten Mal endet das Spiel.</td></tr>
       <tr><td>Bewegliche Wand</td><td>neue Figur</td><td>Ein lila Felsen als Figur, der mit <em>gleite</em> auf und ab fährt – <em>prüfe Wände</em> merkt ihn von selbst.</td></tr>
+      <tr><td>Verfolger</td><td>neue Figur</td><td>Eine zweite Drohne fliegt dir langsam nach: <em>drehe dich zu Drohne</em>, <em>gehe 1 er Schritt</em>. Berührt sie dich, kostet das Energie. Zurück zum Start springt jede Figur in ihrem eigenen Skript.</td></tr>
+      <tr><td>Rennen über Runden</td><td>neu: <em>prüfe Runde</em>, Aufruf in der Spielschleife</td><td>Eine Runde zählt nur, wenn du vorher am Kontrollpunkt warst. Das merkt sich eine Variable <em>Kontrolle</em>: am Kontrollpunkt auf 1, nach dem Zählen im Ziel wieder auf 0.</td></tr>
       <tr><td>Treffer-Ton</td><td>in <em>prüfe Wände</em></td><td><em>spiele Klang</em> nach der Berührung.</td></tr>
     </table></div>
-    <p>Bau eine Idee, schreib zwei Testfälle dafür und lass sie von jemandem testen.</p>
+    <p><strong>Erst planen:</strong> Schreib drei Zeilen auf. Was soll neu passieren? Welche Figur und welche Teilmethode betrifft es? Welche Startwerte braucht es?</p>
+    <p>Bau dann die Idee, schreib zwei Testfälle dafür und lass sie von jemandem testen. Zum Schluss stellst du dein Spiel vor: Zeig es und erklär <strong>eine</strong> Teilmethode, auf die du stolz bist.</p>
     </section>
   </section>
 

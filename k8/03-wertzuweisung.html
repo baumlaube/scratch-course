@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k8-03-wertzuweisung" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
@@ -199,6 +199,20 @@
       <li>Bau die Kino-Kasse: oben <em>Wenn ⚑ angeklickt wird</em>, darunter <em>frage (Wie viele Karten?) und warte</em>, dann <em>setze Preis auf ( )</em> mit <em>( ) * ( )</em> aus den Operatoren, darin <em>Antwort</em> und 8.</li>
       <li>Klick auf ⚑ und tipp 4 ein. Auf der Bühne zeigt die Variablen-Anzeige jetzt 32.</li>
     </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Die Zahlenreihe</h4>
+      <p class="note">Fang dafür ein neues Projekt an: <em>Datei → Neu</em>. Sonst läuft dein altes Skript mit.</p>
+      <p>Robo sagt das Einmaleins auf. Du tippst 7 ein, er sagt: 7, 14, 21 … bis 70. Es klappt mit jeder Zahl.</p>
+      <p><strong>Zum Knobeln:</strong> Mia speichert zuerst <em>setze Reihe auf Antwort</em>. In ihrer Schleife sagt Robo die Reihe und ändert sie dann. Bei 7 sagt er: 7, 14, 28, 56. Um was hat sie <em>Reihe</em> wohl geändert?</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> Robo bei 7 genau 10 Zahlen sagt und die letzte 70 ist.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Zuerst fragt Robo: <em>frage Welche Zahl? und warte</em>. Leg die Variable <strong>Reihe</strong> an und setz sie vor der Schleife auf 0.</li>
+        <li>In <em>wiederhole 10 mal</em>: <em>ändere Reihe um Antwort</em> und <em>sage Reihe für 1 Sekunden</em>.</li>
+      </ul></details>
+      <details><summary>Lösung zu Mia</summary><ul>
+        <li>Bei ihr verdoppelt sich die Zahl jedes Mal. In ihrer Schleife steht <em>ändere Reihe um Reihe</em> statt <em>ändere Reihe um Antwort</em>.</li>
+      </ul></details>
+    </div>
   </section>
   </section>
 

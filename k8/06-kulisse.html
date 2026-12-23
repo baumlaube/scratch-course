@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k8-06-kulisse" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
@@ -179,6 +179,19 @@
       <li>Zurück bei der Figur: Bau das Skript aus dieser Lektion. In <em>wird Farbe ◼ berührt?</em> tippst du auf das Farbfeld, dann auf die <strong>Pipette</strong> und dann auf eine Wand im Bild – so stimmt die Farbe genau.</li>
       <li>Setz die Figur mit <em>setze Größe auf … %</em> so klein, dass sie durch die Gänge passt. Teste jeden Gang!</li>
     </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Der Geist im Labyrinth</h4>
+      <p>Ein Geist verfolgt deine Figur. Er ist langsam, darf aber durch Wände. Berührt er dich, ist das Spiel vorbei.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> man das Ziel erreichen kann, sich aber beeilen muss.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Der Geist ist eine neue Figur mit eigenem Skript. Zuerst schickst du ihn mit <em>gehe zu x: … y: …</em> weit weg von deinem Start.</li>
+        <li>In <em>wiederhole fortlaufend</em>: <em>drehe dich zu Figur1</em> und <em>gehe 1 er Schritt</em>. Statt Figur1 wählst du den Namen deiner Figur.</li>
+        <li>Darunter: <em>falls wird Figur1 berührt? , dann</em> → <em>sage Buh! für 2 Sekunden</em> → <em>stoppe alles</em>.</li>
+        <li>Deine Figur soll beim „Buh!“ nicht weiterlaufen? Nimm <em>sage Buh! für 0.5 Sekunden</em>.</li>
+        <li>Der Geist darf weder die Farbe der Wände noch die Farbe des Ziels haben.</li>
+        <li>Zu schwer? <em>gehe 0.5 er Schritt</em>.</li>
+      </ul></details>
+    </div>
   </section>
   </section>
 

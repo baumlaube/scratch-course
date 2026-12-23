@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/kurs.css?v=9cffa8eb9c">
 <link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k7-07-struktogramm" data-langs="de"></script>
@@ -185,6 +185,18 @@
       <li>Bau den Countdown aus dem Schritt „Ein Countdown nach Plan“. Das Sechseck <em>( ) = (50)</em> findest du bei <strong>Operatoren</strong>. Schreib dort 0 statt 50. Den runden Block <em>Zeit</em> findest du bei <strong>Variablen</strong>.</li>
       <li>Klick auf ⚑. So einen Countdown baust du nächste Stunde auch in das Spiel Robo-Fang ein.</li>
     </ol>
+    <div class="jetzt-du">
+      <h4>🎬 Jetzt du: Zählen und genau zurück</h4>
+      <p class="note">Fang dafür ein neues Projekt an: <em>Datei → Neu</em>. Sonst läuft dein altes Skript mit.</p>
+      <p>Die Katze läuft in 10er-Schritten bis zum Rand und zählt die Runden in einer Variable. Dann läuft sie <strong>genau so oft</strong> rückwärts. So kommt sie wieder am Start an, egal wo du sie hinstellst.</p>
+      <p class="ziel"><strong>Fertig, wenn</strong> sie von drei verschiedenen Startplätzen aus zurückfindet. Prüf es am Wert x: Er ist vorher und nachher gleich.</p>
+      <details><summary>Hilfe: So kann es gehen</summary><ul>
+        <li>Leg die Variable <strong>Runden</strong> an und setz sie am Anfang auf 0.</li>
+        <li>Hinweg: <em>wiederhole bis wird Rand berührt?</em>, darin <em>gehe 10 er Schritt</em> und <em>ändere Runden um 1</em>.</li>
+        <li>Rückweg: <em>wiederhole ( ) mal</em>. In das Feld für die Zahl ziehst du den runden Block <em>Runden</em>. Darin: <em>gehe -10 er Schritt</em>.</li>
+        <li>Zu schnell? Setz in beide Schleifen <em>warte 0.1 Sekunden</em>.</li>
+      </ul></details>
+    </div>
   </section>
   </section>
 
