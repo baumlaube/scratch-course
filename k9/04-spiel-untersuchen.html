@@ -23,12 +23,12 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-04-spiel-untersuchen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 <script src="../assets/bausteine.js?v=7ef14dff02"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
@@ -73,7 +73,7 @@
       <tr><th class="wort">die Spielschleife <small>die Spielschleifen</small></th><td><em>wiederhole fortlaufend</em> im Hauptskript: Sie ruft die Teilmethoden etwa 30-mal pro Sekunde auf.</td></tr>
       <tr><th class="wort">die Energie <small>–</small></th><td>Variable im Spiel. Jede Berührung mit der Wand kostet 1, bei 0 ist das Spiel vorbei.</td></tr>
       <tr><th class="wort">die Energiezelle <small>die Energiezellen</small></th><td>Wird beim Berühren eingesammelt. Die Variable <em>Zellen</em> zählt mit.</td></tr>
-      <tr><th class="wort">zuständig <small>–</small></th><td>Die Teilmethode, die eine bestimmte Aufgabe erledigt. Dort sucht man zuerst.</td></tr>
+      <tr><th class="wort">zuständig <small>–</small></th><td>verantwortlich für eine Aufgabe. Beispiel: Für die Tasten ist <em>steuere Drohne</em> zuständig.</td></tr>
     </table></div>
   </details>
 
@@ -113,7 +113,7 @@
     <div class="choices" id="pred3"><button type="button" class="choice">prüfe Ziel</button><button type="button" class="choice">steuere Drohne</button><button type="button" class="choice">prüfe Wände</button></div>
     <p class="fb" id="fb3"></p>
     <p><strong>Überleg:</strong> Im Hauptskript steht <em>steuere Drohne (4)</em>. Was bedeutet die 4?</p>
-    <div class="choices" id="pred3b"><button type="button" class="choice">Das Tempo: Bei jedem Aufruf fliegt die Drohne 4 Schritte.</button><button type="button" class="choice">Die Drohne hat 4 Leben.</button><button type="button" class="choice">Die Drohne lässt sich nur 4-mal steuern.</button></div>
+    <div class="choices" id="pred3b"><button type="button" class="choice">Das Tempo: Ist eine Pfeiltaste gedrückt, fliegt die Drohne pro Aufruf 4 Schritte.</button><button type="button" class="choice">Die Drohne hat 4 Leben.</button><button type="button" class="choice">Die Drohne lässt sich nur 4-mal steuern.</button></div>
     <p class="fb" id="fb3b"></p>
   </section>
 
@@ -148,7 +148,7 @@
     <div class="choices" id="r2">
       <button type="button" class="choice">Welche Teilmethode zuständig ist: die für die Wände.</button>
       <button type="button" class="choice">Nichts – man muss immer den ganzen Code lesen.</button>
-      <button type="button" class="choice">Welcher Block genau fehlt.</button>
+      <button type="button" class="choice">Wie viele Blöcke das Spiel hat.</button>
     </div>
     <p class="fb" id="fbr2"></p>
     <p><strong>Neu – das Struktogramm eines Spiels:</strong> Ein Spiel hat fast immer denselben Plan: einmal die Startwerte setzen, dann eine Schleife ohne Ende, die Runde für Runde dieselben Teilmethoden aufruft – die <strong>Spielschleife</strong>. Welches Struktogramm zeigt diesen Plan für Höhlenflug?</p>
@@ -245,7 +245,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welchen Wert hat <em>Höhe</em> beim zweiten Aufruf?", html: sm(["flag", ["hh", 80], ["hh", 140]]), options: ["140", "80", "220"], right: 0,
       miss: [null, "80 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert."],
       why: "Jeder Aufruf übergibt seinen eigenen Wert." },
-    { q: "Der Block <em>zeichne Hochhaus (Höhe)</em> hat eine Eingabe. Wo benutzt man den rosa Block <em>Höhe</em>?", options: ["in der Definition, wo der Wert gebraucht wird", "im Hauptskript", "in der Variablen-Liste"], right: 0,
+    { q: "Der Block <em>zeichne Hochhaus (Höhe)</em> hat eine Eingabe. Wo setzt man den kleinen runden Block <em>Höhe</em> ein?", options: ["in der Definition, wo der Wert gebraucht wird", "im Hauptskript", "in der Variablen-Liste"], right: 0,
       miss: [null, "Im Hauptskript steht der Wert, z. B. 80 – nicht der rosa Block.", "Eine Eingabe ist keine Variable."],
       why: "Die Definition benutzt den übergebenen Wert über den rosa Block." },
   ]);
@@ -308,7 +308,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const drin = wenn && wenn.body.some((n) => n.op === "goto");
       if (!drin) {
         if (alles([w]).some((n) => n.op === "goto")) return "Der Block steht in <em>prüfe Wände</em> – aber nicht direkt im ersten <em>falls</em>. Er gehört unter <em>ändere Energie um -1</em>.";
-        return tr.gestoppt && tr.vars.Energie === 0 ? "Game over nach einer Berührung. Die Drohne bleibt in der Wand stecken – und jedes Bild kostet wieder 1 Energie." : null;
+        return tr.gestoppt && tr.vars.Energie === 0 ? "Game over nach einer Berührung. Die Drohne bleibt in der Wand stecken – und jede Runde der Spielschleife kostet wieder 1 Energie." : null;
       }
       return tr.vars.Energie > 0 && tr.vars.Energie < 3 ? true : null;
     }, ok: "✔ Fall gelöst: Nach jeder Berührung geht es zurück zum Start – die Wand kostet genau 1 Energie." }));
@@ -374,7 +374,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: ["Das geht – dauert bei 50 Blöcken aber lange. Und bei 500?", "Raten kann viel kaputt machen, und du weißt nachher nicht, was du geändert hast."],
     why: "Das Hauptskript zeigt den Plan. Danach brauchst du nur die Teilmethode, die <strong>zuständig</strong> ist – hier <em>starte Spiel</em> für die Startwerte." });
   pick($("r2"), { right: 0, fb: $("fbr2"),
-    miss: [null, "Ohne Beobachtung weißt du nicht, wo du suchen sollst – du müsstest alles lesen.", "Den fehlenden Block siehst du beim Spielen nicht – das Beobachten zeigt dir nur, wo du suchen musst."],
+    miss: [null, "Ohne Beobachtung weißt du nicht, wo du suchen sollst – du müsstest alles lesen.", "Die Blöcke siehst du beim Spielen nicht – du siehst nur, was passiert."],
     why: "Erst beobachten, dann suchen: Die Energie fiel bei der Wand – also war <em>prüfe Wände</em> zuständig. Dort hast du Block für Block verglichen." });
   const sA = nsd("Struktogramm: starte Spiel, dann wiederhole fortlaufend: steuere Drohne 4, prüfe Wände, prüfe Ziel.",
     row("starte Spiel", 1) + loop("wiederhole fortlaufend", row("steuere Drohne (4)", 1) + row("prüfe Wände", 1) + row("prüfe Ziel", 1)));
@@ -391,11 +391,11 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Freiwillig · Struktogramm von prüfe Ziel */
   const wenn2 = (q, w, f) => wenn(q, w, f);
   const zA = nsd("Struktogramm: falls Farbe grün berührt: falls Zellen gleich 3, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.",
-    wenn("Farbe grün berührt?", wenn2("Zellen = 3?", row("sage Geschafft!") + row("stoppe alles"), row("ändere x um -40") + row("sage Erst alle Zellen einsammeln.")), leer));
+    wenn("Farbe grün berührt?", wenn2("Zellen = 3?", row("sage Geschafft! für 2 Sek.") + row("stoppe alles"), row("ändere x um -40") + row("sage Erst alle Zellen einsammeln.")), leer));
   const zB = nsd("Struktogramm: falls Zellen gleich 3: falls Farbe grün berührt, dann sage Geschafft und stoppe alles. Sonst nichts.",
-    wenn("Zellen = 3?", wenn2("Farbe grün berührt?", row("sage Geschafft!") + row("stoppe alles"), leer), leer));
+    wenn("Zellen = 3?", wenn2("Farbe grün berührt?", row("sage Geschafft! für 2 Sek.") + row("stoppe alles"), leer), leer));
   const zC = nsd("Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.",
-    wenn("Farbe grün berührt?", row("sage Geschafft!") + row("stoppe alles"), row("ändere x um -40") + row("sage Erst alle Zellen einsammeln.")));
+    wenn("Farbe grün berührt?", row("sage Geschafft! für 2 Sek.") + row("stoppe alles"), row("ändere x um -40") + row("sage Erst alle Zellen einsammeln.")));
   const bz = $("predZ").querySelectorAll(".choice");
   [zC, zB, zA].forEach((h, i) => { bz[i].innerHTML = h; });
   pick($("predZ"), { right: 2, fb: $("fbZ"),

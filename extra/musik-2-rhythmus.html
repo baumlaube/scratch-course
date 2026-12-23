@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="extra-musik-2-rhythmus" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 </head>
 <body class="extra">
 
@@ -105,7 +105,7 @@
   <section class="card" id="lern-5" data-tab="Kürzer">
     <h2><span class="step-no">4</span> Bruder Jakob – kürzer</h2>
     <p>In „Bruder Jakob“ wird jede Zeile zweimal gesungen. Dieses Skript spielt die ersten beiden Zeilen, jeden Ton einzeln. Es klingt richtig, ist aber lang.</p>
-    <p><strong>Überleg zuerst:</strong> Welche Gruppe von Tönen kommt zweimal direkt hintereinander? Mach das Skript mit <em>wiederhole 2 mal</em> kürzer: höchstens 11 Blöcke. Überzählige Blöcke ziehst du zurück zu den Blöcken.</p>
+    <p><strong>Überleg zuerst:</strong> Welche <strong>zwei</strong> Gruppen von Tönen kommen je zweimal direkt hintereinander? Mach das Skript mit zwei Schleifen <em>wiederhole 2 mal</em> kürzer: höchstens 11 Blöcke. Überzählige Blöcke ziehst du zurück zu den Blöcken.</p>
     <div id="b4"></div>
   </section>
 
@@ -136,7 +136,7 @@
       <button type="button" class="choice">Das G wurde höher.</button>
     </div>
     <p class="fb" id="fbr2"></p>
-    <p><strong>Neu – Muster in der Musik:</strong> Ein Beat ist eine Schleife. Eine Zeile, die zweimal gesungen wird, ist eine Schleife. Ein Ton, der viermal kommt, auch. Bei der Schleife in der Schleife wiederholt die <strong>innere</strong> die Töne in einer Zeile, die <strong>äußere</strong> die ganze Zeile.</p>
+    <p><strong>Neu – Muster in der Musik:</strong> Ein Beat ist eine Schleife. Eine Zeile, die zweimal gesungen wird, ist eine Schleife. Ein Ton, der viermal kommt, auch. Bei der Schleife in der Schleife wiederholt die <strong>innere</strong> nur das A, die <strong>äußere</strong> die ganze Zeile mit dem G.</p>
     <div data-script='[["repeat", 2, [["repeat", 4, [["note", 69, 1]]], ["note", 67, 4]]]]' data-small></div>
   </section>
 
@@ -155,7 +155,7 @@
     <ol class="howto">
       <li>Erweiterung <em>Musik</em> hinzufügen (unten links).</li>
       <li>Bau den Rock-Beat aus dem Schritt „Dein erster Beat“. Mit <em>wiederhole fortlaufend</em> statt <em>wiederhole 4 mal</em> läuft er ohne Ende – Stopp mit dem roten Achteck.</li>
-      <li>Bau „Bruder Jakob“ mit Schleifen (Zeile 1 und 2 aus dem Schritt „Bruder Jakob – kürzer“).</li>
+      <li>Bau ein eigenes Skript mit <em>Wenn ⚑ angeklickt wird</em>: „Bruder Jakob“ mit Schleifen (Zeile 1 und 2 aus dem Schritt „Bruder Jakob – kürzer“).</li>
     </ol>
   </section>
 
@@ -173,7 +173,7 @@
 
     <section id="ueb-3" data-tab="★ Eigener Beat" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Dein eigener Beat</h3>
-    <p>Erfinde einen Beat mit mindestens 3 verschiedenen Schlaginstrumenten und mindestens 16 Trommelschlägen. Nutze eine Schleife. Probier auch kurze Schläge (0.25) und Pausen aus.</p>
+    <p>Erfinde einen Beat mit mindestens 3 verschiedenen Schlaginstrumenten und mindestens 16 Schlägen, die man hört (eine Schleife zählt mit). Es zählen alle Schlaginstrumente. Nutze eine Schleife. Probier auch kurze Schläge (0.25) und Pausen aus.</p>
     <div id="bfrei"></div>
     <p class="note">💾 <strong>Als Musik speichern</strong> macht eine Tondatei (WAV), die auf jedem Handy, Tablet und Computer läuft – zum Vorspielen. 🎹 <strong>Als Noten speichern</strong> macht eine MIDI-Datei zum Weiterbearbeiten, zum Beispiel in GarageBand oder MuseScore. Normale Musik-Player spielen MIDI oft nicht ab – zum Anhören nimm die WAV-Datei. Speichere, bevor du die Seite schließt: Die Seite merkt sich dein Skript nicht.</p>
     </section>
@@ -225,7 +225,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Welche Zahl hat das A in Scratch?", options: ["69", "67", "71"], right: 0,
+    { q: "Welche Zahl hat der Ton A in Scratch?", options: ["69", "67", "71"], right: 0,
       miss: [null, "67 ist das G.", "71 ist das H."],
       why: "C 60, D 62, E 64, F 65, G 67, A 69, H 71." },
     { q: "Wie oft wird <em>gehe 10er Schritt</em> ausgeführt?", html: sm([["repeat", 3, [["repeat", 2, [["move", 10]]]]]]),
@@ -317,13 +317,13 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["C C C G C C C G", "C G C G C G", "C C C C C C G G"], right: 0,
       miss: [null, "Das G steht nicht in der inneren Schleife.", "Die äußere Schleife wiederholt die ganze Zeile mit dem G."],
       why: "Innen 3-mal C, dann einmal G – und das Ganze 2-mal." },
-    { q: "Was macht <em>pausiere 1 Schläge</em>?", options: ["einen Schlag lang Stille", "einen Trommelschlag", "das ganze Lied anhalten", "einen Ton höher spielen"], right: 0,
+    { q: "Was macht <em>pausiere 1 Schläge</em>?", options: ["einen Schlag lang Stille", "einen Trommelschlag", "das Lied für immer anhalten", "einen Ton höher spielen"], right: 0,
       miss: [null, "Trommeln spielt das Schlaginstrument.", "Nach der Pause geht es weiter.", "Eine Pause spielt keinen Ton."],
       why: "Pausen gehören zum Rhythmus – Stille genau einen Schlag lang." },
     { q: "Ein Beat soll 8-mal hintereinander laufen. Wie wird das Skript kurz?", options: ["wiederhole 8 mal um den Beat", "den Beat 8-mal untereinander kopieren", "setze Tempo auf 8", "spiele Ton 8"], right: 0,
       miss: [null, "Das geht – aber dann ist das Skript achtmal so lang.", "Das ändert nur die Geschwindigkeit.", "Das ist ein einzelner, sehr tiefer Ton."],
       why: "Was sich wiederholt, gehört in eine Schleife." },
-    { q: "Wie viele Töne spielt dieses Skript?", html: sm([["repeat", 4, [["note", 60, 1], ["note", 64, 1], ["note", 67, 1]]]]),
+    { q: "Wie viele Töne hörst du nacheinander, wenn dieses Skript läuft?", html: sm([["repeat", 4, [["note", 60, 1], ["note", 64, 1], ["note", 67, 1]]]]),
       options: ["12", "4", "3", "7"], right: 0,
       miss: [null, "In jeder Runde spielt Robo mehr als einen Ton.", "Das ist nur eine Runde.", "Nicht plus rechnen: 4 Runden mit je 3 Tönen."],
       why: "4 Runden × 3 Töne = 12." },

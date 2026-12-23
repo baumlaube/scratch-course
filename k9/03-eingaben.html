@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-03-eingaben" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 </head>
 <body>
 
@@ -154,7 +154,7 @@
     <p class="fb" id="fbr2"></p>
     <p><strong>Neu – das Struktogramm:</strong> Im Hauptskript steht beim Aufruf der Wert: <em>zeichne Hochhaus (80)</em>. Die Überschrift der Teilmethode nennt die Eingabe: <em>zeichne Hochhaus (Höhe)</em>. Darunter steht <em>Höhe</em> überall dort, wo der Wert gebraucht wird.</p>
     <div class="script-row" id="nsd6"></div>
-    <p><strong>Überleg:</strong> Leons Skyline hat jetzt Hochhäuser in 10 verschiedenen Höhen. Wie viele Struktogramme braucht er für die Teilmethode?</p>
+    <p><strong>Überleg:</strong> Leon benutzt jetzt auch Elifs Block mit Eingabe. Seine Skyline hat Hochhäuser in 10 verschiedenen Höhen. Wie viele Struktogramme braucht er für die Teilmethode?</p>
     <div class="choices" id="r3">
       <button type="button" class="choice">10 – eins für jede Höhe</button>
       <button type="button" class="choice">2 – eins für niedrige, eins für hohe</button>
@@ -192,7 +192,7 @@
     <ol class="howto">
       <li>Erweiterung <strong>Malstift</strong> hinzufügen. <em>Meine Blöcke</em> → <em>Neuer Block</em>, Name „zeichne Hochhaus“.</li>
       <li>Klick auf <em>Eingabefeld hinzufügen</em> (Zahl oder Text), schreib „Höhe“ in das neue Feld und tipp auf <em>OK</em>.</li>
-      <li>Bau das Rechteck unter <em>Definiere zeichne Hochhaus (Höhe)</em>. Zieh das rosa <em>Höhe</em> aus dem Hut in das erste und das dritte <em>gehe</em>.</li>
+      <li>Bau unter <em>Definiere zeichne Hochhaus (Höhe)</em>: <em>schalte Stift ein</em>, das Rechteck (viermal <em>gehe</em> und <em>drehe dich ↻ um 90 Grad</em>, Breite 40), <em>schalte Stift aus</em>. Zieh das rosa <em>Höhe</em> aus dem Hut in das erste und das dritte <em>gehe</em>.</li>
       <li>Hauptskript: <em>Wenn ⚑ angeklickt wird</em>, <em>lösche alles</em>, <em>gehe zu x: -200 y: -140</em>, <em>setze Richtung auf 0 Grad</em>. Dann dreimal <em>zeichne Hochhaus</em> mit verschiedenen Höhen, dazwischen jeweils <em>ändere x um 80</em>.</li>
     </ol>
   </section>
@@ -258,7 +258,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["3", "5", "2"], right: 0,
       miss: [null, "<em>rücke weiter</em> zeichnet nichts, es verschiebt nur.", "Zähl die Aufrufe von <em>zeichne Hochhaus</em>."],
       why: "Drei Aufrufe von <em>zeichne Hochhaus</em>." },
-    { q: "Alle Hochhäuser einer Skyline sind schief. Wo suchst du den Fehler zuerst?",
+    { q: "Bei allen Hochhäusern einer Skyline fehlt die rechte Wand. Wo suchst du den Fehler zuerst?",
       options: ["in der Definition von <em>zeichne Hochhaus</em>", "im Block <em>Wenn ⚑ angeklickt wird</em>", "bei <em>rücke weiter</em>"], right: 0,
       miss: [null, "Dieser Block startet nur – er zeichnet nichts.", "<em>rücke weiter</em> verschiebt nur – die Form der Häuser kommt aus ihrer Definition."],
       why: "Alle Hochhäuser kommen aus derselben Definition – also steckt der Fehler dort." },
@@ -345,14 +345,14 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wie hoch wird dieses Hochhaus?", html: sm([["hh", 200]]) + sm([["def:hh"], ...SEITEN(H, H, 40)]), options: ["200", "40", "120"], right: 0,
       miss: [null, "40 ist die Breite – sie steht fest in der Definition.", "120 war die alte feste Höhe. Schau, was beim Aufruf übergeben wird."],
       why: "<em>Höhe</em> bekommt beim Aufruf den Wert 200." },
-    { q: "Welchen Wert hat <em>Höhe</em> beim <strong>zweiten</strong> Aufruf?", html: sm(["flag", ["hh", 50], ["call", "rücke weiter"], ["hh", 90]]), options: ["90", "50", "140"], right: 0,
+    { q: "Welchen Wert hat <em>Höhe</em> beim <strong>zweiten</strong> Aufruf von <em>zeichne Hochhaus</em>?", html: sm(["flag", ["hh", 50], ["call", "rücke weiter"], ["hh", 90]]), options: ["90", "50", "140"], right: 0,
       miss: [null, "50 gilt nur beim ersten Aufruf.", "Die Werte werden nicht addiert – jeder Aufruf hat seinen eigenen."],
       why: "Jeder Aufruf übergibt seinen eigenen Wert: beim zweiten 90." },
     { q: "Wo steht die Zahl, mit der die Teilmethode rechnen soll?", options: ["im weißen Feld des Aufrufs", "im Hut <em>Definiere …</em>", "in einer Variable mit dem Namen des Blocks"], right: 0,
       miss: [null, "Im Hut steht nur der Name der Eingabe (<em>Höhe</em>), keine Zahl.", "Eingaben sind keine Variablen. Der Wert kommt direkt aus dem Aufruf."],
       why: "Der Aufruf übergibt den Wert, die Definition benutzt ihn über den rosa Block." },
-    { q: "In der Definition steht <em>gehe (120) er Schritt</em> statt <em>gehe (Höhe) er Schritt</em>. Was passiert bei <em>zeichne Hochhaus (60)</em>?",
-      options: ["Die Seite wird trotzdem 120 lang.", "Die Seite wird 60 lang.", "Scratch meldet einen Fehler."], right: 0,
+    { q: "In der Definition steht bei beiden senkrechten Seiten <em>gehe (120) er Schritt</em> statt <em>gehe (Höhe) er Schritt</em>. Was passiert bei <em>zeichne Hochhaus (60)</em>?",
+      options: ["Das Hochhaus wird trotzdem 120 hoch.", "Das Hochhaus wird 60 hoch.", "Scratch meldet einen Fehler."], right: 0,
       miss: [null, "Die 60 kommt nur dort an, wo der rosa Block <em>Höhe</em> steht.", "Scratch meldet nichts – es benutzt einfach die feste Zahl."],
       why: "Ohne den rosa Block in der Definition wird der übergebene Wert nicht benutzt." },
     { q: "Was ist der Vorteil von <em>zeichne Hochhaus (Höhe)</em> gegenüber <em>zeichne Hochhaus</em> ohne Eingabe?",
@@ -367,7 +367,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["dort, wo der rosa Block <em>Höhe</em> in einem Feld steckt", "überall in der Definition automatisch", "nur im Hut <em>Definiere …</em>", "nirgends – er wird nur angezeigt"], right: 0,
       miss: [null, "Feste Zahlen bleiben fest. Der Wert landet nur, wo <em>Höhe</em> steht.", "Im Hut steht nur der Name der Eingabe.", "Der Wert verändert, was der Block zeichnet."],
       why: "Den rosa Block <em>Höhe</em> zieht man aus dem Hut in die Felder, die sich ändern sollen." },
-    { q: "Ein Block soll beliebige Vielecke zeichnen: <em>zeichne Vieleck (Ecken)</em>. Um wie viel Grad dreht sich die Drohne an jeder Ecke? (Klasse 5: Alle Drehungen zusammen sind 360 Grad.)",
+    { q: "Ein Block soll Vielecke zeichnen, bei denen alle Seiten und Ecken gleich sind: <em>zeichne Vieleck (Ecken)</em>. Um wie viel Grad dreht sich die Drohne an jeder Ecke? (Klasse 5: Alle Drehungen zusammen sind 360 Grad.)",
       options: ["360 / Ecken", "Ecken · 360", "immer 90", "Ecken"], right: 0,
       miss: [null, "Dann dreht sie sich viel zu weit – mehrmals im Kreis.", "90 Grad passen nur zum Viereck.", "Die Zahl der Ecken ist kein Winkel."],
       why: "Alle Drehungen zusammen ergeben eine volle Umdrehung: 360 geteilt durch die Zahl der Ecken." },

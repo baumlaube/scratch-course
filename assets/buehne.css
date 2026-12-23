@@ -198,6 +198,9 @@ html.buehne-dragging, html.buehne-dragging * { cursor: grabbing !important; }
 @media (min-width: 721px) and (max-width: 960px) {      /* iPad hochkant: mehr Platz fürs Skript, sonst sind lange sage-Blöcke abgeschnitten */
   .buehne, .buehne-lesen { grid-template-columns: minmax(250px, 41%) minmax(0, 1fr); }
 }
+/* Schlagzeug: Bühne oben, Blöcke darunter (auch am PC) – sonst ist die Zahl der Schläge abgeschnitten */
+.buehne.buehne-breit { grid-template-columns: minmax(0, 1fr); }
+.buehne-breit .buehne-canvas { max-width: 420px; }
 @media (max-width: 720px) {
   .buehne { grid-template-columns: minmax(0, 1fr); padding: 10px; }
   .buehne-canvas { max-width: 420px; }

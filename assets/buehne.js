@@ -1054,6 +1054,7 @@
     const vorlage = target ? ohneDoppelte(target.segs) : [];
 
     el.classList.add("buehne", "buehne-" + cfg.mode);
+    if (cfg.trommel) el.classList.add("buehne-breit");      // „spiele Schlaginstrument …“ ist sehr lang (siehe buehne.css)
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
     el.innerHTML = `
       <div class="buehne-stage">
@@ -1202,7 +1203,7 @@
       if (o.art === "zelle") {                                 // Energiezelle (Batterie mit Blitz)
         ctx.save(); ctx.translate(cx, cy); ctx.scale(k, k);
         ctx.fillStyle = "#2b3a55"; ctx.fillRect(-5, -19, 10, 5);
-        ctx.fillStyle = "#3ddc84"; ctx.strokeStyle = "#1b7f4a"; ctx.lineWidth = 2.5;
+        ctx.fillStyle = "#ffb020"; ctx.strokeStyle = "#9a5b00"; ctx.lineWidth = 2.5;   // orange wie in den .sb3: weder Wand (lila) noch Tor (grün)
         ctx.beginPath(); ctx.roundRect ? ctx.roundRect(-12, -15, 24, 32, 5) : ctx.rect(-12, -15, 24, 32); ctx.fill(); ctx.stroke();
         ctx.fillStyle = "#ffe14d"; ctx.strokeStyle = "#7a5b00"; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(2, -11); ctx.lineTo(-6, 3); ctx.lineTo(0, 3); ctx.lineTo(-3, 13); ctx.lineTo(7, -2); ctx.lineTo(1, -2); ctx.closePath(); ctx.fill(); ctx.stroke();

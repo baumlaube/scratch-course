@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-08-testen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -108,7 +108,7 @@
       <tr><th>Nr.</th><th>Ich tue …</th><th>Erwartet</th><th>Ergebnis</th></tr>
       <tr><td>T1</td><td>⚑ klicken</td><td>Energie 3, Zellen 0, Drohne links am Start</td><td></td></tr>
       <tr><td>T2</td><td>alle vier Pfeiltasten</td><td>Drohne fliegt in die richtige Richtung</td><td></td></tr>
-      <tr><td>T3</td><td>einmal gegen eine Wand</td><td>Energie 2, Drohne am Start</td><td></td></tr>
+      <tr><td>T3</td><td>einmal gegen eine Wand, Taste sofort loslassen</td><td>Energie 2, Drohne am Start</td><td></td></tr>
       <tr><td>T4</td><td>dreimal gegen eine Wand</td><td>erst beim dritten Mal „Game over“</td><td></td></tr>
       <tr><td>T5</td><td>mit weniger als 3 Zellen ins Tor</td><td>Hinweis, Drohne wird zurückgeschoben</td><td></td></tr>
       <tr><td>T6</td><td>mit allen 3 Zellen ins Tor</td><td>„Geschafft!“, alles stoppt</td><td></td></tr>
@@ -201,7 +201,7 @@
       <li>Gib Drohne2 eine andere Farbe (Kostüme bearbeiten) und einen anderen Start, z. B. x: -200 y: -100. Der Start steht an zwei Stellen: in <em>starte Spiel</em> und in <em>prüfe Wände</em>.</li>
       <li>Die Zellen sollen auf beide reagieren: Nimm den Block <em>( ) oder ( )</em> aus <em>Operatoren</em>, setz links <em>wird Drohne berührt?</em> und rechts <em>wird Drohne2 berührt?</em> ein und zieh ihn in <em>warte bis</em>.</li>
     </ol>
-    <p><strong>Überleg:</strong> Jede Drohne soll ihre <strong>eigene</strong> Energie haben. Wie legst du <em>Energie</em> an?</p>
+    <p><strong>Überleg:</strong> Jede Drohne soll ihre <strong>eigene</strong> Energie haben. Wie müsste man die Variable <em>Energie</em> dann anlegen?</p>
     <div class="choices" id="predP">
       <button type="button" class="choice">Für alle Figuren – wie bisher.</button>
       <button type="button" class="choice">Nur für diese Figur – bei jeder Drohne.</button>
@@ -216,7 +216,7 @@
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Idee</th><th>Wohin?</th><th>Was darin passiert</th></tr>
       <tr><td>Zeitlimit</td><td>neu: <em>prüfe Zeit</em>, Aufruf in der Spielschleife</td><td>Variable <em>Zeit</em> zählt herunter; bei 0 „Zeit um“, <em>stoppe alles</em>. Startwert in <em>starte Spiel</em>!</td></tr>
-      <tr><td>Zweites Level</td><td>neu: <em>nächstes Level</em>, Aufruf in <em>prüfe Ziel</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, Zellen wieder zeigen, zurück zum Start.</td></tr>
+      <tr><td>Zweites Level</td><td>neu: <em>nächstes Level</em>, Aufruf in <em>prüfe Ziel</em></td><td>Statt „Geschafft!“: <em>wechsle zu Bühnenbild</em> Höhle2, <em>setze Zellen auf 0</em>, Zellen-Figuren wieder zeigen und zählen lassen, zurück zum Start.</td></tr>
       <tr><td>Bewegliche Wand</td><td>neue Figur</td><td>Ein lila Felsen als Figur, der mit <em>gleite</em> auf und ab fährt – <em>prüfe Wände</em> merkt ihn von selbst.</td></tr>
       <tr><td>Treffer-Ton</td><td>in <em>prüfe Wände</em></td><td><em>spiele Klang</em> nach der Berührung.</td></tr>
     </table></div>
@@ -273,7 +273,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Eine Zelle soll zählen, sobald die Drohne sie berührt. Warum nimmt man <em>warte bis</em> und nicht <em>falls</em>?", options: ["<em>falls</em> fragt nur einmal, direkt nach dem Start.", "<em>warte bis</em> zählt doppelt.", "Es ist egal."], right: 0,
+    { q: "Das Skript einer Zelle hat keine Schleife. Sie soll zählen, sobald die Drohne sie berührt. Warum nimmt man <em>warte bis</em> und nicht <em>falls</em>?", options: ["<em>falls</em> ohne Schleife fragt nur einmal, direkt nach dem Start.", "<em>warte bis</em> zählt doppelt.", "Es ist egal."], right: 0,
       miss: [null, "Gezählt wird genau einmal – danach versteckt sich die Zelle.", "Mit <em>falls</em> würde nie gezählt."],
       why: "<em>warte bis</em> hält das Skript an, bis die Drohne wirklich kommt." },
     { q: "Warum ist <em>Zellen</em> eine Variable <strong>für alle Figuren</strong>?", options: ["Die Zellen schreiben hinein, die Drohne liest daraus.", "Damit man den Wert auf der Bühne sehen kann.", "Damit sie schneller zählt."], right: 0,
@@ -366,7 +366,7 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Das reicht nicht: Eine Reparatur kann anderes kaputt machen.", "Rückwärts spielen ist kein Test.", "Ohne erwartetes Ergebnis gibt es nichts zu vergleichen."],
       why: "Regression heißt Rückschritt: Prüfen, ob die Änderung nichts anderes kaputt gemacht hat." },
     { q: "Testfall: Mit 3 Zellen ins Tor – erwartet „Geschafft!“. Tatsächlich wird die Drohne zurückgeschoben. Was trägst du ein?",
-      options: ["nicht bestanden, dazu ein Fehlerbericht", "bestanden", "Testfall streichen", "nichts, einfach weiterspielen"], right: 0,
+      options: ["durchgefallen, dazu ein Fehlerbericht", "bestanden", "Testfall streichen", "nichts, einfach weiterspielen"], right: 0,
       miss: [null, "Erwartet und tatsächlich sind verschieden.", "Der Testfall hat gerade einen Fehler gefunden – genau dafür ist er da.", "Ohne Eintrag geht der Fehler verloren."],
       why: "Nicht bestanden – und ein Fehlerbericht, damit jemand den Fehler reparieren kann." },
   ]);

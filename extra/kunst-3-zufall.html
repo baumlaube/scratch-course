@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="extra-kunst-3-zufall" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 </head>
 <body class="extra">
 
@@ -100,7 +100,7 @@
 
   <section class="card" id="lern-4" data-tab="Seifenblasen">
     <h2><span class="step-no">4</span> Seifenblasen</h2>
-    <p>Statt Punkten: kleine Kreise. Ein Kreis ist ein Vieleck mit vielen kurzen Seiten – 18-mal <em>gehe 8</em> und <em>drehe dich um 20 Grad</em> (18 × 20 = 360). Bau den Kreis in die äußere Schleife (12-mal) ein.</p>
+    <p>Statt Punkten: kleine Kreise. Robo malt dafür ein Vieleck mit vielen kurzen Seiten, das wie ein Kreis aussieht – 18-mal <em>gehe 8</em> und <em>drehe dich um 20 Grad</em> (18 × 20 = 360). Bau den Kreis in die äußere Schleife (12-mal) ein.</p>
     <div id="b4"></div>
   </section>
 
@@ -138,7 +138,7 @@
     <ol class="howto">
       <li>Malstift holen (<em>Erweiterung hinzufügen</em> → <em>Malstift</em>) und das Konfetti aus dem Schritt „Konfetti“ bauen. <em>Zufallszahl</em> findest du unter <em>Operatoren</em> (grün).</li>
       <li>In Scratch reicht schon <em>schalte Stift ein</em> für einen Punkt – der kleine Schritt schadet aber nicht.</li>
-      <li>Neu in Scratch: <em>hinterlasse Abdruck</em> stempelt das Bild der Figur auf die Bühne. Ersetz die drei Blöcke für den Punkt (Stift ein, Schritt, Stift aus) durch einen Abdruck – mit <em>setze Größe auf (Zufallszahl von 20 bis 80) %</em> davor.</li>
+      <li>Neu für dich: <em>hinterlasse Abdruck</em> (beim Malstift) stempelt das Bild der Figur auf die Bühne. Ersetz <em>schalte Stift ein</em> und den kleinen Schritt durch einen Abdruck – mit <em>setze Größe auf (Zufallszahl von 20 bis 80) %</em> davor.</li>
       <li>Mit <em>Bearbeiten → Turbo-Modus</em> geht es schneller.</li>
     </ol>
   </section>
@@ -151,7 +151,7 @@
 
     <section id="ueb-3" data-tab="★ Dein Kunstwerk" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Dein generatives Kunstwerk</h3>
-    <p>Verbinde, was du kannst: Quadrate, Rosetten oder Kreise an zufälligen Orten, in zufälligen Farben und Stiftdicken. Starte mehrmals – welches Bild gefällt dir am besten? Ab 100 Linien und 10 Farben ist es geschafft. Jedes <em>gehe</em> mit Stift malt eine Linie.</p>
+    <p>Verbinde, was du kannst: Quadrate, Rosetten oder Kreise an zufälligen Orten, in zufälligen Farben und Stiftdicken. Starte mehrmals – welches Bild gefällt dir am besten? Ab 100 Linien und 10 Farben ist es geschafft. Jedes <em>gehe</em> mit Stift malt eine Linie: 12 Kreise sind 216, 12 Quadrate nur 48. Die Zahlen in den Schleifen kannst du ändern.</p>
     <div id="bfrei"></div>
     </section>
   </section>
@@ -267,9 +267,9 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Für eine Spirale müsste die Länge wachsen.", "Ein Stern braucht große Winkel, z. B. 144°."],
       why: "36 × 10° = 360°: viele kurze Seiten, einmal rundherum – ein Kreis." },
     { q: "Wie malt Robo in Scratch einen einzelnen <strong>Punkt</strong>?",
-      options: ["Stift ein und gleich wieder aus, ohne zu gehen", "gehe 100 er Schritt mit Stift an", "lösche alles", "drehe dich um 360 Grad"], right: 0,
+      options: ["dicker Stift, Stift ein, ein winziger Schritt, Stift aus", "gehe 100 er Schritt mit Stift an", "lösche alles", "drehe dich um 360 Grad"], right: 0,
       miss: [null, "Das wird eine lange Linie.", "Das löscht alles.", "Drehen malt nichts."],
-      why: "Schon beim Einschalten setzt der Stift einen Punkt – so dick wie die Stiftdicke." },
+      why: "Der Punkt ist so dick wie die Stiftdicke. In Scratch erscheint er sogar schon beim Einschalten, ganz ohne Schritt." },
     { q: "Konfetti: In der Schleife steht vor jedem Punkt <em>setze Stiftdicke auf (Zufallszahl von 10 bis 50)</em>. Wie sieht das Bild aus?",
       options: ["Jeder Punkt ist unterschiedlich groß.", "Alle Punkte sind 30 groß.", "Die Punkte werden bunt.", "Es gibt 50 Punkte."], right: 0,
       miss: [null, "Zufall heißt: jedes Mal eine neue Zahl.", "Die Farbe hat einen eigenen Block.", "Die Anzahl steht im wiederhole-Block."],
@@ -278,11 +278,11 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Die Zufallszahlen sind jedes Mal neu.", "Scratch vergisst das Skript.", "Der Stift ist kaputt.", "Robo malt mit Absicht falsch."], right: 0,
       miss: [null, "Das Skript bleibt gleich.", "Der Stift macht genau, was das Skript sagt.", "Robo hat keine Absicht – er führt aus."],
       why: "Gleiches Skript, neue Zufallszahlen – darum ein neues Bild." },
-    { q: "Was zeichnet dieses Skript?", html: sm([["pendown"], ["repeat", 5, [["move", 100], ["right", 144]]]]),
+    { q: "Beim Fünfeck dreht sich Robo 5-mal um 72 Grad. Hier dreht er sich doppelt so weit. Was zeichnet er?", html: sm([["pendown"], ["repeat", 5, [["move", 100], ["right", 144]]]]),
       options: ["einen fünfzackigen Stern", "ein Fünfeck", "einen Kreis", "eine Spirale"], right: 0,
-      miss: [null, "Ein Fünfeck hätte 72 Grad.", "Für einen Kreis braucht es viele kleine Winkel.", "Die Länge wächst nicht."],
+      miss: [null, "Beim Fünfeck sind es 72 Grad. Schau auf die Zahl im Dreh-Block.", "Für einen Kreis braucht es viele kleine Winkel.", "Die Länge wächst nicht."],
       why: "5 × 144 = 720 Grad: Robo dreht sich zweimal herum und überkreuzt die Linien – ein Stern." },
-    { q: "Robo soll an 50 zufällige Orte springen und dort je einen Punkt setzen. In der Schleife steht: Stift ein, Stift aus. Wohin gehört <em>gehe zu Zufallsposition</em>?",
+    { q: "Robo soll an 50 zufällige Orte springen und dort je einen Punkt setzen. In der Schleife steht: Stift ein, ein winziger Schritt, Stift aus. Wohin gehört der Block, der an den zufälligen Ort springt?",
       options: ["in die Schleife, vor Stift ein", "vor die Schleife", "hinter die Schleife", "in die Schleife, nach Stift ein"], right: 0,
       miss: [null, "Dann springt Robo nur einmal – alle Punkte landen am selben Ort.", "Dann ist das Bild schon fertig.", "Dann malt Robo beim Springen Linien."],
       why: "In jeder Runde: springen (Stift aus), Punkt setzen (Stift ein und aus)." },

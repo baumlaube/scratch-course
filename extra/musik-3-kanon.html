@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="extra-musik-3-kanon" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 </head>
 <body class="extra">
 
@@ -109,7 +109,7 @@
     <div id="b4"></div>
     <ol class="howto">
       <li>Wie viele Farben siehst du in der Notenrolle?</li>
-      <li>Vergleich die beiden Skripte: Was hat das erste, das dem zweiten fehlt? Bau es ein.</li>
+      <li>Vergleich den <strong>Anfang</strong> der beiden Skripte: Wodurch beginnt das erste zu spielen? Bau das beim zweiten ein. (Das Tempo gilt für beide.)</li>
     </ol>
     <div id="hints4"></div>
   </section>
@@ -125,7 +125,7 @@
     <p class="fb" id="fbr1"></p>
     <p><strong>Rückblick:</strong> Warum hat Jonas' zweite Stimme geschwiegen?</p>
     <div class="choices" id="r2">
-      <button type="button" class="choice">Ein Skript ohne Startblock startet nie.</button>
+      <button type="button" class="choice">Ein Skript ohne Startblock startet nicht, wenn man auf ⚑ klickt.</button>
       <button type="button" class="choice">Zwei Stimmen gehen in Scratch nicht.</button>
       <button type="button" class="choice">Die Wartezeit war zu lang.</button>
     </div>
@@ -149,7 +149,7 @@
       <li>Erweiterung <em>Musik</em> hinzufügen. Bau „Bruder Jakob“ mit Schleifen (wie in Teil 2), oben <em>Wenn ⚑ angeklickt wird</em> und <em>setze Tempo auf 120</em>.</li>
       <li>Rechtsklick (am iPad: lange drücken) auf den Startblock → <em>Duplizieren</em>. So bekommst du eine Kopie des ganzen Skripts.</li>
       <li>In die Kopie, direkt unter den Startblock: <em>warte 4 Sekunden</em>.</li>
-      <li>Schöner klingt es, wenn jede Stimme ein eigenes Instrument hat. Dafür braucht jede Stimme eine <strong>eigene Figur</strong>, denn das Instrument gilt für die ganze Figur. So geht es: Wähl eine zweite Figur, zieh das zweite Skript auf ihr Bild in der Figurenliste und lösch es bei der ersten. Dann bekommt jede Stimme oben <em>setze Instrument auf …</em>.</li>
+      <li>Schöner klingt es, wenn jede Stimme ein eigenes Instrument hat. Dafür braucht jede Stimme eine <strong>eigene Figur</strong>, denn das Instrument gilt für die ganze Figur. So geht es: Wähl eine zweite Figur. Klick dann wieder auf die erste, zieh das zweite Skript auf ihr Bild in der Figurenliste und lösch es bei der ersten. Dann bekommt jede Stimme oben <em>setze Instrument auf …</em>.</li>
     </ol>
   </section>
 
@@ -216,7 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wie viele Töne spielt dieses Skript?", html: sm([["repeat", 2, N(J1)]]), options: ["8", "4", "6"], right: 0,
       miss: [null, "Die Schleife läuft 2-mal.", "In der Schleife stehen 4 Töne, nicht 3."],
       why: "4 Töne, 2-mal: 8 Töne." },
-    { q: "Wie lange dauert ein Schlag bei Tempo 120?", options: ["eine halbe Sekunde", "eine Sekunde", "zwei Sekunden"], right: 0,
+    { q: "Tempo 120 heißt: 120 Schläge in einer Minute. Wie lange dauert ein Schlag?", options: ["eine halbe Sekunde", "eine Sekunde", "zwei Sekunden"], right: 0,
       miss: [null, "Das ist bei Tempo 60.", "Das wäre bei Tempo 30."],
       why: "120 Schläge in 60 Sekunden: jeder Schlag dauert 0,5 Sekunden." },
   ]);
@@ -279,7 +279,7 @@ document.addEventListener("DOMContentLoaded", () => {
     why: "In einem Skript wartet jeder Block, bis der vorige fertig ist. Das Schlagzeug wäre erst nach dem letzten Ton gekommen." });
   pick($("r2"), { right: 0, fb: $("fbr2"),
     miss: [null, "Das geht – du hast es im Schritt „Bruder Jakob als Kanon“ gehört.", "Die Wartezeit war richtig: 4 Sekunden."],
-    why: "Ein Skript braucht einen Startblock. Ohne ihn startet es nie." });
+    why: "Ein Skript braucht einen Startblock. Ohne ihn weiß es nicht, wann es losgehen soll." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
@@ -291,7 +291,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["8 Sekunden", "4 Sekunden", "12 Sekunden"], right: 0,
       miss: [null, "Dann singen zweite und dritte Stimme genau gleich.", "Das wäre der Abstand zur vierten Stimme."],
       why: "Jede Stimme setzt 4 Sekunden nach der vorigen ein: 0, 4, 8." },
-    { q: "Welches dieser drei Skripte startet nie von selbst und auch nicht mit einer Taste?", html: `<div class="skript-paar">${sm([["flag"], ["note", 60, 1]])}${sm([["note", 64, 1], ["note", 67, 1]])}${sm([["key", "leertaste"], ["drum", "1", 1]])}</div>`,
+    { q: "Du klickst auf ⚑ und drückst danach die Leertaste. Welches dieser drei Skripte läuft trotzdem nicht?", html: `<div class="skript-paar">${sm([["flag"], ["note", 60, 1]])}${sm([["note", 64, 1], ["note", 67, 1]])}${sm([["key", "leertaste"], ["drum", "1", 1]])}</div>`,
       options: ["das mit Ton 64 und Ton 67", "das mit Ton 60", "das mit dem Schlaginstrument"], right: 0,
       miss: [null, "Das Skript mit Ton 60 startet mit der Flagge.", "Das Schlaginstrument startet, wenn du die Leertaste drückst."],
       why: "Das Skript mit Ton 64 und 67 hat keinen Startblock – es startet nie." },

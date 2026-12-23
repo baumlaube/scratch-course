@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="extra-trickfilm-1-auftritt" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 </head>
 <body class="extra">
 
@@ -80,7 +80,7 @@
     </div>
     <p class="fb" id="fb1"></p>
     <div id="teil1" hidden>
-      <p>Lass Robo in <strong>2 Sekunden</strong> von links bis <strong>x: -60</strong> gleiten. Starte den Film danach <strong>zweimal</strong>: Auch beim zweiten Mal soll Robo wieder links beginnen.</p>
+      <p>Links am Rand steht Robo, rechts Pixi. Lass Robo in <strong>2 Sekunden</strong> von links bis <strong>x: -60</strong> gleiten. Starte den Film danach <strong>zweimal</strong>: Auch beim zweiten Mal soll Robo wieder links beginnen.</p>
       <div id="b1"></div>
     </div>
   </section>
@@ -97,10 +97,10 @@
     <h2><span class="step-no">3</span> Fehlerdetektiv 🔍: Alle reden durcheinander</h2>
     <p>Lena hat eine längere Szene geplant. Robo grüßt, geht zu Pixi und fragt, wie es ihr geht. Pixis Skript:</p>
     <div id="p3"></div>
-    <p>Starte den Film und schau genau hin: Zwei reden gleichzeitig. Beantworte die Fragen unter der Bühne und repariere dann <strong>Robos</strong> Skript.</p>
+    <p>Starte den Film und schau genau hin: Zwei reden gleichzeitig. Beantworte die Fragen unter der Bühne und repariere dann <strong>Robos</strong> Skript: Er soll Pixis Gruß ganz anhören, <strong>bevor</strong> er losgeht.</p>
     <div id="b3"></div>
     <ol class="howto">
-      <li>Wer redet im kaputten Film wann? Schreib die Sekunden auf: Robo 0–2, …</li>
+      <li>Wer redet im kaputten Film wann? Schreib die Sekunden auf Papier: Robo 0–2, …</li>
       <li>Wie lange braucht Robo für das Gleiten? Wann fängt er danach an zu reden?</li>
     </ol>
     <div id="hints3"></div>
@@ -108,14 +108,14 @@
 
   <section class="card" id="lern-4" data-tab="Rückblick und Zeitleiste">
     <h2><span class="step-no">4</span> Rückblick und Zeitleiste</h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Wer redet wann?“ hast du Robos <em>warte</em> genau so lang gemacht wie Pixis Satz. Jetzt soll Pixi ihren ersten Satz <strong>4 Sekunden</strong> lang sagen. Was musst du ändern?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Wer redet wann?“ hast du Robos <em>warte</em> genau so lang gemacht wie Pixis Satz. Jetzt soll Pixi ihren ersten Satz <strong>4 Sekunden</strong> lang sagen, und Robo soll weiterhin erst danach antworten. Was musst du ändern?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Nur die Zahl in Pixis <em>sage</em>-Block.</button>
       <button type="button" class="choice">Pixis Zahl <strong>und</strong> Robos <em>warte</em>.</button>
       <button type="button" class="choice">Nichts – Scratch wartet von selbst, bis Pixi fertig ist.</button>
     </div>
     <p class="fb" id="fbr1"></p>
-    <p><strong>Neu – die Zeitleiste:</strong> Wer einen Film plant, schreibt das Timing auf. So sieht Lenas Szene nach deiner Reparatur aus:</p>
+    <p><strong>Neu – die Zeitleiste:</strong> Wer einen Film plant, schreibt das Timing auf. So soll Lenas Szene nach der Reparatur ablaufen:</p>
     <div class="tbl-scroll"><table class="plain zeitleiste">
       <tr><th>Sekunde</th><th>Robo</th><th>Pixi</th></tr>
       <tr><td>0–2</td><td>„Hallo Pixi!“</td><td><em>wartet</em></td></tr>
@@ -124,7 +124,7 @@
       <tr><td>5–7</td><td>„Wie geht's dir?“</td><td><em>wartet</em></td></tr>
       <tr><td>7–9</td><td><em>wartet</em></td><td>„Gut, danke!“</td></tr>
     </table></div>
-    <p>Jede Zeile hängt an der vorigen. Wird ein Satz länger, musst du alle Wartezeiten danach selbst anpassen – in beiden Skripten.</p>
+    <p>Jede Zeile hängt an der vorigen. Wird ein Satz länger, kommt alles danach später – und jede Figur, die auf diesen Satz wartet, muss länger warten.</p>
   </section>
 
   <section class="card" id="lern-5" data-tab="Kurz-Check" data-richtig>
@@ -142,8 +142,8 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Unten rechts: <em>Bühnenbild wählen</em> – such dir einen Ort aus.</li>
-      <li>Unten im Figurenbereich: <em>Figur wählen</em> – nimm zwei Figuren, die sich unterhalten sollen. (Die Katze darfst du löschen: Rechtsklick → <em>löschen</em>.)</li>
-      <li>Jede Figur hat <strong>eigene Skripte</strong>. Tipp unten zuerst auf eine Figur, dann baust du ihr Skript. Dann die andere Figur.</li>
+      <li>Unten im Figurenbereich: <em>Figur wählen</em> – nimm zwei Figuren, die sich unterhalten sollen. (Die Katze darfst du löschen: Rechtsklick, am iPad lange drücken → <em>löschen</em>.)</li>
+      <li>Jede Figur hat <strong>eigene Skripte</strong>. Bevor du ein Skript baust, tippst du unten die Figur an, zu der es gehören soll.</li>
       <li>Plane zuerst den Dialog mit einer Zeitleiste wie im Schritt „Rückblick und Zeitleiste“: zusammen mindestens 4 Sätze, niemand redet dazwischen.</li>
       <li>Bau dann die Skripte. Jedes beginnt mit <em>Wenn ⚑ angeklickt wird</em> und <em>gehe zu x: … y: …</em> – so steht die Figur bei jedem Start am richtigen Platz.</li>
       <li>Speichern: <em>Datei → Auf deinem Computer speichern</em>. Du brauchst die Szene in Teil 2 wieder.</li>

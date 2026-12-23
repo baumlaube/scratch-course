@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="extra-kunst-1-rosetten" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 </head>
 <body class="extra">
 
@@ -107,7 +107,7 @@
     <div id="b4"></div>
     <ol class="howto">
       <li>Wie oft ändert sich die Farbe, während Robo malt?</li>
-      <li>Wo steht <em>ändere Stift Farbe</em> – in der großen Schleife (12-mal) oder danach? Zieh den Block so, dass jedes Quadrat eine neue Farbe bekommt.</li>
+      <li>Wo steht <em>ändere Stift Farbe</em> – in einer Schleife oder nach der Schleife? Zieh den Block so, dass jedes Quadrat eine neue Farbe bekommt.</li>
     </ol>
     <div id="hints4"></div>
   </section>
@@ -116,8 +116,8 @@
     <h2><span class="step-no">5</span> Rückblick</h2>
     <p><strong>Rückblick:</strong> Wann sind die Quadrate einer Rosette gleichmäßig einmal rundherum verteilt?</p>
     <div class="choices" id="r1">
-      <button type="button" class="choice">Wenn Anzahl × Drehwinkel = 360 Grad ergibt.</button>
-      <button type="button" class="choice">Wenn der Drehwinkel 90 Grad ist.</button>
+      <button type="button" class="choice">Wenn Anzahl der Quadrate × Drehung nach jedem Quadrat = 360 Grad ergibt.</button>
+      <button type="button" class="choice">Wenn Robo sich nach jedem Quadrat um 90 Grad dreht.</button>
       <button type="button" class="choice">Wenn die Anzahl gerade ist.</button>
     </div>
     <p class="fb" id="fbr1"></p>
@@ -159,7 +159,7 @@
 
     <section id="ueb-3" data-tab="★ Eigene Rosette" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Deine eigene Rosette</h3>
-    <p>Statt Quadraten: Dreiecke (3-mal gehen und um 120 Grad drehen), Sechsecke (6-mal, 60 Grad) oder ein Stern (5-mal, 144 Grad). Die Zahlen in den Blöcken kannst du ändern. Ab 6 Farben und 60 Linien gilt es als Kunstwerk. Jedes <em>gehe</em> malt eine Linie: 12 Sterne sind 60 Linien.</p>
+    <p>Bau eine Rosette aus einer anderen Form: Dreieck (3-mal gehen und um 120 Grad drehen), Sechseck (6-mal, 60 Grad) oder Stern (5-mal, 144 Grad). Nach jeder fertigen Form dreht sich Robo ein Stück weiter, bei 12 Formen um 30 Grad. Die Zahlen in den Blöcken kannst du ändern. Geschafft ist es ab 6 Farben und 60 Linien. Jedes <em>gehe</em> malt eine Linie: 12 Sterne sind 60 Linien.</p>
     <div id="bfrei"></div>
     </section>
   </section>
@@ -262,7 +262,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 5 · Rückblick */
   pick($("r1"), { right: 0, fb: $("fbr1"),
     miss: [null, "90 Grad passt nur bei 4 Quadraten.", "9 × 40 = 360 geht auch – mit einer ungeraden Anzahl."],
-    why: "Einmal ganz herum sind 360 Grad. Den Drehwinkel bekommst du so: 360 geteilt durch die Anzahl." });
+    why: "Einmal ganz herum sind 360 Grad. Den Drehwinkel (wie weit Robo sich nach jedem Quadrat dreht) bekommst du so: 360 geteilt durch die Anzahl." });
   pick($("r2"), { right: 0, fb: $("fbr2"),
     miss: [null, "Am Ende wirkt die Farbe erst, wenn alles gemalt ist.", "Das kann sie – du hast es im Schritt „Jede Seite eine neue Farbe“ gesehen."],
     why: "Ein Block nach der Schleife läuft einmal, ein Block in der Schleife in jeder Runde." });
@@ -282,14 +282,14 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Eine Rosette aus 6 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?", options: ["60", "90", "6", "36"], right: 0,
       miss: [null, "90 Grad sind die Ecken im Quadrat. Zwischen den Quadraten teilst du 360 durch die Anzahl.", "6 ist die Anzahl, kein Winkel.", "36 passt zu 10 Quadraten."],
       why: "360 : 6 = 60." },
-    { q: "Eine Rosette aus 5 Quadraten. Wie oft läuft die äußere Schleife?", options: ["5-mal", "4-mal", "20-mal", "72-mal"], right: 0,
-      miss: [null, "4 ist die innere Schleife – die Ecken eines Quadrats.", "20 ist die Zahl aller Seiten zusammen.", "72 ist der Winkel, nicht die Anzahl."],
-      why: "Die äußere Schleife malt in jeder Runde ein Quadrat: 5 Quadrate, 5 Runden." },
+    { q: "Eine Rosette aus 5 Quadraten: In der großen Schleife steckt eine kleine Schleife, die ein Quadrat malt. Wie oft läuft die große Schleife?", options: ["5-mal", "4-mal", "20-mal", "72-mal"], right: 0,
+      miss: [null, "4 ist die kleine Schleife – die Ecken eines Quadrats.", "20 ist die Zahl aller Seiten zusammen.", "72 ist der Winkel, nicht die Anzahl."],
+      why: "Die große Schleife malt in jeder Runde ein Quadrat: 5 Quadrate, 5 Runden." },
     { q: "Was macht <em>setze Stiftdicke auf 5</em>?", options: ["Robo malt danach mit einem 5 breiten Strich.", "Robo malt danach 5 lange Linien.", "Die Farbe ändert sich.", "Robo malt sofort 5 Linien."], right: 0,
       miss: [null, "Die Länge steht im gehe-Block.", "Die Farbe hat einen eigenen Block.", "Der Block malt selbst gar nichts."],
       why: "Die Stiftdicke bestimmt, wie breit die Linie ist." },
     { q: "Eine Rosette aus 8 Quadraten, aber Robo dreht sich nach jedem Quadrat nur um 40 Grad. Was passiert?",
-      options: ["Die Rosette schließt sich nicht – es bleibt eine Lücke.", "Die Rosette wird genau rund.", "Die Quadrate liegen doppelt übereinander.", "Robo malt nur ein Quadrat."], right: 0,
+      options: ["Robo kommt nicht ganz herum – die Rosette ist nicht gleichmäßig.", "Die Rosette wird genau gleichmäßig.", "Jedes Quadrat liegt genau auf einem anderen.", "Robo malt nur ein Quadrat."], right: 0,
       miss: [null, "Rechne nach: 8 × 40. Ist das eine ganze Runde?", "Doppelt läge es bei zu viel Drehung.", "Die Schleife läuft 8 Runden."],
       why: "8 × 40 = 320 Grad – es fehlen 40 Grad bis zur ganzen Runde." },
     { q: "Robo malt ein Quadrat mit <em>wiederhole 4 mal</em>. Jede Seite soll eine andere Farbe haben. Wohin gehört <em>ändere Stift Farbe um 25</em>?",

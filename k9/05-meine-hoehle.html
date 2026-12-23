@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
-<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
+<link rel="stylesheet" href="../assets/buehne.css?v=217404d5ee">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-05-meine-hoehle" data-langs="de"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=184246657c"></script>
+<script src="../assets/buehne.js?v=7f2b068b0d"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -103,7 +103,7 @@
 
   <section class="card" id="lern-3" data-tab="Der Plan als Skript">
     <h2><span class="step-no">2</span> Der Plan als Skript <span class="chip">4 Minuten</span></h2>
-    <p>Die vier Teilmethoden sind angelegt. Nur <em>steuere Drohne</em> ist schon gefüllt, die anderen drei sind Platzhalter. Bau das Hauptskript aus der Palette – genau wie im fertigen Spiel aus <a href="04-spiel-untersuchen.html">Lektion 4</a>: Was läuft nur einmal, was immer wieder? Dann starte und flieg ein Stück.</p>
+    <p>Die vier Teilmethoden sind angelegt. Nur <em>steuere Drohne</em> ist schon gefüllt, die anderen drei sind Platzhalter. Bau das Hauptskript unter <em>Wenn ⚑ angeklickt wird</em> – genau wie im fertigen Spiel aus <a href="04-spiel-untersuchen.html">Lektion 4</a>: Was läuft nur einmal, was immer wieder? Dann starte und flieg ein Stück.</p>
     <div id="b2"></div>
   </section>
 
@@ -136,7 +136,7 @@
     <ol class="howto">
       <li>In Scratch: <em>Datei → Von deinem Computer hochladen</em> → <em>Hoehlenflug-Start.sb3</em>. Die Drohne ist schon da.</li>
       <li>Tipp rechts unten auf die <em>Bühne</em>, dann oben auf <em>Bühnenbilder</em>. Das Bild <em>Höhle</em> ist dunkel und leer.</li>
-      <li>Wähl das <em>Rechteck</em> und eine lila <em>Füllfarbe</em>. Mal Decke und Boden, dann zwei oder drei Felsen. Tipp: Mal einen Felsen, dann <em>Kopieren</em> und <em>Einfügen</em> – so bleibt die Farbe gleich.</li>
+      <li>Wähl das <em>Rechteck</em>, eine lila <em>Füllfarbe</em> und keine Umrandung (rot durchgestrichen). Mal Decke und Boden, dann zwei oder drei Felsen. Tipp: Mal einen Felsen, dann <em>Kopieren</em> und <em>Einfügen</em> – so bleibt die Farbe gleich.</li>
       <li>Ganz rechts am Rand: das <strong>Tor</strong> als grünes Rechteck – so groß, dass die Drohne gut hineinpasst.</li>
       <li>Lass links Platz zum Starten. Überall, wo die Drohne durchfliegen soll, muss mehr Platz sein, als sie hoch und breit ist.</li>
     </ol>
@@ -383,8 +383,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Im Hauptskript steht <em>steuere Drohne (8)</em> statt (4). Was ändert sich?", options: ["Die Drohne fliegt doppelt so schnell.", "Die Drohne hat 8 Energie.", "Es gibt doppelt so viele Tasten."], right: 0,
       miss: [null, "Die Energie setzt <em>starte Spiel</em>, nicht die Steuerung.", "Die Tasten stehen in der Definition. Die 8 ist der Wert für <em>Tempo</em>."],
       why: "8 Schritte pro Bild statt 4: Die Eingabe <em>Tempo</em> bekommt den Wert 8." },
-    { q: "Was ist beim Programmieren ein <strong>Platzhalter</strong>?",
-      options: ["eine Teilmethode, deren Definition noch leer ist", "ein Block, der gelöscht werden soll", "eine Variable ohne Wert", "ein Fehler"], right: 0,
+    { q: "Im Plan eines Spiels steht eine Teilmethode als <strong>Platzhalter</strong>. Was heißt das?",
+      options: ["Ihre Definition ist noch leer.", "Sie soll gelöscht werden.", "Sie ist eine Variable.", "Sie ist ein Fehler."], right: 0,
       miss: [null, "Ein Platzhalter bleibt – er wird später gefüllt.", "Es geht um eine Teilmethode, nicht um eine Variable.", "Er ist Absicht: Der Plan steht schon, die Arbeit kommt später."],
       why: "Der Aufruf steht schon an der richtigen Stelle. Die Definition füllt man später." },
     { q: "Warum malt man die Höhlenwände in einer Farbe, die sonst nirgends vorkommt, z. B. Lila?",
