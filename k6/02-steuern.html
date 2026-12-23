@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-02-steuern" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 </head>
 <body>
 
@@ -69,7 +69,7 @@
     <div class="tbl-scroll"><table class="plain">
       <tr><th class="wort">die Taste <small>die Tasten</small></th><td>Ein Knopf auf der Tastatur, z. B. die Leertaste oder eine Pfeiltaste.</td></tr>
       <tr><th class="wort">das Ereignis <small>die Ereignisse</small></th><td>Etwas passiert: Jemand drückt eine Taste oder klickt auf die Flagge. Dann startet ein Skript.</td></tr>
-      <tr><th class="wort">die Koordinate <small>die Koordinaten</small></th><td>Zwei Zahlen, die sagen, wo Robo steht: x und y.</td></tr>
+      <tr><th class="wort">die Koordinate <small>die Koordinaten</small></th><td>Eine Zahl, die sagt, wo Robo steht. Es gibt zwei: x und y.</td></tr>
       <tr><th class="wort">x <small>–</small></th><td>links ↔ rechts. Nach rechts wird x größer.</td></tr>
       <tr><th class="wort">y <small>–</small></th><td>unten ↕ oben. Nach oben wird y größer.</td></tr>
       <tr><th class="wort">ändern <small>er ändert</small></th><td>Eine Zahl größer oder kleiner machen: <em>ändere x um 10</em>.</td></tr>
@@ -85,9 +85,7 @@
 
   <section class="card" id="lern-2" data-tab="Ein neuer Startblock">
     <h2><span class="step-no">1</span> Überleg: Ein neuer Startblock <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Tasten:</strong> Am PC drückst du die <strong>Pfeiltasten</strong> <kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd>. Klick vorher einmal auf die Bühne.</p>
-    <p class="note">💡 <strong>iPad:</strong> Ohne Tastatur tippst du auf die <strong>Knöpfe unter der Bühne</strong> ◀ ▲ ▼ ▶. Sie wirken genau wie die Tasten.</p>
-    <p class="lead">Lies das Skript. Starte noch nichts!</p>
+    <p class="lead">Lies das Skript. Ausprobieren kommt gleich danach.</p>
     <div class="script-row">
       <figure><div data-script='[["key","rechts"],["changex",40]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -103,6 +101,8 @@
     </div>
     <div id="probe1" hidden>
       <p><strong>Probier es aus:</strong> Drück <kbd>→</kbd> – oder tipp auf ▶ unter der Bühne. Drück ruhig mehrmals.</p>
+    <p class="note">💡 <strong>Tasten:</strong> Am PC drückst du die <strong>Pfeiltasten</strong> <kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd>. Klick vorher einmal auf die Bühne.</p>
+    <p class="note">💡 <strong>iPad:</strong> Ohne Tastatur tippst du auf die <strong>Knöpfe unter der Bühne</strong> ◀ ▲ ▼ ▶. Sie wirken genau wie die Tasten.</p>
       <div id="b1"></div>
       <p class="note">Das Skript startet mit einer <strong>Taste</strong>, nicht mit der Flagge. Ein Klick auf ⚑ Start bringt hier also nichts.</p>
     </div>
@@ -115,8 +115,8 @@
       <p class="rule" style="margin:0"><strong>x</strong> = links ↔ rechts<br><small>rechts: plus · links: minus</small></p>
       <p class="rule" style="margin:0"><strong>y</strong> = unten ↕ oben<br><small>oben: plus · unten: minus</small></p>
     </div>
-    <p>In der Mitte ist <strong>x: 0 y: 0</strong>. Ein Kästchen ist <strong>40 Schritte</strong> breit. Steuer Robo mit den Pfeilen und schau unten rechts auf die Zahlen.</p>
-    <p><strong>Überleg:</strong> Robo steht bei <strong>x: 0 y: 0</strong>. Du drückst 2-mal ▶ und 1-mal ▼ (jedes Mal 40 Schritte). Wo steht Robo dann?</p>
+    <p>In der Mitte ist <strong>x: 0 y: 0</strong>. Ein Kästchen ist <strong>40 Schritte</strong> breit. Unten rechts in der Bühne steht, wo Robo gerade ist.</p>
+    <p><strong>Überleg:</strong> Robo steht bei <strong>x: 0 y: 0</strong>. Du drückst 2-mal ▶ und 1-mal ▼ (jedes Mal 40 Schritte). Wo steht Robo dann? Überleg zuerst im Kopf. Dann probier es mit den Pfeilen aus und tipp unten die Antwort an.</p>
     <div id="b2"></div>
     <div class="choices" id="pred2">
       <button type="button" class="choice">x: 80 y: −40</button>
@@ -143,14 +143,15 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
-    <p>Jonas hat eine Fernsteuerung gebaut. Aber eine Taste macht etwas Falsches. Probier alle vier Tasten aus.</p>
+    <p>Jonas hat eine Fernsteuerung gebaut. Aber eine Taste macht etwas Falsches. Robo soll immer in die Richtung der Taste gehen. Probier alle vier Tasten aus.</p>
     <div id="b5"></div>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>In welchem Skript</strong> läuft es anders?</li>
+      <li><strong>In welchem Skript</strong> steckt der Fehler?</li>
     </ol>
-    <p>Repariere es. Du musst nur <strong>eine Zahl</strong> ändern.</p>
+    <p>Repariere es: Jede Taste soll in ihre Richtung führen. Du musst nur <strong>eine Zahl</strong> ändern.</p>
     <div id="hints5"></div>
   
     <p class="rule">Ein Startblock mit <strong>Taste</strong> wartet, bis die Taste gedrückt wird.<br>
@@ -169,7 +170,7 @@
 
     <section id="ueb-1" data-tab="Plus · Robo springt mit der Leertaste" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Robo springt mit der Leertaste <span class="chip">für Schnelle</span></h3>
-    <p>Bau ein Skript: Wenn man die <strong>Leertaste</strong> drückt, springt Robo hoch und landet wieder. Man soll den Sprung sehen!</p>
+    <p>Bau ein Skript: Wenn man die <strong>Leertaste</strong> drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!</p>
     <div id="bplus"></div>
   </section>
 
@@ -182,7 +183,7 @@
     <section id="ueb-4" data-tab="★ Die Zaubertafel" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Die Zaubertafel</h3>
     <p>Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum.
-      Schaffst du den ersten Buchstaben deines Namens?</p>
+      Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der <strong>Leertaste</strong> und <em>schalte Stift aus</em> fährt Robo, ohne zu malen.</p>
     <div id="bzauber"></div>
     </section>
 
@@ -192,7 +193,7 @@
     <ol class="howto">
       <li>Bei <strong>Ereignisse</strong> den Block <em>Wenn Taste Leertaste gedrückt wird</em> holen. Im Feld <strong>Pfeil nach rechts</strong> wählen.</li>
       <li>Bei <strong>Bewegung</strong> den Block <em>ändere x um 10</em> darunter setzen.</li>
-      <li>Genauso für die anderen drei Pfeile. Dann die Pfeiltasten drücken.</li>
+      <li>Bau noch drei Skripte: Pfeil nach links mit <em>ändere x um −10</em>, Pfeil nach oben mit <em>ändere y um 10</em>, Pfeil nach unten mit <em>ändere y um −10</em>. Dann die Pfeiltasten drücken.</li>
     </ol>
     <p class="note">⌨️ <strong>Wichtig:</strong> Tasten-Skripte brauchen im echten Scratch eine <strong>Tastatur</strong>. Am iPad ohne Tastatur gibt es keine Pfeiltasten.
       Dann nimm <em>Wenn diese Figur angeklickt wird</em>: Das Skript startet, wenn man die Figur antippt.</p>
@@ -355,10 +356,9 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["rechts, auf halber Höhe", "links, auf halber Höhe", "oben in der Mitte", "genau in der Mitte"], right: 0,
       miss: [null, "x ist plus, also rechts von der Mitte.", "Oben wäre ein großes y. Hier ist y = 0.", "Die Mitte ist x: 0 y: 0. Hier ist x = 200."],
       why: "x: 200 ist weit rechts (der Rand ist bei 240), y: 0 ist auf halber Höhe." },
-    { q: "Leon hat ein iPad <strong>ohne Tastatur</strong>. Wie kann er Robo im echten Scratch trotzdem starten?",
-      options: ["Gar nicht", "Mit <em>Wenn Taste … gedrückt wird</em> – er tippt auf die Bühne", "Mit <em>Wenn diese Figur angeklickt wird</em> – er tippt auf die Figur", "Die grüne Flagge drückt alle Tasten"], right: 2,
-      miss: ["Es gibt einen Startblock, der ohne Tastatur geht.", "Antippen der Bühne ist keine Taste. Ohne Tastatur startet das Skript nie.", null,
-        "Die Flagge startet nur Skripte mit <em>Wenn ⚑ angeklickt wird</em>."],
+    { q: "Leon arbeitet im echten Scratch auf einem iPad <strong>ohne Tastatur</strong>. Dort gibt es keine Pfeil-Knöpfe unter der Bühne. In einem Skript steht ganz oben <em>Wenn Taste Leertaste gedrückt wird</em>. Welchen Startblock nimmt er besser?",
+      options: ["Keinen – ohne Tastatur geht Scratch nicht", "<em>Wenn Taste Pfeil nach oben gedrückt wird</em>", "<em>Wenn diese Figur angeklickt wird</em>"], right: 2,
+      miss: ["Doch: Mit dem Finger kann man klicken. Welcher Startblock wartet auf einen Klick?", "Auch dafür braucht man eine Tastatur.", null],
       why: "<em>Wenn diese Figur angeklickt wird</em> startet, wenn man die Figur antippt – das geht mit dem Finger." },
     { q: "Robo soll nach links laufen, wenn man <em>Pfeil nach links</em> drückt. Welcher Block gehört darunter?",
       html: sm([["key", "links"]]),
@@ -394,7 +394,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     ok: "✔ Robo reagiert aufs Antippen – das geht auch am iPad ohne Tastatur." });
   B.create($("bzauber"), { mode: "frei", start: { x: -120, y: 80, dir: 90 },
-    palette: ["flag", ["pendown"], ["penup"], ["key", "rechts"], ["key", "links"], ["key", "oben"], ["key", "unten"], ["changex", 10], ["changex", -10], ["changey", 10], ["changey", -10]],
+    palette: ["flag", ["pendown"], ["penup"], ["key", "rechts"], ["key", "links"], ["key", "oben"], ["key", "unten"], ["key", "leertaste"], ["changex", 10], ["changex", -10], ["changey", 10], ["changey", -10]],
     check(tr) { return tr.segs.length >= 12 ? true : null; },
     ok: "✔ Du malst mit den Pfeiltasten! Klick auf ⚑, um neu anzufangen." });
 

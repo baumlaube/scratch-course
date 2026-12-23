@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-01-start-check" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 </head>
 <body>
 
@@ -84,7 +84,7 @@
       <li><span class="badge basis">Allein</span><span>Den Start-Check machst du <strong>allein</strong>. Nur so zeigt der Bericht, was <em>du</em> kannst.</span></li>
       <li><span class="badge basis">Ein Versuch</span><span>Bei jeder Frage zählt die <strong>erste</strong> Antwort. Auf der Bühne darfst du so oft probieren, wie du willst.</span></li>
       <li><span class="badge basis">Keine Note</span><span>Fehler sind heute gut: Sie zeigen dir, was du üben sollst.</span></li>
-      <li><span class="badge basis">Danach</span><span>Im Bericht stehen Links. Üb die Themen mit ↺ – unten bei <strong>Üben</strong> gibt es zu jedem Thema eine Station.</span></li>
+      <li><span class="badge basis">Danach</span><span>Im Bericht stehen Links. Üb danach die Themen, die noch nicht sitzen – unten bei <strong>Üben</strong> gibt es zu jedem Thema eine Station.</span></li>
     </ul>
   </section>
 
@@ -100,9 +100,9 @@
     <p><strong>Überleg:</strong> Was macht wohl der Block <em>falls … , dann</em>?</p>
     <div id="bAus"></div>
     <div class="choices" id="predAus">
-      <button type="button" class="choice">Er wiederholt die Blöcke in ihm.</button>
-      <button type="button" class="choice">Er stellt eine Frage. Nur wenn die Antwort „ja“ ist, laufen die Blöcke in ihm.</button>
-      <button type="button" class="choice">Er startet das Skript.</button>
+      <button type="button" class="choice">Der Block <em>falls</em> wiederholt die Blöcke, die in ihm stehen, immer wieder.</button>
+      <button type="button" class="choice">Der Block <em>falls</em> prüft etwas. Nur wenn die Antwort „ja“ ist, laufen die Blöcke darin.</button>
+      <button type="button" class="choice">Der Block <em>falls</em> startet das Skript, sobald Robo den Rand berührt.</button>
     </div>
     <p class="fb" id="fbAus"></p>
   </section>
@@ -116,12 +116,13 @@
 
     <section class="station" id="st-reihenfolge" data-tab="A · Fehlerdetektiv" data-stufe="pflicht">
     <h3>Fehlerdetektiv: Robo findet den Stern nicht <span class="chip">4 Minuten</span></h3>
-    <p>Elif will Robo zum Stern schicken. Klick auf ⚑ Start. Das Skript hat <strong>zwei</strong> Fehler.</p>
+    <p>Elif will Robo zum Stern schicken. Klick auf ⚑ Start. Das Skript hat <strong>zwei</strong> Fehler. Finde und repariere beide.</p>
     <div id="bA"></div>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
+      <li>Repariere den <strong>ersten</strong> Fehler und starte noch einmal. Was ist jetzt noch falsch?</li>
     </ol>
     <div id="hintsA"></div>
     <p class="note">Nachlesen: <a href="../k5/02-scratch-kennenlernen.html">Klasse 5 · Lektion 2: Scratch kennenlernen</a> und <a href="../k5/03-befehle-der-reihe-nach.html">Lektion 3: Befehle der Reihe nach</a></p>
@@ -129,14 +130,14 @@
 
     <section class="station" id="st-stift" data-tab="B · Malstift" data-stufe="pflicht">
     <h3>Malstift: Strich – Lücke – Strich <span class="chip">3 Minuten</span></h3>
-    <p>Robo soll die graue Vorlage malen: zwei Striche mit einer Lücke dazwischen. Bring die Blöcke in die richtige Reihenfolge.</p>
+    <p>Robo soll die graue Vorlage malen: ein Strich, 60 Schritte lang, dann 40 Schritte Lücke, dann wieder ein Strich mit 60 Schritten. Bring die Blöcke in die richtige Reihenfolge.</p>
     <div id="bB"></div>
     <p class="note">Nachlesen: <a href="../k5/04-malen-mit-dem-stift.html">Klasse 5 · Lektion 4: Malen mit dem Stift</a></p>
   </section>
 
     <section class="station" id="st-schleife" data-tab="C · Schleife" data-stufe="pflicht">
     <h3>Schleife: das Sechseck <span class="chip">4 Minuten</span></h3>
-    <p>Male das graue Sechseck. Ein Sechseck hat 6 Ecken. Hol dir die Blöcke selbst und ändere die Zahlen.</p>
+    <p>Male das graue Sechseck. Ein Sechseck hat 6 Ecken. Einmal ganz herum sind 360 Grad. Nimm eine Schleife. Die 60 bei <em>gehe</em> passt schon, die anderen Zahlen musst du ändern.</p>
     <div id="bC"></div>
     <div id="hintsC"></div>
     <p class="note">Nachlesen: <a href="../k5/05-schleife.html">Klasse 5 · Lektion 5: Die Schleife</a> und <a href="../k5/06-schleifen-ueben.html">Lektion 6: Schleifen üben</a></p>
@@ -144,7 +145,7 @@
 
     <section class="station" id="st-schachtel" data-tab="D · Schleife in der Schleife" data-stufe="pflicht">
     <h3>Schleife in der Schleife: 4 Dreiecke <span class="chip">4 Minuten</span></h3>
-    <p>Robo soll 4 Dreiecke im Kreis malen. Die innere Schleife malt ein Dreieck. Die äußere Schleife wiederholt das Dreieck.</p>
+    <p>Robo soll 4 Dreiecke im Kreis malen. Die innere Schleife malt ein Dreieck. Die äußere Schleife wiederholt das Dreieck. Triff genau die graue Vorlage.</p>
     <div id="bD"></div>
     <div id="hintsD"></div>
     <p class="note">Nachlesen: <a href="../k5/07-schleife-in-der-schleife.html">Klasse 5 · Lektion 7: Schleife in der Schleife</a></p>
@@ -152,19 +153,19 @@
 
     <section id="ueb-5" data-tab="Plus · Der Sternenweg" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Der Sternenweg <span class="chip">für Schnelle</span></h3>
-    <p>Robo soll alle drei Sterne besuchen und dabei eine Treppe malen. Schaffst du es mit <strong>höchstens 7 Blöcken</strong>?</p>
+    <p>Robo soll alle drei Sterne besuchen und dabei eine Treppe malen. Schaffst du es mit <strong>höchstens 7 Blöcken</strong>? Der Startblock zählt mit.</p>
     <div id="bplus"></div>
   </section>
 
-    <section id="ueb-7" data-tab="★ Die Klasse-5-Lektionen" data-stufe="frei">
-    <h3><span class="badge ueben">Üben</span> Die Klasse-5-Lektionen</h3>
-    <p>Jede Lektion aus Klasse 5 hat am Ende eine Expedition (★). Such dir eine aus, die du noch nicht gemacht hast:
+    <section id="ueb-7" data-tab="★ Noch einmal Klasse 5" data-stufe="frei">
+    <h3><span class="badge ueben">Üben</span> Noch einmal Klasse 5</h3>
+    <p>Diese beiden Expeditionen aus Klasse 5 lohnen sich noch einmal. Such dir eine aus:
       <a href="../k5/05-schleife.html">Fast ein Kreis</a> · <a href="../k5/07-schleife-in-der-schleife.html">Muster aus Vielecken</a>.</p>
     </section>
 
     <section id="ueb-8" data-tab="★ Die Sternblume" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Die Sternblume</h3>
-    <p>Male eine Blume aus <strong>8 Quadraten</strong>. Wie weit muss sich Robo nach jedem Quadrat drehen? (Einmal ganz herum sind 360 Grad.)</p>
+    <p>Male die graue Blume. Sie besteht aus <strong>8 gleichen Quadraten</strong>, jedes ein Stück weiter gedreht. Die Zahlen in den Blöcken darfst du ändern. Alle fangen in der Mitte an und liegen zum Teil übereinander. Wie weit muss sich Robo nach jedem Quadrat drehen? (Einmal ganz herum sind 360 Grad.)</p>
     <div id="bblume"></div>
     </section>
 
@@ -173,7 +174,7 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Unten links auf <strong>Erweiterung hinzufügen</strong> klicken und <strong>Malstift</strong> wählen.</li>
-      <li>Bau das Skript von Station D nach: 4 Dreiecke im Kreis.</li>
+      <li>Bau das Skript mit den 4 Dreiecken nach (oben bei „Schleife in der Schleife“). Setz direkt unter die Flagge noch <em>lösche alles</em>, sonst bleiben alte Linien stehen.</li>
       <li>Klick auf die grüne Flagge ⚑. Ändere dann die Zahlen: Schaffst du 6 Dreiecke?</li>
     </ol>
   </section>
@@ -284,7 +285,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Die äußere Schleife läuft 4 Runden. In jeder Runde wechselt Robo 3-mal.",
         "Nicht plus rechnen: In jeder der 4 Runden läuft die innere Schleife ganz – 3-mal."],
       why: "4 Runden außen × 3 Runden innen = 12." },
-    { thema: "Schleife in der Schleife", q: "Robo soll 3 Quadrate im Kreis malen. Zieh die Blöcke an die richtige Stelle.",
+    { thema: "Schleife in der Schleife", q: "Robo soll 3 Quadrate malen, die sich um einen Punkt drehen. Zieh die Blöcke an die richtige Stelle.",
       buehne: { mode: "puzzle", script: ["!flag", "!pendown"], start: { x: 0, y: 0, dir: 90 },
         palette: [["repeat", 3], ["repeat", 4], ["move", 50], ["right", 90], ["right", 120]], ziel: DREI,
         check(tr) {

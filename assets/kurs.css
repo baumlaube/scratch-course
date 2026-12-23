@@ -367,7 +367,7 @@ details.woerter td { text-align: start; }
 .quiz .wdh-step + .quiz-q { margin-top: 6px; }
 .quiz-nav { margin-top: 12px; }
 .quiz-nav:empty { display: none; }
-.quiz .btn[hidden] { display: none; }
+.quiz .btn[hidden], .diag .btn[hidden] { display: none; }
 
 /* Übungsblock zu, bis der Kurz-Check geschafft ist (register.js, 16.12.2026 wie im Calc-Kurs).
    „Trotzdem öffnen“ = Warnfarbe mit Streifen: Die Lehrkraft sieht vom Pult aus, wer ausgewichen ist. */

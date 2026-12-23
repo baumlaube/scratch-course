@@ -252,7 +252,7 @@ html.buehne-dragging, html.buehne-dragging * { cursor: grabbing !important; }
 .robo-kostueme figcaption { font-size: 14px; font-weight: 700; color: #2b3a55; margin-top: 4px; }
 
 /* Auswahl mit Skripten oder Struktogrammen (Kurz-Check, Zuordnen): breitere Spalten, notfalls waagrecht scrollen */
-.choices:has(> .choice > .sb-stack, > .choice > .nsd) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.choices:has(> .choice .sb-stack, > .choice .nsd) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
 .choice:has(.sb-stack, .nsd) { min-width: 0; overflow-x: auto; }
 .quiz-extra { overflow-x: auto; }                      /* breites Skript in der Frage: waagrecht scrollen statt die Seite zu verbreitern */
 .buehne-palette { overflow-x: auto; }                  /* ein sehr breiter Block (schmales Handy) verbreitert nicht die Seite */

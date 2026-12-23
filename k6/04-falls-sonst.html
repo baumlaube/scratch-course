@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-04-falls-sonst" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 </head>
 <body>
 
@@ -84,7 +84,7 @@
 
   <section class="card" id="lern-2" data-tab="Entweder – oder">
     <h2><span class="step-no">1</span> Überleg: Entweder – oder <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Zwei Lücken:</strong> <em>falls … sonst</em> hat <strong>zwei</strong> Lücken: oben für <em>dann</em>, unten für <em>sonst</em>. Zieh jeden Block in die richtige Lücke.</p>
+    <p class="note">💡 <strong>Zwei Lücken:</strong> <em>falls … sonst</em> hat <strong>zwei</strong> Lücken: oben für <em>dann</em>, unten für <em>sonst</em>. In jeder Lücke steht hier schon ein Block.</p>
     <p><em>Falls es regnet, dann nehme ich den Schirm. <strong>Sonst</strong> nehme ich die Sonnenbrille.</em><br>
       Es gibt zwei Wege. Du nimmst immer <strong>genau einen</strong> davon.</p>
     <div class="script-row">
@@ -105,11 +105,11 @@
 
   <section class="card" id="lern-3" data-tab="Robo und die Pfützen">
     <h2><span class="step-no">2</span> Robo und die Pfützen <span class="chip">5 Minuten</span></h2>
-    <p>Robo läuft über die Bühne. Bei jedem Schritt fragt er: <em>Stehe ich im Wasser?</em></p>
+    <p>Robo läuft über die Bühne. Nach jedem <em>gehe 50 er Schritt</em> fragt er: <em>Stehe ich im Wasser?</em></p>
     <div class="script-row">
       <figure><div data-script='["flag",["repeat",8,[["move",50],["ifelse",["color","blau"],[["say","Platsch!",0.5]],[["say","Trocken.",0.5]]]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
-        <p><strong>Überleg:</strong> Robo macht 8 Schritte. Zwei davon landen in einer Pfütze. Was sagt er?</p>
+        <p><strong>Überleg:</strong> Die Schleife läuft 8-mal. Zweimal landet Robo in einer Pfütze. Was sagt er?</p>
         <div class="choices" id="pred2">
           <button type="button" class="choice">2-mal „Platsch!“ und 6-mal „Trocken.“</button>
           <button type="button" class="choice">2-mal „Platsch!“ und 8-mal „Trocken.“</button>
@@ -119,34 +119,35 @@
       </div>
     </div>
     <div id="probe2" hidden>
-      <p><strong>Schau zu:</strong> Klick auf ⚑ Start. Danach mit <strong>👣 Schritt</strong>: Ist die Bedingung <span class="sb-val wahr">wahr</span>, läuft der obere Weg. Ist sie <span class="sb-val falsch">falsch</span>, läuft der untere.</p>
+      <p><strong>Schau zu:</strong> Klick auf ⚑ Start. Starte dann noch einmal und drück immer wieder <strong>👣 Schritt</strong>. Ist die Bedingung <span class="sb-val wahr">wahr</span>, läuft der obere Weg. Ist sie <span class="sb-val falsch">falsch</span>, läuft der untere.</p>
       <div id="b2"></div>
     </div>
   </section>
 
   <section class="card" id="lern-4" data-tab="Robo hüpft hin und her">
     <h2><span class="step-no">3</span> Robo hüpft hin und her <span class="chip">7 Minuten</span></h2>
-    <p>Robo soll hüpfen: Steht er auf <strong>Rot</strong>, springt er nach Grün. <strong>Sonst</strong> springt er zurück nach Rot. Das dreimal.</p>
+    <p>Robo soll hüpfen: Steht er auf <strong>Rot</strong>, springt er nach Grün. <strong>Sonst</strong> springt er zurück nach Rot. Zusammen sind es <strong>drei Sprünge</strong>.</p>
     <div id="b3"></div>
     <ol class="howto">
       <li>Zieh <em>falls … sonst</em> in die Schleife, unter <em>warte 1 Sekunden</em>.</li>
       <li>Zieh die Bedingung (Sechseck) in das Feld von <em>falls</em>.</li>
-      <li><strong>Überleg:</strong> Welches <em>gehe zu</em> kommt nach <em>dann</em>, welches nach <em>sonst</em>? Grün ist bei x: 120.</li>
+      <li><strong>Überleg:</strong> Welches <em>gehe zu</em> kommt nach <em>dann</em>, welches nach <em>sonst</em>? Grün ist bei x: 120. Zieh beide Blöcke hinein und klick auf ⚑ Start.</li>
     </ol>
   </section>
 
   <section class="card" id="lern-5" data-tab="Robo bremst">
     <h2><span class="step-no">4</span> Robo bremst <span class="chip">5 Minuten</span></h2>
     <p>Robo läuft los und sagt „Los!“. <strong>Solange</strong> du die Leertaste drückst, bleibt er stehen und sagt „Halt!“.</p>
-    <p><strong>Überleg:</strong> Welche Bedingung gehört in das gelbe Feld? Zieh sie hinein (oder tipp sie an). Dann ⚑ Start – und halte Robo <strong>genau am Stern</strong> an.</p>
+    <p><strong>Überleg:</strong> Welche Bedingung gehört in das gelbe Feld? Zieh sie hinein (oder tipp sie an). Dann ⚑ Start: Drück die Leertaste so, dass Robo <strong>genau am Stern</strong> stehen bleibt, und halte sie dort fest.</p>
     <div id="b4"></div>
-    <p class="note">⌨ Am PC drückst du die Leertaste. 👆 Am iPad hältst du den Knopf <strong>Leertaste</strong> unter der Bühne. Ist Robo am Stern vorbei: einfach noch einmal ⚑.</p>
+    <p class="note"><em>wiederhole fortlaufend</em> ist eine Schleife, die immer weiterläuft. ⌨ Am PC hältst du die Leertaste gedrückt. 👆 Am iPad hältst du den Knopf <strong>Leertaste</strong> unter der Bühne. Ist Robo am Stern vorbei: einfach noch einmal ⚑.</p>
   </section>
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Elif hat das Pfützen-Skript nachgebaut. Klick auf ⚑ Start: Robo sagt „Platsch!“ auf dem Trockenen – und „Trocken.“ im Wasser.</p>
     <div id="b5"></div>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich? Schau mit 👣 zu.</li>
@@ -175,10 +176,10 @@
       <p><strong>Schau zu</strong> mit 👣 Schritt: Robo fragt <strong>zweimal</strong>. Beide Antworten sind wahr.</p>
       <div id="b6"></div>
     </div>
-    <p class="rule">Bei <strong>falls … sonst</strong> prüft Robo die Bedingung <strong>einmal</strong>.<br>
+    <p class="rule">Bei <strong>falls … sonst</strong> stellt Robo jedes Mal nur <strong>eine</strong> Frage.<br>
       Ist sie <strong>wahr</strong>, läuft der Weg bei <em>dann</em>. Ist sie <strong>falsch</strong>, läuft der Weg bei <em>sonst</em>. Immer genau einer.</p>
     <h3 class="sub">Das Struktogramm</h3>
-    <p class="note">Du musst kein Struktogramm zeichnen. Schau nur: Bei <em>falls … sonst</em> stehen in <strong>beiden</strong> Spalten Blöcke. Zwei falls sind zwei Dreiecke untereinander – zwei Fragen.</p>
+    <p class="note">Das Struktogramm zeigt dasselbe Skript als Zeichnung. Schau nur: Bei <em>falls … sonst</em> stehen in <strong>beiden</strong> Spalten Blöcke. Zwei falls sind zwei Dreiecke untereinander, also zwei Fragen. Steht in einer Spalte nur ein Strich, passiert dort nichts.</p>
     <div class="script-row">
       <figure>
         <div class="nsd" aria-label="Struktogramm: Verzweigung: Farbe rot berührt? Wenn wahr: gehe zu x 120. Wenn falsch: gehe zu x minus 120.">
@@ -224,7 +225,7 @@
 
     <section id="ueb-3" data-tab="★ Robo fliegt" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Robo fliegt</h3>
-    <p>Drückst du die Leertaste, steigt Robo. <strong>Sonst</strong> sinkt er. Bau das falls … sonst in die Schleife und flieg durch die Lücke zum Stern.
+    <p>Drückst du die Leertaste, steigt Robo. <strong>Sonst</strong> sinkt er. In der Schleife steht schon ein <em>falls</em>. Dein <em>falls … sonst</em> kommt auch in die Schleife, <strong>unter</strong> das falls, das schon da ist. Dann flieg durch die Lücke zum Stern.
       Berührt Robo die rote Wand, muss er zurück an den Start.</p>
     <div id="bflieg"></div>
     </section>
@@ -233,7 +234,7 @@
     <h3><span class="badge expedition">★ Expedition</span> Die Wege tauschen – ohne Blöcke zu verschieben</h3>
     <p>Das ist Elifs falsches Pfützen-Skript. Repariere es diesmal <strong>anders</strong>: Du darfst die beiden <em>sage</em>-Blöcke nicht anfassen.
       Es gibt einen Block <em>nicht</em>. Er dreht eine Bedingung um: aus wahr wird falsch, aus falsch wird wahr.
-      Zieh die Bedingung aus dem falls, setz <em>nicht</em> hinein – und die Bedingung in <em>nicht</em>.</p>
+      Zieh zuerst die Bedingung aus dem falls heraus. Setz dann den Block <em>nicht</em> an ihre Stelle. Zum Schluss kommt die Bedingung in die Lücke von <em>nicht</em>.</p>
     <div id="bexp"></div>
     </section>
 
@@ -414,8 +415,8 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Hier läuft <em>ändere y um −5</em> <strong>immer</strong>, auch bei gedrückter Taste. Im Struktogramm steht es nur unter <strong>falsch</strong>.",
         "Hier laufen beide Blöcke nur bei wahr. Im Struktogramm steht −5 in der Spalte <strong>falsch</strong>."],
       why: "Links (wahr): ändere y um 10. Rechts (falsch): ändere y um −5. Das ist ein <em>falls … sonst</em>." },
-    { q: "Mia baut zwei falls untereinander: <em>falls Rot, dann gehe zu Grün</em> und <em>falls Grün, dann gehe zu Rot</em>. Robo steht auf Rot. Warum bleibt er scheinbar stehen?",
-      options: ["Beide falls laufen nacheinander – er springt hin und sofort zurück.", "Das erste falls ist falsch.", "Das zweite falls wird nie geprüft."], right: 0,
+    { q: "Mia baut zwei falls untereinander: <em>falls Rot, dann gehe zu Grün</em> und <em>falls Grün, dann gehe zu Rot</em>. Robo steht auf Rot. Am Ende steht er wieder auf Rot. Warum?",
+      options: ["Beide falls laufen nacheinander – er springt hin und sofort zurück.", "Die Bedingung im ersten falls ist falsch (nein).", "Das zweite falls wird nie geprüft."], right: 0,
       miss: [null, "Robo steht auf Rot – das erste falls ist <strong>wahr</strong>. Er springt also nach Grün.",
         "Robo prüft jedes falls. Nach dem Sprung ist er auf Grün – das zweite falls ist wahr."],
       why: "Zwei falls sind zwei Fragen. Nach dem ersten Sprung ist auch die zweite Antwort ja. Mit <em>falls … sonst</em> wäre das nicht passiert." },

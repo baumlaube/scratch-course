@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-08-fangspiel-fertig" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 </head>
 <body>
 
@@ -85,8 +85,6 @@
 
   <section class="card" id="lern-2" data-tab="Wohin mit dem Meteor?">
     <h2><span class="step-no">1</span> Überleg: Wohin mit dem Meteor? <span class="chip">3 Minuten</span></h2>
-    <p class="note">💡 <strong>Tasten:</strong> Am PC: Pfeiltasten (vorher einmal auf die Bühne tippen). Am iPad: die <strong>Knöpfe unter der Bühne</strong> halten.</p>
-    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
     <p>Ein Meteor fliegt über die Bühne. Berührt Robo ihn, ist das Spiel aus. Robo muss also <strong>immer wieder</strong> fragen: <em>Wird Meteor berührt?</em></p>
     <p><strong>Überleg:</strong> Wo muss diese Frage stehen?</p>
     <div class="choices" id="pred1">
@@ -99,10 +97,12 @@
 
   <section class="card" id="lern-3" data-tab="Game over">
     <h2><span class="step-no">2</span> Game over <span class="chip">6 Minuten</span></h2>
-    <p>Bau in die Spielschleife: <em>falls wird Meteor berührt?, dann</em> → <em>sage Autsch!</em> → <em>stoppe alles</em>.
+    <p>Bau in die Spielschleife, <strong>unter</strong> die vier Tasten-falls: <em>falls wird Meteor berührt?, dann</em> → <em>sage Autsch!</em> → <em>stoppe alles</em>.
       Dann teste: Flieg absichtlich gegen den Meteor.</p>
     <div id="b2"></div>
-    <p class="note">Den Meteor wählst du im Sechseck <em>wird … berührt?</em> aus der Liste: Mauszeiger, Rand, Stern – oder <strong>Meteor</strong>.</p>
+    <p class="note">💡 <strong>Tasten:</strong> Am PC: Pfeiltasten (vorher einmal auf die Bühne tippen). Am iPad: die <strong>Knöpfe unter der Bühne</strong> halten.</p>
+    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
+    <p class="note">Im Sechseck ist <strong>Meteor</strong> schon eingestellt. Im echten Scratch wählst du ihn dort aus einer Liste.</p>
   </section>
 
   <section class="card" id="lern-4" data-tab="Das Ziel: wiederhole bis">
@@ -117,6 +117,7 @@
     <h2><span class="step-no">4</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Elif hat das Spiel nachgebaut. Klick auf ⚑: Robo ruft sofort „Gewonnen!“ – obwohl er noch gar nicht im Ziel ist.</p>
     <div id="b4"></div>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich? Wann läuft <em>sage Gewonnen!</em>?</li>
@@ -128,19 +129,19 @@
 
   <section class="card" id="lern-6" data-tab="Dein Spiel, Stand 2: spielen und anpassen">
     <h2><span class="step-no">5</span> Dein Spiel, Stand 2: spielen und anpassen <span class="chip">6 Minuten</span></h2>
-    <p>Das ist das fertige Spiel. Wähl die <strong>Schwierigkeit</strong> – dein Skript nimmst du mit. Wie viele Sterne schaffst du, bevor du ins Ziel fliegst?</p>
+    <p>Das ist das fertige Spiel. Wähl die <strong>Schwierigkeit</strong>. Was du im Skript änderst, bleibt dabei erhalten. Wie viele Sterne schaffst du, bevor du ins Ziel fliegst?</p>
     <div class="choices" id="stufe" role="group" aria-label="Schwierigkeit">
       <button type="button" class="choice" data-stufe="0">leicht: 1 Meteor</button>
       <button type="button" class="choice" data-stufe="1">mittel: 2 Meteore</button>
       <button type="button" class="choice" data-stufe="2">schwer: 3 schnelle Meteore</button>
     </div>
     <div id="b5a"></div><div id="b5b" hidden></div><div id="b5c" hidden></div>
-    <p><strong>Anpassen:</strong> Tipp im Skript auf die Zahlen. Wie schnell soll Robo sein? Wo soll er starten? Was soll er sagen?</p>
+    <p><strong>Anpassen:</strong> Tipp im Skript auf die weißen Felder. Wie schnell soll Robo sein? Dafür änderst du die Zahl bei allen vier Tasten, zum Beispiel 8 statt 5 und −8 statt −5. Das Minus muss bleiben. Wo soll er starten? Was soll er sagen?</p>
   </section>
 
-  <section class="card" id="lern-7" data-tab="Alles drin, was du in Klasse 6 gelernt hast">
-    <h2><span class="step-no">6</span> Alles drin, was du in Klasse 6 gelernt hast <span class="chip">2 Minuten</span></h2>
-    <p class="note">Nur anschauen: das Struktogramm deines Spiels. Findest du alles wieder?</p>
+  <section class="card" id="lern-7" data-tab="Dein Spiel als Struktogramm">
+    <h2><span class="step-no">6</span> Dein Spiel als Struktogramm <span class="chip">2 Minuten</span></h2>
+    <p class="note">Nur anschauen: Das Struktogramm zeigt dein Spiel als Zeichnung. Such darin die Spielschleife, die vier Tasten und den Meteor. Steht in einer Spalte nur ein Strich, passiert dort nichts.</p>
     <div class="script-row">
       <figure>
         <div class="nsd" aria-label="Struktogramm des Spiels: gehe zu x minus 200 y 0. Wiederhole bis Farbe grün berührt: vier Verzweigungen für die Pfeiltasten, dann Verzweigung Meteor berührt? Wenn wahr: sage Autsch, stoppe alles. Danach: sage Gewonnen.">
@@ -162,7 +163,7 @@
         <ul>
           <li><strong>Bedingungen</strong> (Sechsecke): Taste gedrückt? Meteor berührt? Farbe grün berührt? – <a href="03-falls-dann.html">Lektion 3</a></li>
           <li><strong>falls … dann</strong>: für jede Taste und für den Meteor – <a href="03-falls-dann.html">Lektion 3</a></li>
-          <li><strong>falls … sonst</strong>: war für die Steuerung die falsche Wahl – <a href="04-falls-sonst.html">Lektion 4</a></li>
+
           <li><strong>wiederhole bis</strong>: die Spielschleife bis zum Ziel – <a href="05-wiederhole-bis.html">Lektion 5</a></li>
           <li><strong>Schachtelung</strong>: falls in der Schleife – <a href="06-alles-zusammen.html">Lektion 6</a></li>
         </ul>
@@ -182,20 +183,20 @@
 
     <section id="ueb-1" data-tab="Plus · Turbo" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Turbo <span class="chip">für Schnelle</span></h3>
-    <p>Hältst du zusätzlich die <strong>Leertaste</strong>, fliegt Robo doppelt so schnell nach rechts. Bau ein <em>falls … sonst</em> <strong>in</strong> das falls für ▶:
-      Leertaste gedrückt? Dann x um 10. Sonst x um 5. Flieg dann ins Ziel.</p>
+    <p>Robo bekommt einen Turbo: Mit ▶ <strong>und</strong> Leertaste soll er doppelt so schnell nach rechts fliegen. Bau dafür ein <em>falls … sonst</em> <strong>in</strong> das falls für ▶:
+      Leertaste gedrückt? Dann x um 10. Sonst x um 5. Den Block <em>ändere x um 5</em> gibt es im Skript schon: Zieh ihn in die sonst-Lücke. Flieg dann ins Ziel.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Neues Level: rote Wände" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Neues Level: rote Wände</h3>
-    <p>In diesem Level stehen rote Wände im Weg. Berührt Robo eine Wand, muss er zurück zum Start. Bau die Frage dafür in die Spielschleife.</p>
+    <p>In diesem Level stehen rote Wände im Weg. Berührt Robo eine Wand, muss er zurück zum Start. Bau die Frage dafür in die Spielschleife, unter die anderen falls.</p>
     <div id="bwand"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Schutzschild" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Schutzschild</h3>
-    <p>Solange du die <strong>Leertaste</strong> hältst, hat Robo ein Schutzschild: Meteore tun ihm nichts. Dafür brauchst du ein falls <strong>im</strong> falls – und den Block <em>nicht</em>.</p>
+    <p>Bau Robo ein Schutzschild: Solange du die <strong>Leertaste</strong> hältst, tun ihm Meteore nichts. Game over soll es nur geben, wenn die Leertaste <strong>nicht</strong> gedrückt ist. Bau dafür ein zweites falls <strong>in</strong> das falls mit dem Meteor. Der Block <em>nicht</em> macht aus wahr falsch und aus falsch wahr. <em>sage Autsch!</em> und <em>stoppe alles</em> kommen beide in das neue falls.</p>
     <div id="bschild"></div>
     </section>
 
@@ -205,11 +206,11 @@
     <p>Lade dein Spiel von letzter Stunde (<strong>Datei → Von deinem Computer hochladen</strong>) oder bau die Steuerung neu.</p>
     <ol class="howto">
       <li><strong>Meteor:</strong> Figur wählen → <strong>Rocks</strong>. Sein Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → <em>gehe 5 er Schritt</em> und <em>pralle vom Rand ab</em>.</li>
-      <li><strong>Game over:</strong> In die Spielschleife der Katze: <em>falls wird Rocks berührt?, dann</em> → <em>sage Autsch!</em> → <em>stoppe alles</em>.</li>
+      <li><strong>Game over:</strong> In die Spielschleife deiner Spielfigur (in Scratch die Katze): <em>falls wird Rocks berührt?, dann</em> → <em>sage Autsch! für 2 Sekunden</em> → <em>stoppe alles</em>. Nimm den Block mit den Sekunden: <em>stoppe alles</em> löscht in Scratch auch die Sprechblase.</li>
       <li><strong>Ziel:</strong> Klick unten rechts auf die <strong>Bühne</strong>, dann auf <strong>Bühnenbilder</strong>. Mal mit dem Rechteck ein grünes Feld in eine Ecke.
-        Die Spielschleife wird <em>wiederhole bis wird Farbe grün berührt?</em> (Farbe mit der Pipette wählen). Darunter: <em>sage Gewonnen!</em></li>
+        Hol <em>wiederhole bis</em> und zieh alle falls hinein. Das alte <em>wiederhole fortlaufend</em> löschst du. In das Sechseck kommt <em>wird Farbe grün berührt?</em>: Tipp auf das Farbfeld, dann auf die Pipette, dann auf dein grünes Feld. Unter die Schleife kommt <em>sage Gewonnen!</em></li>
     </ol>
-    <p class="note">💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. ⌨️ Am iPad ohne Tastatur: Steuerung mit <em>Maustaste gedrückt?</em> und <em>drehe dich zu Mauszeiger</em> wie letzte Stunde.</p>
+    <p class="note">💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. ⌨️ Am iPad ohne Tastatur: Nimm die Steuerung mit dem Finger aus <a href="07-projekt-fangspiel.html">Lektion 7</a>, unten bei „In Scratch“.</p>
   </section>
   </section>
 
@@ -378,7 +379,7 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "<em>sage</em> steht <strong>unter</strong> der Schleife. Es läuft erst, wenn die Schleife fertig ist.",
         "In der Schleife steht nur <em>ändere x</em>. „Gewonnen!“ steht darunter."],
       why: "Die Schleife läuft, bis Robo Grün berührt. Danach kommt der Block darunter." },
-    { q: "Robo fliegt durch den Meteor, aber nichts passiert. Was ist der wahrscheinlichste Fehler?",
+    { q: "Robo fliegt durch den Meteor, aber nichts passiert. Welchen Fehler hat das Skript wohl?",
       options: ["Die Frage nach dem Meteor steht nicht in der Spielschleife.", "Der Meteor ist zu klein.", "Robo fliegt zu langsam."], right: 0,
       miss: [null, "Auch ein kleiner Meteor wird bemerkt – wenn Robo danach fragt.", "Das Tempo spielt keine Rolle. Robo muss in jeder Runde fragen."],
       why: "Steht das falls nicht in der Schleife, fragt Robo nur einmal – oder nie." },
@@ -393,7 +394,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Robo fragt in jeder Runde nach dem Meteor. Bei Berührung ist die Antwort ja.",
         "Neu starten musst du selbst mit ⚑."],
       why: "Die Bedingung ist wahr: Robo sagt „Game over!“, dann beendet <em>stoppe alles</em> das Spiel." },
-    { q: "Warum steht <em>sage Gewonnen!</em> <strong>unter</strong> der Spielschleife und nicht darin?",
+    { q: "Im Fangspiel steht <em>sage Gewonnen!</em> <strong>unter</strong> der Spielschleife und nicht darin. Warum?",
       options: ["Damit es erst kommt, wenn die Schleife fertig ist – also am Ziel.", "Weil sage-Blöcke nie in Schleifen dürfen.", "Damit Robo es in jeder Runde sagt.", "Das ist egal, beides geht gleich."], right: 0,
       miss: [null, "sage-Blöcke dürfen in Schleifen stehen. Dann laufen sie aber in jeder Runde.",
         "Dann stünde es <strong>in</strong> der Schleife. Robo würde dauernd „Gewonnen!“ sagen.",
@@ -405,7 +406,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Diese Schleife hört nach 10 Runden auf.", "Eine der drei läuft endlos, bis jemand stoppt."],
       why: "<em>wiederhole fortlaufend</em> läuft, bis <em>stoppe alles</em> kommt oder jemand auf Stopp klickt." },
     { q: "Robo soll schneller fliegen. Was änderst du?", html: sm(["flag", ["forever", [["if", ["keypressed", "rechts"], [["changex", 5]]]]]]),
-      options: ["ändere x um 5 → ändere x um 10", "wiederhole fortlaufend → wiederhole 10 mal", "einen warte-Block in die Schleife setzen", "den Startblock tauschen"], right: 0,
+      options: ["die Zahl in <em>ändere x um 5</em> größer machen, zum Beispiel 10", "aus <em>wiederhole fortlaufend</em> ein <em>wiederhole 10 mal</em> machen", "einen warte-Block in die Schleife setzen", "den Startblock tauschen"], right: 0,
       miss: [null, "Dann fliegt Robo nicht schneller – das Spiel hört nur nach 10 Runden auf.",
         "<em>warte</em> macht Robo langsamer, nicht schneller.",
         "Der Startblock sagt nur, wann es losgeht."],

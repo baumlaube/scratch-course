@@ -356,7 +356,7 @@
       const end = document.createElement("p");
       end.className = "diag-end";
       end.innerHTML = T(luecken.length
-        ? "Klick jetzt auf „Weiter →“ und mach den nächsten Schritt fertig. Danach übst du die Themen mit ↺: Die Links führen zur passenden Lektion vom letzten Jahr und zu einer Station im Übungsblock."
+        ? "Klick jetzt auf „Weiter →“ und mach den nächsten Schritt fertig. Danach übst du die Themen, die noch nicht sitzen: Die Links führen zur passenden Lektion vom letzten Jahr und zu einer Station im Übungsblock."
         : "🏆 Alles sitzt! Klick jetzt auf „Weiter →“ und mach den nächsten Schritt fertig. Danach geht es im Übungsblock mit der Plus-Aufgabe weiter.");
       const again = document.createElement("button");
       again.type = "button"; again.className = "btn secondary";

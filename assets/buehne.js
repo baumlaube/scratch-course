@@ -411,7 +411,7 @@
     const f = parseFloat(String(v).replace(",", "."));
     return Number.isFinite(f) ? f : NaN;
   };
-  const inW = (v) => `calc(${Math.max(1, String(v).length)}ch + 22px)`;
+  const inW = (v) => { const t = String(v), breit = (t.match(/[mwMW]/g) || []).length * .6 + (t.match(/[A-LN-VX-ZÄÖÜ]/g) || []).length * .3; return `calc(${Math.round(Math.max(1, t.length + breit) * 10) / 10}ch + 22px)`; };   // breite Buchstaben brauchen mehr als 1ch
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   /* ---------------------------------------------------------------- Darstellung */

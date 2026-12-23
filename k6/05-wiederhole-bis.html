@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-05-wiederhole-bis" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 </head>
 <body>
 
@@ -84,11 +84,9 @@
 
   <section class="card" id="lern-2" data-tab="Wie oft?">
     <h2><span class="step-no">1</span> Überleg: Wie oft? <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Zähler:</strong> Bei <em>wiederhole bis</em> zählt die Bühne die Runden mit. Mit 👣 siehst du vor jeder Runde: <span class="sb-val falsch">falsch</span> = weiter, <span class="sb-val wahr">wahr</span> = Schluss.</p>
-    <p class="note">💡 <strong>⏹:</strong> Läuft Robo und läuft und hört nicht auf? Dann drück <strong>⏹</strong>. Danach suchst du den Grund.</p>
     <p>Beim Backen heißt es nicht „Rühre 50-mal“. Es heißt: <em>Rühre, <strong>bis</strong> der Teig glatt ist.</em><br>
       Man weiß vorher nicht, wie oft. Man weiß nur, <strong>wann Schluss ist</strong>.</p>
-    <p>Robo soll bis zur roten Wand laufen. Die Wand steht mal weit weg, mal nah.
+    <p>Robo soll bis zur roten Wand laufen und <strong>dort anhalten</strong>. Die Wand steht mal weit weg, mal nah.
       <strong>Überleg:</strong> Welches Skript klappt <strong>immer</strong>?</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice"><span data-script='[["repeat",10,[["move",10]]]]' data-small></span></button>
@@ -102,8 +100,9 @@
     <h2><span class="step-no">2</span> Robo fragt vor jeder Runde <span class="chip">5 Minuten</span></h2>
     <p><strong>Schau zu:</strong> Klick auf ⚑ Start. Dann noch einmal mit <strong>👣 Schritt</strong>. Vor jeder Runde fragt Robo: <em>Berühre ich Rot?</em>
       <span class="sb-val falsch">falsch</span> heißt: noch eine Runde. <span class="sb-val wahr">wahr</span> heißt: Schluss, weiter unter der Schleife.</p>
-    <p><strong>Überleg:</strong> Robo steht schon an der roten Wand, <strong>bevor</strong> die Schleife beginnt. Wie oft läuft <em>gehe 10 er Schritt</em>?</p>
+    <p><strong>Überleg:</strong> Stell dir einen <strong>anderen Start</strong> vor als in der Bühne: Robo berührt die rote Wand schon, <strong>bevor</strong> die Schleife beginnt. Wie oft läuft dann <em>gehe 10 er Schritt</em>?</p>
     <div id="b2"></div>
+    <p class="note">💡 <strong>Zähler:</strong> Bei <em>wiederhole bis</em> zählt die Bühne die Runden mit. Mit 👣 siehst du vor jeder Runde: <span class="sb-val falsch">falsch</span> = weiter, <span class="sb-val wahr">wahr</span> = Schluss.</p>
     <div class="choices" id="pred2">
       <button type="button" class="choice">0-mal</button>
       <button type="button" class="choice">1-mal</button>
@@ -132,17 +131,20 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 – zwei Fälle <span class="chip">6 Minuten</span></h2>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich? Schau mit 👣 zu.</li>
       <li>Ist die Bedingung <strong>nie</strong> wahr – oder <strong>sofort</strong>?</li>
     </ol>
+    <p>In beiden Fällen musst du nur <strong>eine Farbe ändern</strong>: Tipp auf das Farbfeld im Sechseck.</p>
     <h3 class="sub">Fall A: Jonas</h3>
+    <p class="note">💡 <strong>⏹:</strong> <em>wiederhole fortlaufend</em> hört nie auf. Läuft Robo in einer Bühne immer weiter? Dann drück <strong>⏹</strong>. Danach suchst du den Grund.</p>
     <p>Robo soll bis zur grünen Wiese laufen und „Wiese!“ sagen. Er läuft aber immer weiter. Drück ⏹, wenn es dir zu lang wird.</p>
     <div id="b5a"></div>
     <h3 class="sub">Fall B: Lena</h3>
     <p>Robo soll vom roten Start bis zum blauen See laufen und „See!“ sagen. Er sagt es aber sofort – ohne einen Schritt.</p>
-    <p>Du musst jeweils nur <strong>eine Farbe ändern</strong>: Tipp auf das Farbfeld im Sechseck.</p>
+
     <div id="b5b"></div>
     <div id="hints5"></div>
   </section>
@@ -152,13 +154,13 @@
     <div class="tbl-scroll"><table class="plain">
       <tr><th></th><th><span data-script='[["repeat",10,[]]]' data-small></span></th><th><span data-script='[["until",["color","rot"],[]]]' data-small></span></th></tr>
       <tr><th>Du weißt …</th><td>wie oft.</td><td>wann Schluss ist.</td></tr>
-      <tr><th>Robo hört auf, …</th><td>wenn er bis 10 gezählt hat.</td><td>sobald die Bedingung <strong>wahr</strong> ist.</td></tr>
+      <tr><th>Robo hört auf, …</th><td>wenn er bis 10 gezählt hat.</td><td>wenn die Bedingung vor einer Runde <strong>wahr</strong> ist.</td></tr>
       <tr><th>Gefahr</th><td>zu wenig oder zu viel Runden</td><td>Bedingung wird <strong>nie</strong> wahr: endlos. Ist sie <strong>sofort</strong> wahr: 0 Runden.</td></tr>
     </table></div>
     <p class="rule">Bei <strong>wiederhole bis</strong> fragt Robo <strong>vor jeder Runde</strong>: Ist die Bedingung schon wahr?<br>
       Nein: noch eine Runde. Ja: Schluss – weiter mit dem Block unter der Schleife.</p>
     <h3 class="sub">Das Struktogramm</h3>
-    <p class="note">Du musst kein Struktogramm zeichnen. Schau nur: Die Bedingung steht <strong>oben</strong> im Kopf der Schleife – Robo fragt, bevor er losläuft.</p>
+    <p class="note">Das Struktogramm zeigt dasselbe Skript als Zeichnung. Schau nur: Die Bedingung steht <strong>ganz oben</strong> in der Schleife – Robo fragt, bevor er losläuft.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["until",["color","rot"],[["move",10]]],["say","Ziel!",2]]' data-small></div><figcaption>Das Skript</figcaption></figure>
       <figure>
@@ -187,7 +189,7 @@
     <section id="ueb-1" data-tab="Plus · Auf die Plätze …" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Auf die Plätze … <span class="chip">für Schnelle</span></h3>
     <p>Robo soll erst loslaufen, wenn du die <strong>Leertaste</strong> drückst. Dafür gibt es den Block <em>warte bis</em>. Er wartet, bis die Bedingung wahr ist.
-      Bau ihn an die richtige Stelle. Klick auf ⚑ – und dann gib das Startsignal.</p>
+      Robo soll zuerst an seinen Startplatz gehen, dort warten und dann ohne Pause loslaufen. Wohin gehört der Block? Klick auf ⚑ und drück dann einmal die Leertaste.</p>
     <div id="bplus"></div>
   </section>
 
@@ -199,7 +201,7 @@
 
     <section id="ueb-4" data-tab="★ Raus aus dem See" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Raus aus dem See</h3>
-    <p>Robo steht mitten im blauen See. Er soll laufen, <strong>bis er nicht mehr</strong> im Wasser ist. Dafür brauchst du den Block <em>nicht</em>.</p>
+    <p>Robo steht mitten im blauen See. Er soll laufen, <strong>bis er nicht mehr</strong> im Wasser ist. Dabei hilft der Block <em>nicht</em>: Er macht aus wahr falsch und aus falsch wahr. In seine Lücke kommt die Frage nach Blau.</p>
     <div id="bexp"></div>
     </section>
 
@@ -208,7 +210,7 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Bau: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole bis</em> (bei <strong>Steuerung</strong>) → darin <em>gehe 10 er Schritt</em>.</li>
-      <li>Ins Sechseck: <em>wird Mauszeiger berührt?</em> (bei <strong>Fühlen</strong>) und im Feld <strong>Rand</strong> wählen. Unter die Schleife: <em>sage Rand! für 2 Sekunden</em>.</li>
+      <li>Ins Sechseck: <em>wird Mauszeiger berührt?</em> (bei <strong>Fühlen</strong>). Tipp auf das Wort <em>Mauszeiger</em> und wähl <strong>Rand</strong> aus. Unter die Schleife: <em>sage Rand! für 2 Sekunden</em>.</li>
       <li>Klick auf ⚑. Zieh die Katze danach an eine andere Stelle und klick wieder auf ⚑. Hält sie jedes Mal am Rand?</li>
     </ol>
   </section>
@@ -377,18 +379,19 @@ document.addEventListener("DOMContentLoaded", () => {
         "Dann liefe die Schleife mindestens einmal, auch wenn sie schon fertig ist.",
         "Bei <em>wiederhole bis</em> gibt es keine Rundenzahl."],
       why: "Vor jeder Runde fragt Robo: Ist die Bedingung schon wahr? Wenn ja, ist Schluss." },
-    { q: "Robo steht weit weg von der Wand. Was passiert?",
+    { q: "Robo steht weit weg von einer roten Wand. Was passiert?",
       html: sm(["flag", ["until", ["color", "rot"], [["move", 10]]], ["say", "Angekommen!", 2]]),
       options: ["Er läuft bis zur roten Wand und sagt dann „Angekommen!“.", "Er sagt sofort „Angekommen!“.", "Er läuft 10 Schritte und bleibt stehen.", "Er läuft durch die Wand weiter."], right: 0,
       miss: [null, "Am Anfang berührt Robo noch kein Rot. Die Bedingung ist falsch – die Schleife läuft.",
         "Die 10 ist die Schrittweite pro Runde, keine Rundenzahl.",
         "An der Wand wird die Bedingung wahr. Dann hört die Schleife auf."],
       why: "Runde für Runde 10 Schritte, bis Rot berührt wird. Danach läuft der Block unter der Schleife." },
-    { q: "Welcher Block wartet, bis etwas passiert – ohne dass Robo sich bewegt?",
-      options: ["warte bis …", "wiederhole 10 mal", "gehe 10 er Schritt", "drehe dich ↻ um 15 Grad"], right: 0,
-      miss: [null, "Diese Schleife zählt Runden. Sie wartet auf nichts.",
-        "Robo bewegt sich dabei.", "Robo dreht sich dabei."],
-      why: "<em>warte bis</em> hält das Skript an, bis die Bedingung wahr ist. Erst dann geht es weiter." },
+    { q: "In der Schleife steht <em>gehe 10 er Schritt</em>, unter der Schleife <em>sage Da!</em>. Wann sagt Robo „Da!“?",
+      html: sm(["flag", ["until", ["touch", "Stern"], [["move", 10]]], ["say", "Da!", 2]]),
+      options: ["einmal, wenn er den Stern berührt", "in jeder Runde", "gleich am Anfang", "nie"], right: 0,
+      miss: [null, "Der sage-Block steht nicht in der Schleife.",
+        "Zuerst kommt die Schleife dran. Erst wenn sie fertig ist, geht es darunter weiter.", "Die Schleife hört auf, wenn Robo den Stern berührt. Dann geht es darunter weiter."],
+      why: "Unter der Schleife geht es weiter, wenn die Bedingung wahr ist: Dann sagt Robo einmal „Da!“." },
     { q: "Robo soll laufen, bis er den Stern berührt. Welche Schleife passt am besten?",
       options: ["wiederhole bis wird Stern berührt?", "wiederhole 10 mal", "wiederhole fortlaufend", "gar keine Schleife"], right: 0,
       miss: [null, "Du weißt nicht, ob genau 10 Runden passen. Vielleicht ist der Stern näher oder weiter weg.",

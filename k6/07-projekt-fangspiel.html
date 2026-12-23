@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-07-projekt-fangspiel" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 </head>
 <body>
 
@@ -85,15 +85,12 @@
 
   <section class="card" id="lern-2" data-tab="Der Plan: Sternenjagd">
     <h2><span class="step-no">1</span> Der Plan: Sternenjagd <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Tasten:</strong> Am PC steuerst du mit den <strong>Pfeiltasten</strong>. Tipp vorher einmal auf die Bühne.</p>
-    <p class="note">💡 <strong>iPad:</strong> Ohne Tastatur hältst du die <strong>Knöpfe unter der Bühne</strong> ◀ ▲ ▼ ▶. Sie wirken genau wie die Tasten.</p>
-    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
     <p>Robo fliegt durchs All und sammelt Sterne. So sehen die <strong>Spielregeln</strong> aus:</p>
     <div class="tbl-scroll"><table class="plain">
-      <tr><th>heute</th><td>1. Robo fliegt mit den Pfeilen in alle Richtungen.<br>2. Berührt Robo einen Stern, ist er gefangen. Oben links zählt die Bühne mit: <strong>★ 3</strong>.</td></tr>
+      <tr><th>heute</th><td>1. Robo fliegt mit den Pfeilen in alle Richtungen.<br>2. Berührt Robo einen Stern, hat er den Stern gefangen. Die Bühne zählt oben links mit.</td></tr>
       <tr><th>nächste Stunde</th><td>3. Berührt Robo einen Meteor: Game over.<br>4. Fliegt Robo ins grüne Ziel: gewonnen!</td></tr>
     </table></div>
-    <p><strong>Überleg:</strong> Robo soll das <strong>ganze Spiel lang</strong> auf die Tasten hören. Welchen Block brauchst du dafür außen herum?</p>
+    <p><strong>Überleg:</strong> Robo soll das <strong>ganze Spiel lang</strong> auf die Tasten hören. Dafür prüft er mit <em>falls</em>, ob eine Taste gedrückt ist. Welcher Block muss <strong>um alle diese falls herum</strong>?</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice"><span data-script='[["repeat",10,[]]]' data-small></span></button>
       <button type="button" class="choice"><span data-script='[["forever",[]]]' data-small></span></button>
@@ -104,9 +101,12 @@
 
   <section class="card" id="lern-3" data-tab="Steuerung: rechts und links">
     <h2><span class="step-no">2</span> Steuerung: rechts und links <span class="chip">6 Minuten</span></h2>
-    <p>Bau zwei Fragen in die Spielschleife: <em>Taste Pfeil nach rechts gedrückt?</em> und <em>Taste Pfeil nach links gedrückt?</em>
-      Klick dann auf ⚑ und flieg zum Stern.</p>
+    <p>Bau zwei <em>falls</em> in die Spielschleife, für jede Taste eins. Die Fragen sind: <em>Taste Pfeil nach rechts gedrückt?</em> und <em>Taste Pfeil nach links gedrückt?</em>
+      In jedes falls kommt der passende Block, der Robo bewegt. Klick dann auf ⚑ und flieg zum Stern.</p>
     <div id="b2"></div>
+    <p class="note">💡 <strong>Tasten:</strong> Am PC steuerst du mit den <strong>Pfeiltasten</strong>. Tipp vorher einmal auf die Bühne.</p>
+    <p class="note">💡 <strong>iPad:</strong> Ohne Tastatur hältst du die <strong>Knöpfe unter der Bühne</strong> ◀ ▲ ▼ ▶. Sie wirken genau wie die Tasten.</p>
+    <p class="note">💡 <strong>Testen:</strong> Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.</p>
     <p class="note">Bei <strong>▶</strong> wird x größer (+5). Bei <strong>◀</strong> wird x kleiner (−5).</p>
   </section>
 
@@ -121,18 +121,19 @@
     <h2><span class="step-no">4</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Kai hat die Steuerung mit <em>falls … sonst</em> gebaut. Klick auf ⚑: Robo saust nach links, obwohl niemand drückt.</p>
     <div id="b4"></div>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren, wenn du nichts drückst?</li>
-      <li>Was <strong>passiert</strong> wirklich? Welcher Weg läuft, wenn ▶ <strong>nicht</strong> gedrückt ist?</li>
-      <li>Wie viele <strong>Fragen</strong> braucht man für zwei Tasten?</li>
+      <li>Was <strong>passiert</strong> wirklich? Welcher Block läuft, wenn ▶ <strong>nicht</strong> gedrückt ist?</li>
+      <li>Wie viele <strong>falls</strong> braucht man für die zwei Tasten ▶ und ◀, wenn jede einzeln geprüft wird?</li>
     </ol>
-    <p>Repariere Kais Steuerung und flieg zum Stern.</p>
+    <p>Repariere Kais Steuerung: ▶ und ◀ sollen gehen, ohne Taste bleibt Robo stehen. Zieh die Blöcke, die du noch brauchst, aus dem <em>falls … sonst</em> heraus. Dann flieg zum Stern.</p>
     <div id="hints4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Sterne fangen – dein Spiel, Stand 1">
     <h2><span class="step-no">5</span> Sterne fangen – dein Spiel, Stand 1 <span class="chip">6 Minuten</span></h2>
-    <p>Jetzt ist die Steuerung fertig. Der Stern springt weg, sobald Robo ihn fängt – und die Bühne zählt mit. <strong>Fang 5 Sterne!</strong></p>
+    <p>Jetzt ist die Steuerung fertig. Der Stern springt weg, sobald Robo ihn fängt – und die Bühne zählt mit. Das macht die Bühne von selbst, dafür gibt es hier keinen Block. <strong>Fang 5 Sterne!</strong></p>
     <p><strong>Anpassen:</strong> Zu langsam? Tipp im Skript auf die Zahlen und mach Robo schneller, z. B. 8 statt 5 (und −8 statt −5).
       Probier aus, was sich gut spielt.</p>
     <div id="b5"></div>
@@ -183,13 +184,13 @@
 
     <section id="ueb-3" data-tab="★ Doppelt so viele Sterne" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Doppelt so viele Sterne</h3>
-    <p>Hier gibt es <strong>zwei</strong> Sterne. Fang 10! Die Steuerung baust du noch einmal selbst – wird es schon schneller?</p>
+    <p>Hier gibt es <strong>zwei</strong> Sterne. Fang 10! Die Steuerung baust du noch einmal selbst. Geht das Bauen schon schneller als vorhin?</p>
     <div id="bzwei"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Steuern wie ein Auto" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Steuern wie ein Auto</h3>
-    <p>Andere Idee: ◀ und ▶ <strong>drehen</strong> Robo. ▲ lässt ihn <strong>vorwärts</strong> fliegen, in die Richtung, in die er schaut. Bau diese Steuerung und fang 5 Sterne.</p>
+    <p>Andere Idee: ◀ <strong>dreht</strong> Robo linksherum ↺, ▶ dreht ihn rechtsherum ↻. ▲ lässt ihn <strong>vorwärts</strong> fliegen, in die Richtung, in die er schaut. Bau diese Steuerung und fang 5 Sterne.</p>
     <div id="bauto"></div>
     </section>
 
@@ -197,11 +198,11 @@
     <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Bau die Steuerung für die Katze: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → vier <em>falls</em> mit <em>Taste Pfeil … gedrückt?</em></li>
+      <li>Bau die Steuerung für die Katze: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → darin vier <em>falls</em> mit <em>Taste Pfeil … gedrückt?</em>. In jedes falls kommt <em>ändere x</em> oder <em>ändere y</em>, wie oben im Spiel.</li>
       <li>Hol eine zweite Figur: unten rechts <strong>Figur wählen</strong> → den Stern <strong>Star</strong>.</li>
-      <li>Der Stern bekommt ein eigenes Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → <em>falls wird Figur1 berührt?, dann</em> → <em>gehe zu Zufallsposition</em>.</li>
+      <li>Klick unten rechts auf die Figur <strong>Stern</strong>. Sie bekommt ein eigenes Skript: <em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em> → darin <em>falls wird Figur1 berührt?, dann</em> (so heißt die Katze in Scratch) → <em>gehe zu Zufallsposition</em>.</li>
     </ol>
-    <p class="note">⌨️ Am iPad ohne Tastatur: <em>falls Maustaste gedrückt?, dann</em> → <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze fliegt zu deinem Finger.<br>
+    <p class="note">⌨️ Am iPad ohne Tastatur: Statt der vier falls kommt nur dieses eine in die Schleife: <em>falls Maustaste gedrückt?, dann</em> → <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze fliegt zu deinem Finger.<br>
       💾 Speichern ohne Konto: <strong>Datei → Auf deinem Computer speichern</strong>. Nächste Stunde lädst du es mit <strong>Datei → Von deinem Computer hochladen</strong>.</p>
   </section>
   </section>
@@ -270,7 +271,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Ein falls steckt in einer Schleife mit 10 Runden. Wie oft fragt Robo?", options: ["10-mal", "1-mal", "nie"], right: 0,
+    { q: "Der Block <em>falls</em> steckt in einer Schleife mit 10 Runden. Wie oft prüft Robo die Bedingung?", options: ["10-mal", "1-mal", "nie"], right: 0,
       miss: [null, "Das falls läuft in jeder Runde mit.", "Robo fragt in jeder Runde – nur die Antwort kann „nein“ sein."],
       why: "In jeder Runde einmal: 10-mal." },
     { q: "Welche Schleife hört <strong>nie</strong> von selbst auf?",
@@ -316,7 +317,7 @@ document.addEventListener("DOMContentLoaded", () => {
     script: S0([["ifelse", ["keypressed", "rechts"], [["changex", 5]], [["changex", -5]]]]),
     palette: [["if"], ["keypressed", "links"]],
     check(tr) {
-      const imSonst = allOps(tr.script, "ifelse").some((n) => n.body2.length);
+      const imSonst = allOps(tr.script, "ifelse").some((n) => n.body2.some((x) => x.op !== "if"));
       if (!imSonst && fertig(tr.script, ["links"]) && tr.beruehrt("Stern")) return true;
       if (imSonst && tr.beruehrt("Stern")) return "Du bist am Stern – aber lass mal ▶ los: Robo saust nach links. Der sonst-Weg läuft immer, wenn ▶ <strong>nicht</strong> gedrückt ist.";
       if (imSonst && tr.tasten === 0 && tr.x < -240) return "Robo fliegt nach links, obwohl du nichts drückst. Schau: Was steht bei <em>sonst</em>? Wann läuft dieser Weg?";
@@ -374,7 +375,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: [sm([["changex", 5]]), sm([["changex", -5]]), sm([["changey", 5]])], right: 0,
       miss: [null, "Minus bei x heißt: nach links.", "y ist oben und unten. Links und rechts ist x."],
       why: "Rechts heißt: x wird größer. Also <em>ändere x um 5</em>." },
-    { q: "Du hältst ▶ und ▲ <strong>gleichzeitig</strong> gedrückt. Robo fliegt schräg nach rechts oben. Warum?",
+    { q: "Du hältst ▶ und ▲ <strong>gleichzeitig</strong> gedrückt. Robo fliegt schräg nach rechts oben. In der Schleife steht für jede Taste ein eigenes falls. Warum fliegt er schräg?",
       options: ["Beide falls sind wahr – beide Blöcke laufen in jeder Runde.", "Scratch hat einen eigenen Block für schräg.", "Nur das erste falls läuft.", "Robo sucht sich die Richtung selbst aus."], right: 0,
       miss: [null, "Einen Schräg-Block gibt es nicht. Es passiert etwas mit den beiden falls.",
         "Robo prüft jedes falls. Keines wird übersprungen, nur weil ein anderes wahr war.",
@@ -385,10 +386,10 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Das falls steckt in der Schleife. Robo fragt immer wieder – und die Taste ist immer noch gedrückt.",
         "Plus bei x heißt: nach rechts.", "Die Taste ist gedrückt. Die Bedingung ist wahr."],
       why: "In jeder Runde ist die Taste noch gedrückt: Robo rückt immer wieder 5 nach rechts." },
-    { q: "Kai drückt ▲, aber Robo fliegt nach <strong>unten</strong>. Was ist falsch?",
+    { q: "Mit ▲ soll Robo nach oben fliegen. Er fliegt aber nach <strong>unten</strong>. Was muss man ändern?",
       html: sm(["flag", ["forever", [["if", ["keypressed", "oben"], [["changey", -5]]]]]]),
-      options: ["Im falls steht −5 statt 5.", "Im falls steht die falsche Taste.", "Die Schleife fehlt.", "Es müsste x statt y sein."], right: 0,
-      miss: [null, "Die Taste stimmt: Pfeil nach oben. Schau auf die Zahl.",
+      options: ["die Zahl: 5 statt −5", "die Taste: Pfeil nach unten", "die Schleife: Sie fehlt.", "den Buchstaben: x statt y"], right: 0,
+      miss: [null, "Dann würde ▲ gar nichts mehr tun. Die Taste stimmt.",
         "Die Schleife ist da: <em>wiederhole fortlaufend</em>.",
         "Hoch und runter ist y – das stimmt schon. Schau auf die Zahl."],
       why: "Nach oben heißt: y wird größer. Mit −5 wird y kleiner – Robo fliegt nach unten." },

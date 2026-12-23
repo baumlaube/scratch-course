@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c161e6549">
+<link rel="stylesheet" href="../assets/buehne.css?v=dbd52facdb">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-06-alles-zusammen" data-langs="de"></script>
-<script src="../assets/kurs.js?v=bea2425722"></script>
+<script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/buehne.js?v=184246657c"></script>
 <script src="../assets/bausteine.js?v=7ef14dff02"></script>
 </head>
 <body>
@@ -87,7 +87,7 @@
 
   <section class="card" id="lern-2" data-tab="Was steckt worin?">
     <h2><span class="step-no">1</span> Überleg: Was steckt worin? <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Innen:</strong> Ein Block mit Lücke (Schleife, falls) nimmt andere Blöcke <strong>in sich</strong> auf. Zieh sie in die Lücke, bis die Markierung eingerückt ist.</p>
+    <p class="note">💡 <strong>Innen:</strong> Ein Block mit Lücke (Schleife, falls) nimmt andere Blöcke <strong>in sich</strong> auf. Die Blöcke darin sind ein Stück nach rechts gerückt.</p>
     <div class="script-row">
       <figure><div data-script='[["repeat",5,[["move",20],["if",["touch","rand"],[["right",180]]]]]]' data-small></div><figcaption>A: falls <strong>in</strong> der Schleife</figcaption></figure>
       <div style="flex:1;min-width:220px">
@@ -139,7 +139,7 @@
 
   <section class="card" id="lern-5" data-tab="Struktogramm und Skript: Was gehört zusammen?">
     <h2><span class="step-no">4</span> Struktogramm und Skript: Was gehört zusammen? <span class="chip">6 Minuten</span></h2>
-    <p>Im Struktogramm siehst du die Schachtelung genau: Was <strong>innen</strong> steht, ist eingerückt oder steht in einer Spalte.</p>
+    <p>Im Struktogramm siehst du die Schachtelung genau: Was <strong>innen</strong> steht, ist eingerückt oder steht in einer Spalte. Links ist der Weg bei <em>wahr</em>, rechts bei <em>falsch</em>. Steht in einer Spalte nur ein Strich, passiert dort nichts. Zieh zu jedem Struktogramm das passende Skript.</p>
     <div id="zuordnen"></div>
   </section>
 
@@ -147,6 +147,7 @@
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
     <p>Ben will Robo mit ◀ und ▶ steuern. Klick auf ⚑ Start und drück die Pfeiltasten (oder die Knöpfe): Robo rührt sich nicht.</p>
     <div id="b5"></div>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich? Wann fragt Robo nach der Taste?</li>
@@ -174,7 +175,7 @@
 
     <section id="ueb-1" data-tab="Plus · Drei Schachteln" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Drei Schachteln <span class="chip">für Schnelle</span></h3>
-    <p>Robo läuft über die Bühne. Auf <strong>jedem</strong> Trampolin hüpft er zweimal. Dafür brauchst du drei Schachteln: Schleife – falls – Schleife.</p>
+    <p>Robo läuft über die Bühne. Auf <strong>jedem</strong> Trampolin hüpft er zweimal. Drei Schachteln stecken ineinander: Schleife – falls – Schleife. Die äußere Schleife steht schon da.</p>
     <div id="bplus"></div>
   </section>
 
@@ -186,7 +187,7 @@
 
     <section id="ueb-4" data-tab="★ Der Pfützen-Melder" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Der Pfützen-Melder</h3>
-    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. Bei jedem Schritt meldet er: „Platsch!“ im Wasser, sonst „Trocken.“
+    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. In jeder Runde geht er zuerst 50 Schritte. Dann meldet er: „Platsch!“ im Wasser, sonst „Trocken.“
       Du brauchst: Schleife außen, falls … sonst innen. Diesmal ohne Hilfe.</p>
     <div id="bexp"></div>
     </section>
@@ -194,13 +195,13 @@
     <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
     <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
-    <p>Bau die Steuerung aus dem Fehlerdetektiv nach. Die brauchst du im Fangspiel.</p>
+    <p>Bau eine Steuerung mit allen vier Pfeilen. Die brauchst du im Fangspiel.</p>
     <ol class="howto">
       <li><em>Wenn ⚑ angeklickt wird</em> → <em>wiederhole fortlaufend</em>.</li>
       <li>Darin vier <em>falls … , dann</em>. In die Sechsecke: <em>Taste Pfeil nach rechts gedrückt?</em> usw. (bei <strong>Fühlen</strong>).</li>
-      <li>In die falls: <em>ändere x um 5</em>, <em>ändere x um −5</em>, <em>ändere y um 5</em>, <em>ändere y um −5</em>. Klick auf ⚑ und steuere.</li>
+      <li>In die falls: rechts <em>ändere x um 5</em>, links <em>ändere x um −5</em>, oben <em>ändere y um 5</em>, unten <em>ändere y um −5</em>. Klick auf ⚑ und steuere.</li>
     </ol>
-    <p class="note">⌨️ Am iPad ohne Tastatur gibt es keine Pfeiltasten. Dann so: <em>falls Maustaste gedrückt?, dann</em> → darin <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze läuft zu deinem Finger.</p>
+    <p class="note">⌨️ Am iPad ohne Tastatur gibt es keine Pfeiltasten. Dann nimm statt der vier falls nur dieses eine in <em>wiederhole fortlaufend</em>: <em>falls Maustaste gedrückt?, dann</em> → darin <em>drehe dich zu Mauszeiger</em> und <em>gehe 5 er Schritt</em>. Die Katze läuft zu deinem Finger.</p>
   </section>
   </section>
 
@@ -365,7 +366,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Robo steht <strong>nicht</strong> auf Grün. Wie oft dreht er sich?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
+    { q: "Robo steht <strong>nicht</strong> auf Grün. Wie oft läuft <em>drehe dich</em>?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
       options: ["0-mal", "4-mal", "1-mal"], right: 0,
       miss: [null, "Die Schleife steckt im falls. Die Bedingung ist falsch – also wird die ganze Schleife übersprungen.",
         "Auch eine Runde läuft nicht. Alles im falls wird übersprungen."],
@@ -390,7 +391,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Untereinander hieße: eins nach dem anderen. Hier steckt ein Block im C des anderen.",
         "Schau genau: Ein Block sitzt im C eines anderen."],
       why: "Außen: <em>wiederhole fortlaufend</em>. Darin: das falls. Darin: <em>ändere x um 5</em>." },
-    { q: "Robo steht <strong>auf</strong> Grün. Wie oft dreht er sich?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
+    { q: "Robo steht <strong>auf</strong> Grün. Wie oft läuft <em>drehe dich</em>?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
       options: ["0-mal", "1-mal", "4-mal", "90-mal"], right: 2,
       miss: ["Robo steht auf Grün. Die Bedingung ist also wahr.", "Im falls steckt eine Schleife. Sie läuft mehr als eine Runde.", null,
         "90 ist der Winkel, nicht die Zahl der Drehungen."],
