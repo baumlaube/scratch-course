@@ -97,24 +97,24 @@
   <section class="card" id="lern-4" data-tab="Rosette">
     <h2><span class="step-no">3</span> Die Rosette</h2>
     <p>Eine Rosette: Robo malt ein Quadrat, dreht sich ein Stück und malt das nächste. Die Quadrate sollen <strong>gleichmäßig einmal rundherum</strong> verteilt sein.</p>
-    <p><strong>Überleg zuerst:</strong> Wie viele Quadrate willst du – und um wie viel Grad muss Robo sich dann jedes Mal drehen? Trag beide Zahlen ein.</p>
+    <p><strong>Überleg zuerst:</strong> Wie viele Quadrate willst du – und um wie viel Grad muss Robo sich dann jedes Mal drehen? Trag beide Zahlen ein. Es gibt mehrere richtige Paare.</p>
     <div id="b3"></div>
   </section>
 
   <section class="card" id="lern-5" data-tab="Detektiv">
     <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die graue Rosette</h2>
-    <p>Mia wollte eine bunte Rosette. Herausgekommen ist eine einfarbige. Starte und finde den Fehler.</p>
+    <p>Mia wollte eine bunte Rosette. Herausgekommen ist eine einfarbige. Starte, finde den Fehler und repariere ihn.</p>
     <div id="b4"></div>
     <ol class="howto">
       <li>Wie oft ändert sich die Farbe, während Robo malt?</li>
-      <li>Wo steht <em>ändere Stift Farbe</em> – in der Schleife oder danach? Zieh den Block an die richtige Stelle.</li>
+      <li>Wo steht <em>ändere Stift Farbe</em> – in der großen Schleife (12-mal) oder danach? Zieh den Block so, dass jedes Quadrat eine neue Farbe bekommt.</li>
     </ol>
     <div id="hints4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Rückblick">
     <h2><span class="step-no">5</span> Rückblick</h2>
-    <p><strong>Rückblick:</strong> Bei welcher Rosette aus dem Schritt „Die Rosette“ waren die Quadrate gleichmäßig rundherum verteilt?</p>
+    <p><strong>Rückblick:</strong> Wann sind die Quadrate einer Rosette gleichmäßig einmal rundherum verteilt?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Wenn Anzahl × Drehwinkel = 360 Grad ergibt.</button>
       <button type="button" class="choice">Wenn der Drehwinkel 90 Grad ist.</button>
@@ -153,13 +153,13 @@
 
     <section id="ueb-2" data-tab="Plus · Dicker werden" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Dicker werden</h3>
-    <p>Nicht nur die Farbe kann sich ändern. Lass die Rosette von innen nach außen <strong>dicker</strong> werden: Mit jedem Quadrat soll der Stift um 1 dicker sein.</p>
+    <p>Nicht nur die Farbe kann sich ändern. Lass die Linien der Rosette Quadrat für Quadrat <strong>dicker</strong> werden: Mit jedem Quadrat soll der Stift um 1 dicker sein.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Eigene Rosette" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Deine eigene Rosette</h3>
-    <p>Statt Quadraten: Dreiecke (3 × 120°), Sechsecke (6 × 60°) oder ein Stern (5 × 144°). Probier verschiedene Formen, Anzahlen und Farbschritte aus. Ab 6 Farben und 60 Linien gilt es als Kunstwerk.</p>
+    <p>Statt Quadraten: Dreiecke (3-mal gehen und um 120 Grad drehen), Sechsecke (6-mal, 60 Grad) oder ein Stern (5-mal, 144 Grad). Die Zahlen in den Blöcken kannst du ändern. Ab 6 Farben und 60 Linien gilt es als Kunstwerk. Jedes <em>gehe</em> malt eine Linie: 12 Sterne sind 60 Linien.</p>
     <div id="bfrei"></div>
     </section>
   </section>
@@ -262,7 +262,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 5 · Rückblick */
   pick($("r1"), { right: 0, fb: $("fbr1"),
     miss: [null, "90 Grad passt nur bei 4 Quadraten.", "9 × 40 = 360 geht auch – mit einer ungeraden Anzahl."],
-    why: "Der Vollwinkel hat 360 Grad. Die Anzahl muss also ein Teiler von 360 sein, damit der Winkel glatt aufgeht." });
+    why: "Einmal ganz herum sind 360 Grad. Den Drehwinkel bekommst du so: 360 geteilt durch die Anzahl." });
   pick($("r2"), { right: 0, fb: $("fbr2"),
     miss: [null, "Am Ende wirkt die Farbe erst, wenn alles gemalt ist.", "Das kann sie – du hast es im Schritt „Jede Seite eine neue Farbe“ gesehen."],
     why: "Ein Block nach der Schleife läuft einmal, ein Block in der Schleife in jeder Runde." });
@@ -285,14 +285,14 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Eine Rosette aus 5 Quadraten. Wie oft läuft die äußere Schleife?", options: ["5-mal", "4-mal", "20-mal", "72-mal"], right: 0,
       miss: [null, "4 ist die innere Schleife – die Ecken eines Quadrats.", "20 ist die Zahl aller Seiten zusammen.", "72 ist der Winkel, nicht die Anzahl."],
       why: "Die äußere Schleife malt in jeder Runde ein Quadrat: 5 Quadrate, 5 Runden." },
-    { q: "Was macht <em>setze Stiftdicke auf 5</em>?", options: ["Die Linien werden dicker.", "Die Linien werden länger.", "Die Farbe ändert sich.", "Robo malt 5 Linien."], right: 0,
+    { q: "Was macht <em>setze Stiftdicke auf 5</em>?", options: ["Robo malt danach mit einem 5 breiten Strich.", "Robo malt danach 5 lange Linien.", "Die Farbe ändert sich.", "Robo malt sofort 5 Linien."], right: 0,
       miss: [null, "Die Länge steht im gehe-Block.", "Die Farbe hat einen eigenen Block.", "Der Block malt selbst gar nichts."],
       why: "Die Stiftdicke bestimmt, wie breit die Linie ist." },
-    { q: "Eine Rosette aus 8 Quadraten, aber Robo dreht nur 40 Grad. Was passiert?",
+    { q: "Eine Rosette aus 8 Quadraten, aber Robo dreht sich nach jedem Quadrat nur um 40 Grad. Was passiert?",
       options: ["Die Rosette schließt sich nicht – es bleibt eine Lücke.", "Die Rosette wird genau rund.", "Die Quadrate liegen doppelt übereinander.", "Robo malt nur ein Quadrat."], right: 0,
       miss: [null, "Rechne nach: 8 × 40. Ist das eine ganze Runde?", "Doppelt läge es bei zu viel Drehung.", "Die Schleife läuft 8 Runden."],
       why: "8 × 40 = 320 Grad – es fehlen 40 Grad bis zur ganzen Runde." },
-    { q: "Robo soll jede Seite in einer anderen Farbe malen. Wohin gehört der Farbblock?",
+    { q: "Robo malt ein Quadrat mit <em>wiederhole 4 mal</em>. Jede Seite soll eine andere Farbe haben. Wohin gehört <em>ändere Stift Farbe um 25</em>?",
       options: ["in die Schleife", "vor die Schleife", "hinter die Schleife", "gar nicht – das geht nicht"], right: 0,
       miss: [null, "Davor ändert er die Farbe nur einmal.", "Dahinter ist das Bild schon fertig.", "Doch – mit einer Farbänderung in jeder Runde."],
       why: "In der Schleife ändert sich die Farbe in jeder Runde – jede Seite bekommt eine neue." },

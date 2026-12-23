@@ -109,11 +109,11 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Robo redet mit sich selbst</h2>
-    <p>Pixis Skript ist dasselbe wie im Schritt „Ein Dialog ohne Stoppuhr“. Starte und beobachte, wer was sagt.</p>
+    <p>Pixis Skript ist dasselbe wie im Schritt „Ein Dialog ohne Stoppuhr“. Trotzdem antwortet Pixi nicht. Starte, beobachte, wer was sagt, und repariere Robos Skript.</p>
     <div id="b5"></div>
     <ol class="howto">
-      <li>Wer sagt „Mir auch!“ – und auf wen hat er geantwortet?</li>
-      <li>Welche Nachricht schickt Robo? Auf welche Nachricht wartet Pixi? Repariere das Skript.</li>
+      <li>Robo sagt „Mir auch!“. Hat Pixi davor überhaupt etwas gesagt?</li>
+      <li>Welche Nachricht schickt Robo? Auf welche Nachricht wartet Pixi (siehe Schritt „Ein Dialog ohne Stoppuhr“)? Ändere die Nachricht bei Robo.</li>
     </ol>
     <div id="hints5"></div>
   </section>
@@ -149,13 +149,13 @@
 
     <section id="ueb-1" data-tab="⚑ In Scratch" data-stufe="echt">
     <h3>⚑ Deine Szene mit Nachrichten</h3>
-    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a> Deine Szene aus Teil 1: <em>Datei → Von deinem Computer hochladen</em>.</p>
+    <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a> Deine Szene aus Teil 1: <em>Datei → Von deinem Computer hochladen</em>. (Keine gespeichert? Dann bau schnell zwei Figuren, die sich begrüßen.)</p>
     <ol class="howto">
       <li>Die Blöcke findest du unter <em>Ereignisse</em> (gelb).</li>
       <li>Eine neue Nachricht: im Block <em>sende … an alle</em> auf ▾ tippen → <em>Neue Nachricht</em> → Name eintippen, z. B. „Pixi dran“.</li>
-      <li>Ersetze in deiner Szene alle <em>warte</em>-Blöcke, die nur auf die andere Figur warten, durch Nachrichten.</li>
-      <li>Test: Mach einen Satz doppelt so lang. Läuft der Dialog trotzdem richtig?</li>
-      <li>Zweites Bühnenbild: unten rechts die Bühne antippen, dann oben <em>Bühnenbilder</em>. Wechsle die Szene mit <em>wechsle zu Bühnenbild</em> – und stell am Anfang das erste Bühnenbild ein.</li>
+      <li>Ersetze in deiner Szene alle <em>warte</em>-Blöcke, die nur auf die andere Figur warten, durch Nachrichten: Wer fertig geredet hat, <em>sendet</em>. Wer antworten soll, bekommt ein Skript mit <em>Wenn ich … empfange</em>.</li>
+      <li>Test: Verdopple bei einem Satz die Sekunden. Läuft der Dialog trotzdem richtig?</li>
+      <li>Zweites Bühnenbild: unten rechts auf <em>Bühnenbild wählen</em>. Wechsle die Szene mit <em>wechsle zu Bühnenbild</em> – und stell am Anfang das erste Bühnenbild ein.</li>
     </ol>
   </section>
 
@@ -297,7 +297,7 @@ document.addEventListener("DOMContentLoaded", () => {
   $("s6b").innerHTML = sm([["receive", "Pixi dran"], ["say", "Schön, dich zu sehen!", 2]]);
   pick($("r2"), { right: 1, fb: $("fbr2"),
     miss: ["Ohne „und warte“ wäre das so. Mit „und warte“ hält Robo an.", null, "Mit „und warte“ braucht er kein zweites Skript – er wartet ja."],
-    why: "„… und warte“ hält Robos Skript an, bis Pixis Empfänger-Skript zu Ende ist. Probier es im Plus aus." });
+    why: "„… und warte“ hält Robos Skript an, bis Pixis Empfänger-Skript zu Ende ist. Probier es in der Plus-Aufgabe „Ein Skript statt zwei“ aus." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
@@ -307,7 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Robo schickt „Szene 2“. Drei Figuren haben ein Skript <em>Wenn ich Szene 2 empfange</em>. Was passiert?", options: ["Alle drei Skripte starten.", "Nur das erste startet.", "Nur bei der Figur, die am nächsten steht."], right: 0,
       miss: [null, "Schau auf den Block: <em>sende … an alle</em>.", "Der Abstand spielt keine Rolle."],
       why: "Eine Nachricht geht an alle. So kann ein Signal eine ganze Szene starten." },
-    { q: "Ein Satz im Film wird länger. Was musst du mit Nachrichten noch ändern?", options: ["nichts", "alle warte-Zeiten der anderen Figuren", "die Namen der Nachrichten"], right: 0,
+    { q: "In einem Film wechseln sich die Figuren mit Nachrichten ab. Ein Satz wird länger. Was musst du sonst noch ändern?", options: ["nichts", "alle warte-Zeiten der anderen Figuren", "die Namen der Nachrichten"], right: 0,
       miss: [null, "Genau das spart man sich mit Nachrichten.", "Die Namen bleiben gleich."],
       why: "Die nächste Figur startet, wenn die Nachricht kommt – nicht nach einer festen Zeit." },
     { q: "Welcher Block schickt eine Nachricht und wartet, bis alle Empfänger fertig sind?",
@@ -326,7 +326,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Wenn das Bühnenbild zu … wechselt", "Wenn ⚑ angeklickt wird", "Wenn diese Figur angeklickt wird", "Wenn Taste Leertaste gedrückt wird"], right: 0,
       miss: [null, "Der startet nur einmal beim Start des Films.", "Der wartet auf einen Klick.", "Der wartet auf eine Taste."],
       why: "Dieser Startblock wartet auf ein bestimmtes Bühnenbild – ideal für den Beginn einer Szene." },
-    { q: "Warum sind Nachrichten besser als lange warte-Zeiten?",
+    { q: "Warum sind Nachrichten in einem Dialog besser als <em>warte … Sekunden</em>?",
       options: ["Der Ablauf stimmt auch, wenn sich ein Satz ändert.", "Nachrichten sind lauter.", "Mit Nachrichten läuft der Film schneller.", "Warte-Blöcke gibt es nicht mehr."], right: 0,
       miss: [null, "Nachrichten machen keinen Ton.", "Das Tempo ist dasselbe.", "Die gibt es noch – sie sind nur unpraktisch für Dialoge."],
       why: "Mit warte müsste man alle Zeiten neu rechnen. Mit Nachrichten startet die nächste Figur genau dann, wenn sie dran ist." },

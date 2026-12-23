@@ -122,7 +122,7 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Der schiefe Ton</h2>
-    <p>Tim hat das Ende des Lieds gebaut: „Köpfchen in das Wasser, Schwänzchen in die Höh“. Irgendwas klingt schief. Starte und finde den Fehler.</p>
+    <p>Tim hat das Ende des Lieds gebaut: „Köpfchen in das Wasser, Schwänzchen in die Höh“. Irgendwas klingt schief. Starte, finde den Fehler und repariere ihn.</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Welcher Balken liegt nicht in seinem grauen Kästchen?</li>
@@ -133,7 +133,7 @@
 
   <section class="card" id="lern-7" data-tab="Rückblick">
     <h2><span class="step-no">6</span> Rückblick</h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Schneller bitte!“ hat <em>setze Tempo auf 120</em> nur gewirkt, wenn der Block oben stand. Warum?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Schneller bitte!“ sollte <strong>die ganze</strong> Melodie schneller werden. Warum muss <em>setze Tempo auf 120</em> dafür über allen Tönen stehen?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Die Blöcke laufen von oben nach unten. Ein Block wirkt erst auf das, was nach ihm kommt.</button>
       <button type="button" class="choice">Einstellungen wirken immer auf das ganze Skript, egal wo sie stehen.</button>
@@ -165,14 +165,14 @@
     <ol class="howto">
       <li>Die Musik-Blöcke holst du unten links: <em>Erweiterung hinzufügen</em> → <em>Musik</em>.</li>
       <li>Tipp auf die Zahl in <em>spiele Ton 60</em>: Es öffnet sich eine kleine Klaviatur. Dort heißt das H auf Englisch <strong>B</strong>.</li>
-      <li>Bau „Alle meine Entchen“ bis „schwimmen auf dem See“. Oben drüber: <em>setze Tempo auf 120</em>.</li>
+      <li>Bau „Alle meine Entchen, schwimmen auf dem See“: C D E F mit je 1 Schlag, G G mit je 2, A A A A mit je 1, G mit 4 Schlägen. Oben drüber: <em>Wenn ⚑ angeklickt wird</em> und <em>setze Tempo auf 120</em>.</li>
       <li>Probier <em>setze Instrument auf …</em> aus. Welches klingt am schönsten?</li>
     </ol>
   </section>
 
     <section id="ueb-2" data-tab="Plus · Das ganze Lied" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Das ganze Lied</h3>
-    <p>Die ersten beiden Zeilen stehen schon da. Bau den Rest: <strong>A A A A G</strong> (G mit 4 Schlägen), <strong>F F F F E E</strong> (E mit 2 Schlägen), <strong>D D D D C</strong> (C mit 4 Schlägen).</p>
+    <p>Die ersten beiden Zeilen stehen schon da. Bau den Rest: noch einmal <strong>A A A A G</strong> (die Zeile kommt im Lied zweimal, G mit 4 Schlägen), <strong>F F F F E E</strong> (E mit 2 Schlägen), <strong>D D D D C</strong> (C mit 4 Schlägen).</p>
     <div id="bplus"></div>
   </section>
 
@@ -329,7 +329,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Was heißt <em>spiele Ton 60 für 0.5 Schläge</em>?", options: ["ein C, halb so lang wie ein Schlag", "ein C, 5 Schläge lang", "60 Töne nacheinander", "eine Pause"], right: 0,
       miss: [null, "0.5 ist weniger als 1.", "60 ist die Tonhöhe, nicht die Anzahl.", "Eine Pause hat einen eigenen Block."],
       why: "Die erste Zahl ist die Tonhöhe (60 = C), die zweite die Länge (0.5 = halber Schlag)." },
-    { q: "Welche Zahl hat das C eine Oktave über 72?", options: ["84", "73", "144", "80"], right: 0,
+    { q: "Von einem C zum nächsten C sind es immer 12 Tasten (eine Oktave). Ein C hat die Zahl 72. Welche Zahl hat das nächsthöhere C?", options: ["84", "73", "144", "80"], right: 0,
       miss: [null, "73 ist nur eine Taste höher.", "Nicht verdoppeln: Eine Oktave sind 12 Tasten.", "Eine Oktave sind 12 Tasten, nicht 8."],
       why: "72 + 12 = 84." },
     { q: "Ein Ton klingt schief: Da steht 61 statt 62. Was ist 61?", options: ["eine schwarze Taste zwischen C und D", "ein D", "ein C", "ein Schlagzeug"], right: 0,

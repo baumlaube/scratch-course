@@ -80,14 +80,14 @@
     </div>
     <p class="fb" id="fb1"></p>
     <div id="teil1" hidden>
-      <p>Lass Robo in <strong>2 Sekunden</strong> von links bis <strong>x: -60</strong> gleiten. Starte den Film danach <strong>zweimal</strong>.</p>
+      <p>Lass Robo in <strong>2 Sekunden</strong> von links bis <strong>x: -60</strong> gleiten. Starte den Film danach <strong>zweimal</strong>: Auch beim zweiten Mal soll Robo wieder links beginnen.</p>
       <div id="b1"></div>
     </div>
   </section>
 
   <section class="card" id="lern-2" data-tab="Dialog">
     <h2><span class="step-no">2</span> Wer redet wann?</h2>
-    <p>Pixi begrüßt Robo. Pixis Skript ist fertig:</p>
+    <p>Auf der Bühne stehen jetzt zwei Figuren: links Robo, rechts Pixi. Pixi begrüßt Robo. Pixis Skript ist fertig:</p>
     <div id="p2"></div>
     <p><strong>Überleg zuerst:</strong> Pixi redet 2 Sekunden. Wie lange muss Robo warten, bevor er antwortet? Trag die Zahl ein und starte.</p>
     <div id="b2"></div>
@@ -97,10 +97,10 @@
     <h2><span class="step-no">3</span> Fehlerdetektiv 🔍: Alle reden durcheinander</h2>
     <p>Lena hat eine längere Szene geplant. Robo grüßt, geht zu Pixi und fragt, wie es ihr geht. Pixis Skript:</p>
     <div id="p3"></div>
-    <p>Starte den Film und hör genau hin. Dann repariere Robos Skript.</p>
+    <p>Starte den Film und schau genau hin: Zwei reden gleichzeitig. Beantworte die Fragen unter der Bühne und repariere dann <strong>Robos</strong> Skript.</p>
     <div id="b3"></div>
     <ol class="howto">
-      <li>Wer redet wann? Schreib die Sekunden auf: Robo 0–2, …</li>
+      <li>Wer redet im kaputten Film wann? Schreib die Sekunden auf: Robo 0–2, …</li>
       <li>Wie lange braucht Robo für das Gleiten? Wann fängt er danach an zu reden?</li>
     </ol>
     <div id="hints3"></div>
@@ -124,7 +124,7 @@
       <tr><td>5–7</td><td>„Wie geht's dir?“</td><td><em>wartet</em></td></tr>
       <tr><td>7–9</td><td><em>wartet</em></td><td>„Gut, danke!“</td></tr>
     </table></div>
-    <p>Jede Zeile hängt an der vorigen. Wird ein Satz länger, verrutscht alles danach – in jedem Skript, das wartet.</p>
+    <p>Jede Zeile hängt an der vorigen. Wird ein Satz länger, musst du alle Wartezeiten danach selbst anpassen – in beiden Skripten.</p>
   </section>
 
   <section class="card" id="lern-5" data-tab="Kurz-Check" data-richtig>
@@ -144,8 +144,8 @@
       <li>Unten rechts: <em>Bühnenbild wählen</em> – such dir einen Ort aus.</li>
       <li>Unten im Figurenbereich: <em>Figur wählen</em> – nimm zwei Figuren, die sich unterhalten sollen. (Die Katze darfst du löschen: Rechtsklick → <em>löschen</em>.)</li>
       <li>Jede Figur hat <strong>eigene Skripte</strong>. Tipp unten zuerst auf eine Figur, dann baust du ihr Skript. Dann die andere Figur.</li>
-      <li>Jede Figur beginnt mit <em>gehe zu x: … y: …</em> – so steht sie bei jedem Start am richtigen Platz.</li>
-      <li>Plane den Dialog mit einer Zeitleiste wie im Schritt „Rückblick und Zeitleiste“: mindestens 4 Sätze, niemand redet dazwischen.</li>
+      <li>Plane zuerst den Dialog mit einer Zeitleiste wie im Schritt „Rückblick und Zeitleiste“: zusammen mindestens 4 Sätze, niemand redet dazwischen.</li>
+      <li>Bau dann die Skripte. Jedes beginnt mit <em>Wenn ⚑ angeklickt wird</em> und <em>gehe zu x: … y: …</em> – so steht die Figur bei jedem Start am richtigen Platz.</li>
       <li>Speichern: <em>Datei → Auf deinem Computer speichern</em>. Du brauchst die Szene in Teil 2 wieder.</li>
     </ol>
   </section>
@@ -247,7 +247,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 3 · Detektiv */
   const PIXI3 = [["flag", ["wait", 2], ["say", "Hallo Robo!", 2], ["wait", 3], ["say", "Gut, danke!", 2]]];
   pixiZeigen($("p3"), PIXI3);
-  B.create($("b3"), film(PIXI3, { detektiv: "Hör genau hin: Wer redet wann? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
+  B.create($("b3"), film(PIXI3, { detektiv: "Schau genau hin: Wer redet wann? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
     script: ["!flag", ["!goto", -120, -90], ["say", "Hallo Pixi!", 2], ["glide", 1, 40, -90], ["say", "Wie geht's dir?", 2]],
     palette: [["wait", 2], ["wait", 1]],
     check(tr) {
@@ -275,11 +275,11 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Robo sagt „Hi!“ 3 Sekunden lang. Pixi soll danach antworten. Wie lange muss Pixi vorher warten?", options: ["3 Sekunden", "1 Sekunde", "gar nicht"], right: 0,
       miss: [null, "Dann redet Pixi nach 1 Sekunde dazwischen.", "Beide starten mit ⚑ gleichzeitig – dann reden beide sofort."],
       why: "Wer antwortet, wartet so lange, wie der andere redet." },
-    { q: "Beim zweiten Start steht Robo schon am Ziel und bewegt sich nicht mehr. Was fehlt?", options: ["gehe zu x: … y: … am Anfang", "ein zweites gleite", "eine längere Zeit im gleite"], right: 0,
+    { q: "Robo gleitet von links nach rechts. Beim zweiten Start steht er schon rechts am Ziel und bewegt sich nicht mehr. Was fehlt im Skript?", options: ["gehe zu x: … y: … am Anfang", "ein zweites gleite", "eine längere Zeit im gleite"], right: 0,
       miss: [null, "Das Problem ist der Startplatz, nicht das Ziel.", "Robo gleitet vom Ziel zum Ziel – egal wie lange."],
       why: "Figuren bleiben stehen, wo sie sind. Jeder Film beginnt mit der Startposition." },
     { q: "Robo soll zu x: 100 gleiten und <strong>dann</strong> „Da bin ich!“ sagen. Welche Reihenfolge stimmt?",
-      options: ["gleite … · sage Da bin ich!", "sage Da bin ich! · gleite …", "Beides in zwei Skripten mit ⚑", "Die Reihenfolge ist egal."], right: 0,
+      options: ["gleite … · sage Da bin ich!", "sage Da bin ich! · gleite …", "zwei Skripte mit ⚑: eins gleitet, eins redet", "Die Reihenfolge ist egal."], right: 0,
       miss: [null, "Dann redet Robo, bevor er ankommt.", "Dann laufen beide gleichzeitig – Robo redet unterwegs.", "Scratch macht die Blöcke der Reihe nach. Es kommt darauf an."],
       why: "Erst gleiten, dann reden: Die Blöcke laufen von oben nach unten." },
     { q: "Robo und Pixi haben je ein Skript mit ⚑. Wie laufen sie?",

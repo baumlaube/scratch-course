@@ -70,10 +70,10 @@
   <section class="card" id="lern-1" data-tab="Was wächst?">
     <h2><span class="step-no">1</span> Was wächst?</h2>
     <p>Starte und schau Robo beim Malen zu.</p>
-    <p><strong>Überleg:</strong> Was ist bei jeder Runde anders als bei einem Quadrat?</p>
+    <p><strong>Überleg:</strong> Das Bild ist fast ein Quadrat – aber nicht ganz. Was macht Robo in jeder Runde anders als beim Quadrat?</p>
     <div id="b1"></div>
     <div class="choices" id="pred1">
-      <button type="button" class="choice">Robo dreht sich jedes Mal weiter.</button>
+      <button type="button" class="choice">Robo dreht sich jedes Mal um einen größeren Winkel.</button>
       <button type="button" class="choice">Jede Linie ist ein Stück länger als die vorige.</button>
       <button type="button" class="choice">Die Farbe wechselt.</button>
     </div>
@@ -85,7 +85,7 @@
 
   <section class="card" id="lern-2" data-tab="Spirale bauen">
     <h2><span class="step-no">2</span> Die Spirale bauen</h2>
-    <p>Bau die Spirale: Länge beginnt bei 5. In jeder Runde geht Robo so weit, wie die Länge sagt, dreht sich um 90 Grad, und die Länge wächst um 5.</p>
+    <p>Bau die Spirale: Länge beginnt bei 5. In jeder Runde geht Robo <strong>zuerst</strong> so weit, wie die Länge sagt. Dann dreht er sich um 90 Grad. <strong>Danach</strong> wächst die Länge um 5.</p>
     <div id="b2"></div>
   </section>
 
@@ -97,18 +97,18 @@
 
   <section class="card" id="lern-4" data-tab="Detektiv">
     <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die Spirale, die keine ist</h2>
-    <p>Jonas hat dieselben Blöcke benutzt wie du. Starte und schau auf die Anzeige von Länge.</p>
+    <p>Jonas hat dieselben Blöcke benutzt wie du, aber seine Spirale wächst nicht. Starte, finde den Fehler und repariere ihn. Schau dabei auf die Anzeige von Länge.</p>
     <div id="b4"></div>
     <ol class="howto">
       <li>Welchen Wert hat Länge, wenn Robo eine Linie malt?</li>
-      <li>Wie oft wird Länge auf 5 gesetzt? Zieh den Block an die richtige Stelle.</li>
+      <li>Wie oft wird Länge auf 5 gesetzt? Zieh den Block dorthin, wo er nur einmal läuft.</li>
     </ol>
     <div id="hints4"></div>
   </section>
 
   <section class="card" id="lern-5" data-tab="Bunt">
     <h2><span class="step-no">5</span> Deine bunte Spirale</h2>
-    <p>Kombiniere mit Teil 1: Bau Farbe und Stiftdicke in die Spirale ein. Wähl einen Winkel, der dir gefällt. Ab 10 Farben ist es geschafft.</p>
+    <p>Kombiniere mit Teil 1: Bau Farbe und Stiftdicke in die Spirale ein. Wähl einen Winkel, der dir gefällt: Ändere dafür die Zahl im Dreh-Block. Geschafft ist es, wenn dein Bild mindestens 10 verschiedene Farben hat.</p>
     <div id="b5"></div>
   </section>
 
@@ -146,7 +146,7 @@
     <ol class="howto">
       <li><em>Variablen</em> → <em>Neue Variable</em> → Name „Länge“ → <em>OK</em>.</li>
       <li>Malstift holen: unten links <em>Erweiterung hinzufügen</em> → <em>Malstift</em>.</li>
-      <li>Sauberer Anfang: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90</em>, <em>schalte Stift ein</em>.</li>
+      <li>Sauberer Anfang: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90 Grad</em>, <em>schalte Stift ein</em> – alles unter <em>Wenn ⚑ angeklickt wird</em>.</li>
       <li>Bau deine Spirale aus dem Schritt „Deine bunte Spirale“. Den runden Block <em>Länge</em> ziehst du in das weiße Feld von <em>gehe … er Schritt</em>.</li>
       <li>Tipp: Wenn es zu langsam geht, <em>Bearbeiten → Turbo-Modus</em>.</li>
     </ol>
@@ -154,7 +154,7 @@
 
     <section id="ueb-2" data-tab="Plus · Rund" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Die runde Spirale</h3>
-    <p>Wie eine Schnecke: kleiner Drehwinkel (10 bis 20 Grad), viele Runden (100 oder mehr) und eine Länge, die nur ganz wenig wächst (0,2 oder 0,5). Probier, bis es rund aussieht.</p>
+    <p>Wie eine Schnecke: kleiner Drehwinkel (10 bis 20 Grad), viele Runden (100 oder mehr) und eine Länge, die nur ganz wenig wächst (0.1 oder 0.2 – mit Punkt statt Komma). Läuft Robo an den Rand, mach die Länge oder die Runden kleiner. Probier, bis es rund aussieht.</p>
     <div id="bplus"></div>
   </section>
 
@@ -163,7 +163,7 @@
     <p>Kann eine Spirale auch schrumpfen? Starte mit Länge 200, und die Länge wird in jeder Runde um 5 <strong>kleiner</strong>. <strong>Überleg:</strong> Was passiert, wenn Länge unter 0 fällt?</p>
     <div class="choices" id="predI">
       <button type="button" class="choice">Robo bleibt stehen.</button>
-      <button type="button" class="choice">Robo geht rückwärts – die Spirale wächst wieder, aber andersherum.</button>
+      <button type="button" class="choice">Robo geht rückwärts – die Linien werden wieder länger.</button>
       <button type="button" class="choice">Scratch meldet einen Fehler.</button>
     </div>
     <p class="fb" id="fbI"></p>
@@ -288,24 +288,24 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["eine eckige Spirale", "ein Quadrat", "eine gerade Linie"], right: 0,
       miss: [null, "Beim Quadrat wären alle Seiten gleich lang.", "Robo dreht sich in jeder Runde um 90 Grad."],
       why: "Länge wächst in jeder Runde um 10, gedreht wird um 90 Grad." },
-    { q: "Länge beginnt bei 5 und wächst in jeder Runde um 5. Wie lang ist die dritte Linie?", options: ["15", "10", "5"], right: 0,
+    { q: "Robo malt eine Spirale: <em>Länge</em> beginnt bei 5. In jeder Runde malt er zuerst die Linie, dann wächst <em>Länge</em> um 5. Wie lang ist die dritte Linie?", options: ["15", "10", "5"], right: 0,
       miss: [null, "10 ist die zweite Linie.", "5 ist die erste Linie."],
       why: "5, 10, 15 – vor jeder neuen Linie kamen 5 dazu." },
     { q: "Wo steht der Startwert einer Variable, die in der Schleife wachsen soll?", options: ["vor der Schleife", "in der Schleife", "nach der Schleife"], right: 0,
       miss: [null, "Dann wird sie in jeder Runde zurückgesetzt.", "Dann ist die Schleife schon vorbei."],
       why: "Startwert davor, Änderung darin." },
-    { q: "Länge beginnt bei 10 und wächst in jeder Runde um 10. Wie lang ist die fünfte Linie?", options: ["50", "15", "10", "60"], right: 0,
+    { q: "Robo malt eine Spirale: <em>Länge</em> beginnt bei 10. In jeder Runde malt er zuerst die Linie, dann wächst <em>Länge</em> um 10. Wie lang ist die fünfte Linie?", options: ["50", "15", "10", "60"], right: 0,
       miss: [null, "In jeder Runde kommen 10 dazu, nicht 1.", "Das ist die erste Linie.", "Zähl noch einmal: 10, 20, 30, …"],
       why: "10, 20, 30, 40, 50." },
-    { q: "Im Spiralen-Skript fehlt <em>ändere Länge um 10</em>. Was zeichnet Robo (Drehung 90 Grad)?",
+    { q: "Eine Spirale: In jeder Runde geht Robo <em>Länge</em> Schritte und dreht sich um 90 Grad. Der Block <em>ändere Länge um 10</em> fehlt. Was zeichnet Robo?",
       options: ["ein Quadrat – immer wieder dasselbe", "eine noch größere Spirale", "eine gerade Linie", "gar nichts"], right: 0,
       miss: [null, "Ohne Änderung wächst die Länge nicht.", "Robo dreht sich ja noch um 90 Grad.", "Gemalt wird noch – nur alle Seiten gleich lang."],
       why: "Gleich lange Seiten und 90 Grad: Robo fährt immer dasselbe Quadrat ab." },
-    { q: "Die Spirale soll nach <strong>innen</strong> laufen. Was änderst du?",
+    { q: "Eine Spirale wächst nach außen: <em>Länge</em> beginnt bei 10 und wird in jeder Runde um 10 größer. Sie soll von außen nach <strong>innen</strong> laufen. Was änderst du?",
       options: ["ändere Länge um −10, mit großem Startwert", "ändere Länge um 20", "drehe dich um 180 Grad", "setze Länge auf 0"], right: 0,
       miss: [null, "Dann wächst die Spirale nur schneller nach außen.", "Dann läuft Robo hin und zurück.", "Mit Länge 0 bewegt sich Robo gar nicht."],
       why: "Die Linien müssen kürzer werden: großer Startwert, dann in jeder Runde etwas abziehen." },
-    { q: "Statt 90 Grad dreht Robo 91 Grad. Was entsteht?",
+    { q: "Bei einer eckigen Spirale dreht sich Robo in jeder Runde um 91 statt um 90 Grad. Was entsteht?",
       options: ["Die Spirale verdreht sich langsam.", "ein Kreis", "ein Quadrat", "Nichts ändert sich."], right: 0,
       miss: [null, "Für einen Kreis bräuchte es viele kleine Winkel.", "Die Länge wächst ja weiter.", "Ein Grad mehr summiert sich Runde für Runde."],
       why: "Jede Runde ein Grad mehr: Die Ecken wandern – die Spirale dreht sich wie ein Wirbel." },
@@ -325,7 +325,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (w === 90) return null;
       if (w > 25) return "Für rund: kleiner Drehwinkel, zwischen 10 und 20 Grad.";
       if (n < 80) return "Mehr Runden – mindestens 100.";
-      if (d > 1) return "Die Länge wächst zu schnell. Nimm 0,2 oder 0,5.";
+      if (d > 1) return "Die Länge wächst zu schnell. Nimm 0.1 oder 0.2 (mit Punkt).";
       return null;
     }, ok: "✔ Eine runde Spirale – wie ein Schneckenhaus." });
 

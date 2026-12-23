@@ -105,17 +105,17 @@
   <section class="card" id="lern-5" data-tab="Kürzer">
     <h2><span class="step-no">4</span> Bruder Jakob – kürzer</h2>
     <p>In „Bruder Jakob“ wird jede Zeile zweimal gesungen. Dieses Skript spielt die ersten beiden Zeilen, jeden Ton einzeln. Es klingt richtig, ist aber lang.</p>
-    <p><strong>Überleg zuerst:</strong> Welche Blöcke kommen doppelt vor? Mach das Skript mit <em>wiederhole 2 mal</em> kürzer: höchstens 11 Blöcke. Überzählige Blöcke ziehst du zurück zu den Blöcken.</p>
+    <p><strong>Überleg zuerst:</strong> Welche Gruppe von Tönen kommt zweimal direkt hintereinander? Mach das Skript mit <em>wiederhole 2 mal</em> kürzer: höchstens 11 Blöcke. Überzählige Blöcke ziehst du zurück zu den Blöcken.</p>
     <div id="b4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Das hüpfende G</h2>
-    <p>Lena wollte <strong>A A A A G</strong>, zweimal. Herausgekommen ist ein wildes Hin und Her. Starte und finde den Fehler.</p>
+    <p>Lena wollte <strong>A A A A G</strong>, zweimal. Herausgekommen ist ein wildes Hin und Her. Starte, finde den Fehler und repariere ihn.</p>
     <div id="b5"></div>
     <ol class="howto">
-      <li>Wie oft spielt das lange G – und wie oft sollte es?</li>
-      <li>In welcher Schleife steht <em>spiele Ton 67</em>? Zieh den Block an die richtige Stelle.</li>
+      <li>Wie oft kommt das lange G im ganzen Lied – und wie oft sollte es kommen?</li>
+      <li>In welcher Schleife steht <em>spiele Ton 67</em> (das G)? Zieh den Block so, dass das G erst nach allen vier A kommt.</li>
     </ol>
     <div id="hints5"></div>
   </section>
@@ -165,7 +165,7 @@
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Zeile 1</th><td>C D E C</td><td>alle 1 Schlag</td></tr>
       <tr><th>Zeile 2</th><td>E F G</td><td>G mit 2 Schlägen</td></tr>
-      <tr><th>Zeile 3</th><td>G A G F E C</td><td>die ersten vier mit 0.5 Schlägen, E und C mit 1</td></tr>
+      <tr><th>Zeile 3</th><td>G A G F E C</td><td>G A G F mit 0.5 Schlägen (beim F die 1 in 0.5 ändern), E und C mit 1</td></tr>
       <tr><th>Zeile 4</th><td>C G C</td><td>das G ist das <strong>tiefe</strong> G (55), das letzte C mit 2 Schlägen</td></tr>
     </table></div>
     <div id="bplus"></div>
@@ -173,7 +173,7 @@
 
     <section id="ueb-3" data-tab="★ Eigener Beat" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Dein eigener Beat</h3>
-    <p>Erfinde einen Beat mit mindestens 3 verschiedenen Schlaginstrumenten und 16 Schlägen. Nutze eine Schleife. Probier auch kurze Schläge (0.25) und Pausen aus.</p>
+    <p>Erfinde einen Beat mit mindestens 3 verschiedenen Schlaginstrumenten und mindestens 16 Trommelschlägen. Nutze eine Schleife. Probier auch kurze Schläge (0.25) und Pausen aus.</p>
     <div id="bfrei"></div>
     <p class="note">💾 <strong>Als Musik speichern</strong> macht eine Tondatei (WAV), die auf jedem Handy, Tablet und Computer läuft – zum Vorspielen. 🎹 <strong>Als Noten speichern</strong> macht eine MIDI-Datei zum Weiterbearbeiten, zum Beispiel in GarageBand oder MuseScore. Normale Musik-Player spielen MIDI oft nicht ab – zum Anhören nimm die WAV-Datei. Speichere, bevor du die Seite schließt: Die Seite merkt sich dein Skript nicht.</p>
     </section>
@@ -310,7 +310,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wie viele Schläge spielt dieses Skript?", html: sm([["repeat", 3, [["drum", "2", 1], ["drum", "8", 1]]]]), options: ["6", "3", "5"], right: 0,
       miss: [null, "Jede Runde hat 2 Schläge.", "3 + 2 wäre es ohne Schleife in der Schleife – hier sind es 3 Runden mit je 2."],
       why: "3 Runden × 2 Schläge = 6." },
-    { q: "Ein Lied: C C C C D D D D. Welches Skript passt?", options: ["wiederhole 4 mal (C), danach wiederhole 4 mal (D)", "wiederhole 4 mal (C, D)", "wiederhole 8 mal (C)"], right: 0,
+    { q: "Ein Lied: C C C C D D D D. Welches Skript passt?", options: ["eine Schleife 4-mal mit C, danach eine Schleife 4-mal mit D", "eine Schleife 4-mal mit C und D darin", "eine Schleife 8-mal mit C"], right: 0,
       miss: [null, "Das spielt C D C D C D C D.", "Dann fehlt das D."],
       why: "Erst kommt C viermal, dann D viermal: zwei Schleifen hintereinander." },
     { q: "Was spielt dieses Skript?", html: sm([["repeat", 2, [["repeat", 3, [["note", 60, 1]]], ["note", 67, 2]]]]),
@@ -330,7 +330,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welcher Block spielt Schlagzeug?", options: ["spiele Schlaginstrument …", "spiele Ton 60", "setze Instrument auf …", "spiele Klang Pop"], right: 0,
       miss: [null, "Das ist ein Ton der Melodie.", "Damit wählst du das Instrument für Töne, nicht fürs Schlagzeug.", "Das ist ein Geräusch, kein Schlagzeug."],
       why: "<em>spiele Schlaginstrument</em> spielt Trommel, Becken & Co." },
-    { q: "In „Bruder Jakob“ kommt jede Zeile zweimal. Was hilft?", options: ["wiederhole 2 mal um jede Zeile", "eine Schleife um das ganze Lied", "das Tempo verdoppeln", "jeden Ton doppelt so lang"], right: 0,
+    { q: "In „Bruder Jakob“ kommt jede Zeile zweimal direkt hintereinander. Wie wird das Skript kurz?", options: ["wiederhole 2 mal um jede Zeile", "eine Schleife um das ganze Lied", "das Tempo verdoppeln", "jeden Ton doppelt so lang"], right: 0,
       miss: [null, "Dann kommt das ganze Lied zweimal – nicht jede Zeile.", "Dann klingt alles schneller, aber nicht doppelt.", "Dann wird jeder Ton länger, nicht wiederholt."],
       why: "Jede Zeile bekommt ihre eigene Schleife: viermal <em>wiederhole 2 mal</em> hintereinander." },
   ]);

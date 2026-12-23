@@ -83,7 +83,7 @@
     <div class="choices" id="pred1">
       <button type="button" class="choice">Erst die Melodie, danach das Schlagzeug.</button>
       <button type="button" class="choice">Melodie und Schlagzeug gleichzeitig.</button>
-      <button type="button" class="choice">Nur das obere Skript.</button>
+      <button type="button" class="choice">Nur die Melodie.</button>
     </div>
     <p class="fb" id="fb1"></p>
     <p>Probier es aus. Jedes Skript hat in der Notenrolle seine eigene Farbe.</p>
@@ -105,7 +105,7 @@
 
   <section class="card" id="lern-5" data-tab="Detektiv">
     <h2><span class="step-no">4</span> Fehlerdetektiv 🔍: Die stumme Stimme</h2>
-    <p>Jonas hat den Kanon gebaut. Aber es singt nur eine Stimme. Starte und finde den Fehler.</p>
+    <p>Jonas hat den Kanon gebaut. Aber es singt nur eine Stimme. Starte, finde den Fehler und repariere ihn.</p>
     <div id="b4"></div>
     <ol class="howto">
       <li>Wie viele Farben siehst du in der Notenrolle?</li>
@@ -116,7 +116,7 @@
 
   <section class="card" id="lern-6" data-tab="Rückblick">
     <h2><span class="step-no">5</span> Rückblick</h2>
-    <p><strong>Rückblick:</strong> Im Schritt „Die Band“: Was wäre passiert, wenn du das Schlagzeug einfach unten an die Melodie gehängt hättest?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Die Band“: Was wäre passiert, wenn du das Schlagzeug ohne eigenen Startblock unten an die Melodie gehängt hättest?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Es hätte erst nach der Melodie gespielt.</button>
       <button type="button" class="choice">Es hätte trotzdem gleichzeitig gespielt.</button>
@@ -146,10 +146,10 @@
     <h3>⚑ Dein Kanon in Scratch</h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Erweiterung <em>Musik</em> hinzufügen. Bau „Bruder Jakob“ mit Schleifen (wie in Teil 2).</li>
+      <li>Erweiterung <em>Musik</em> hinzufügen. Bau „Bruder Jakob“ mit Schleifen (wie in Teil 2), oben <em>Wenn ⚑ angeklickt wird</em> und <em>setze Tempo auf 120</em>.</li>
       <li>Rechtsklick (am iPad: lange drücken) auf den Startblock → <em>Duplizieren</em>. So bekommst du eine Kopie des ganzen Skripts.</li>
       <li>In die Kopie, direkt unter den Startblock: <em>warte 4 Sekunden</em>.</li>
-      <li>Schöner klingt es, wenn jede Stimme ein eigenes Instrument hat. Dafür braucht jede Stimme eine <strong>eigene Figur</strong>, denn das Instrument gilt für die ganze Figur.</li>
+      <li>Schöner klingt es, wenn jede Stimme ein eigenes Instrument hat. Dafür braucht jede Stimme eine <strong>eigene Figur</strong>, denn das Instrument gilt für die ganze Figur. So geht es: Wähl eine zweite Figur, zieh das zweite Skript auf ihr Bild in der Figurenliste und lösch es bei der ersten. Dann bekommt jede Stimme oben <em>setze Instrument auf …</em>.</li>
     </ol>
   </section>
 
@@ -226,7 +226,7 @@ document.addEventListener("DOMContentLoaded", () => {
   $("s1a").innerHTML = sm(MEL);
   $("s1b").innerHTML = sm(TROM);
   pick($("pred1"), { right: 1, fb: $("fb1"),
-    miss: ["Das wäre so, wenn alles in einem Skript stünde.", null, "Das untere Skript hat auch einen Startblock."],
+    miss: ["Das wäre so, wenn alles in einem Skript stünde.", null, "Das Schlagzeug-Skript hat auch einen Startblock."],
     why: "Beide Skripte starten mit der Flagge – also beide im selben Moment." });
   B.create($("b1"), { ...MU, trommel: true, mode: "lesen", scripts: [MEL, TROM] });
 
@@ -287,14 +287,14 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["4 Sekunden", "8 Sekunden", "2 Sekunden"], right: 0,
       miss: [null, "8 wäre es, wenn beide nacheinander kämen – in einem Skript.", "Jedes Skript braucht seine 4 Sekunden."],
       why: "Beide laufen gleichzeitig: Nach 4 Sekunden sind beide fertig." },
-    { q: "Ein Kanon: Die zweite Stimme wartet 4 Sekunden. Wie lange wartet die dritte bei gleichem Abstand?",
+    { q: "Ein Kanon mit drei Stimmen, alle starten mit ⚑. Die zweite wartet am Anfang 4 Sekunden. Die dritte setzt 4 Sekunden nach der zweiten ein. Wie lange wartet sie ab ⚑?",
       options: ["8 Sekunden", "4 Sekunden", "12 Sekunden"], right: 0,
       miss: [null, "Dann singen zweite und dritte Stimme genau gleich.", "Das wäre der Abstand zur vierten Stimme."],
       why: "Jede Stimme setzt 4 Sekunden nach der vorigen ein: 0, 4, 8." },
-    { q: "Welches Skript läuft nie?", html: `<div class="skript-paar">${sm([["flag"], ["note", 60, 1]])}${sm([["note", 64, 1], ["note", 67, 1]])}${sm([["key", "leertaste"], ["drum", "1", 1]])}</div>`,
-      options: ["das mittlere", "das linke", "das rechte"], right: 0,
-      miss: [null, "Das linke startet mit der Flagge.", "Das rechte startet, wenn du die Leertaste drückst."],
-      why: "Das mittlere hat keinen Startblock – es startet nie." },
+    { q: "Welches dieser drei Skripte startet nie von selbst und auch nicht mit einer Taste?", html: `<div class="skript-paar">${sm([["flag"], ["note", 60, 1]])}${sm([["note", 64, 1], ["note", 67, 1]])}${sm([["key", "leertaste"], ["drum", "1", 1]])}</div>`,
+      options: ["das mit Ton 64 und Ton 67", "das mit Ton 60", "das mit dem Schlaginstrument"], right: 0,
+      miss: [null, "Das Skript mit Ton 60 startet mit der Flagge.", "Das Schlaginstrument startet, wenn du die Leertaste drückst."],
+      why: "Das Skript mit Ton 64 und 67 hat keinen Startblock – es startet nie." },
     { q: "Wie spielen zwei Stimmen <strong>gleichzeitig</strong>?", options: ["zwei Skripte, beide mit Wenn ⚑ angeklickt wird", "alle Töne in ein Skript", "ein Skript mit doppeltem Tempo", "zwei Töne in einem Block"], right: 0,
       miss: [null, "In einem Skript kommt ein Ton nach dem anderen.", "Schneller ist nicht gleichzeitig.", "Ein Ton-Block spielt nur einen Ton."],
       why: "Jedes Skript mit Flagge startet zur selben Zeit." },

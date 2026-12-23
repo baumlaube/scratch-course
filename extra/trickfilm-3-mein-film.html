@@ -70,7 +70,7 @@
   <div id="lernen">
   <section class="card" id="lern-1" data-tab="Drehbuch">
     <h2><span class="step-no">1</span> Das Drehbuch</h2>
-    <p>So plant Lena ihren Film „Robo zieht um“. Jede Szene endet mit einer Nachricht – sie startet die nächste Szene.</p>
+    <p>So plant Lena ihren Film „Robo zieht um“. Am Ende von Szene 1 und 2 steht eine Nachricht – sie startet die nächste Szene.</p>
     <div class="tbl-scroll"><table class="plain">
       <tr><th>Szene</th><th>Bühnenbild</th><th>Was passiert</th><th>Am Ende</th></tr>
       <tr><td>1</td><td>Tag</td><td>Robo gleitet herein: „Hier wohne ich jetzt?“ Pixi kommt dazu und begrüßt ihn.</td><td>sende <em>Szene 2</em></td></tr>
@@ -106,7 +106,7 @@
     <div id="b3"></div>
     <ol class="howto">
       <li>Was ist beim zweiten Start anders?</li>
-      <li>Was tut Robo am Ende des Films – und was macht das beim nächsten Start rückgängig? Bau den Block ein.</li>
+      <li>Was tut Robo am Ende des Films – und welcher Block macht das beim nächsten Start rückgängig? Bau ihn an den Anfang des Skripts.</li>
     </ol>
     <div id="hints3"></div>
   </section>
@@ -126,7 +126,7 @@
       <tr><td>den Platz (gehe, gleite)</td><td><em>gehe zu x: … y: …</em></td></tr>
       <tr><td>sichtbar (verstecke dich)</td><td><em>zeige dich</em></td></tr>
       <tr><td>das Kostüm</td><td><em>wechsle zu Kostüm …</em></td></tr>
-      <tr><td>die Größe</td><td><em>setze Größe auf 100 %</em></td></tr>
+      <tr><td>die Größe</td><td><em>setze Größe auf … %</em> (die Größe vom Anfang, oft 100)</td></tr>
       <tr><td>das Bühnenbild</td><td><em>wechsle zu Bühnenbild …</em> (bei der Bühne)</td></tr>
     </table></div>
   </section>
@@ -139,12 +139,12 @@
       <li>Bühnenbilder und Figuren aussuchen oder selbst malen.</li>
       <li>Szene 1 startet mit ⚑. Jede weitere Szene startet mit einer Nachricht.</li>
       <li>Mindestens ein Klang.</li>
-      <li>Startzustand: Geh die Liste aus dem Schritt „Rückblick: der Startzustand“ für jede Figur durch.</li>
+      <li>Startzustand: Geh die Liste aus dem Schritt „Rückblick: der Startzustand“ für jede Figur und für die Bühne durch.</li>
     </ol>
     <p>Fertig ist der Film, wenn …</p>
     <ul class="checklist" id="fertig">
       <li><label><input type="checkbox"> er mindestens 2 Szenen hat.</label></li>
-      <li><label><input type="checkbox"> niemand dazwischenredet.</label></li>
+      <li><label><input type="checkbox"> keine Figur einer anderen dazwischenredet.</label></li>
       <li><label><input type="checkbox"> er beim zweiten und dritten Start genauso läuft wie beim ersten.</label></li>
       <li><label><input type="checkbox"> jemand anderes ihn angeschaut hat, ohne dass du etwas erklären musstest.</label></li>
     </ul>
@@ -169,7 +169,7 @@
 
     <section id="ueb-2" data-tab="★ Eigene Stimme" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Vertonen</h3>
-    <p>Nimm die Sätze deiner Figuren mit der eigenen Stimme auf (<em>Klänge → Aufnehmen</em>). Statt <em>sage</em> nimmst du <em>spiele Klang … ganz</em>. Kannst du Sprechblase und Ton gleichzeitig zeigen? Tipp: <em>sage …</em> (ohne Sekunden) und danach <em>spiele Klang … ganz</em>.</p>
+    <p>Nimm die Sätze deiner Figuren mit der eigenen Stimme auf (<em>Klänge → Aufnehmen</em>). Spiel sie mit <em>spiele Klang … ganz</em> ab. Die Sprechblase kann dabei stehen bleiben: davor <em>sage …</em> (ohne Sekunden), danach ein leeres <em>sage</em>.</p>
     </section>
   </section>
 
@@ -213,7 +213,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 1 · Drehbuch */
   pick($("pred1"), { right: 1, fb: $("fb1"),
     miss: ["Bei drei Nachrichten geht das noch. Bei zehn weiß niemand mehr, was „Nachricht7“ startet.", null, "Schnell getippt, aber in einer Woche weißt du nicht mehr, was „b“ war."],
-    why: "Ein guter Name sagt, was passiert. Das ist wie bei Variablen: Bezeichner sollen verständlich sein." });
+    why: "Ein guter Name sagt, was passiert. Das ist wie bei Variablen: Der Name soll verständlich sein." });
 
   /* 2 · Ton */
   $("s2a").innerHTML = sm([["sound", "Pop"]]);
@@ -243,7 +243,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 4 · Rückblick */
   pick($("r1"), { right: 1, fb: $("fbr1"),
     miss: ["Umgekehrt: Scratch merkt sich alles – Platz, Bühnenbild, sichtbar.", null, "In Scratch ist es genauso – probier es aus."],
-    why: "Ein Film verändert die Welt. Der Anfang muss sie wieder in den <strong>Startzustand</strong> bringen. Das kennst du schon von den Startwerten bei Variablen." });
+    why: "Ein Film verändert die Welt. Der Anfang muss sie wieder in den <strong>Startzustand</strong> bringen. Dann läuft er jedes Mal gleich." });
 
   /* 5 · Mein Film */
   checklist($("fertig"), "x-tf3-fertig");
@@ -257,8 +257,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Womit beginnt ein Trickfilm-Projekt?", options: ["mit dem Drehbuch", "mit dem ersten Skript", "mit den Klängen"], right: 0,
       miss: [null, "Ohne Plan weißt du nicht, welche Szenen und Nachrichten du brauchst.", "Klänge kommen dazu, wenn die Szenen stehen."],
       why: "Erst planen, dann bauen – das spart viel Umbauen." },
-    { q: "Hintergrundmusik soll laufen, während die Figuren reden. Welcher Block?", options: ["spiele Klang …", "spiele Klang … ganz", "sage … für 2 Sekunden"], right: 0,
-      miss: [null, "Mit „ganz“ wartet das Skript – die Figur würde erst nach der Musik reden.", "Das ist eine Sprechblase, kein Ton."],
+    { q: "In einem Skript soll zuerst Musik starten und Robo <strong>sofort danach</strong> reden, während sie weiterläuft. Welcher Block startet die Musik?", options: ["spiele Klang …", "spiele Klang … ganz", "sage … für 2 Sekunden"], right: 0,
+      miss: [null, "Mit „ganz“ wartet das Skript – Robo würde erst nach der Musik reden.", "Das ist eine Sprechblase, kein Ton."],
       why: "Ohne „ganz“ läuft der Klang nebenher weiter." },
     { q: "Eine Figur wird im Film immer größer. Beim nächsten Start ist sie riesig. Was fehlt?", options: ["setze Größe auf 100 % am Anfang", "ändere Größe um -10 am Ende", "ein zweites Bühnenbild"], right: 0,
       miss: [null, "Das hilft nur, wenn der Film bis zum Ende läuft. Wird er vorher gestoppt, stimmt es nicht.", "Das Bühnenbild ändert die Größe nicht."],
