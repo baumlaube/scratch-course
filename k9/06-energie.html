@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-06-energie" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -114,8 +114,8 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a> Dein Projekt: <em>Datei → Von deinem Computer hochladen</em>.</p>
     <ol class="howto">
       <li><em>Variablen</em> → <em>Neue Variable</em> → Name „Energie“, <strong>Für alle Figuren</strong> → <em>OK</em>.</li>
-      <li>Füll <em>Definiere starte Spiel</em> wie in Schritt 1.</li>
-      <li>Füll <em>Definiere prüfe Wände</em> wie in Schritt 2 und 3. Bei <em>wird Farbe ◼ berührt?</em> tippst du auf das Farbfeld, dann auf die <strong>Pipette</strong> und dann auf eine Wand deiner Höhle.</li>
+      <li>Füll <em>Definiere starte Spiel</em> wie im Schritt „Startwerte“.</li>
+      <li>Füll <em>Definiere prüfe Wände</em> wie in den Schritten „Wand berührt“ und „Game over“. Bei <em>wird Farbe ◼ berührt?</em> tippst du auf das Farbfeld, dann auf die <strong>Pipette</strong> und dann auf eine Wand deiner Höhle.</li>
       <li>Test: dreimal gegen eine Wand. Erst beim dritten Mal kommt „Game over“. Dann speichern.</li>
     </ol>
     <p><button type="button" class="btn" id="fertig4">✓ Fertig: Bei mir kommt Game over beim dritten Treffer</button></p>
@@ -136,14 +136,14 @@
 
   <section class="card" id="lern-7" data-tab="Rückblick und Testfälle">
     <h2><span class="step-no">6</span> Rückblick und Testfälle <span class="chip">3 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> In Schritt 3 gehört das Game-over-<em>falls</em> <strong>hinter</strong> <em>ändere Energie um -1</em>. Warum?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Game over“ gehört das Game-over-<em>falls</em> <strong>hinter</strong> <em>ändere Energie um -1</em>. Warum?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Erst abziehen, dann prüfen – sonst wird die 0 erst bei der nächsten Berührung bemerkt.</button>
       <button type="button" class="choice">Scratch führt Blöcke von unten nach oben aus.</button>
       <button type="button" class="choice">Die Reihenfolge ist egal, Hauptsache, es steht in <em>prüfe Wände</em>.</button>
     </div>
     <p class="fb" id="fbr1"></p>
-    <p><strong>Rückblick:</strong> In Schritt 1 kam ohne Startwert nie „Game over“, egal wie oft du gegen die Wand geflogen bist. Warum?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Startwerte“ kam ohne Startwert nie „Game over“, egal wie oft du gegen die Wand geflogen bist. Warum?</p>
     <div class="choices" id="r2">
       <button type="button" class="choice">Weil die Wand nur einmal zählt.</button>
       <button type="button" class="choice">Die Energie fing bei 0 an und fiel auf -1, -2 … – die Frage „Energie = 0?“ traf nie zu.</button>
@@ -156,7 +156,7 @@
       <tr><td>einmal gegen eine Wand fliegen</td><td>Energie 2, Drohne am Start</td></tr>
       <tr><td>dreimal gegen eine Wand fliegen</td><td>beim dritten Mal „Game over“, alles stoppt</td></tr>
     </table></div>
-    <p>Mit seinem Fehler aus Schritt 5 wären beide Tests durchgefallen. Aber angenommen, er hätte nur das Tor falsch gemalt – in Lila. Welcher Testfall fehlt in der Liste, damit auch das auffällt?</p>
+    <p>Mit seinem Fehler aus dem Schritt „Fehlerdetektiv: Das Tor tut weh“ wären beide Tests durchgefallen. Aber angenommen, er hätte nur das Tor falsch gemalt – in Lila. Welcher Testfall fehlt in der Liste, damit auch das auffällt?</p>
     <div class="choices" id="predT">
       <button type="button" class="choice">viermal gegen eine Wand fliegen – erwartet: Game over</button>
       <button type="button" class="choice">das Spiel starten – erwartet: Energie 3</button>
@@ -344,7 +344,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: [null, "Scratch arbeitet von oben nach unten – genau darum zählt die Reihenfolge.", "Probier es aus: Mit der Frage oben kommt Game over erst bei der vierten Berührung."],
     why: "Bei der dritten Berührung wird aus 1 eine 0 – und die Frage direkt danach sieht die 0 sofort." });
   pick($("r2"), { right: 1, fb: $("fbr2"),
-    miss: ["Jede Berührung hat gezählt – die Energie wurde ja immer weniger.", null, "<em>prüfe Wände</em> war in Schritt 1 schon fertig."],
+    miss: ["Jede Berührung hat gezählt – die Energie wurde ja immer weniger.", null, "<em>prüfe Wände</em> war im Schritt „Startwerte“ schon fertig."],
     why: "Ohne Startwert ging es bei 0 los, und „= 0“ prüft nur genau eine Zahl. Startwerte gehören an den Anfang jedes Spiels." });
   pick($("predT"), { right: 2, fb: $("fbT"),
     miss: ["Wer beim dritten Mal Game over hat, kommt nicht zum vierten Mal.", "Ein guter Testfall – aber er fliegt nie zum Tor."],

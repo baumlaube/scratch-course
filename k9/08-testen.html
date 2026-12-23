@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-08-testen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -135,7 +135,7 @@
 
   <section class="card" id="lern-5" data-tab="Reparieren">
     <h2><span class="step-no">4</span> Reparieren nach Bericht 🔍 <span class="chip">5 Minuten</span></h2>
-    <p>Jetzt bist du Elif. Du hast nur den Fehlerbericht aus Schritt 3. Finde die zuständige Teilmethode, ändere genau eine Zahl und teste T4 noch einmal.</p>
+    <p>Jetzt bist du Elif. Du hast nur den Fehlerbericht aus dem Schritt „Der Fehlerbericht“. Finde die zuständige Teilmethode, ändere genau eine Zahl und teste T4 noch einmal.</p>
     <div id="b4"></div>
     <div id="hints4"></div>
   </section>
@@ -144,7 +144,7 @@
     <h2><span class="step-no">5</span> In Scratch: Partnertest <span class="chip">8 Minuten</span></h2>
     <ol class="howto">
       <li>Öffne dein Spiel in Scratch. Tausch den Platz mit deinem Partner.</li>
-      <li>Teste sein Spiel mit T1 bis T6 aus Schritt 2. Spiel ehrlich so, wie es im Testfall steht.</li>
+      <li>Teste sein Spiel mit T1 bis T6 aus dem Schritt „Testprotokoll: Elifs Spiel“. Spiel ehrlich so, wie es im Testfall steht.</li>
       <li>Für jeden durchgefallenen Test: Schreib einen Fehlerbericht auf einen Zettel – Testfall, erwartet, tatsächlich.</li>
       <li>Zurück an deinen Platz. Lies die Berichte, repariere, und teste danach <strong>alle</strong> Testfälle noch einmal. Speichern.</li>
     </ol>
@@ -155,7 +155,7 @@
 
   <section class="card" id="lern-7" data-tab="Rückblick und Regressionstest">
     <h2><span class="step-no">6</span> Rückblick und Regressionstest <span class="chip">3 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> In Schritt 4 wusstest du schnell, wo du suchen musst. Was hat dir geholfen?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Reparieren nach Bericht“ wusstest du schnell, wo du suchen musst. Was hat dir geholfen?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Der Bericht nannte T4 – und für Wände und Energie ist genau eine Teilmethode zuständig.</button>
       <button type="button" class="choice">Ich habe alle Blöcke von oben nach unten gelesen.</button>
@@ -246,7 +246,7 @@
 
   <details class="card">
     <summary>Für Lehrkräfte</summary>
-    <p>Alle Stände des Projekts: <a href="../downloads/Hoehlenflug-Start.sb3" download>Start</a> · <a href="../downloads/Hoehlenflug-Teil1.sb3" download>nach Lektion 5</a> · <a href="../downloads/Hoehlenflug-Teil2.sb3" download>nach Lektion 6</a> · <a href="../downloads/Hoehlenflug-Teil3.sb3" download>nach Lektion 7 (ganzes Spiel)</a>. Für den Partnertest genügen T1–T6 aus Schritt 2; die Fehlerberichte auf Papier lassen sich gut einsammeln und zeigen, wie genau beobachtet wurde. Die Kinder geben ihr Projekt als <em>.sb3</em>-Datei ab, wie bei euch üblich.</p>
+    <p>Alle Stände des Projekts: <a href="../downloads/Hoehlenflug-Start.sb3" download>Start</a> · <a href="../downloads/Hoehlenflug-Teil1.sb3" download>nach Lektion 5</a> · <a href="../downloads/Hoehlenflug-Teil2.sb3" download>nach Lektion 6</a> · <a href="../downloads/Hoehlenflug-Teil3.sb3" download>nach Lektion 7 (ganzes Spiel)</a>. Für den Partnertest genügen T1–T6 aus dem Schritt „Testprotokoll: Elifs Spiel“; die Fehlerberichte auf Papier lassen sich gut einsammeln und zeigen, wie genau beobachtet wurde. Die Kinder geben ihr Projekt als <em>.sb3</em>-Datei ab, wie bei euch üblich.</p>
   </details>
 </main>
 
@@ -336,7 +336,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: [null, "Das hättest du gar nicht gebraucht – der Bericht zeigte schon die Richtung.", "Kein Glück: Testfall und Teilmethoden passen zusammen."],
     why: "Ein guter Fehlerbericht und klare Teilmethoden gehören zusammen: Der Testfall sagt, <strong>was</strong> nicht stimmt, die zuständige Teilmethode, <strong>wo</strong> man sucht." });
   pick($("predR"), { right: 1, fb: $("fbR"),
-    miss: ["Und wenn die Reparatur etwas anderes kaputt gemacht hat? In Schritt 4 hätte „Energie 4 am Start“ T4 gerettet – und T1 zerstört.", null, "Gerade kleine Änderungen machen oft unbemerkt etwas anderes kaputt."],
+    miss: ["Und wenn die Reparatur etwas anderes kaputt gemacht hat? Im Schritt „Reparieren nach Bericht“ hätte „Energie 4 am Start“ T4 gerettet – und T1 zerstört.", null, "Gerade kleine Änderungen machen oft unbemerkt etwas anderes kaputt."],
     why: "Nach jeder Änderung alle Tests: <strong>Regressionstest</strong>. In Game-Studios laufen solche Tests oft automatisch, bei jeder neuen Version." });
 
   /* Kurz-Check */

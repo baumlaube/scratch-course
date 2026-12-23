@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k6-01-start-check" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 </head>
 <body>
 
@@ -97,8 +97,8 @@
   <section class="card" id="lern-2" data-tab="Ausblick: Robo lernt Entscheiden">
     <h2><span class="step-no">👀</span> Ausblick: Robo lernt Entscheiden <span class="chip">3 Minuten</span></h2>
     <p>In Klasse 6 kommen neue Blöcke dazu. Schau dir dieses Skript an und klick auf ⚑ Start.</p>
-    <div id="bAus"></div>
     <p><strong>Überleg:</strong> Was macht wohl der Block <em>falls … , dann</em>?</p>
+    <div id="bAus"></div>
     <div class="choices" id="predAus">
       <button type="button" class="choice">Er wiederholt die Blöcke in ihm.</button>
       <button type="button" class="choice">Er stellt eine Frage. Nur wenn die Antwort „ja“ ist, laufen die Blöcke in ihm.</button>
@@ -121,7 +121,7 @@
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>Ab welchem Block</strong> läuft es anders?</li>
+      <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
     </ol>
     <div id="hintsA"></div>
     <p class="note">Nachlesen: <a href="../k5/02-scratch-kennenlernen.html">Klasse 5 · Lektion 2: Scratch kennenlernen</a> und <a href="../k5/03-befehle-der-reihe-nach.html">Lektion 3: Befehle der Reihe nach</a></p>
@@ -230,7 +230,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Robo geht 100 Schritte und sagt „Hallo!“", "Robo sagt nur „Hallo!“", "Nichts"], right: 2,
       miss: ["Ganz oben fehlt der Startblock. Ohne ihn weiß Scratch nicht, wann das Skript losgehen soll.",
         "Auch „sage“ läuft nicht: Oben fehlt der Startblock."],
-      why: "Jedes Skript braucht oben einen Startblock wie <em>Wenn ⚑ angeklickt wird</em>." },
+      why: "Damit ein Skript startet, braucht es oben einen Startblock, zum Beispiel <em>Wenn ⚑ angeklickt wird</em>." },
     { thema: "Startblock", q: "Was macht dieser Block?", html: sm(["flag"]),
       options: ["Er startet das Skript, wenn man auf die grüne Flagge klickt.", "Robo zeigt eine Flagge.", "Er stoppt das Skript.", "Er wiederholt das Skript."], right: 0,
       miss: [null, "Robo zeigt nichts. Der Block ist der Startknopf für das Skript.",

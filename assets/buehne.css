@@ -175,7 +175,7 @@ select.sb-color { width: 40px; padding-right: 0; background-image: none; }
 .buehne-pad .pad-leertaste { min-width: 150px; font-size: 15px; }
 .pad-tip { flex: 1 1 140px; font-size: 13px; color: var(--muted); }
 .buehne-label { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 0 0 6px; }
-.buehne-count { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.buehne-count, .buehne-oft { text-transform: none; letter-spacing: 0; font-weight: 600; }
 .buehne-palette {
   display: flex; flex-wrap: wrap; gap: 14px 12px; align-items: flex-start; padding: 12px; min-height: 64px;
   background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 14px;
@@ -195,6 +195,9 @@ select.sb-color { width: 40px; padding-right: 0; background-image: none; }
 .buehne-ghost { position: fixed; left: 0; top: 0; z-index: 1000; pointer-events: none; opacity: .9; filter: drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
 .buehne-mark { position: absolute; left: 0; top: 0; z-index: 999; width: 160px; height: 6px; border-radius: 3px; background: #1f6feb; pointer-events: none; display: none; }
 html.buehne-dragging, html.buehne-dragging * { cursor: grabbing !important; }
+@media (min-width: 721px) and (max-width: 960px) {      /* iPad hochkant: mehr Platz fürs Skript, sonst sind lange sage-Blöcke abgeschnitten */
+  .buehne, .buehne-lesen { grid-template-columns: minmax(250px, 41%) minmax(0, 1fr); }
+}
 @media (max-width: 720px) {
   .buehne { grid-template-columns: minmax(0, 1fr); padding: 10px; }
   .buehne-canvas { max-width: 420px; }

@@ -268,9 +268,12 @@
       strahl.min = opts.min; strahl.max = opts.max; strahl.step = opts.schritt || 1;
       strahl.value = Math.round((opts.min + opts.max) / 2);
       strahl.setAttribute("aria-label", T("Zahlenstrahl"));
-      strahl.addEventListener("input", () => { eingabe.value = strahl.value; });
-      eingabe.addEventListener("input", () => { if (eingabe.value !== "") strahl.value = eingabe.value; });
-      g.inhalt.appendChild(strahl);
+      strahl.classList.add("unberuehrt");   // blass, solange noch keine Zahl gewählt ist – sonst sieht die Mitte wie eine Antwort aus
+      strahl.addEventListener("input", () => { eingabe.value = strahl.value; strahl.classList.remove("unberuehrt"); });
+      eingabe.addEventListener("input", () => { if (eingabe.value !== "") { strahl.value = eingabe.value; strahl.classList.remove("unberuehrt"); } });
+      const skala = h("div", "bs-skala");
+      skala.append(h("span", "", String(opts.min)), strahl, h("span", "", String(opts.max)));
+      g.inhalt.appendChild(skala);
     }
     g.inhalt.prepend(reihe);
     const fest = knopf(T("Festlegen"));

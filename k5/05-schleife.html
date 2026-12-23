@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k5-05-schleife" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 </head>
 <body>
 
@@ -72,7 +72,7 @@
       <tr><th class="wort">der Block <small>die Blöcke</small></th><td>Ein Befehl in Scratch. Man setzt Blöcke zusammen wie Puzzleteile.</td></tr>
       <tr><th class="wort">das Skript <small>die Skripte</small></th><td>Blöcke, die zusammenhängen. Das ist dein Programm.</td></tr>
       <tr><th class="wort">die Ecke <small>die Ecken</small></th><td>Die Stelle, an der zwei Linien zusammenstoßen.</td></tr>
-      <tr><th class="wort">das Grad <small>90 Grad</small></th><td>So misst man, wie weit man sich dreht. Einmal ganz herum sind 360 Grad.</td></tr>
+      <tr><th class="wort">der Grad <small>90 Grad</small></th><td>So misst man, wie weit man sich dreht. Einmal ganz herum sind 360 Grad.</td></tr>
       <tr><th class="wort">das Vieleck <small>die Vielecke</small></th><td>Eine Form mit vielen geraden Seiten und Ecken, z. B. Dreieck, Viereck, Fünfeck.</td></tr>
     </table></div>
   </details>
@@ -86,8 +86,7 @@
 
   <section class="card" id="lern-2" data-tab="Was malt Robo?">
     <h2><span class="step-no">1</span> Überleg: Was malt Robo? <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Vorlage:</strong> Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</p>
-    <p class="lead">Lies das Skript von oben nach unten. Starte noch nichts!</p>
+    <p class="lead">Lies das Skript von oben nach unten.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["move",100],["right",90],["move",100],["right",90],["move",100],["right",90],["move",100],["right",90]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -109,21 +108,22 @@
 
   <section class="card" id="lern-3" data-tab="Das geht kürzer!">
     <h2><span class="step-no">2</span> Das geht kürzer! <span class="chip">6 Minuten</span></h2>
-    <p>Zähl die Blöcke im Skript von Schritt 1. Es sind <strong>10 Blöcke</strong>. Und immer wieder kommt dasselbe Paar:
+    <p>Das Skript für das Quadrat hat <strong>10 Blöcke</strong>. Und immer wieder kommt dasselbe Paar:
       <em>gehe 100</em> und <em>drehe dich 90</em>.</p>
-    <p><strong>Überleg:</strong> Robo soll ein Vieleck mit <strong>100 Ecken</strong> malen. Wie viele Blöcke bräuchtest du so?</p>
+    <p><strong>Überleg:</strong> Robo soll ein Vieleck mit <strong>100 Ecken</strong> malen. Du hängst wieder alle Blöcke einzeln untereinander, wie beim Quadrat. Wie viele Blöcke brauchst du?</p>
     <div class="choices" id="pred2">
       <button type="button" class="choice">etwa 10</button>
       <button type="button" class="choice">etwa 100</button>
       <button type="button" class="choice">über 200</button>
     </div>
     <p class="fb" id="fb2"></p>
+    <div id="teil2" hidden>
     <p class="rule">Was sich wiederholt, kommt in die <strong>Schleife</strong>.<br>Die Zahl sagt, <strong>wie oft</strong>.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["move",100],["right",90],["move",100],["right",90],["move",100],["right",90],["move",100],["right",90]]' data-small></div><figcaption>Ohne Schleife: 10 Blöcke</figcaption></figure>
       <figure><div data-script='["flag",["pendown"],["repeat",4,[["move",100],["right",90]]]]' data-small></div><figcaption>Mit Schleife: 5 Blöcke – malt genau dasselbe</figcaption></figure>
     </div>
-    <p>Der Block <strong>wiederhole … mal</strong> sieht aus wie ein <strong>C</strong>. Die Blöcke <em>im</em> C laufen in jeder Runde einmal.</p>
+    <p>Der Block <strong>wiederhole … mal</strong> sieht aus wie ein <strong>C</strong>. Die Blöcke <em>im</em> C laufen in jeder <strong>Runde</strong> einmal. Eine Runde ist ein Durchlauf von oben nach unten.</p>
     <h3 class="sub">So zeichnen Informatiker das: das Struktogramm</h3>
     <p class="note">Du musst kein Struktogramm zeichnen. Schau nur: Die Schleife ist ein Kasten, und was wiederholt wird, steht eingerückt darin.</p>
     <div class="nsd" aria-label="Struktogramm: Stift ein, dann 4-mal wiederholen: gehe 100 Schritte, drehe dich 90 Grad nach rechts">
@@ -132,18 +132,19 @@
         <div class="nsd-head">wiederhole 4-mal</div>
         <div class="nsd-body">
           <div class="nsd-row">gehe 100 Schritte</div>
-          <div class="nsd-row">drehe dich 90° nach rechts</div>
+          <div class="nsd-row">drehe dich 90 Grad rechtsherum</div>
         </div>
       </div>
+    </div>
     </div>
   </section>
 
   <section class="card" id="lern-4" data-tab="Schritt für Schritt zuschauen">
     <h2><span class="step-no">3</span> Schritt für Schritt zuschauen <span class="chip">4 Minuten</span></h2>
+    <p>Drück immer wieder auf <strong>👣 Schritt</strong>. Der Block, der gerade läuft, bekommt einen <strong>leuchtenden Rand</strong>.
+      Nach dem ersten Druck steht am wiederhole-Block, in welcher <strong>Runde</strong> Robo gerade ist.</p>
     <div id="b3"></div>
-    <p>Drück immer wieder auf <strong>👣 Schritt</strong>. Der Block, der gerade läuft, <strong>leuchtet gelb</strong>.
-      Am wiederhole-Block steht, in welcher <strong>Runde</strong> Robo gerade ist.</p>
-    <p><strong>Überleg:</strong> Wie oft läuft der Block <em>drehe dich ↻ um 90 Grad</em>?</p>
+    <p><strong>Zähl mit:</strong> Wie oft läuft der Block <em>drehe dich ↻ um 90 Grad</em> insgesamt, bis das Skript fertig ist?</p>
     <div class="choices" id="pred3">
       <button type="button" class="choice">1-mal</button>
       <button type="button" class="choice">4-mal</button>
@@ -155,27 +156,29 @@
 
   <section class="card" id="lern-5" data-tab="Bau das Quadrat selbst">
     <h2><span class="step-no">4</span> Bau das Quadrat selbst <span class="chip">5 Minuten</span></h2>
+    <p>Die Blöcke sind schon da – aber durcheinander. Zieh sie in der richtigen Reihenfolge ins Skript. Robo soll genau über die graue, gestrichelte Form malen.</p>
     <div id="b4"></div>
-    <p>Die Blöcke sind schon da – aber durcheinander. Zieh sie ins Skript, in der richtigen Reihenfolge.</p>
     <p class="note">So kommt ein Block <strong>in</strong> die Schleife: Zieh ihn in die Lücke des wiederhole-Blocks, bis der blaue Strich dort erscheint.</p>
   </section>
 
   <section class="card" id="lern-6" data-tab="Aus dem Quadrat wird ein Dreieck">
     <h2><span class="step-no">5</span> Aus dem Quadrat wird ein Dreieck <span class="chip">5 Minuten</span></h2>
+    <p>Beim Quadrat dreht sich Robo 4-mal um 90 Grad. Zusammen sind das 4 × 90 = <strong>360 Grad</strong>: einmal ganz herum. Danach schaut er wieder wie am Anfang.</p>
+    <p class="rule">Bei jedem Vieleck dreht sich Robo zusammen <strong>360 Grad</strong>.<br>Sind alle Ecken gleich, dreht er sich an jeder Ecke gleich weit.</p>
+    <p>Das Skript für das Dreieck ist fast fertig. Schreib die richtigen Zahlen in die <strong>gelben Felder</strong>, damit Robo das graue Dreieck malt.</p>
     <div id="b5"></div>
-    <p>Das Skript ist fast fertig. Schreib die richtigen Zahlen in die <strong>gelben Felder</strong>, damit Robo das graue Dreieck malt.</p>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="Detektiv">
     <h2><span class="step-no">6</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
+    <p>Mia wollte das graue Quadrat malen. Klick auf ⚑ Start: Robo malt aber nur eine lange Linie.</p>
     <div id="b6"></div>
-    <p>Mia wollte ein Quadrat malen. Klick auf ⚑ Start: Robo malt aber nur eine lange Linie.</p>
-    <p><strong>Die Detektiv-Fragen:</strong></p>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>Ab welchem Block</strong> läuft es anders?</li>
+      <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
     </ol>
     <p>Repariere Mias Skript. Du musst nur <strong>einen Block verschieben</strong>.</p>
     <div id="hints6"></div>
@@ -195,21 +198,24 @@
     <h3><span class="badge plus">Plus</span> Kürzer machen: die Treppe <span class="chip">für Schnelle</span></h3>
     <p>Dieses Skript malt eine Treppe mit 3 Stufen. Es hat <strong>14 Blöcke</strong>.</p>
     <div data-script='["flag",["pendown"],["move",40],["right",90],["move",40],["left",90],["move",40],["right",90],["move",40],["left",90],["move",40],["right",90],["move",40],["left",90]]' data-small></div>
-    <p>Bau dieselbe Treppe mit <strong>höchstens 7 Blöcken</strong>. Was wiederholt sich?</p>
+    <p>Bau dieselbe Treppe mit <strong>höchstens 7 Blöcken</strong>. Was wiederholt sich? Robo schaut am Anfang nach oben ↑.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Vieleck-Werkstatt: das Fünfeck" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Vieleck-Werkstatt: das Fünfeck</h3>
-    <p>Male das graue Fünfeck. Ein Fünfeck hat 5 Ecken. Hol dir die Blöcke selbst.</p>
+    <p>Male das graue Fünfeck. Ein Fünfeck hat 5 Ecken. Hol dir die Blöcke selbst. Die 80 bei <em>gehe</em> passt schon. Die anderen Zahlen musst du ändern: Tipp im Skript darauf.</p>
     <div id="bfuenf"></div>
     <div id="hintsfuenf"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Fast ein Kreis" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Fast ein Kreis</h3>
-    <p>Was malt Robo bei <em>wiederhole 36 mal: gehe 10, drehe dich ↻ um 10 Grad</em>? Bau es und probier es aus.
-      Danach: Schaffst du einen <strong>größeren</strong> Kreis? Und was passiert bei <em>wiederhole 18 mal … drehe dich um 20 Grad</em>?</p>
+    <ol class="howto">
+      <li>Bau unter die Flagge: <em>schalte Stift ein</em>, dann <em>wiederhole 36 mal</em> – darin <em>gehe 10</em> und <em>drehe dich ↻ um 10 Grad</em>. Was malt Robo?</li>
+      <li>Ändere nur die Zahl bei <em>gehe</em>. Schaffst du einen größeren Kreis?</li>
+      <li>Stell <em>gehe</em> wieder auf 10. Probier <em>wiederhole 18 mal</em> und <em>drehe dich ↻ um 20 Grad</em>. Was ist anders?</li>
+    </ol>
     <div id="bkreis"></div>
     </section>
 
@@ -218,11 +224,11 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Unten links auf <strong>Erweiterung hinzufügen</strong> klicken und <strong>Malstift</strong> wählen.</li>
-      <li>Bau das Quadrat-Skript mit <strong>wiederhole 4 mal</strong> nach.</li>
+      <li>Bau das Quadrat nach: <em>Wenn ⚑ angeklickt wird</em>, <em>schalte Stift ein</em> und <em>wiederhole 4 mal</em> – darin <em>gehe 100</em> und <em>drehe dich ↻ um 90 Grad</em>.</li>
       <li>Klick auf die grüne Flagge ⚑.</li>
     </ol>
-    <p class="note">In Scratch malt die Katze statt Robo. Sie bleibt nach dem Start dort stehen, wo sie aufgehört hat.
-      Damit sie immer am selben Platz anfängt, setz unter die Flagge: <em>lösche alles</em>, <em>gehe zu x: 0 y: 0</em> und <em>setze Richtung auf 90 Grad</em>.</p>
+    <p class="note">In Scratch malt eine Katze statt Robo. Sie bleibt nach dem Start dort stehen, wo sie aufgehört hat.
+      Damit sie immer am selben Platz anfängt, setz direkt unter die Flagge: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em> (die Mitte der Bühne) und <em>setze Richtung auf 90 Grad</em> (nach rechts schauen).</p>
   </section>
   </section>
 
@@ -264,12 +270,12 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: ["45 Grad ist nur eine halbe Ecke – Robo läuft dann schräg weiter.", null,
         "Bei 180 Grad dreht Robo ganz um und läuft zurück.", "Bei 360 Grad dreht sich Robo einmal ganz herum und schaut wieder in dieselbe Richtung."],
       why: "Eine Ecke wie beim Quadrat ist ein rechter Winkel: 90 Grad." },
-    { q: "Kai klickt auf ⚑. Was passiert bei diesem Skript?",
+    { q: "Das ist Kais ganzes Skript. Er klickt auf ⚑. Was passiert?",
       html: B.render([["move", 100], ["say", "Hallo!", 2]], { small: true }),
       options: ["Robo geht 100 Schritte und sagt „Hallo!“", "Robo sagt nur „Hallo!“", "Nichts"], right: 2,
       miss: ["Ganz oben fehlt der Startblock. Ohne ihn weiß Scratch nicht, wann das Skript losgehen soll.",
         "Auch das „sage“ läuft nicht: Oben fehlt der Startblock.", null],
-      why: "Jedes Skript braucht oben <em>Wenn ⚑ angeklickt wird</em>." },
+      why: "Damit ⚑ das Skript startet, braucht es oben den Block <em>Wenn ⚑ angeklickt wird</em>." },
   ]);
 
   /* 1 · Vorhersage, danach ausprobieren */
@@ -285,7 +291,8 @@ document.addEventListener("DOMContentLoaded", () => {
   pick($("pred2"), { right: 2, fb: $("fb2"),
     miss: ["10 Blöcke reichen nur fürs Quadrat mit 4 Ecken.",
       "Pro Ecke brauchst du 2 Blöcke: gehe und drehe dich."],
-    why: "100 Ecken × 2 Blöcke = 200 Blöcke, dazu Flagge und Stift. Das will niemand abschreiben – dafür gibt es die Schleife." });
+    why: "100 Ecken × 2 Blöcke = 200 Blöcke, dazu Flagge und Stift. Das will niemand abschreiben – dafür gibt es die Schleife.",
+    onDone() { $("teil2").hidden = false; } });
 
   /* 3 · Schritt für Schritt */
   B.create($("b3"), { mode: "lesen", script: QUADRAT, start: { x: -50, y: 50, dir: 90 } });
@@ -317,9 +324,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const n = parseFloat(String(r.args.n).replace(",", ".")), g = parseFloat(String(d.args.g).replace(",", "."));
       if (n === 3 && g === 120) return true;
       if (n === 3 && g === 60) return "Fast! 60 Grad ist der Winkel <strong>innen</strong> im Dreieck. Robo muss sich aber weiter drehen: 360 : 3 = ?";
-      if (n === 3) return "3 Wiederholungen sind richtig. Jetzt noch der Winkel: Einmal ganz herum sind 360 Grad – verteilt auf 3 Ecken.";
+      if (n === 3) return "3 Wiederholungen sind richtig. Jetzt noch die Drehung: Einmal ganz herum sind 360 Grad – verteilt auf 3 Ecken.";
       if (n === 4) return "Mit 4 Wiederholungen hat die Form 4 Seiten. Ein Dreieck hat 3.";
-      if (g === 120) return "Der Winkel stimmt! Wie viele Ecken hat ein Dreieck?";
+      if (g === 120) return "Die Drehung stimmt! Wie viele Ecken hat ein Dreieck?";
       return "Noch nicht. Ein Dreieck hat 3 Ecken. Nimm die Tipps unten, wenn du nicht weiterkommst.";
     },
     ok: "✔ Super! Wiederhole 3 mal, drehe dich 120 Grad: ein Dreieck." });
@@ -382,27 +389,27 @@ document.addEventListener("DOMContentLoaded", () => {
         "Zähl die Ecken: Für jede Ecke braucht die Schleife eine Runde."],
       why: "6 Ecken → wiederhole 6 mal. Drehung: 360 : 6 = 60 Grad." },
     { q: "Wozu braucht man eine Schleife?",
-      options: ["Damit das Skript startet", "Damit Robo schneller läuft", "Damit Robo sich dreht", "Damit man gleiche Blöcke nicht immer wieder hinschreiben muss"], right: 3,
+      options: ["Damit das Skript startet", "Damit Robo schneller geht", "Damit Robo sich dreht", "Damit man gleiche Blöcke nicht immer wieder hinschreiben muss"], right: 3,
       miss: ["Zum Starten ist <em>Wenn ⚑ angeklickt wird</em> da.",
         "Die Schleife macht nichts schneller.",
         "Drehen macht der Block <em>drehe dich</em>. Die Schleife wiederholt nur, was in ihr steht.", null],
       why: "Eine Schleife wiederholt Blöcke. So wird das Skript kurz und übersichtlich." },
     { q: "Robo soll ein Dreieck malen (3 Ecken). Welche Zahlen passen?",
-      options: ["wiederhole 3 mal, drehe 120 Grad", "wiederhole 3 mal, drehe 60 Grad", "wiederhole 3 mal, drehe 90 Grad", "wiederhole 4 mal, drehe 120 Grad"], right: 0,
+      options: ["wiederhole 3 mal, drehe 120 Grad", "wiederhole 3 mal, drehe 60 Grad", "wiederhole 3 mal, drehe 90 Grad", "wiederhole 120 mal, drehe 3 Grad"], right: 0,
       miss: [null,
         "Mit 60 Grad dreht Robo zu wenig. Er muss sich in allen Runden zusammen einmal ganz herumdrehen: 360 Grad.",
         "90 Grad passt zum Quadrat mit 4 Ecken. Beim Dreieck teilst du 360 durch 3.",
-        "Zähl die Ecken: Für jede Ecke braucht die Schleife eine Runde."],
+        "Das wird ein Vieleck mit 120 Ecken. Für jede Ecke braucht die Schleife eine Runde."],
       why: "3 Ecken → wiederhole 3 mal. Drehung: 360 : 3 = 120 Grad." },
-    { q: "Kai wollte ein Quadrat malen. Robo malt aber eine lange Linie. Welcher Block muss in die Schleife?",
-      html: B.render(["flag", ["pendown"], ["repeat", 4, [["move", 100]]], ["right", 90]], { small: true }),
-      options: ["drehe dich ↻ um 90 Grad", "Wenn ⚑ angeklickt wird", "schalte Stift ein", "keiner – das Skript stimmt schon"], right: 0,
+    { q: "Robo soll 3-mal gehen und nach jedem Gehen „Hallo!“ sagen. Er sagt es aber nur ein einziges Mal. Welcher Block fehlt in der Schleife?",
+      html: B.render(["flag", ["repeat", 3, [["move", 40]]], ["say", "Hallo!", 1]], { small: true }),
+      options: ["<em>sage Hallo! für 1 Sekunden</em>", "<em>Wenn ⚑ angeklickt wird</em>", "<em>gehe 40 er Schritt</em>", "keiner – das Skript stimmt schon"], right: 0,
       miss: [null,
         "Der Startblock gehört immer ganz nach oben, nie in eine Schleife.",
-        "Der Stift muss nur einmal eingeschaltet werden. Danach bleibt er an.",
-        "Robo malt eine Linie statt eines Quadrats. Also stimmt etwas nicht: Er dreht sich in den Runden nicht."],
-      why: "Das Drehen muss in jeder Runde passieren. Darum gehört <em>drehe dich ↻ um 90 Grad</em> in die Schleife, unter <em>gehe</em>." },
-    { q: "Wie oft läuft der Block <em>gehe 60er Schritt</em>?",
+        "Dieser Block steht schon in der Schleife. Robo geht ja 3-mal.",
+        "Robo macht nicht, was er soll. Also stimmt etwas nicht. Welcher Block läuft zu selten?"],
+      why: "Was in jeder Runde passieren soll, gehört in die Schleife. Darum muss <em>sage</em> hinein, unter <em>gehe</em>." },
+    { q: "Wie oft läuft der Block <em>gehe 60 er Schritt</em> insgesamt?",
       html: B.render(["flag", ["pendown"], ["repeat", 5, [["move", 60], ["right", 72]]]], { small: true }),
       options: ["1-mal", "5-mal", "6-mal", "72-mal"], right: 1,
       miss: ["Der Block steht zwar nur einmal da. Aber er steht in der Schleife – und die läuft mehrere Runden.", null,
@@ -410,12 +417,12 @@ document.addEventListener("DOMContentLoaded", () => {
         "72 ist der Winkel, also wie weit Robo sich dreht – nicht wie oft."],
       why: "Die Schleife läuft 5 Runden. In jeder Runde läuft jeder Block in ihr einmal." },
     { q: "Mit welchem Skript sagt Robo 5-mal „Hüpf!“?",
-      options: ["wiederhole 5 mal – darin: sage Hüpf!", "sage Hüpf! – darunter: wiederhole 5 mal (leer)",
-        "wiederhole 1 mal – darin: sage Hüpf!", "wiederhole 5 mal – darin: gehe 10er Schritt"], right: 0,
+      options: [["flag", ["repeat", 5, [["say", "Hüpf!", 1]]]], ["flag", ["say", "Hüpf!", 1], ["repeat", 5, [["move", 10]]]],
+        ["flag", ["repeat", 1, [["say", "Hüpf!", 5]]]], ["flag", ["repeat", 5, [["move", 10]]], ["say", "Hüpf!", 1]]].map((s) => B.render(s, { small: true })), right: 0,
       miss: [null,
-        "Die Schleife ist leer, sie wiederholt nichts. Der sage-Block steht außerhalb und läuft nur einmal.",
-        "Die Zahl im wiederhole-Block sagt, wie oft. Bei 1 läuft alles darin nur einmal.",
-        "In dieser Schleife steht kein sage-Block. Robo läuft nur, er sagt nichts."],
+        "Der sage-Block steht über der Schleife. Er läuft nur einmal, ganz am Anfang.",
+        "Die 5 steht hier bei den Sekunden: Robo sagt es einmal, aber lange. Wie oft, sagt die Zahl im wiederhole-Block.",
+        "Der sage-Block steht unter der Schleife. Er läuft nur einmal, ganz am Ende."],
       why: "Was wiederholt werden soll, kommt <strong>in</strong> die Schleife. Die Zahl sagt, wie oft." },
   ]);
 
@@ -429,10 +436,10 @@ document.addEventListener("DOMContentLoaded", () => {
     "5 Ecken → wiederhole 5 mal. Drehung: 360 : 5 = ?",
     "Lösung: <em>wiederhole 5 mal</em>, darin <em>gehe 80 er Schritt</em> und <em>drehe dich ↻ um 72 Grad</em>.",
   ]);
-  B.create($("bkreis"), { mode: "frei", start: { x: 0, y: -60, dir: 90 },
+  B.create($("bkreis"), { mode: "frei", start: { x: 0, y: 140, dir: 90 },
     palette: ["flag", ["pendown"], ["move", 10], ["right", 10], ["repeat", 36]],
     check(tr) {
-      if (tr.segs.length >= 18 && Math.hypot(tr.x - 0, tr.y + 60) < 1) return true;
+      if (tr.segs.length >= 18 && Math.hypot(tr.x - 0, tr.y - 140) < 1) return true;
       if (tr.segs.length >= 18) return "Schön rund – aber Robo ist noch nicht wieder am Anfang. Dreht er sich insgesamt 360 Grad?";
       return "Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.";
     },

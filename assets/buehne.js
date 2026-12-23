@@ -901,6 +901,28 @@
       beruehrt: (w) => beruehrt(s, w), farbe: (f) => farbeBeruehrt(s, f) };
   }
 
+  // Vorlage: Läuft Robo eine Linie zweimal, nur einmal zeichnen – sonst füllen sich die Lücken und sie sieht durchgezogen aus
+  function ohneDoppelte(segs) {
+    const aus = [];
+    segs.forEach((t) => {
+      let s = t.slice(0, 4);
+      for (let i = 0; i < aus.length; i++) {
+        const o = aus[i], L = Math.hypot(o[2] - o[0], o[3] - o[1]);
+        if (!L) continue;
+        const ux = (o[2] - o[0]) / L, uy = (o[3] - o[1]) / L;
+        const quer = (x, y) => Math.abs((x - o[0]) * uy - (y - o[1]) * ux), laengs = (x, y) => (x - o[0]) * ux + (y - o[1]) * uy;
+        if (quer(s[0], s[1]) > .5 || quer(s[2], s[3]) > .5) continue;
+        const a = laengs(s[0], s[1]), b = laengs(s[2], s[3]), von = Math.min(a, b), bis = Math.max(a, b);
+        if (bis < .5 || von > L - .5) continue;                         // nur aneinander, nicht übereinander
+        const v = Math.min(0, von), z = Math.max(L, bis);
+        s = [o[0] + ux * v, o[1] + uy * v, o[0] + ux * z, o[1] + uy * z];
+        aus.splice(i, 1); i = -1;                                       // größer geworden: noch einmal gegen alle prüfen
+      }
+      aus.push(s);
+    });
+    return aus;
+  }
+
   /** Reden zwei Figuren gleichzeitig? (Sprechblasen „sage … für … Sekunden“ überlappen länger als 0,15 s) */
   function ueberlappt(d) {
     for (let i = 0; i < d.length; i++) for (let j = i + 1; j < d.length; j++) {
@@ -1029,6 +1051,8 @@
     const editMode = cfg.mode === "puzzle" ? false : cfg.edit;
     const target = cfg.ziel ? simulateAll(cfg.zielSkripte ? cfg.ziel : [cfg.ziel], cfg.start, { felder: welt.felder, objekte: welt.objekte, variablen: welt.variablen, kostueme: welt.kostueme, antworten: welt.antworten, figuren: welt.figuren, zaehler: welt.zaehler, seed: cfg.seed }) : null;
 
+    const vorlage = target ? ohneDoppelte(target.segs) : [];
+
     el.classList.add("buehne", "buehne-" + cfg.mode);
     if (cfg.mode !== "lesen" && (cfg.check || cfg.ziel)) el.classList.add("buehne-pruefbar");   // für register.js: kann „geschafft“ melden
     el.innerHTML = `
@@ -1055,7 +1079,7 @@
         ${cfg.wertetabelle ? `<div class="buehne-werte"><div class="buehne-label">${T("Werte-Tabelle")}</div><div class="tbl-scroll"><table class="plain"></table></div></div>` : ""}
       </div>
       <div class="buehne-code">
-        ${hasPalette ? `<div class="buehne-palette-wrap"><div class="buehne-label">${T(cfg.mode === "puzzle" ? "Diese Blöcke brauchst du" : "Blöcke")}</div><div class="buehne-palette"></div></div>` : ""}
+        ${hasPalette ? `<div class="buehne-palette-wrap"><div class="buehne-label">${T(cfg.mode === "puzzle" ? "Diese Blöcke brauchst du" : "Blöcke")}${cfg.mode === "puzzle" ? "" : `<span class="buehne-oft"> · ${T("nimm jeden, so oft du willst")}</span>`}</div><div class="buehne-palette"></div></div>` : ""}
         <div class="buehne-script-wrap"><div class="buehne-label">${T("Skript")}<span class="buehne-count"></span></div><div class="buehne-script"></div></div>
         ${editable ? `<div class="buehne-tools"><button type="button" class="btn secondary reset-code">↺ <span>${T("Von vorn")}</span></button>${hasPalette ? `<span class="buehne-tip">${T("Zum Löschen einen Block zurück zu den Blöcken ziehen.")}</span>` : ""}</div>` : ""}
       </div>`;
@@ -1087,7 +1111,7 @@
         const [a, b] = P(Math.min(x1, x2), Math.max(y1, y2));
         ctx.fillStyle = FARBEN[c] || c; ctx.fillRect(a, b, Math.abs(x2 - x1), Math.abs(y2 - y1));
       });
-      if (!cfg.buehnenbilder) ctx.strokeStyle = cfg.hintergrund ? "rgba(255,255,255,.05)" : welt.felder.length ? "rgba(120,140,170,.16)" : "#eef1f5"; ctx.lineWidth = 1;
+      if (!cfg.buehnenbilder) ctx.strokeStyle = cfg.hintergrund ? "rgba(255,255,255,.05)" : welt.felder.length ? "rgba(120,140,170,.16)" : "#d9e0ea"; ctx.lineWidth = 1;
       if (!cfg.buehnenbilder) for (let x = 0; x <= W; x += 40) { ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke(); }
       if (!cfg.buehnenbilder) for (let y = 0; y <= H; y += 40) { ctx.beginPath(); ctx.moveTo(0, y + .5); ctx.lineTo(W, y + .5); ctx.stroke(); }
       if (cfg.koordinaten) {                                // x- und y-Achse mit Beschriftung
@@ -1103,7 +1127,7 @@
         ctx.strokeStyle = style; ctx.lineWidth = width; ctx.lineCap = "round"; ctx.setLineDash(dash || []);
         ctx.beginPath(); ctx.moveTo(...P(s[0], s[1])); ctx.lineTo(...P(s[2], s[3])); ctx.stroke(); ctx.setLineDash([]);
       };
-      if (target) target.segs.forEach((s) => line(s, "#c3cad6", 7, [10, 9]));
+      if (target) vorlage.forEach((s) => line(s, "#b3bccb", 7, [10, 9]));
       (cfg.sterne || []).forEach(([sx, sy]) => star(...P(sx, sy), 1));
       S.obj.forEach((o) => { if (!o.weg) objekt(o); });
       segs.forEach((s) => line(s, s[4] || "#3d5afe", s[5] || 3.5));

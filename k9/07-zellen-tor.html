@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k9-07-zellen-tor" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 <script src="../assets/hoehlenflug.js?v=831c2967ea"></script>
 </head>
 <body>
@@ -114,9 +114,9 @@
     <ol class="howto">
       <li><em>Neue Variable</em> „Zellen“, <strong>Für alle Figuren</strong>. In <em>starte Spiel</em>: <em>setze Zellen auf 0</em> ergänzen.</li>
       <li>Neue Figur: <em>Figur wählen</em> → Pinsel <em>Malen</em>. Zeichne eine kleine Energiezelle, etwa halb so groß wie die Drohne. Nimm Gelb oder Orange – <strong>kein Lila und kein Grün</strong>, sonst hält das Spiel die Zelle für Wand oder Tor. Nenn die Figur „Zelle“.</li>
-      <li>Bau bei der Zelle das Skript aus Schritt 1. In <em>wird ( ) berührt?</em> wählst du <em>Drohne</em>.</li>
+      <li>Bau bei der Zelle das Skript aus dem Schritt „Die Zelle zählt“. In <em>wird ( ) berührt?</em> wählst du <em>Drohne</em>.</li>
       <li>Rechtsklick auf die Zelle → <em>duplizieren</em>, zweimal. Schieb die drei Zellen in verschiedene Lücken deiner Höhle.</li>
-      <li>Bei der Drohne: <em>prüfe Ziel</em> füllen wie in Schritt 2. Grün mit der Pipette aus dem Tor holen.</li>
+      <li>Bei der Drohne: <em>prüfe Ziel</em> füllen wie im Schritt „Das Tor“. Grün mit der Pipette aus dem Tor holen.</li>
       <li>Test: alle Zellen sammeln, ins Tor – „Geschafft!“. Dann speichern.</li>
     </ol>
     <p><button type="button" class="btn" id="fertig3">✓ Fertig: Mein Spiel ist zu gewinnen</button></p>
@@ -137,14 +137,14 @@
 
   <section class="card" id="lern-6" data-tab="Rückblick und Struktogramm">
     <h2><span class="step-no">5</span> Rückblick und Struktogramm <span class="chip">3 Minuten</span></h2>
-    <p><strong>Rückblick:</strong> In Schritt 2 steht die Frage „Zellen = 3?“ <strong>innerhalb</strong> von „Tor berührt?“. Was wäre, wenn sie außerhalb stünde?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Das Tor“ steht die Frage „Zellen = 3?“ <strong>innerhalb</strong> von „Tor berührt?“. Was wäre, wenn sie außerhalb stünde?</p>
     <div class="choices" id="r1">
       <button type="button" class="choice">Nichts – es käme dasselbe heraus.</button>
       <button type="button" class="choice">Das Spiel wäre gewonnen, sobald die dritte Zelle da ist – egal, wo die Drohne ist.</button>
       <button type="button" class="choice">Man könnte nie gewinnen.</button>
     </div>
     <p class="fb" id="fbr1"></p>
-    <p><strong>Rückblick:</strong> In Schritt 4 stand <em>Zellen</em> beim zweiten Spiel noch auf 3. Welche Regel nimmst du für dein eigenes Spiel mit?</p>
+    <p><strong>Rückblick:</strong> Im Schritt „Fehlerdetektiv: Die zweite Runde“ stand <em>Zellen</em> beim zweiten Spiel noch auf 3. Welche Regel nimmst du für dein eigenes Spiel mit?</p>
     <div class="choices" id="r2">
       <button type="button" class="choice">Nach jedem Spiel die Seite neu laden.</button>
       <button type="button" class="choice">Variablen nur für eine Figur anlegen.</button>

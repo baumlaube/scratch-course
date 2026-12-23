@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k5-06-schleifen-ueben" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 </head>
 <body>
 
@@ -84,11 +84,11 @@
 
   <section class="card" id="lern-2" data-tab="Was malt Robo?">
     <h2><span class="step-no">1</span> Überleg: Was malt Robo? <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Vorlage:</strong> Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</p>
+
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["repeat",6,[["move",60],["right",60]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
-        <p><strong>Überleg:</strong> Was malt Robo? Starte noch nichts!</p>
+        <p><strong>Überleg:</strong> Was malt Robo? Lies das Skript und schau auf die Zahlen.</p>
         <div class="choices" id="pred1">
           <button type="button" class="choice"><svg width="46" height="38" viewBox="0 0 46 38" aria-hidden="true"><path d="M8 34L23 4L38 34Z" stroke="currentColor" stroke-width="3" fill="none"/></svg><br>ein Dreieck</button>
           <button type="button" class="choice"><svg width="46" height="38" viewBox="0 0 46 38" aria-hidden="true"><path d="M9 5H37V33H9Z" stroke="currentColor" stroke-width="3" fill="none"/></svg><br>ein Quadrat</button>
@@ -106,9 +106,9 @@
 
   <section class="card" id="lern-3" data-tab="Das Achteck">
     <h2><span class="step-no">2</span> Das Achteck <span class="chip">5 Minuten</span></h2>
+    <p>Ein Achteck hat <strong>8 Ecken</strong> – wie ein Stoppschild. Schreib die richtigen Zahlen in die <strong>gelben Felder</strong>, damit Robo die graue Vorlage nachmalt.</p>
     <div id="b2"></div>
-    <p>Ein Achteck hat <strong>8 Ecken</strong> – wie ein Stoppschild. Schreib die richtigen Zahlen in die <strong>gelben Felder</strong>.</p>
-    <p class="rule">Vieleck: so viele Runden wie Ecken.<br>Drehung = <strong>360 : Ecken</strong>.</p>
+    <p class="rule">Vieleck: so viele Runden wie Ecken.<br>Drehung = <strong>360 : Ecken</strong>, denn zusammen dreht sich Robo einmal ganz herum: 360 Grad.</p>
     <div id="hints2"></div>
   </section>
 
@@ -119,7 +119,7 @@
       <figure><span id="kost0"></span><figcaption>Kostüm 1: Arm unten</figcaption></figure>
       <figure><span id="kost1"></span><figcaption>Kostüm 2: Arm oben</figcaption></figure>
     </div>
-    <p><strong>Überleg:</strong> Robo soll <strong>10-mal</strong> umschalten und jedes Mal kurz warten. Wie viele Blöcke brauchst du <strong>ohne</strong> Schleife (ohne die Flagge)?</p>
+    <p><strong>Überleg:</strong> Robo soll <strong>10-mal</strong> umschalten und jedes Mal kurz warten. Du hängst alle Blöcke einzeln untereinander, <strong>ohne</strong> Schleife. Wie viele Blöcke sind das zusammen? Die Flagge zählt nicht mit.</p>
     <div class="choices" id="pred3">
       <button type="button" class="choice">2 Blöcke</button>
       <button type="button" class="choice">10 Blöcke</button>
@@ -127,23 +127,23 @@
     </div>
     <p class="fb" id="fb3"></p>
     <div id="teil3" hidden>
-      <p>Mit Schleife geht es mit 3 Blöcken. Zieh sie ins Skript. <em>0.5 Sekunden</em> ist eine halbe Sekunde.</p>
+      <p>Mit einer Schleife reichen 3 Blöcke unter der Flagge. Zieh sie ins Skript. <em>0.5 Sekunden</em> ist eine halbe Sekunde.</p>
       <div id="b3"></div>
     </div>
   </section>
 
   <section class="card" id="lern-5" data-tab="Detektiv">
     <h2><span class="step-no">4</span> Fehlerdetektiv: Robo winkt nicht 🔍 <span class="chip">5 Minuten</span></h2>
+    <p>Jonas will, dass Robo winkt. Darum soll er 10-mal das Kostüm wechseln. Klick auf ⚑ Start. Man sieht fast nichts!</p>
     <div id="b4"></div>
-    <p>Jonas will, dass Robo 10-mal winkt. Klick auf ⚑ Start. Man sieht fast nichts!</p>
-    <p><strong>Überleg:</strong> Hat Robo das Kostüm gewechselt?</p>
+    <p><strong>Überleg:</strong> Lies im Skript nach: Wie oft hat Robo das Kostüm trotzdem gewechselt?</p>
     <div class="choices" id="pred4">
-      <button type="button" class="choice">Nein, gar nicht.</button>
-      <button type="button" class="choice">Ja, 10-mal – aber viel zu schnell.</button>
-      <button type="button" class="choice">Nur ein einziges Mal.</button>
+      <button type="button" class="choice">gar nicht</button>
+      <button type="button" class="choice">10-mal, aber viel zu schnell</button>
+      <button type="button" class="choice">nur ein einziges Mal</button>
     </div>
     <p class="fb" id="fb4"></p>
-    <p><strong>Die Detektiv-Fragen:</strong></p>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
@@ -176,8 +176,8 @@
 
   <section class="card" id="lern-7" data-tab="Detektiv">
     <h2><span class="step-no">6</span> Fehlerdetektiv: das Zickzack 🔍 <span class="chip">5 Minuten</span></h2>
+    <p>Elif will ein Zickzack-Muster mit <strong>5 Spitzen oben</strong> malen – wie die graue Vorlage. Klick auf ⚑ Start.</p>
     <div id="b6"></div>
-    <p>Elif will ein Zickzack-Muster mit <strong>5 Spitzen</strong> malen – wie die graue Vorlage. Klick auf ⚑ Start.</p>
     <p>Stell dir die Detektiv-Fragen: Was <strong>soll</strong> passieren? Was <strong>passiert</strong>? <strong>Welche Zahl</strong> ist falsch?</p>
     <p class="note">Ändere nur eine Zahl. Die anderen stimmen.</p>
     <div id="hints6"></div>
@@ -195,23 +195,26 @@
 
     <section id="ueb-1" data-tab="Plus · Der Stern" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Der Stern <span class="chip">für Schnelle</span></h3>
-    <p>Robo soll den grauen Stern malen. Er hat 5 Spitzen. Die Blöcke sind schon da – aber eine Zahl musst du selbst finden.</p>
+    <p>Robo soll den grauen Stern malen. Er hat 5 Spitzen. Das Skript ist schon fast fertig: Nur die Zahl bei <em>drehe dich</em> stimmt noch nicht. Achtung: 360 : 5 passt hier nicht, denn beim Stern dreht sich Robo mehr als einmal ganz herum. Braucht er an jeder Spitze mehr oder weniger als 72 Grad? Probier Zahlen aus.</p>
     <div id="bplus"></div>
     <div id="hintsplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Robo spaziert" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Robo spaziert</h3>
-    <p>Robo soll zum Stern laufen und dabei mit dem Arm schwingen: In jeder Runde geht er <strong>20 Schritte</strong>,
-      wechselt das Kostüm und wartet kurz. Hol dir die Blöcke selbst. Wie viele Runden braucht er bis zum Stern?</p>
+    <p>Robo soll zum Stern laufen und dabei mit dem Arm schwingen: in jeder Runde geht er <strong>20 Schritte</strong>,
+      wechselt das Kostüm und wartet kurz. Hol dir die Blöcke selbst. Wie viele Runden braucht er, bis er genau auf dem Stern steht? Diese Zahl kommt in den wiederhole-Block. Ein Kästchen ist 40 Schritte breit. Zähl von Robos Mitte bis zur Mitte des Sterns.</p>
     <div id="bspazier"></div>
     <div id="hintsspazier"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Zauber-Sterne" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Zauber-Sterne</h3>
-    <p>Probier <em>wiederhole 8 mal: gehe 100, drehe dich ↻ um 135 Grad</em>. Was entsteht?
-      Und was passiert bei <em>wiederhole 9 mal … 160 Grad</em> oder <em>wiederhole 12 mal … 150 Grad</em>?</p>
+    <ol class="howto">
+      <li>Bau unter die Flagge: <em>schalte Stift ein</em>, dann <em>wiederhole 8 mal</em> – darin <em>gehe 100</em> und <em>drehe dich ↻ um 135 Grad</em>. Was malt Robo?</li>
+      <li>Ändere zwei Zahlen: <em>wiederhole 9 mal</em> und <em>drehe dich ↻ um 160 Grad</em>. Wie viele Spitzen hat der neue Stern?</li>
+      <li>Und jetzt: <em>wiederhole 12 mal</em> und <em>drehe dich ↻ um 150 Grad</em>.</li>
+    </ol>
     <div id="bzauber"></div>
     </section>
 
@@ -221,7 +224,7 @@
     <ol class="howto">
       <li>Hol dir <em>Wenn ⚑ angeklickt wird</em> (<strong>Ereignisse</strong>) und <em>wiederhole 10 mal</em> (<strong>Steuerung</strong>).</li>
       <li>In die Schleife: <em>wechsle zum nächsten Kostüm</em> (<strong>Aussehen</strong>) und <em>warte 0.5 Sekunden</em> (<strong>Steuerung</strong>).</li>
-      <li>Klick auf die grüne Flagge ⚑. Die Katze hat auch zwei Kostüme – sie läuft auf der Stelle.</li>
+      <li>Klick auf die grüne Flagge ⚑. In Scratch siehst du am Anfang eine Katze statt Robo. Sie hat auch zwei Kostüme und läuft auf der Stelle.</li>
     </ol>
     <p class="note">In Scratch schreibst du eine Kommazahl mit <strong>Punkt</strong>: <em>0.5</em> statt <em>0,5</em>.
       Bonus: Setz noch <em>gehe 10 er Schritt</em> in die Schleife. Dann läuft die Katze wirklich los.</p>
@@ -260,7 +263,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Wie oft läuft der Block <em>gehe 100 er Schritt</em>?",
+    { q: "Wie oft läuft der Block <em>gehe 100 er Schritt</em> insgesamt?",
       html: B.render(["flag", ["pendown"], ["repeat", 4, [["move", 100], ["right", 90]]]], { small: true }),
       options: ["1-mal", "4-mal", "5-mal", "100-mal"], right: 1,
       miss: ["Der Block steht nur einmal da. Aber er ist in der Schleife – und die läuft 4 Runden.", null,
@@ -293,8 +296,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const n = zahl(findOp(tr.script, "repeat").args.n), g = zahl(findOp(tr.script, "right").args.g);
       if (n === 8 && g === 45) return true;
       if (n === 8 && g === 90) return "8 Runden stimmen. Aber 90 Grad passen zum Quadrat. Rechne: 360 : 8 = ?";
-      if (n === 8) return "8 Runden stimmen. Jetzt der Winkel: 360 Grad verteilt auf 8 Ecken.";
-      if (g === 45) return "Der Winkel stimmt! Wie viele Ecken hat ein Achteck?";
+      if (n === 8) return "8 Runden stimmen. Jetzt die Drehung: 360 Grad verteilt auf 8 Ecken.";
+      if (g === 45) return "Die Drehung stimmt! Wie viele Ecken hat ein Achteck?";
       if (n === 45 && g === 8) return "Fast – du hast die beiden Zahlen vertauscht. Oben steht, wie oft. Unten, wie weit Robo sich dreht.";
       return "Noch nicht. Ein Achteck hat 8 Ecken. Nimm die Tipps unten, wenn du nicht weiterkommst.";
     },
@@ -322,7 +325,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!inLoop(s, "wait")) return "Robo hat 10-mal umgeschaltet – aber blitzschnell. <em>warte</em> muss auch <strong>in</strong> die Schleife.";
       return tr.wechsel === 10 ? true : null;
     },
-    ok: "✔ Geschafft! Robo winkt 10-mal – mit nur 3 Blöcken." });
+    ok: "✔ Geschafft! Robo schaltet 10-mal um: Der Arm geht 5-mal hoch und 5-mal runter." });
 
   /* 4 · Fehlerdetektiv: warte fehlt */
   pick($("pred4"), { right: 1, fb: $("fb4"),
@@ -338,7 +341,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (findOp(s, "wait")) return "Robo wartet jetzt nur einmal – ganz am Ende. Wo muss <em>warte</em> stehen, damit Robo in <strong>jeder Runde</strong> wartet?";
       return "Robo hat 10-mal umgeschaltet. Aber so schnell, dass man es kaum sieht. Was fehlt?";
     },
-    ok: "✔ Fall gelöst! Mit <em>warte</em> in der Schleife sieht man jedes Winken." });
+    ok: "✔ Fall gelöst! Mit <em>warte</em> in der Schleife sieht man, wie Robo den Arm hebt und senkt." });
   hints($("hints4"), [
     "Klick auf 🐢 und dann auf ⚑ Start. Was siehst du jetzt?",
     "Zwischen zwei Wechseln braucht Robo eine kleine Pause. Welcher Block macht eine Pause?",
@@ -440,19 +443,19 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Erst läuft die Schleife 3 Runden: Hip, Hip, Hip. Danach einmal Hurra!" },
     { q: "Jonas wollte ein Achteck. Es bleibt aber offen – es fehlen Seiten. Was ist falsch?",
       html: B.render(["flag", ["pendown"], ["repeat", 6, [["move", 50], ["right", 45]]]], { small: true }),
-      options: ["Die Schleife läuft zu wenige Runden.", "Der Winkel ist falsch.", "Der Stift ist aus.", "Es fehlt ein warte-Block."], right: 0,
+      options: ["Die Schleife läuft zu wenige Runden.", "Robo dreht sich falsch.", "Der Stift ist aus.", "Es fehlt ein warte-Block."], right: 0,
       miss: [null,
         "45 Grad passen zum Achteck: 360 : 8 = 45. Schau auf die andere Zahl.",
         "Robo malt ja Linien. Der Stift ist an.",
         "<em>warte</em> macht Robo nur langsamer. An der Form ändert es nichts."],
       why: "Ein Achteck hat 8 Seiten. Die Schleife muss 8 Runden laufen, nicht 6." },
-    { q: "Robo soll 10-mal winken. Was gehört in die Schleife <em>wiederhole 10 mal</em>?",
-      options: ["wechsle zum nächsten Kostüm und warte 0.5 Sekunden", "nur wechsle zum nächsten Kostüm", "nur warte 0.5 Sekunden", "Wenn ⚑ angeklickt wird"], right: 0,
+    { q: "Robo soll winken, und man soll es gut sehen. Was gehört in die Schleife <em>wiederhole 10 mal</em>?",
+      options: ["<em>wechsle zum nächsten Kostüm</em> und <em>warte 0.5 Sekunden</em>", "nur <em>wechsle zum nächsten Kostüm</em>", "nur <em>warte 0.5 Sekunden</em>", "<em>Wenn ⚑ angeklickt wird</em>"], right: 0,
       miss: [null,
         "Ohne warte geht jeder Wechsel blitzschnell. Man sieht kein Winken.",
         "Robo wartet nur. Sein Kostüm wechselt nie.",
         "Der Startblock steht immer ganz oben, nie in einer Schleife."],
-      why: "Pro Runde einmal Kostüm wechseln und kurz warten – dann sieht man jedes Winken." },
+      why: "Pro Runde einmal Kostüm wechseln und kurz warten – dann sieht man, wie sich der Arm bewegt." },
   ]);
 
   /* Freiwillig · Robo spaziert */

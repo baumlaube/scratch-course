@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k5-04-malen-mit-dem-stift" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 </head>
 <body>
 
@@ -71,7 +71,7 @@
       <tr><th class="wort">einschalten <small>er schaltet ein</small></th><td>Etwas anmachen. Gegenteil: ausschalten.</td></tr>
       <tr><th class="wort">die Linie <small>die Linien</small></th><td>Ein gerader Strich.</td></tr>
       <tr><th class="wort">die Ecke <small>die Ecken</small></th><td>Die Stelle, an der zwei Linien zusammenstoßen.</td></tr>
-      <tr><th class="wort">das Quadrat <small>die Quadrate</small></th><td>Eine Form mit 4 gleich langen Seiten und 4 rechten Ecken.</td></tr>
+      <tr><th class="wort">das Quadrat <small>die Quadrate</small></th><td>Eine Form mit 4 gleich langen Seiten. An jeder Ecke dreht man sich um 90 Grad.</td></tr>
       <tr><th class="wort">die Erweiterung <small>die Erweiterungen</small></th><td>Zusätzliche Blöcke in Scratch, z. B. der Malstift.</td></tr>
     </table></div>
   </details>
@@ -85,8 +85,7 @@
 
   <section class="card" id="lern-2" data-tab="Was malt Robo?">
     <h2><span class="step-no">1</span> Überleg: Was malt Robo? <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Vorlage:</strong> Die graue gestrichelte Form ist das Ziel. Robo soll genau darüber malen.</p>
-    <p class="lead">Robo hat jetzt einen <strong>Stift</strong>. Ist er eingeschaltet, malt Robo beim Gehen eine Linie. Starte noch nichts!</p>
+    <p class="lead">Robo hat jetzt einen <strong>Stift</strong>. Ist er eingeschaltet, malt Robo beim Gehen eine Linie.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["move",120],["right",90],["move",80]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -106,8 +105,8 @@
     </div>
   </section>
 
-  <section class="card" id="lern-3" data-tab="Stift aus: Robo geht, ohne zu malen">
-    <h2><span class="step-no">2</span> Stift aus: Robo geht, ohne zu malen <span class="chip">4 Minuten</span></h2>
+  <section class="card" id="lern-3" data-tab="Stift ein, Stift aus">
+    <h2><span class="step-no">2</span> Überleg: Stift ein, Stift aus <span class="chip">4 Minuten</span></h2>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["move",80],["penup"],["move",40],["pendown"],["move",80]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -121,6 +120,7 @@
       </div>
     </div>
     <div id="probe2" hidden>
+      <p><strong>Probier es aus:</strong> Klick auf ⚑ Start.</p>
       <div id="b2"></div>
       <p class="rule"><strong>Stift ein:</strong> Robo malt, wenn er geht.<br><strong>Stift aus:</strong> Robo geht, ohne zu malen.</p>
       <p>Drehen malt nie – egal ob der Stift ein oder aus ist. Der Stift bleibt so, bis ein anderer Stift-Block kommt.</p>
@@ -129,35 +129,35 @@
 
   <section class="card" id="lern-4" data-tab="Die Lücke im Strich">
     <h2><span class="step-no">3</span> Die Lücke im Strich <span class="chip">5 Minuten</span></h2>
+    <p>Auf der Bühne siehst du eine graue, gestrichelte Form. Das ist die <strong>Vorlage</strong>: Robo soll genau darüber malen. Hier sind es ein kurzer Strich, eine große Lücke und ein langer Strich. Zieh die Blöcke in der richtigen Reihenfolge ins Skript.</p>
     <div id="b3"></div>
-    <p>Robo soll die graue Vorlage malen: Strich – Lücke – Strich. Zieh die Blöcke ins Skript, in der richtigen Reihenfolge.</p>
   </section>
 
   <section class="card" id="lern-5" data-tab="Eine Ecke nach Maß">
     <h2><span class="step-no">4</span> Eine Ecke nach Maß <span class="chip">4 Minuten</span></h2>
-    <div id="b4"></div>
     <p>Schreib die richtigen Zahlen in die <strong>gelben Felder</strong>, damit Robo genau über die graue Ecke malt.</p>
-    <p class="note">Weißt du noch? Ein Kästchen ist <strong>40 Schritte</strong> breit.</p>
+    <div id="b4"></div>
+    <p class="note">Ein Kästchen auf der Bühne ist <strong>40 Schritte</strong> breit. Zähl von Robos Mitte an.</p>
     <div id="hints4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Robo malt ein Quadrat">
     <h2><span class="step-no">5</span> Robo malt ein Quadrat <span class="chip">6 Minuten</span></h2>
-    <div id="b5"></div>
     <p>Male das graue Quadrat. Hol dir die Blöcke selbst – du darfst jeden Block so oft nehmen, wie du willst.</p>
+    <div id="b5"></div>
     <p class="note">Tipp: Ein Quadrat hat 4 Seiten und 4 Ecken. Bei jeder Ecke dreht sich Robo um 90 Grad.</p>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="Detektiv">
     <h2><span class="step-no">6</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
+    <p>Mia wollte auch ein Quadrat malen. Klick auf ⚑ Start: Es wird aber eine Treppe.</p>
     <div id="b6"></div>
-    <p>Mia wollte auch ein Quadrat malen. Klick auf ⚑ Start: Es wird aber eine Zickzack-Linie.</p>
-    <p><strong>Die Detektiv-Fragen:</strong></p>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>Ab welchem Block</strong> läuft es anders?</li>
+      <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
     </ol>
     <p>Repariere Mias Skript. Du musst <strong>einen Block austauschen</strong>: den falschen zu den Blöcken ziehen und den richtigen an seine Stelle.</p>
     <div id="hints6"></div>
@@ -181,7 +181,7 @@
 
     <section id="ueb-3" data-tab="★ Dein Buchstabe" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Dein Buchstabe</h3>
-    <p>Male einen Buchstaben mit geraden Linien: L, T, E oder H. Tipp: Mit <em>schalte Stift aus</em> kann Robo springen, ohne zu malen.</p>
+    <p>Male einen dieser Buchstaben: L, T, E, F oder H. Schräge Linien wie bei A oder K gehen hier noch nicht. Robo schaut am Anfang nach unten ↓. Tipp: Nach <em>schalte Stift aus</em> geht Robo zu einer anderen Stelle, ohne zu malen.</p>
     <div id="bbuchstabe"></div>
     </section>
 
@@ -196,11 +196,13 @@
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
       <li>Unten links auf <strong>Erweiterung hinzufügen</strong> klicken und <strong>Malstift</strong> wählen. Jetzt gibt es die Stift-Blöcke.</li>
-      <li>Bau dein Quadrat-Skript aus Schritt 5 nach.</li>
-      <li>Klick auf die grüne Flagge ⚑.</li>
+      <li>Bau zuerst den Anfang. Du siehst ihn unten.</li>
+      <li>Häng dein Quadrat darunter: <em>gehe 100</em>, <em>drehe dich ↻ um 90 Grad</em> – und das 4-mal hintereinander, also 8 Blöcke.</li>
+      <li>Klick auf die grüne Flagge ⚑. In Scratch malt eine Katze statt Robo.</li>
     </ol>
-    <p class="note">Im echten Scratch bleibt alles Gemalte auf der Bühne, und die Katze startet dort, wo sie aufgehört hat.
-      Darum gehören diese Blöcke ganz nach oben, direkt unter die Flagge – und erst danach <em>schalte Stift ein</em>:</p>
+    <p class="note">Wozu der lange Anfang? In Scratch bleiben alte Linien auf der Bühne, und die Katze bleibt stehen, wo sie aufgehört hat.
+      <em>lösche alles</em> wischt die Linien weg. <em>gehe zu x: 0 y: 0</em> schickt die Katze in die Mitte. <em>setze Richtung auf 90 Grad</em> ist keine Drehung, sondern heißt: nach rechts schauen.
+      <em>schalte Stift aus</em> steht vorn, damit die Katze auf dem Weg in die Mitte nicht malt.</p>
     <div data-script='["flag",["clear"],["penup"],["goto",0,0],["dir",90],["pendown"]]' data-small></div>
   </section>
   </section>
@@ -280,14 +282,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const b2 = B.create($("b2"), { mode: "lesen", script: ["flag", ["pendown"], ["move", 80], ["penup"], ["move", 40], ["pendown"], ["move", 80]], start: { x: -100, y: 0, dir: 90 } });
 
   /* 3 · Puzzle: Strich – Lücke – Strich */
-  const STRICH = ["flag", ["pendown"], ["move", 80], ["penup"], ["move", 40], ["pendown"], ["move", 80]];
-  const LANG = B.simulate(["flag", ["pendown"], ["move", 200]], { x: -100, y: 0, dir: 90 }).segs;
-  B.create($("b3"), { mode: "puzzle", script: ["!flag"], start: { x: -100, y: 0, dir: 90 },
-    palette: [["move", 80], ["penup"], ["pendown"], ["move", 40], ["pendown"], ["move", 80]], ziel: STRICH,
+  const STRICH = ["flag", ["pendown"], ["move", 40], ["penup"], ["move", 80], ["pendown"], ["move", 120]];
+  const LANG = B.simulate(["flag", ["pendown"], ["move", 240]], { x: -120, y: 0, dir: 90 }).segs;
+  B.create($("b3"), { mode: "puzzle", script: ["!flag"], start: { x: -120, y: 0, dir: 90 },
+    palette: [["move", 120], ["penup"], ["pendown"], ["move", 80], ["pendown"], ["move", 40]], ziel: STRICH,
     check(tr) {
       if (!tr.segs.length) return "Robo malt nichts. Steht <em>schalte Stift ein</em> vor dem ersten gehe-Block?";
       if (B.sameDrawing(tr.segs, LANG)) return "Robo malt eine durchgehende Linie. Wo muss der Stift aus sein?";
       if (ops(tr)[0] !== "pendown") return "Der erste Strich fehlt. Der Stift muss schon <strong>vor</strong> dem ersten Gehen eingeschaltet sein.";
+      if (tr.segs.length === 1) return "Nur ein Strich ist da. Nach der Lücke muss der Stift wieder an sein.";
+      if (ops(tr).length === 6) return "Strich, Lücke, Strich – das stimmt schon. Schau auf die Längen: Welche Zahl passt zum kurzen Strich, welche zur Lücke, welche zum langen Strich?";
       return null;
     },
     ok: "✔ Geschafft! Stift ein – gehen – Stift aus – gehen – Stift ein – gehen." });
@@ -323,7 +327,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     ok: "✔ Ein Quadrat! Zähl mal deine Blöcke – wie viele sind es?" });
   hints($("hints5"), [
-    "Fang an wie in Schritt 1: Startblock, Stift ein, dann gehe.",
+    "Fang so an: Startblock, Stift ein, dann gehe.",
     "Nach jeder Seite kommt eine Ecke: <em>gehe 100</em>, dann <em>drehe dich ↻ um 90 Grad</em>. Und das 4-mal.",
     "Lösung: Startblock, <em>schalte Stift ein</em>, dann 4-mal hintereinander <em>gehe 100 er Schritt</em> und <em>drehe dich ↻ um 90 Grad</em>.",
   ]);
@@ -352,23 +356,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Was malt Robo?",
+    { q: "Der Stift ist am Anfang aus. Was malt Robo?",
       html: B.render(["flag", ["move", 100], ["pendown"]], { small: true }),
-      options: ["eine Linie mit 100 Schritten", "nichts", "einen Punkt und dann eine Linie"], right: 1,
+      options: ["eine Linie mit 100 Schritten", "keine Linie", "erst eine Lücke und dann eine Linie"], right: 1,
       miss: ["Der Stift wird erst <strong>nach</strong> dem Gehen eingeschaltet. Beim Gehen ist er noch aus.", null,
         "Nach <em>schalte Stift ein</em> geht Robo nicht mehr. Also kommt keine Linie."],
       why: "Der Stift muss <strong>vor</strong> dem Gehen eingeschaltet werden." },
-    { q: "Was passiert nach <em>schalte Stift aus</em>?",
+    { q: "Robo hat gerade eine Linie gemalt. Jetzt kommen diese zwei Blöcke. Was passiert?",
+      html: B.render([["penup"], ["move", 50]], { small: true }),
       options: ["Robo bleibt stehen.", "Robo geht weiter, malt aber nicht.", "Die Bühne wird gelöscht.", "Robo kann sich nicht mehr drehen."], right: 1,
       miss: ["Stift aus heißt nicht stehen bleiben. Robo geht weiter, wenn ein gehe-Block kommt.", null,
         "Löschen macht der Block <em>lösche alles</em>.", "Drehen geht immer – mit und ohne Stift."],
       why: "Mit Stift aus geht Robo, ohne eine Linie zu malen." },
-    { q: "Der Stift ist an. Robo dreht sich um 90 Grad. Was passiert auf der Bühne?",
-      options: ["Robo malt einen Bogen.", "Robo dreht sich, malt aber nichts.", "Robo malt einen Punkt."], right: 1,
+    { q: "Der Stift ist an. Robo dreht sich nur um 90 Grad, er geht nicht. Was passiert auf der Bühne?",
+      options: ["Robo malt einen Bogen.", "Robo dreht sich, malt aber nichts.", "Robo malt eine Ecke."], right: 1,
       miss: ["Robo dreht sich auf der Stelle. Linien entstehen nur beim Gehen.", null,
-        "Beim Drehen entsteht nichts Neues. Nur beim Gehen malt Robo."],
+        "Für eine Ecke müsste Robo nach dem Drehen noch weitergehen."],
       why: "Drehen malt nie. Nur wenn Robo geht, entsteht eine Linie." },
-    { q: "Kai malt ein Quadrat ohne Schleife. Wie viele gehe-Blöcke braucht er?",
+    { q: "Kai baut ein Skript für ein Quadrat, so wie du heute. Wie viele gehe-Blöcke braucht er?",
       options: ["2", "3", "4", "8"], right: 2,
       miss: ["Mit 2 Seiten wird es nur eine Ecke.",
         "3 Seiten sind ein Dreieck oder ein offenes Quadrat. Es fehlt eine Seite.", null,
@@ -382,7 +387,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Am Anfang ist der Stift aus. Das erste Stück fehlt also.",
         "Nach der Lücke bleibt der Stift aus. Das letzte Stück malt Robo nicht mehr."],
       why: "Malen – Stift aus – ein Stück gehen – Stift wieder ein – weitermalen." },
-    { q: "Die Bühne ist voller Linien. Welcher Block macht sie wieder sauber?",
+    { q: "Die Bühne ist voller Linien. Welcher Block macht sie wieder leer? Du hast ihn noch nicht benutzt – achte auf die Namen.",
       options: ["lösche alles", "schalte Stift aus", "gehe 0 er Schritt", "drehe dich ↻ um 360 Grad"], right: 0,
       miss: [null,
         "Stift aus heißt nur: Ab jetzt malt Robo nicht mehr. Was schon da ist, bleibt.",
@@ -397,7 +402,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Der Stift bleibt die ganze Zeit an. Robo malt ohne Pause weiter.",
         "Nach der Drehung geht Robo noch einmal – und der Stift ist noch an."],
       why: "100 nach rechts, Vierteldrehung ↻, 50 nach unten: eine Ecke." },
-    { q: "Robo soll ein Rechteck malen: 100 breit, 50 hoch. Welche Zahlen stehen der Reihe nach in den gehe-Blöcken?",
+    { q: "Robo soll ein Rechteck malen: 100 Schritte breit und 50 Schritte hoch. Er fängt mit einer langen Seite an. Du nimmst für jede Seite einen gehe-Block. Welche Zahlen stehen der Reihe nach darin?",
       options: ["100 · 50 · 100 · 50", "100 · 100 · 50 · 50", "100 · 50", "50 · 50 · 50 · 50"], right: 0,
       miss: [null,
         "Nach jeder Ecke wechselt die Seite. Zwei lange Seiten liegen nicht nebeneinander.",

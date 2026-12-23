@@ -23,13 +23,13 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k5-02-scratch-kennenlernen" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
-<script src="../assets/bausteine.js?v=313e0c3830"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
+<script src="../assets/bausteine.js?v=7ef14dff02"></script>
 <style>
   .legende { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 6px 16px; }
 </style>
@@ -65,7 +65,7 @@
       <span class="chip">Klasse 5 · Lektion 2</span>
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
-    <p class="erklaerung">Scratch ist ein Programm, mit dem du selbst programmierst. Du setzt Befehle zusammen wie Puzzleteile. Heute lernst du, wo in Scratch was ist, und baust dein erstes kleines Skript. Und du erfährst, warum jedes Skript einen Startblock braucht.</p>
+    <p class="erklaerung">Scratch ist ein Programm, mit dem du selbst programmierst. Du setzt Befehle zusammen wie Puzzleteile. Heute lernst du, wo in Scratch was ist, und baust dein erstes kleines Skript. Und du findest heraus, wie man ein Skript startet.</p>
   </section>
 
 <details class="card woerter">
@@ -75,8 +75,8 @@
       <tr><th class="wort">die Bühne <small>die Bühnen</small></th><td>Hier siehst du, was dein Programm macht.</td></tr>
       <tr><th class="wort">die Figur <small>die Figuren</small></th><td>Wer auf der Bühne etwas tut. Bei uns: Robo.</td></tr>
       <tr><th class="wort">der Block <small>die Blöcke</small></th><td>Ein Befehl in Scratch. Blöcke steckt man zusammen wie Puzzleteile.</td></tr>
-      <tr><th class="wort">die Blockpalette <small>die Blockpaletten</small></th><td>Links: Hier liegen alle Blöcke, sortiert nach Farben.</td></tr>
-      <tr><th class="wort">der Skriptbereich <small>die Skriptbereiche</small></th><td>In der Mitte: Hier baust du dein Skript zusammen.</td></tr>
+      <tr><th class="wort">die Blockpalette <small>die Blockpaletten</small></th><td>In Scratch ganz links: Hier liegen alle Blöcke, sortiert nach Farben.</td></tr>
+      <tr><th class="wort">der Skriptbereich <small>die Skriptbereiche</small></th><td>In Scratch in der Mitte: Hier baust du dein Skript zusammen.</td></tr>
       <tr><th class="wort">das Skript <small>die Skripte</small></th><td>Blöcke, die zusammenhängen. Das ist dein Programm.</td></tr>
       <tr><th class="wort">die grüne Flagge <small>⚑</small></th><td>Damit startest du dein Programm.</td></tr>
     </table></div>
@@ -88,8 +88,8 @@
     <h2><span class="step-no">ℹ</span> Die Übungsbühne</h2>
     <p class="lead">Du übst mit der <strong>Übungsbühne</strong> direkt hier im Browser. Sie funktioniert mit Maus und mit Finger.</p>
     <ul class="tasks">
-      <li><span class="badge basis">Ziehen</span><span>Zieh Blöcke von <em>Blöcke</em> nach <em>Skript</em>. Tippen geht auch: Dann hängt der Block unten dran.</span></li>
-      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> lässt Robo laufen. 🐢 ist die Zeitlupe, 👣 geht Block für Block.</span></li>
+      <li><span class="badge basis">Ziehen</span><span>Zieh einen Block aus dem Kasten „Blöcke“ in den Kasten „Skript“. Oder tipp ihn nur an: Dann hängt er sich von selbst unten an dein Skript.</span></li>
+      <li><span class="badge basis">Start</span><span><strong>⚑ Start</strong> startet dein Skript. Bei 🐢 läuft es langsamer. Bei 👣 läuft immer nur ein Block.</span></li>
       <li><span class="badge basis">Stern</span><span>Der gelbe Stern zeigt, wohin Robo laufen soll.</span></li>
       <li><span class="badge basis">Zu zweit</span><span>Eine Person zieht die Blöcke, die andere liest vor und prüft. Nach jeder Aufgabe wechseln.</span></li>
     </ul>
@@ -107,28 +107,28 @@
     <ul class="legende">
       <li><span><strong>Blockpalette:</strong> Hier liegen alle Blöcke, nach Farben sortiert. Blau heißt zum Beispiel Bewegung.</span></li>
       <li><span><strong>Skriptbereich:</strong> Hierhin ziehst du die Blöcke und steckst sie zusammen.</span></li>
-      <li><span><strong>Bühne:</strong> Hier siehst du, was dein Programm macht.</span></li>
-      <li><span><strong>Figuren:</strong> Hier wählst du, welche Figur du programmierst.</span></li>
-      <li><span><strong>Grüne Flagge ⚑:</strong> Sie startet das Programm. Das rote Achteck daneben stoppt es.</span></li>
+      <li><span><strong>Bühne:</strong> Die große weiße Fläche. Hier bewegt sich deine Figur (der orange Kreis), wenn das Programm läuft.</span></li>
+      <li><span><strong>Figuren:</strong> Hier ist jede Figur ein kleines Bild. Du wählst aus, welche du programmierst.</span></li>
+      <li><span><strong>Grüne Flagge ⚑:</strong> Das ist der Startknopf. Das rote Achteck daneben stoppt es.</span></li>
     </ul>
     <div id="teile"></div>
   </section>
 
   <section class="card" id="lern-3" data-tab="Der Startblock">
     <h2><span class="step-no">2</span> Der Startblock <span class="chip">5 Minuten</span></h2>
-    <p>Kai hat nur diesen einen Block in sein Skript gezogen:</p>
+    <p>In Scratch gibt es den gelben Block <em>Wenn ⚑ angeklickt wird</em>. Kai hat ihn weggelassen. Sein Skript hat nur diesen einen Block:</p>
     <div data-script='[["move",200]]' data-small></div>
-    <p><strong>Überleg:</strong> Kai klickt auf ⚑. Was passiert?</p>
+    <p><strong>Überleg:</strong> Kai klickt auf ⚑. Was macht Robo?</p>
     <div class="choices" id="pred2">
       <button type="button" class="choice">Robo geht 200 Schritte.</button>
-      <button type="button" class="choice">Robo geht 10 Schritte.</button>
-      <button type="button" class="choice">Nichts.</button>
+      <button type="button" class="choice">Robo geht los und bleibt nicht mehr stehen.</button>
+      <button type="button" class="choice">Nichts, er bleibt stehen.</button>
     </div>
     <p class="fb" id="fb2"></p>
     <div id="probe2" hidden>
-      <p><strong>Probier es aus:</strong> Klick auf ⚑ Start. Dann zieh den Block <em>Wenn ⚑ angeklickt wird</em> <strong>über</strong> den gehe-Block, bis er einrastet. Starte noch einmal.</p>
+      <p><strong>Probier es aus:</strong> Klick auf ⚑ Start. Dann <strong>zieh</strong> den Block <em>Wenn ⚑ angeklickt wird</em> an den Anfang, direkt <strong>über</strong> den gehe-Block. Starte noch einmal.</p>
       <div id="b2"></div>
-      <p class="rule">Jedes Skript braucht oben den <strong>Startblock</strong>:<br><em>Wenn ⚑ angeklickt wird</em>.</p>
+      <p class="rule">Soll ein Skript mit ⚑ starten, braucht es oben den <strong>Startblock</strong>:<br><em>Wenn ⚑ angeklickt wird</em>.</p>
       <p>Darunter laufen die Blöcke <strong>der Reihe nach</strong> – von oben nach unten. Genau wie die Karten an der Tafel in Lektion 1.</p>
     </div>
   </section>
@@ -144,35 +144,35 @@
     </div>
     <p class="fb" id="fb3"></p>
     <div id="probe3" hidden>
-      <p>Drück immer wieder auf <strong>👣 Schritt</strong>. Der Block, der gerade läuft, <strong>leuchtet gelb</strong>.</p>
+      <p>Drück immer wieder auf <strong>👣 Schritt</strong>. Der Block, der gerade läuft, bekommt einen <strong>leuchtenden Rand</strong>. Bei <em>sage</em> siehst du eine <strong>Sprechblase</strong> über Robo.</p>
       <div id="b3"></div>
     </div>
   </section>
 
   <section class="card" id="lern-5" data-tab="Dein erstes Skript">
     <h2><span class="step-no">4</span> Dein erstes Skript <span class="chip">5 Minuten</span></h2>
-    <div id="b4"></div>
     <p>Robo soll zum <strong>ersten Stern</strong> in der Mitte gehen, dort <strong>„Hallo!“</strong> sagen und dann zum <strong>zweiten Stern</strong> weiterlaufen.
-      Zieh die Blöcke ins Skript – in der richtigen Reihenfolge.</p>
+      Zieh die Blöcke ins Skript – in der richtigen Reihenfolge. Der Weg zum ersten Stern ist der längere.</p>
+    <div id="b4"></div>
   </section>
 
   <section class="card" id="lern-6" data-tab="Wie weit bis zum Stern?">
     <h2><span class="step-no">5</span> Wie weit bis zum Stern? <span class="chip">5 Minuten</span></h2>
+    <p>Wie viele Schritte sind es bis zum Stern? Tipp die Zahl in das <strong>gelbe Feld</strong> und klick auf ⚑ Start. Robo soll genau auf dem Stern stehen bleiben.</p>
     <div id="b5"></div>
-    <p>Schreib die richtige Zahl in das <strong>gelbe Feld</strong>, damit Robo genau auf dem Stern stehen bleibt.</p>
-    <p class="note">Tipp: Die Bühne hat Kästchen. Ein Kästchen ist <strong>40 Schritte</strong> breit.</p>
+    <p class="note">Ein Kästchen auf der Bühne ist <strong>40 Schritte</strong> breit. Zähl von Robos Mitte bis zur Mitte des Sterns.</p>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="Detektiv">
     <h2><span class="step-no">6</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
+    <p>Elif will: Robo läuft zum Stern und sagt dort „Geschafft!“. Klick auf ⚑ Start. Macht Robo das?</p>
     <div id="b6"></div>
-    <p>Elif will: Robo läuft zum Stern und sagt <strong>dort</strong> „Geschafft!“. Klick auf ⚑ Start. Was ist anders?</p>
-    <p><strong>Die Detektiv-Fragen:</strong></p>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>Ab welchem Block</strong> läuft es anders?</li>
+      <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
     </ol>
     <p>Repariere Elifs Skript. Du musst nur <strong>einen Block verschieben</strong>.</p>
     <div id="hints6"></div>
@@ -196,14 +196,17 @@
 
     <section id="ueb-3" data-tab="★ Robo stellt sich vor" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Robo stellt sich vor</h3>
-    <p>Ändere, was Robo sagt: Tipp in das weiße Feld im sage-Block und schreib deinen eigenen Satz. Wie lange soll Robo sprechen?</p>
+    <p>Ändere, was Robo sagt: Tipp in ein weißes Feld und schreib deinen eigenen Satz. Die Zahl dahinter kannst du auch ändern. Sie sagt, wie viele Sekunden lang man die Sprechblase sieht.</p>
     <div id="bfrei"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Geht es auch ohne Flagge?" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Geht es auch ohne Flagge?</h3>
-    <p>Klick im echten Scratch <strong>direkt</strong> auf einen Block im Skriptbereich – ohne Flagge. Was passiert?
-      Und was passiert, wenn du <strong>zwei</strong> Skripte mit Startblock baust und dann auf ⚑ klickst?</p>
+    <p>Das probierst du im echten Scratch aus. Den Link findest du bei „In Scratch“ (oben in der Leiste „Üben“).</p>
+    <ol class="howto">
+      <li>Klick <strong>direkt</strong> auf einen Block im Skriptbereich, ohne Flagge. Was passiert?</li>
+      <li>Bau <strong>zwei</strong> Skripte, jedes mit Startblock. Klick dann auf ⚑. Was passiert?</li>
+    </ol>
     </section>
 
     <section id="ueb-2" data-tab="⚑ In Scratch" data-stufe="echt">
@@ -214,7 +217,7 @@
       <li>Bei <strong>Bewegung</strong> (blau) <em>gehe 10 er Schritt</em> darunter ziehen, bis er einrastet. Die 10 in 50 ändern.</li>
       <li>Über der Bühne auf die grüne Flagge ⚑ klicken – ruhig mehrmals.</li>
     </ol>
-    <p class="note">In Scratch läuft die Katze statt Robo. Sie bleibt dort stehen, wo sie aufgehört hat. Bei jedem Klick geht sie also weiter.
+    <p class="note">In Scratch steuerst du am Anfang eine Katze statt Robo. Sie bleibt dort stehen, wo sie aufgehört hat. Bei jedem Klick geht sie also weiter.
       Zurückholen kannst du sie, indem du sie auf der Bühne mit dem Finger oder der Maus wegziehst.
       Am iPad läuft Scratch im Browser (Safari) – ohne App und ohne Konto.</p>
   </section>
@@ -225,7 +228,7 @@
     <ul>
       <li>Scratch hat eine <strong>Blockpalette</strong> (links), einen <strong>Skriptbereich</strong> (Mitte) und eine <strong>Bühne</strong> mit der <strong>Figur</strong> (rechts).</li>
       <li>Ein <strong>Skript</strong> sind Blöcke, die zusammenhängen. Es läuft von oben nach unten.</li>
-      <li>Ganz oben steht der <strong>Startblock</strong> <em>Wenn ⚑ angeklickt wird</em>. Ohne ihn passiert nichts.</li>
+      <li>Ganz oben steht der <strong>Startblock</strong> <em>Wenn ⚑ angeklickt wird</em>. Ohne ihn passiert beim Klick auf ⚑ nichts.</li>
     </ul>
   </section>
 </main>
@@ -275,7 +278,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 2 · Startblock: erst vorhersagen, dann reparieren */
   pick($("pred2"), { right: 2, fb: $("fb2"),
     miss: ["Der gehe-Block allein startet nicht. Es fehlt etwas ganz oben.",
-      "Die 10 ist nur die Zahl, die in Scratch am Anfang drinsteht. Hier steht 200. Aber startet der Block überhaupt?"],
+      "Wie weit Robo geht, sagt die 200. Aber startet der Block überhaupt?"],
     why: "Ohne Startblock weiß Scratch nicht, dass der gehe-Block beim Klick auf ⚑ laufen soll.",
     onDone() { $("probe2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
   const b2 = B.create($("b2"), { mode: "frei", edit: false, start: { x: -150, y: 0, dir: 90 }, sterne: [[50, 0]],
@@ -316,7 +319,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     ok: "✔ Genau auf dem Stern! 5 Kästchen × 40 Schritte = 200 Schritte." });
   hints($("hints5"), [
-    "Zähl die Kästchen von Robos Mitte bis zur Mitte des Sterns.",
+    "Leg den Finger auf Robos Mitte und spring von Linie zu Linie bis zum Stern. Wie viele Sprünge sind es?",
     "Es sind 5 Kästchen. Jedes Kästchen ist 40 Schritte breit: 5 × 40 = ?",
     "Lösung: <em>gehe <strong>200</strong> er Schritt</em>.",
   ]);
@@ -351,9 +354,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Wo siehst du, was dein Programm macht?",
+    { q: "Wo siehst du deine Figur laufen und sprechen?",
       options: ["in der Blockpalette", "im Skriptbereich", "auf der Bühne", "bei den Figuren"], right: 2,
-      miss: ["In der Blockpalette liegen nur die Blöcke zum Aussuchen.", "Im Skriptbereich baust du das Programm. Was es <em>tut</em>, siehst du woanders.", null,
+      miss: ["In der Blockpalette liegen nur die Blöcke zum Aussuchen.", "Im Skriptbereich stehen nur die Blöcke. Laufen und sprechen tut die Figur woanders.", null,
         "Dort wählst du die Figur aus. Laufen und sprechen tut sie woanders."],
       why: "Auf der Bühne bewegt sich die Figur und spricht." },
     { q: "Was passiert, wenn Mia auf die grüne Flagge ⚑ klickt?",
@@ -362,21 +365,21 @@ document.addEventListener("DOMContentLoaded", () => {
         "Die Flagge ist zum Starten da, nicht zum Speichern.",
         "Robo macht, was im Skript steht – nicht immer dasselbe."],
       why: "Die grüne Flagge startet alle Skripte, die oben den Startblock haben." },
-    { q: "Jonas klickt auf ⚑. Was passiert?",
+    { q: "Das ist Jonas’ ganzes Skript. Er klickt auf ⚑. Was passiert?",
       html: B.render([["say", "Hallo!", 2], ["move", 100]], { small: true }),
       options: ["Robo sagt „Hallo!“ und geht 100 Schritte.", "Robo geht nur 100 Schritte.", "Nichts."], right: 2,
       miss: ["Schau ganz oben: Womit fängt jedes Skript an?", "Warum sollte nur der gehe-Block laufen? Schau ganz oben ins Skript."],
       why: "Ganz oben fehlt <em>Wenn ⚑ angeklickt wird</em>. Darum passiert nichts." },
     { q: "Was macht Robo <strong>zuletzt</strong>?",
       html: B.render(["flag", ["move", 100], ["say", "Hallo!", 2], ["move", 50]], { small: true }),
-      options: ["gehe 100 er Schritt", "sage Hallo! für 2 Sekunden", "gehe 50 er Schritt"], right: 2,
+      options: ["Er geht 100 Schritte.", "Er sagt „Hallo!“.", "Er geht 50 Schritte."], right: 2,
       miss: ["Der Block steht oben – er läuft zuerst, nicht zuletzt.", "Nach dem sage-Block kommt noch ein Block."],
       why: "Scratch arbeitet von oben nach unten. Der unterste Block läuft zuletzt." },
-    { q: "Wo baust du dein Programm aus Blöcken zusammen?",
-      options: ["in der Blockpalette", "im Skriptbereich", "auf der Bühne", "in der Menüleiste oben"], right: 1,
+    { q: "Wo steckst du in Scratch die Blöcke zu einem Skript zusammen?",
+      options: ["in der Blockpalette", "im Skriptbereich", "auf der Bühne", "in der Leiste ganz oben"], right: 1,
       miss: ["Aus der Blockpalette <em>holst</em> du die Blöcke. Zusammengebaut wird woanders.", null,
         "Auf der Bühne siehst du, was Robo tut. Bauen kannst du dort nicht.",
-        "In der Menüleiste speicherst oder lädst du. Blöcke liegen dort nicht."],
+        "In der Leiste oben speicherst du dein Projekt. Blöcke liegen dort nicht."],
       why: "Du ziehst Blöcke aus der Palette in den Skriptbereich und steckst sie dort zusammen." },
     { q: "Was macht Robo <strong>zuerst</strong>?",
       html: B.render(["flag", ["say", "Hallo!", 2], ["move", 100], ["say", "Tschüss!", 2]], { small: true }),
@@ -392,9 +395,9 @@ document.addEventListener("DOMContentLoaded", () => {
         "Mit 200 Schritten läuft Robo am Stern vorbei."],
       why: "Die Zahl im gehe-Block sagt, wie weit Robo geht. Der Stern ist 150 Schritte weg." },
     { q: "Was macht der Block <em>sage Hallo! für 2 Sekunden</em>?",
-      options: ["Robo zeigt 2 Sekunden lang eine Sprechblase mit „Hallo!“.", "Robo spielt einen Ton ab.", "Robo wartet 2 Sekunden und zeigt nichts.", "Robo geht 2 Schritte."], right: 0,
+      options: ["Robo zeigt 2 Sekunden lang eine Sprechblase mit „Hallo!“.", "Man hört eine Stimme, die „Hallo!“ sagt.", "Robo wartet 2 Sekunden und zeigt nichts.", "Robo geht 2 Schritte."], right: 0,
       miss: [null,
-        "Töne macht der Block nicht. Er gehört zu den Aussehen-Blöcken.",
+        "Hören kann man nichts. Denk an das Ausprobieren: Was war über Robo zu sehen?",
         "Doch, Robo zeigt etwas – das Wort im weißen Feld.",
         "Die 2 ist hier eine Zeit, keine Strecke."],
       why: "Robo zeigt eine Sprechblase. Die Zahl sagt, wie lange sie zu sehen ist." },

@@ -23,11 +23,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=27dfdd2409">
-<link rel="stylesheet" href="../assets/buehne.css?v=380a1d8e45">
+<link rel="stylesheet" href="../assets/buehne.css?v=90aca80966">
 <script src="../assets/i18n.js?v=98c1781304" data-page="k5-03-befehle-der-reihe-nach" data-langs="de"></script>
 <script src="../assets/kurs.js?v=bea2425722"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=7f64e866cb"></script>
+<script src="../assets/buehne.js?v=8c5a18e825"></script>
 </head>
 <body>
 
@@ -60,7 +60,7 @@
       <span class="chip">Klasse 5 · Lektion 3</span>
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
-    <p class="erklaerung">Robo macht seine Befehle immer der Reihe nach, von oben nach unten. Stimmt die Reihenfolge nicht, läuft Robo falsch. Heute lässt du Robo gehen, sich drehen, sprechen und winken. Dabei lernst du, wie wichtig die richtige Reihenfolge ist. In der Informatik heißt das <strong>Sequenz</strong>.</p>
+    <p class="erklaerung">Robo macht seine Befehle immer der Reihe nach, von oben nach unten. Stimmt die Reihenfolge nicht, läuft Robo falsch. Heute lässt du Robo gehen, sich drehen, sprechen und winken. Dabei merkst du, wie wichtig die richtige Reihenfolge ist. Befehle, die der Reihe nach laufen, nennt man in der Informatik eine <strong>Sequenz</strong>.</p>
   </section>
 
 <details class="card woerter">
@@ -70,7 +70,7 @@
       <tr><th class="wort">die Sequenz <small>die Sequenzen</small></th><td>Blöcke, die der Reihe nach laufen – einer nach dem anderen.</td></tr>
       <tr><th class="wort">die Reihenfolge <small>die Reihenfolgen</small></th><td>Was zuerst kommt und was danach.</td></tr>
       <tr><th class="wort">drehen <small>er dreht sich</small></th><td>Die Richtung ändern. Robo bleibt dabei an seinem Platz.</td></tr>
-      <tr><th class="wort">das Grad <small>90 Grad</small></th><td>So misst man, wie weit man sich dreht. 90 Grad sind eine Vierteldrehung.</td></tr>
+      <tr><th class="wort">der Grad <small>90 Grad</small></th><td>So misst man, wie weit man sich dreht. 90 Grad sind eine Vierteldrehung.</td></tr>
       <tr><th class="wort">das Kostüm <small>die Kostüme</small></th><td>Ein Aussehen der Figur. Robo hat zwei: Arm unten und Arm oben.</td></tr>
       <tr><th class="wort">warten <small>er wartet</small></th><td>Eine Weile nichts tun, bevor der nächste Block läuft.</td></tr>
     </table></div>
@@ -85,8 +85,8 @@
 
   <section class="card" id="lern-2" data-tab="Welchen Weg geht Robo?">
     <h2><span class="step-no">1</span> Überleg: Welchen Weg geht Robo? <span class="chip">4 Minuten</span></h2>
-    <p class="note">💡 <strong>Stern:</strong> Der gelbe Stern zeigt, wohin Robo laufen soll.</p>
-    <p class="lead">Robo schaut am Anfang nach rechts →. Lies das Skript von oben nach unten. Starte noch nichts!</p>
+    <p class="lead">Robo schaut am Anfang nach rechts →. Lies das Skript von oben nach unten.</p>
+    <p class="note">Neu ist <em>drehe dich ↻</em>: Robo dreht sich auf der Stelle, <strong>rechtsherum</strong> wie der Zeiger einer Uhr. 90 Grad sind eine Vierteldrehung.</p>
     <div class="script-row">
       <figure><div data-script='["flag",["move",120],["right",90],["move",80]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -103,22 +103,29 @@
     <div id="probe1" hidden>
       <p><strong>Probier es aus:</strong> Klick auf ⚑ Start. Mit 🐢 siehst du es langsamer.</p>
       <div id="b1"></div>
+      <h3 class="sub">So zeichnen Informatiker das: das Struktogramm</h3>
+      <p class="note">Du musst kein Struktogramm zeichnen. Schau nur: Blöcke der Reihe nach sind Kästen untereinander. Das ist eine <strong>Sequenz</strong>.</p>
+      <div class="nsd" aria-label="Struktogramm: gehe 120 Schritte, drehe dich 90 Grad nach rechts, gehe 80 Schritte">
+        <div class="nsd-row">gehe 120 Schritte</div>
+        <div class="nsd-row">drehe dich 90 Grad rechtsherum</div>
+        <div class="nsd-row">gehe 80 Schritte</div>
+      </div>
     </div>
   </section>
 
   <section class="card" id="lern-3" data-tab="Wie weit dreht sich Robo?">
     <h2><span class="step-no">2</span> Wie weit dreht sich Robo? <span class="chip">4 Minuten</span></h2>
-    <p>Im Block <em>drehe dich ↻ um 90 Grad</em> steht eine Zahl: die <strong>Grad</strong>. Sie sagt, wie weit sich Robo dreht.</p>
+    <p>Im Block <em>drehe dich ↻ um 90 Grad</em> steht eine Zahl: die <strong>Grad</strong>. Sie sagt, wie weit sich Robo dreht. In den Bildern schaut Robo zuerst nach rechts. Der dunkle Strich zeigt, wohin er <strong>vorher</strong> schaut, der orange Strich, wohin er <strong>nachher</strong> schaut.</p>
     <div class="script-row">
       <figure><svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="36" fill="none" style="stroke:var(--line)" stroke-width="3"/><path d="M46 46H82" style="stroke:var(--text)" stroke-width="3"/><path d="M46 46V82" style="stroke:var(--ch2)" stroke-width="4"/><path d="M68 46A22 22 0 0 1 46 68" fill="none" style="stroke:var(--ch2)" stroke-width="3"/></svg><figcaption>90 Grad: Vierteldrehung</figcaption></figure>
-      <figure><svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="36" fill="none" style="stroke:var(--line)" stroke-width="3"/><path d="M46 46H82" style="stroke:var(--text)" stroke-width="3"/><path d="M46 46H10" style="stroke:var(--ch2)" stroke-width="4"/><path d="M68 46A22 22 0 0 1 24 46" fill="none" style="stroke:var(--ch2)" stroke-width="3"/></svg><figcaption>180 Grad: umdrehen</figcaption></figure>
+      <figure><svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="36" fill="none" style="stroke:var(--line)" stroke-width="3"/><path d="M46 46H82" style="stroke:var(--text)" stroke-width="3"/><path d="M46 46H10" style="stroke:var(--ch2)" stroke-width="4"/><path d="M68 46A22 22 0 0 1 24 46" fill="none" style="stroke:var(--ch2)" stroke-width="3"/></svg><figcaption>180 Grad: halbe Drehung</figcaption></figure>
       <figure><svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="36" fill="none" style="stroke:var(--line)" stroke-width="3"/><path d="M46 46H82" style="stroke:var(--ch2)" stroke-width="4"/><path d="M68 46A22 22 0 1 1 68 45" fill="none" style="stroke:var(--ch2)" stroke-width="3"/></svg><figcaption>360 Grad: einmal ganz herum</figcaption></figure>
     </div>
-    <p><strong>Überleg:</strong> Robo schaut nach rechts →. Dann kommt <em>drehe dich ↻ um 180 Grad</em>. Wohin schaut er jetzt?</p>
+    <p><strong>Überleg:</strong> Jetzt schaut Robo zuerst nach <strong>oben ↑</strong>. Dann kommt <em>drehe dich ↻ um 180 Grad</em>. Wohin schaut er danach?</p>
     <div class="choices" id="pred2">
+      <button type="button" class="choice">nach rechts →</button>
       <button type="button" class="choice">nach unten ↓</button>
-      <button type="button" class="choice">nach links ←</button>
-      <button type="button" class="choice">wieder nach rechts →</button>
+      <button type="button" class="choice">wieder nach oben ↑</button>
     </div>
     <p class="fb" id="fb2"></p>
   </section>
@@ -126,13 +133,13 @@
   <section class="card" id="lern-4" data-tab="Robo winkt">
     <h2><span class="step-no">3</span> Robo winkt <span class="chip">5 Minuten</span></h2>
     <p>Robo hat <strong>zwei Kostüme</strong>: Arm unten und Arm oben. Der Block <em>wechsle zum nächsten Kostüm</em> schaltet um.</p>
+    <p>Drück auf <strong>⚑ Start</strong> und schau zu. Dann <strong>probier</strong>: Nimm beide <em>warte</em>-Blöcke wieder heraus: Zieh sie in den Kasten <strong>Blöcke</strong>. Starte noch einmal.</p>
     <div id="b3"></div>
-    <p>Drück auf <strong>⚑ Start</strong> und schau zu. Dann <strong>probier</strong>: Zieh beide <em>warte</em>-Blöcke zurück zu den Blöcken und starte noch einmal.</p>
     <p><strong>Überleg:</strong> Wozu braucht man den Block <em>warte 1 Sekunden</em>?</p>
     <div class="choices" id="pred3">
       <button type="button" class="choice">Damit Robo schneller winkt.</button>
       <button type="button" class="choice">Damit man sieht, was passiert – sonst geht alles zu schnell.</button>
-      <button type="button" class="choice">Ohne warte geht das Kostüm nicht.</button>
+      <button type="button" class="choice">Ohne warte wechselt Robo das Kostüm nicht.</button>
       <button type="button" class="choice">Damit das Skript startet.</button>
     </div>
     <p class="fb" id="fb3"></p>
@@ -140,34 +147,27 @@
 
   <section class="card" id="lern-5" data-tab="Um die Ecke zum Stern">
     <h2><span class="step-no">4</span> Um die Ecke zum Stern <span class="chip">5 Minuten</span></h2>
+    <p>Robo soll zum Stern gehen und dort <strong>„Geschafft!“</strong> sagen. Zieh die Blöcke in der richtigen Reihenfolge ins Skript.</p>
     <div id="b4"></div>
-    <p>Robo soll zum Stern gehen und dort <strong>„Geschafft!“</strong> sagen. Bring die Blöcke in die richtige Reihenfolge.</p>
-    <h3 class="sub">So zeichnen Informatiker das: das Struktogramm</h3>
-    <p class="note">Du musst kein Struktogramm zeichnen. Schau nur: Blöcke der Reihe nach sind Kästen untereinander. Das ist eine <strong>Sequenz</strong>.</p>
-    <div class="nsd" aria-label="Struktogramm: gehe 120 Schritte, drehe dich 90 Grad nach links, gehe 80 Schritte, sage Geschafft!">
-      <div class="nsd-row">gehe 120 Schritte</div>
-      <div class="nsd-row">drehe dich 90° nach links</div>
-      <div class="nsd-row">gehe 80 Schritte</div>
-      <div class="nsd-row">sage „Geschafft!“</div>
-    </div>
+    <p class="note">Schau auf den Pfeil im Block: <em>drehe dich ↺</em> dreht Robo <strong>linksherum</strong>. Schaut er nach rechts, dann schaut er danach nach oben.</p>
   </section>
 
   <section class="card" id="lern-6" data-tab="Die richtige Drehung">
     <h2><span class="step-no">5</span> Die richtige Drehung <span class="chip">4 Minuten</span></h2>
+    <p>Robo soll um die Ecke zum Stern laufen. Wie weit muss er sich drehen? Tipp die Zahl in das <strong>gelbe Feld</strong> und klick auf ⚑ Start.</p>
     <div id="b5"></div>
-    <p>Robo soll um die Ecke zum Stern laufen. Welche Zahl gehört in das <strong>gelbe Feld</strong>?</p>
     <div id="hints5"></div>
   </section>
 
   <section class="card" id="lern-7" data-tab="Detektiv">
     <h2><span class="step-no">6</span> Fehlerdetektiv 🔍 <span class="chip">6 Minuten</span></h2>
+    <p>Jonas will, dass Robo zum Stern läuft. Klick auf ⚑ Start: Robo kommt aber nicht beim Stern an.</p>
     <div id="b6"></div>
-    <p>Jonas will, dass Robo zum Stern läuft. Klick auf ⚑ Start: Robo läuft aber nach oben weg.</p>
-    <p><strong>Die Detektiv-Fragen:</strong></p>
+    <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
       <li>Was <strong>soll</strong> passieren?</li>
       <li>Was <strong>passiert</strong> wirklich?</li>
-      <li><strong>Ab welchem Block</strong> läuft es anders?</li>
+      <li><strong>Bei welchem Block</strong> macht Robo zum ersten Mal etwas Falsches?</li>
     </ol>
     <p>Repariere Jonas' Skript. Du musst nur <strong>einen Block verschieben</strong>.</p>
     <div id="hints6"></div>
@@ -183,22 +183,25 @@
   <section class="card ueben-block" id="ueben">
     <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
 
-    <section id="ueb-1" data-tab="Plus · Hin und wieder geradeaus" data-stufe="plus">
-    <h3><span class="badge plus">Plus</span> Hin und wieder geradeaus <span class="chip">für Schnelle</span></h3>
+    <section id="ueb-1" data-tab="Plus · Am Ende nach rechts schauen" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Am Ende nach rechts schauen <span class="chip">für Schnelle</span></h3>
     <p>Robo soll zum Stern laufen – und dort am Ende wieder <strong>nach rechts</strong> schauen →. Hol dir die Blöcke selbst.</p>
     <div id="bplus"></div>
   </section>
 
     <section id="ueb-3" data-tab="★ Robo tanzt" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Robo tanzt</h3>
-    <p>Bau Robo einen Tanz: drehen, winken, warten, sprechen – wie du willst. Mindestens 8 Blöcke. Zeig ihn deinem Nachbarn!</p>
+    <p>Bau Robo einen Tanz: drehen, winken, warten, sprechen – wie du willst. Dein Tanz soll mindestens 8 Blöcke haben (die Flagge zählt nicht mit). Zeig ihn deinem Nachbarn!</p>
     <div id="btanz"></div>
     </section>
 
     <section id="ueb-4" data-tab="★ Mehr als ganz herum" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Mehr als ganz herum</h3>
-    <p>Was macht Robo bei <em>drehe dich ↻ um 360 Grad</em>? Und bei 720 Grad? Schau mit 🐢 genau hin. Wohin schaut Robo am Ende?
-      Findest du eine Zahl über 360, bei der Robo am Ende nach unten schaut?</p>
+    <ol class="howto">
+      <li>Klick auf 🐢 und auf ⚑ Start. Robo dreht sich um 360 Grad. Wohin schaut er am Ende?</li>
+      <li>Tipp auf die Zahl im Block und ändere sie in <strong>720</strong>. Was macht er jetzt anders, bis er stehen bleibt?</li>
+      <li>Finde eine Zahl <strong>über 360</strong>, bei der Robo am Ende nach unten ↓ schaut.</li>
+    </ol>
     <div id="bdreh"></div>
     </section>
 
@@ -206,12 +209,12 @@
     <h3>Jetzt in echt: Scratch <span class="chip">zu Hause oder nächste Stunde</span></h3>
     <p><a class="btn" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">Scratch in neuem Fenster öffnen ↗</a></p>
     <ol class="howto">
-      <li>Bau das Skript aus Schritt 4 nach: <strong>Ereignisse</strong> (gelb), <strong>Bewegung</strong> (blau), <strong>Aussehen</strong> (lila).</li>
-      <li>Lass die Katze winken: <em>wechsle zum nächsten Kostüm</em> (Aussehen) und <em>warte 1 Sekunden</em> (<strong>Steuerung</strong>, orange).</li>
+      <li>In Scratch steuerst du am Anfang eine Katze statt Robo. Bau für sie das Skript von „Um die Ecke zum Stern“ nach: gehe 120, drehe dich ↺ 90, gehe 80, sage „Geschafft!“. Du findest die Blöcke bei <strong>Ereignisse</strong> (gelb), <strong>Bewegung</strong> (blau) und <strong>Aussehen</strong> (lila).</li>
+      <li>Die Katze soll auch die Beine bewegen. Häng unten an: <em>wechsle zum nächsten Kostüm</em> (Aussehen), <em>warte 1 Sekunden</em> (<strong>Steuerung</strong>, orange) und noch einmal <em>wechsle zum nächsten Kostüm</em>.</li>
       <li>Klick auf die grüne Flagge ⚑.</li>
     </ol>
     <p class="note">Die Katze bleibt nach dem Start dort stehen, wo sie aufgehört hat – und schaut in die neue Richtung.
-      Damit sie immer gleich anfängt, setz direkt unter die Flagge: <em>gehe zu x: 0 y: 0</em> und <em>setze Richtung auf 90 Grad</em>.</p>
+      Damit sie immer gleich anfängt, setz direkt unter die Flagge: <em>gehe zu x: 0 y: 0</em> (das ist die Mitte der Bühne) und <em>setze Richtung auf 90 Grad</em>. Das ist keine Drehung: Bei <em>setze Richtung</em> heißt 90 immer „nach rechts schauen“.</p>
     <div data-script='["flag",["goto",0,0],["dir",90]]' data-small></div>
   </section>
   </section>
@@ -229,8 +232,8 @@
   <details class="card">
     <summary><strong>Für Lehrkräfte: zwei Tipps</strong></summary>
     <ul>
-      <li><strong>Schritt 2:</strong> Alle stehen auf und drehen sich mit – Vierteldrehung, halbe Drehung, ganz herum. Danach sitzen 90 und 180 Grad.</li>
-      <li><strong>Schritt 3:</strong> Die Übungsbühne macht zwischen zwei Blöcken immer eine kurze Pause. Im echten Scratch sieht man das Winken ohne <em>warte</em> gar nicht – am Beamer kurz zeigen.</li>
+      <li><strong>„Wie weit dreht sich Robo?“:</strong> Alle stehen auf und drehen sich mit – Vierteldrehung, halbe Drehung, ganz herum. Danach sitzen 90 und 180 Grad.</li>
+      <li><strong>„Robo winkt“:</strong> Die Übungsbühne macht zwischen zwei Blöcken immer eine kurze Pause. Im echten Scratch sieht man das Winken ohne <em>warte</em> gar nicht – am Beamer kurz zeigen.</li>
     </ul>
   </details>
 </main>
@@ -252,12 +255,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Elif klickt auf ⚑. Was passiert?",
+    { q: "Das ist Elifs ganzes Skript. Sie klickt auf ⚑. Was passiert?",
       html: B.render([["move", 100], ["say", "Hallo!", 2]], { small: true }),
       options: ["Robo geht 100 Schritte und sagt „Hallo!“", "Robo sagt nur „Hallo!“", "Nichts"], right: 2,
       miss: ["Ganz oben fehlt der Startblock. Ohne ihn weiß Scratch nicht, wann es losgehen soll.",
         "Auch das „sage“ läuft nicht: Oben fehlt der Startblock."],
-      why: "Jedes Skript braucht oben <em>Wenn ⚑ angeklickt wird</em>." },
+      why: "Damit ⚑ das Skript startet, braucht es oben den Block <em>Wenn ⚑ angeklickt wird</em>." },
     { q: "Wo baust du in Scratch dein Skript zusammen?",
       options: ["auf der Bühne", "im Skriptbereich", "in der Blockpalette"], right: 1,
       miss: ["Auf der Bühne siehst du nur, was die Figur tut.", null, "In der Blockpalette liegen die Blöcke zum Aussuchen."],
@@ -266,18 +269,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 1 · Weg vorhersagen */
   pick($("pred1"), { right: 0, fb: $("fb1"),
-    miss: [null, "↻ heißt: im Uhrzeigersinn, also nach rechts. Wer nach rechts schaut und sich rechts herum dreht, schaut nach unten.",
+    miss: [null, "↻ heißt: rechtsherum, wie der Zeiger einer Uhr. Steh auf und probier es: Wer nach rechts schaut und sich rechtsherum dreht, schaut danach nicht nach oben.",
       "Zwischen den gehe-Blöcken steht ein drehe-Block. Robo biegt also ab.",
       "Robo geht zuerst. Der drehe-Block kommt erst danach."],
-    why: "Erst 120 Schritte nach rechts, dann eine Vierteldrehung im Uhrzeigersinn: Robo schaut nach unten und geht 80 Schritte.",
+    why: "Erst 120 Schritte nach rechts, dann eine Vierteldrehung rechtsherum: Robo schaut nach unten und geht 80 Schritte.",
     onDone() { $("probe1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
   const b1 = B.create($("b1"), { mode: "lesen", script: ["flag", ["move", 120], ["right", 90], ["move", 80]], start: { x: -100, y: 60, dir: 90 } });
 
   /* 2 · Grad */
   pick($("pred2"), { right: 1, fb: $("fb2"),
-    miss: ["Nach unten wären 90 Grad – eine Vierteldrehung. 180 ist doppelt so viel.", null,
-      "Wieder nach rechts schaut Robo erst nach 360 Grad, einmal ganz herum."],
-    why: "180 Grad ist eine halbe Drehung. Robo dreht sich um und schaut nach links." });
+    miss: ["Das wäre nur eine Vierteldrehung: 90 Grad. 180 ist doppelt so viel.", null,
+      "Wie am Anfang schaut Robo erst nach 360 Grad, einmal ganz herum."],
+    why: "180 Grad ist eine halbe Drehung. Robo schaut danach genau andersherum: nach unten." });
 
   /* 3 · Robo winkt */
   B.create($("b3"), { mode: "frei", edit: true, start: { x: 0, y: -20, dir: 90 },
@@ -366,9 +369,9 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: ["Der Startblock ist da, ganz oben.", null,
         "Man kann so oft wechseln, wie man will.", "Winken geht auch im Stehen."],
       why: "Ohne warte wechselt Robo das Kostüm zweimal blitzschnell. Am Ende sieht er wieder aus wie vorher." },
-    { q: "Kai und Elif haben dieselben Blöcke, aber anders sortiert. Landet Robo am selben Platz?",
-      html: B.render(["flag", ["move", 100], ["right", 90], ["move", 50]], { small: true }) + B.render(["flag", ["right", 90], ["move", 100], ["move", 50]], { small: true }),
-      options: ["Ja, es sind dieselben Blöcke.", "Nein, er landet woanders.", "Das kann man nicht sagen."], right: 1,
+    { q: "Kai und Elif haben dieselben Blöcke, aber anders sortiert. Robo startet beide Male am selben Platz und schaut nach rechts. Hört er auch am selben Platz auf?",
+      html: "<p><strong>Kais Skript:</strong></p>" + B.render(["flag", ["move", 100], ["right", 90], ["move", 50]], { small: true }) + "<p><strong>Elifs Skript:</strong></p>" + B.render(["flag", ["right", 90], ["move", 100], ["move", 50]], { small: true }),
+      options: ["Ja, es sind dieselben Blöcke.", "Nein, er steht am Ende woanders.", "Das kann man nicht sagen."], right: 1,
       miss: ["Gleiche Blöcke heißen nicht gleiches Ergebnis. Schau, wann sich Robo bei Elif dreht.", null,
         "Doch: Lies beide Skripte von oben nach unten und geh den Weg mit dem Finger nach."],
       why: "Bei Kai geht Robo erst nach rechts und dann nach unten. Bei Elif geht er gleich 150 Schritte nach unten. Andere Reihenfolge – anderes Ergebnis." },
@@ -377,20 +380,20 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: ["Nach oben wäre eine halbe Drehung, also 180 Grad.", "Robo führt den Block aus – er dreht sich also.",
         "↺ ist <strong>gegen</strong> den Uhrzeigersinn. Dreh dich selbst einmal so und schau, wohin du blickst.", null],
       why: "↺ gegen den Uhrzeigersinn: von unten ↓ nach rechts →. Probier es im Stehen aus!" },
-    { q: "Um wie viel Grad muss sich Robo drehen, damit er genau in die Gegenrichtung schaut?",
+    { q: "Um wie viel Grad muss sich Robo drehen, damit er genau andersherum schaut als vorher?",
       options: ["45 Grad", "90 Grad", "180 Grad", "360 Grad"], right: 2,
       miss: ["45 Grad ist nur eine halbe Ecke. Robo schaut dann schräg.",
         "90 Grad ist eine Vierteldrehung, also um die Ecke.", null,
         "Bei 360 Grad dreht sich Robo einmal ganz herum und schaut wieder wie vorher."],
       why: "Eine halbe Drehung sind 180 Grad. Dann schaut Robo genau andersherum." },
-    { q: "Robo soll einmal winken: Arm hoch und wieder runter. Welche Reihenfolge stimmt?",
-      options: ["nächstes Kostüm · warte · nächstes Kostüm", "warte · nächstes Kostüm · nächstes Kostüm", "nächstes Kostüm · nächstes Kostüm · warte", "nächstes Kostüm · warte"], right: 0,
+    { q: "Robos Arm ist unten. Er soll einmal winken: Arm hoch und wieder runter. Man soll es gut sehen. Welche Blöcke passen?",
+      options: [[["costume"], ["wait", 1], ["costume"]], [["wait", 1], ["costume"], ["costume"]], [["costume"], ["costume"], ["wait", 1]], [["costume"], ["wait", 1]]].map((s) => B.render(s, { small: true })), right: 0,
       miss: [null,
         "Die beiden Kostümwechsel kommen direkt hintereinander – blitzschnell. Man sieht nichts.",
         "Die beiden Kostümwechsel kommen direkt hintereinander – blitzschnell. Man sieht nichts.",
         "Robo hebt den Arm, aber danach kommt nichts mehr. Der Arm bleibt oben."],
       why: "Zwischen den beiden Kostümwechseln muss Robo kurz warten. Sonst sieht man das Winken nicht." },
-    { q: "Robo geht 100 Schritte nach rechts. Dann kommen <em>drehe dich ↻ um 180 Grad</em> und <em>gehe 100 er Schritt</em>. Wo steht Robo jetzt?",
+    { q: "Robo geht 100 Schritte nach rechts. Dann kommen <em>drehe dich ↻ um 180 Grad</em> und <em>gehe 100 er Schritt</em>. Wo steht Robo am Ende?",
       options: ["wieder am Start", "200 Schritte rechts vom Start", "100 Schritte unter dem Start", "100 Schritte rechts vom Start"], right: 0,
       miss: [null,
         "Nach 180 Grad schaut Robo in die Gegenrichtung. Er geht also nicht weiter nach rechts.",
