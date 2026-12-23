@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=68f3b2f306" data-page="k9-06-energie" data-langs="de,en,uk"></script>
+<script src="../assets/i18n.js?v=68f3b2f306" data-page="k9-06-energie" data-langs="de,en,uk,ru"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -61,7 +61,7 @@
       <span class="chip">Klasse 9 · Lektion 6</span>
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
-    <p class="erklaerung">Noch fliegt deine Drohne durch die Wände, als wären sie Luft. Heute bekommen die Wände eine Folge: Jede Berührung kostet Energie, bei null ist das Spiel vorbei. Dafür füllst du zwei Platzhalter: <em>starte Spiel</em> setzt die Startwerte, <em>prüfe Wände</em> passt auf die Wände auf. Zum Schluss jagst du einen Fehler, der in echten Projekten ständig vorkommt, und schreibst deine ersten Testfälle.</p>
+    <p class="erklaerung">Noch fliegt deine Drohne durch die Wände, als wären sie Luft. Heute bekommen die Wände eine Folge: Jede Berührung kostet Energie, bei null ist das Spiel vorbei. Dafür füllst du zwei Platzhalter: <em>starte Spiel</em> setzt die Startwerte, <em>prüfe Wände</em> passt auf die Wände auf. Zum Schluss jagst du einen Fehler, der in echten Projekten ständig vorkommt, und lernst Testfälle kennen.</p>
   </section>
 
 <details class="card woerter">
@@ -213,7 +213,7 @@
     <ul>
       <li>Variablen behalten ihren Wert, auch nach dem Stopp. Darum setzt <em>starte Spiel</em> bei jedem Start die <strong>Startwerte</strong>.</li>
       <li><em>prüfe Wände</em>: bei Lila 1 Energie weg, zurück zum Start, dann prüfen, ob die Energie 0 ist.</li>
-      <li>Erst ändern, dann prüfen – sonst kommt das Ende eine Runde zu spät.</li>
+      <li>Erst ändern, dann prüfen – sonst kommt das Ende eine Berührung zu spät.</li>
       <li>Farben in Scratch mit der Pipette wählen. Ein etwas anderes Lila ist für das Spiel Luft.</li>
       <li>Ein <strong>Testfall</strong>: was ich tue – und was dann passieren muss. Auch das, was <strong>nicht</strong> passieren darf.</li>
     </ul>
@@ -364,7 +364,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Schon ein etwas anderes Lila zählt nicht. Die Pipette übernimmt genau die Farbe aus dem Bild." },
     { q: "Energie startet bei 3. Bei jeder Berührung fragt <em>prüfe Wände</em> zuerst „Energie = 0?“ und zieht erst <strong>danach</strong> 1 ab. Bei welcher Berührung kommt Game over?", options: ["bei der vierten", "bei der dritten", "nie"], right: 0,
       miss: [null, "Bei der dritten wird zuerst gefragt (Energie ist noch 1), dann erst abgezogen.", "Irgendwann ist die Energie 0, wenn gefragt wird. Zähl die Berührungen mit."],
-      why: "Die Frage sieht die 0 erst bei der nächsten Berührung – eine Runde zu spät." },
+      why: "Die Frage sieht die 0 erst bei der nächsten Berührung – also zu spät." },
     { q: "Warum braucht <em>prüfe Wände</em> nach einer Berührung <em>gehe zu</em> (Startplatz)?",
       options: ["Sonst bleibt die Drohne in der Wand und verliert immer weiter Energie.", "Damit die Drohne schneller wird.", "Damit die Wand verschwindet.", "Das braucht es nicht."], right: 0,
       miss: [null, "Mit dem Tempo hat das nichts zu tun.", "Die Wand bleibt. Die Drohne muss weg.", "Ohne den Block passiert etwas Unerwartetes mit der Energie."],

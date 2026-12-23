@@ -100,7 +100,7 @@
 "Die große Schleife malt in jeder Runde ein Quadrat: 5 Quadrate, 5 Runden.": "The big loop draws one square in each round: 5 squares, 5 rounds.",
 "Was macht setze Stiftdicke auf 5?": "What does <em>setze Stiftdicke auf 5</em> do?",
 "Robo malt danach mit einem 5 breiten Strich.": "After that, Robo draws with a line that is 5 wide.",
-"Robo malt danach 5 lange Linien.": "After that, Robo draws 5 long lines.",
+"Robo malt danach Linien der Länge 5.": "After that, Robo draws lines of length 5.",
 "Die Farbe ändert sich.": "The color changes.",
 "Robo malt sofort 5 Linien.": "Robo draws 5 lines right away.",
 "Die Länge steht im gehe-Block.": "The length is in the gehe (move) block.",

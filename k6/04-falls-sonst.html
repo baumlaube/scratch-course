@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=708a1e22c6">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=68f3b2f306" data-page="k6-04-falls-sonst" data-langs="de,en,uk"></script>
+<script src="../assets/i18n.js?v=68f3b2f306" data-page="k6-04-falls-sonst" data-langs="de,en,uk,ru"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -324,9 +324,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const P_RICHTIG = B.simulate(pfuetzen([["say", "Platsch!", 0.5]], [["say", "Trocken.", 0.5]]), P_START, { felder: PFUETZEN }).says.join();
   const b2 = B.create($("b2"), { mode: "lesen", start: P_START, felder: PFUETZEN, script: pfuetzen([["say", "Platsch!", 0.5]], [["say", "Trocken.", 0.5]]) });
   pick($("pred2"), { right: 0, fb: $("fb2"),
-    miss: [null, "Zusammen wären das 10 Antworten – aber Robo macht nur 8 Schritte. Bei jedem Schritt nimmt er <strong>einen</strong> Weg.",
+    miss: [null, "Zusammen wären das 10 Antworten – aber die Schleife läuft nur 8-mal. In jeder Runde nimmt Robo <strong>einen</strong> Weg.",
       "Das wäre <em>falls … , dann</em> ohne <em>sonst</em>. Hier gibt es einen zweiten Weg: „Trocken.“"],
-    why: "8 Schritte, 8 Antworten: 2-mal ist die Bedingung wahr („Platsch!“), 6-mal falsch („Trocken.“).",
+    why: "8 Runden, 8 Antworten: 2-mal ist die Bedingung wahr („Platsch!“), 6-mal falsch („Trocken.“).",
     onDone() { $("probe2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
 
   /* 3 · Puzzle: hüpfen */

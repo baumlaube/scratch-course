@@ -100,7 +100,7 @@
 "Die große Schleife malt in jeder Runde ein Quadrat: 5 Quadrate, 5 Runden.": "Великий цикл у кожному колі малює один квадрат: 5 квадратів, 5 кіл.",
 "Was macht setze Stiftdicke auf 5?": "Що робить блок <em>setze Stiftdicke auf 5</em>?",
 "Robo malt danach mit einem 5 breiten Strich.": "Далі Робо малює лінією завтовшки 5.",
-"Robo malt danach 5 lange Linien.": "Далі Робо малює 5 довгих ліній.",
+"Robo malt danach Linien der Länge 5.": "Далі Робо малює лінії завдовжки 5.",
 "Die Farbe ändert sich.": "Змінюється колір.",
 "Robo malt sofort 5 Linien.": "Робо одразу малює 5 ліній.",
 "Die Länge steht im gehe-Block.": "Довжина стоїть у блоці gehe (перемістити).",
