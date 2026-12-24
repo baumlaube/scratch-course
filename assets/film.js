@@ -1,6 +1,6 @@
 /* Kurzfilm mit Untertiteln (22 Sekunden, ohne Ton). Läuft nie von selbst: Start ist immer ein Klick.
 
-   Film(el, { datei: "../assets/filme/ballon-1", alt, saetze: [[0, …], [15, ""], …], danach })
+   Film(el, { datei: "../assets/filme/ballon-2", alt, saetze: [[0, …], [15, ""], …], danach })
      alt     Beschreibung für Vorlesegeräte
      datei   ohne Endung; dazu gehören .mp4, .webm, -anfang.jpg und -ende.jpg
      saetze  Untertitel, ab Sekunde; "" = kein Satz. Der letzte bleibt stehen.

@@ -171,12 +171,10 @@
 "Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Робо ждёт ещё на старом месте. Он должен сначала перейти на своё стартовое место и ждать <strong>там</strong>.",
 "Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du wiederhole bis kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.": "Иногда ты заранее не знаешь, сколько раз что-то должно произойти. Тогда цикл с заданным числом повторов не подходит. Сегодня ты познакомишься с <em>wiederhole bis</em>. Ты выберешь условие так, чтобы цикл действительно закончился.",
 "Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: Pumpe, bis der Ballon voll ist. Man weiß vorher nicht, wie oft. Man weiß nur, wann Schluss ist.": "Заданное число подходит не для каждого шарика. На табличке должно было бы стоять: <em>Качай, <strong>пока</strong> шарик не станет полным.</em><br>Заранее не знаешь, сколько раз. Знаешь только, <strong>когда надо остановиться</strong>.",
-"Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.": "Фильм: Робо накачивает три шарика разного размера. На табличке написано, что надо качнуть 5 раз. Жёлтый становится полным, большой красный остаётся вялым, маленький синий лопается.",
 "Wie oft muss Robo pumpen?": "Сколько раз Робо должен качнуть?",
 "Auf dem Schild steht: 5-mal pumpen.": "На табличке написано: качнуть 5 раз.",
-"Gelber Ballon: Robo pumpt 5-mal.": "Жёлтый шарик: Робо качает 5 раз.",
 "Roter Ballon: Robo pumpt wieder 5-mal.": "Красный шарик: Робо снова качает 5 раз.",
-"Blauer Ballon: Robo pumpt wieder 5-mal.": "Синий шарик: Робо снова качает 5 раз.",
-"5-mal ist nicht immer richtig.": "5 раз – не всегда правильно.",
-"Grüner Ballon: Wie oft muss Robo pumpen?": "Зелёный шарик: сколько раз Робо должен качнуть?"
+"Grüner Ballon: Wie oft muss Robo pumpen?": "Зелёный шарик: сколько раз Робо должен качнуть?",
+"Film: Ein kleiner Pinguin möchte auf einem Luftballon sitzen. Auf dem Schild steht, dass Robo 5-mal pumpen soll. Der gelbe Ballon wird voll. Der große rote bleibt schlaff, der Pinguin sinkt ein. Der kleine blaue platzt.": "Фильм: Маленький пингвин хочет сидеть на воздушном шарике. На табличке написано, что Робо должен качнуть 5 раз. Жёлтый шарик становится полным. Большой красный остаётся вялым, и пингвин проваливается. Маленький синий лопается.",
+"Blauer Ballon: Auf dem Schild steht 5-mal.": "Синий шарик: на табличке написано 5 раз."
 }

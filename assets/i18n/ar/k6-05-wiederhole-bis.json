@@ -171,12 +171,10 @@
 "Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "ما زال روبو ينتظر في المكان القديم. يجب أن يذهب أولًا إلى مكان البداية وينتظر <strong>هناك</strong>.",
 "Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du wiederhole bis kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.": "أحيانًا لا تعرف مسبقًا كم مرة يجب أن يحدث شيء ما. عندها لا تناسبك حلقة بعدد ثابت. اليوم تتعرّف على <em>wiederhole bis</em>. تختار الشرط بحيث تتوقف الحلقة فعلًا.",
 "Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: Pumpe, bis der Ballon voll ist. Man weiß vorher nicht, wie oft. Man weiß nur, wann Schluss ist.": "العدد الثابت لا يناسب كل بالون. كان يجب أن يُكتب على اللافتة: <em>انفخ <strong>حتى</strong> يمتلئ البالون.</em><br>لا نعرف مسبقًا كم مرة. نعرف فقط <strong>متى نتوقف</strong>.",
-"Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.": "فيلم: ينفخ روبو ثلاثة بالونات مختلفة الحجم. مكتوب على اللافتة أن ينفخ 5 مرات. يمتلئ الأصفر، ويبقى الأحمر الكبير مرتخيًا، وينفجر الأزرق الصغير.",
 "Wie oft muss Robo pumpen?": "كم مرة يجب أن ينفخ روبو؟",
 "Auf dem Schild steht: 5-mal pumpen.": "مكتوب على اللافتة: انفخ 5 مرات.",
-"Gelber Ballon: Robo pumpt 5-mal.": "البالون الأصفر: ينفخ روبو 5 مرات.",
 "Roter Ballon: Robo pumpt wieder 5-mal.": "البالون الأحمر: ينفخ روبو 5 مرات أيضًا.",
-"Blauer Ballon: Robo pumpt wieder 5-mal.": "البالون الأزرق: ينفخ روبو 5 مرات أيضًا.",
-"5-mal ist nicht immer richtig.": "5 مرات ليست صحيحة دائمًا.",
-"Grüner Ballon: Wie oft muss Robo pumpen?": "البالون الأخضر: كم مرة يجب أن ينفخ روبو؟"
+"Grüner Ballon: Wie oft muss Robo pumpen?": "البالون الأخضر: كم مرة يجب أن ينفخ روبو؟",
+"Film: Ein kleiner Pinguin möchte auf einem Luftballon sitzen. Auf dem Schild steht, dass Robo 5-mal pumpen soll. Der gelbe Ballon wird voll. Der große rote bleibt schlaff, der Pinguin sinkt ein. Der kleine blaue platzt.": "فيلم: يريد بطريق صغير أن يجلس على بالون. مكتوب على اللافتة أن ينفخ روبو 5 مرات. يمتلئ البالون الأصفر. يبقى الأحمر الكبير مرتخيًا فيغوص البطريق فيه. وينفجر الأزرق الصغير.",
+"Blauer Ballon: Auf dem Schild steht 5-mal.": "البالون الأزرق: مكتوب على اللافتة 5 مرات."
 }

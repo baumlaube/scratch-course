@@ -171,12 +171,10 @@
 "Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Robo is still waiting at the old place. He should first go to his starting place and wait <strong>there</strong>.",
 "Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du wiederhole bis kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.": "Sometimes you do not know beforehand how often something must happen. Then a loop with a fixed number does not fit. Today you get to know <em>wiederhole bis</em>. You choose the condition so that the loop really stops.",
 "Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: Pumpe, bis der Ballon voll ist. Man weiß vorher nicht, wie oft. Man weiß nur, wann Schluss ist.": "A fixed number does not fit every balloon. The sign should say: <em>Pump <strong>until</strong> the balloon is full.</em><br>You do not know beforehand how often. You only know <strong>when to stop</strong>.",
-"Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.": "Film: Robo pumps up three balloons of different sizes. The sign says that he should pump 5 times. The yellow one gets full, the big red one stays limp, the small blue one bursts.",
 "Wie oft muss Robo pumpen?": "How many times must Robo pump?",
 "Auf dem Schild steht: 5-mal pumpen.": "The sign says: pump 5 times.",
-"Gelber Ballon: Robo pumpt 5-mal.": "Yellow balloon: Robo pumps 5 times.",
 "Roter Ballon: Robo pumpt wieder 5-mal.": "Red balloon: Robo pumps 5 times again.",
-"Blauer Ballon: Robo pumpt wieder 5-mal.": "Blue balloon: Robo pumps 5 times again.",
-"5-mal ist nicht immer richtig.": "5 times is not always right.",
-"Grüner Ballon: Wie oft muss Robo pumpen?": "Green balloon: How many times must Robo pump?"
+"Grüner Ballon: Wie oft muss Robo pumpen?": "Green balloon: How many times must Robo pump?",
+"Film: Ein kleiner Pinguin möchte auf einem Luftballon sitzen. Auf dem Schild steht, dass Robo 5-mal pumpen soll. Der gelbe Ballon wird voll. Der große rote bleibt schlaff, der Pinguin sinkt ein. Der kleine blaue platzt.": "Film: A little penguin wants to sit on a balloon. The sign says that Robo should pump 5 times. The yellow balloon gets full. The big red one stays limp and the penguin sinks in. The small blue one bursts.",
+"Blauer Ballon: Auf dem Schild steht 5-mal.": "Blue balloon: The sign says 5 times."
 }

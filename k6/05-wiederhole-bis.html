@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <script src="../assets/i18n.js?v=0b659363ab" data-page="k6-05-wiederhole-bis" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
-<script src="../assets/film.js?v=283bd43df2"></script>
+<script src="../assets/film.js?v=64866cfc6b"></script>
 <script src="../assets/register.js?v=97065f9845"></script>
 <script src="../assets/buehne.js?v=18e41ddcb8"></script>
 </head>
@@ -282,10 +282,10 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* 1 · Welches Skript klappt immer? */
-  window.Film($("film1"), { datei: "../assets/filme/ballon-1", danach: $("nachfilm"),
-    alt: "Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.",
-    saetze: [[0, "Wie oft muss Robo pumpen?"], [2.5, "Auf dem Schild steht: 5-mal pumpen."], [5, "Gelber Ballon: Robo pumpt 5-mal."], [8.5, "Roter Ballon: Robo pumpt wieder 5-mal."],
-      [12.5, "Blauer Ballon: Robo pumpt wieder 5-mal."], [15, ""], [17, "5-mal ist nicht immer richtig."], [19.5, "Grüner Ballon: Wie oft muss Robo pumpen?"]] });
+  window.Film($("film1"), { datei: "../assets/filme/ballon-2", danach: $("nachfilm"),
+    alt: "Film: Ein kleiner Pinguin möchte auf einem Luftballon sitzen. Auf dem Schild steht, dass Robo 5-mal pumpen soll. Der gelbe Ballon wird voll. Der große rote bleibt schlaff, der Pinguin sinkt ein. Der kleine blaue platzt.",
+    saetze: [[0, "Wie oft muss Robo pumpen?"], [2.5, "Auf dem Schild steht: 5-mal pumpen."], [6.3, "Roter Ballon: Robo pumpt wieder 5-mal."], [10, ""],
+      [12, "Blauer Ballon: Auf dem Schild steht 5-mal."], [15.2, ""], [19, "Grüner Ballon: Wie oft muss Robo pumpen?"]] });
   pick($("pred1"), { right: 1, fb: $("fb1"),
     miss: ["10 Runden mal 10 Schritte = 100 Schritte. Das passt nur, wenn die Wand genau dort steht.", null,
       "<em>wiederhole fortlaufend</em> hört nie auf. Robo läuft durch die Wand – bis zum Rand."],
