@@ -149,5 +149,6 @@
 "Bei Lava soll Robo ein Leben verlieren: ändere Leben um -1.": "With lava, Robo should lose a life: <em>ändere Leben um -1</em>.",
 "Nach der Lava soll Robo zurück zum Start: gehe zu x: -220 y: 0.": "After the lava, Robo should go back to the start: <em>gehe zu x: -220 y: 0</em>.",
 "Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "Is <em>falls Leben = 0</em> with “Game over!” and <em>stoppe alles</em> still missing? It fits into the lava <em>falls</em>.",
-"fehlt noch": "still missing"
+"fehlt noch": "still missing",
+"Die Kulisse als Spielfeld": "The backdrop as a playing field"
 }

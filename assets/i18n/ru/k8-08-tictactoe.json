@@ -147,5 +147,7 @@
 "O ist dran!": "O ist dran! (Ходит O!)",
 "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.": "Перед «ist» не хватает пробела: « ist dran».",
 "Das Feld nennt den, der gerade gesetzt hat. Steht der sage-Block ganz am Ende – nach dem Wechsel?": "Поле называет того, кто только что походил. Стоит ли блок <em>sage</em> в самом конце – после смены игрока?",
-"Bau sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden ans Ende des Skripts.": "Поставь <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> в конец скрипта."
+"Bau sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden ans Ende des Skripts.": "Поставь <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> в конец скрипта.",
+"Zwischenstand nach dieser Stunde (neun Felder mit den Skripten aus den Schritten „Ein Feld programmieren“ und „Neues Spiel mit ⚑“, Variable „Spieler“ für alle Figuren): TicTacToe-Teil1.sb3. Damit steigen in Lektion 9 alle ein, die gefehlt haben oder deren Datei fehlt.": "Промежуточный проект после этого урока (девять клеток со скриптами из шагов «Программируем одну клетку» и «Новая игра с ⚑», переменная «Spieler» (игрок) для всех спрайтов): <a download=\"\" href=\"../downloads/TicTacToe-Teil1.sb3\">TicTacToe-Teil1.sb3</a>. С ним урок 9 могут начать все, кого не было на уроке или у кого нет файла.",
+"Lea will statt X und O einen Blitz und einen Stern zeichnen. Überleg: Was muss gleich bleiben, damit das Spiel weiter funktioniert?": "Lea хочет вместо X и O нарисовать молнию и звезду. <strong>Подумай:</strong> что должно остаться прежним, чтобы игра работала?"
 }

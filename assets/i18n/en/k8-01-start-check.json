@@ -115,5 +115,10 @@
 "Im Struktogramm steht sage unter der Schleife, nicht eingerückt.": "In the structogram, <em>sage</em> is below the loop, not indented.",
 "setze steht im Struktogramm ganz oben, vor der Schleife.": "In the structogram, <em>setze</em> is at the very top, before the loop.",
 "Robo sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Robo says {}. Compare with the structogram, box by box.",
-"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Robo already cheers when Punkte (points) is {0}. The costume should only change from 5 – with <em>falls</em>.{9}"
+"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Robo already cheers when Punkte (points) is {0}. The costume should only change from 5 – with <em>falls</em>.{9}",
+"✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn.": "✔ From 5 points, the costume changes. Tip: With a ⚑ script (set Punkte (points) to 0, costume Robo-a) you can always start over.",
+"Plus Ab 5 Punkten: neues Kostüm für Schnelle": "<span class=\"badge plus\">Plus</span> From 5 points: new costume <span class=\"chip\">if you are fast</span>",
+"Robo wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Robo already changes when Punkte (points) is {0}. The costume should only change from 5 – with <em>falls</em>.{9}",
+"Startwerte setzen 3 Minuten": "Set the start values <span class=\"chip\">3 minutes</span>",
+"Start-Check: Was sitzt aus Klasse 7?": "Start check: What do you still know from Grade 7?"
 }

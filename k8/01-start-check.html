@@ -44,7 +44,7 @@
     <strong class="t">Klasse 8:</strong>
     <ol>
       <li class="now"><span title="1 · Start-Check" aria-current="step">1</span></li>
-      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Eingabe, Verarbeitung, Ausgabe">2</a></li>
       <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
       <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
       <li class="done"><a href="05-raetsel.html" title="5 · Rätselspiel">5</a></li>
@@ -56,7 +56,7 @@
   </nav>
 
 <section class="hero">
-    <h1>Start-Check – was weiß Robo noch?</h1>
+    <h1>Start-Check: Was sitzt aus Klasse 7?</h1>
     <div class="meta">
       <span class="chip">Klasse 8 · Lektion 1</span>
       <span class="chip">⏱ ca. 35 Minuten</span>
@@ -117,7 +117,7 @@
     <p class="lead">Fang mit den Stationen an, die <span class="badge plus">für dich</span> markiert sind. Sitzt alles? Dann probier die Stationen trotzdem – und danach die Plus-Aufgabe.</p>
 
     <section class="station" id="st-attr" data-tab="A · Attribute" data-stufe="pflicht">
-    <h3>Robo macht sich bereit <span class="chip">3 Minuten</span></h3>
+    <h3>Startwerte setzen <span class="chip">3 Minuten</span></h3>
     <p>Robo soll in der <strong>Mitte</strong> stehen, <strong>150 %</strong> groß sein und das Kostüm <strong>Robo-b</strong> tragen. Bau das Skript. Unter der Bühne siehst du Robos Werte.</p>
     <div id="bA"></div>
     <p class="note">Nachlesen: <a href="../k7/02-objekte.html">Klasse 7 · Lektion 2: Robo ist ein Objekt</a></p>
@@ -147,7 +147,7 @@
   </section>
 
     <section id="ueb-5" data-tab="Plus · Ab 5 Punkten" data-stufe="plus">
-    <h3><span class="badge plus">Plus</span> Ab 5 Punkten jubelt Robo <span class="chip">für Schnelle</span></h3>
+    <h3><span class="badge plus">Plus</span> Ab 5 Punkten: neues Kostüm <span class="chip">für Schnelle</span></h3>
     <p>Bei jedem Antippen bekommt Robo einen Punkt. Erst <strong>ab 5 Punkten</strong> wechselt er zum Kostüm <strong>Robo-b</strong> (Arm oben). Bau ein Skript, das beim Antippen startet. Wenn du willst, bau noch ein zweites mit ⚑: Es setzt alles auf Anfang.</p>
     <div id="bplus"></div>
   </section>
@@ -324,9 +324,9 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["click"], ["flag"], ["setvar", "Punkte", 0], ["costumeto", "Robo-a"], ["changevar", "Punkte", 1], ["if"], ["gt", ["var", "Punkte"], 4], ["costumeto", "Robo-b"]],
     check(tr) {
       if (tr.anlass !== "click") return null;
-      if (tr.kostuem === "Robo-b" && tr.vars.Punkte < 5) return `Robo jubelt schon bei ${tr.vars.Punkte} Punkt${tr.vars.Punkte === 1 ? "" : "en"}. Das Kostüm soll erst ab 5 wechseln – mit <em>falls</em>.`;
+      if (tr.kostuem === "Robo-b" && tr.vars.Punkte < 5) return `Robo wechselt schon bei ${tr.vars.Punkte} Punkt${tr.vars.Punkte === 1 ? "" : "en"}. Das Kostüm soll erst ab 5 wechseln – mit <em>falls</em>.`;
       return tr.vars.Punkte >= 5 && tr.kostuem === "Robo-b" ? true : null;
-    }, ok: "✔ Ab 5 Punkten jubelt Robo! Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn." });
+    }, ok: "✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn." });
 
   /* ---------- Ausblick ---------- */
   pick($("predAus"), { right: 1, fb: $("fbAus"),

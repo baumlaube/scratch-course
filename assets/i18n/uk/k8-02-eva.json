@@ -161,5 +161,12 @@
 "Robo sagt {}. Das Doppelte von {} ist {}.": "Робо каже {}. Удвічі більше за {} – це {}.",
 "Was ist deine Lieblingsfarbe?": "Was ist deine Lieblingsfarbe? (Який твій улюблений колір?)",
 "Robo soll zwei Fragen stellen.": "Робо має поставити два запитання.",
-"Robo soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Робо має сказати «{} mag {}» (… любить …). Підказка: <em>verbinde</em> у <em>verbinde</em>."
+"Robo soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Робо має сказати «{} mag {}» (… любить …). Підказка: <em>verbinde</em> у <em>verbinde</em>.",
+"🎬 Jetzt du: Die erfundene Schlagzeile": "🎬 Тепер ти: вигаданий заголовок новин",
+"Eingabe, Verarbeitung, Ausgabe · Scratch-Kurs Klasse 8": "Введення, обробка, виведення · Курс Scratch, 8 клас",
+"Was ist dein Lieblingssport?": "Was ist dein Lieblingssport? (Який твій улюблений вид спорту?)",
+"Robo fragt nach deinem Namen und deinem Lieblingssport. Am Ende sagt er beides in einem Satz, z. B. „Kai mag Boxen“. Du brauchst eine Variable.": "Робо запитує твоє <strong>ім’я</strong> і твій <strong>улюблений вид спорту</strong>. Наприкінці він каже і те, і те в одному реченні, наприклад «Kai mag Boxen» (Kai любить бокс). Тобі потрібна одна змінна.",
+"✔ Profil fertig – mit zwei Eingaben und einer Variable.": "✔ Анкета готова – з двома введеннями й однією змінною.",
+"Üben Das Profil": "<span class=\"badge ueben\">Вправи</span> Анкета",
+"★ Das Profil": "★ Анкета"
 }

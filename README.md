@@ -3,7 +3,7 @@
 🇩🇪 [Deutsche Version](README.de.md)
 
 A free learning path for **Scratch**, made for lower secondary school (Mittelschule) in Bavaria, Germany,
-grades 5 and 6 (later up to grade 9). It follows the Bavarian curriculum (LehrplanPLUS Informatik).
+grades 5 to 9 (ages 10 to 16). It follows the Bavarian curriculum (LehrplanPLUS Informatik).
 
 **Live:** https://scratch.herrseibert.de
 
@@ -15,7 +15,7 @@ grades 5 and 6 (later up to grade 9). It follows the Bavarian curriculum (Lehrpl
 - **Practice stage in the browser** (`assets/buehne.js`): drag Scratch-like blocks with mouse **or finger** (tablets!),
   run them with the pen, watch in slow motion or step by step (the running block lights up, loops show "round 2 of 4"),
   automatic check against a dashed target drawing.
-- **Small steps for young learners:** predict first ("Überleg:"), then run, investigate, modify, make (PRIMM),
+- **Small steps:** predict first ("Überleg:"), then run, investigate, modify, make (PRIMM),
   Parsons puzzles, fill-in-the-gap scripts, bug-hunting tasks ("Fehlerdetektiv"), hint ladders, short quizzes where
   every wrong answer explains the misconception behind it.
 - **No tracking, no cookies, no external resources.** Everything runs in the browser.
@@ -25,7 +25,8 @@ grades 5 and 6 (later up to grade 9). It follows the Bavarian curriculum (Lehrpl
 | Folder | What's inside? |
 |---|---|
 | `index.html` | Course overview |
-| `k5/`, `k6/` | Lessons for grade 5 and 6 |
+| `k5/` … `k9/` | Lessons for grades 5 to 9 |
+| `extra/` | Optional modules: animation, art, music, games |
 | `assets/` | Styles, the practice stage, quizzes, language support |
 | `downloads/` | Scratch project files (`.sb3`) and printables, where needed |
 

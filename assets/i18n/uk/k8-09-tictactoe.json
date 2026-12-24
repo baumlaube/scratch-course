@@ -152,5 +152,6 @@
 "X gewinnt!": "X gewinnt! (X виграє!)",
 "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im falls?": "Якщо вгорі X X X, Робо має сказати «X gewinnt!» (X виграє!). Чи вся умова стоїть у блоці <em>falls</em>?",
 "Robo jubelt zu früh: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "Робо радіє зарано: <strong>усі три</strong> клітинки мають бути X. З’єднай три порівняння двома блоками <em>und</em>.",
-"Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "Іноді має починати X, іноді O: <em>setze Spieler auf X</em> – у частину <em>dann</em>, <em>setze Spieler auf O</em> – у частину <em>sonst</em>."
+"Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "Іноді має починати X, іноді O: <em>setze Spieler auf X</em> – у частину <em>dann</em>, <em>setze Spieler auf O</em> – у частину <em>sonst</em>.",
+"Zu früh gewonnen: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "Перемога зарано: <strong>усі три</strong> клітинки мають бути X. З’єднай три порівняння двома блоками <em>und</em>."
 }

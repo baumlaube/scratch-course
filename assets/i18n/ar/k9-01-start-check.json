@@ -144,5 +144,6 @@
 "Code?": "Code? (الرمز؟)",
 "Nach drei falschen Versuchen muss Schluss sein. Die Schleife braucht eine zweite Bedingung: oder Versuche = 3.": "بعد ثلاث محاولات خاطئة يجب أن يتوقف كل شيء. تحتاج الحلقة إلى شرط ثانٍ: <em>oder Versuche = 3</em> (أو المحاولات = 3).",
 "Mit dem richtigen Code soll die Schleife sofort enden: Antwort = 2580 gehört in die Bedingung von wiederhole bis.": "عند إدخال الرمز الصحيح يجب أن تنتهي الحلقة فورًا: مكان <em>Antwort = 2580</em> في شرط اللبنة <em>wiederhole bis</em>.",
-"Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "بعد الحلقة تقرّر اللبنة <em>falls … sonst</em>: إذا كان الرمز صحيحًا، يظهر «Entsperrt» (مفتوح)، وإلا «Gesperrt» (مقفل)."
+"Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "بعد الحلقة تقرّر اللبنة <em>falls … sonst</em>: إذا كان الرمز صحيحًا، يظهر «Entsperrt» (مفتوح)، وإلا «Gesperrt» (مقفل).",
+"Nachlesen: Klasse 8 · Lektion 2: Eingabe, Verarbeitung, Ausgabe und Lektion 3: Wertzuweisung": "للمراجعة: <a href=\"../k8/02-eva.html\">الصف 8 · الدرس 2: الإدخال، المعالجة، الإخراج</a> و <a href=\"../k8/03-wertzuweisung.html\">الدرس 3: إسناد قيمة</a>"
 }

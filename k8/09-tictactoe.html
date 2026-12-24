@@ -44,7 +44,7 @@
     <strong class="t">Klasse 8:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
-      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Eingabe, Verarbeitung, Ausgabe">2</a></li>
       <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
       <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
       <li class="done"><a href="05-raetsel.html" title="5 · Rätselspiel">5</a></li>
@@ -386,7 +386,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const sagt = (s) => B.simulateAll(tr.skripte, S0, { figuren: FIG(s) }).says.includes("X gewinnt!");
       if (sagt("XXXOO    ") && sagt("XXXOOO   ") && !sagt("XXOOO    ") && !sagt("X XOO    ") && !sagt(" XXOO  O ")) return true;
       if (!sagt("XXXOO    ")) return "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im <em>falls</em>?";
-      return "Robo jubelt zu früh: <strong>alle drei</strong> Felder müssen X sein. Verbinde die drei Vergleiche mit zwei <em>und</em>.";
+      return "Zu früh gewonnen: <strong>alle drei</strong> Felder müssen X sein. Verbinde die drei Vergleiche mit zwei <em>und</em>.";
     }, ok: "✔ Robo erkennt die obere Reihe! Sieben Reihen fehlen noch – in Scratch kannst du sie nach demselben Muster bauen." });
 
   /* Freiwillig · Wer fängt an? */

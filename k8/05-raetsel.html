@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rätselspiel · Scratch-Kurs Klasse 8</title>
-<meta name="description" content="Lektion 5 im Scratch-Lernpfad Klasse 8: Zahlenraten. Robo denkt sich eine Zufallszahl aus, eine Schleife fragt, bis du triffst, und eine Variable zählt deine Versuche.">
+<meta name="description" content="Lektion 5 im Scratch-Lernpfad Klasse 8: Zahlenraten. Der Computer wählt eine Zufallszahl, eine Schleife fragt, bis du triffst, und eine Variable zählt deine Versuche.">
 <link rel="canonical" href="https://scratch.herrseibert.de/k8/05-raetsel.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://scratch.herrseibert.de/k8/05-raetsel.html">
 <meta property="og:title" content="Rätselspiel · Scratch-Kurs Klasse 8">
-<meta property="og:description" content="Lektion 5 im Scratch-Lernpfad Klasse 8: Zahlenraten. Robo denkt sich eine Zufallszahl aus, eine Schleife fragt, bis du triffst, und eine Variable zählt deine Versuche.">
+<meta property="og:description" content="Lektion 5 im Scratch-Lernpfad Klasse 8: Zahlenraten. Der Computer wählt eine Zufallszahl, eine Schleife fragt, bis du triffst, und eine Variable zählt deine Versuche.">
 <meta property="og:image" content="https://scratch.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -44,7 +44,7 @@
     <strong class="t">Klasse 8:</strong>
     <ol>
       <li class="done"><a href="01-start-check.html" title="1 · Start-Check">1</a></li>
-      <li class="done"><a href="02-eva.html" title="2 · Robo fragt, du antwortest">2</a></li>
+      <li class="done"><a href="02-eva.html" title="2 · Eingabe, Verarbeitung, Ausgabe">2</a></li>
       <li class="done"><a href="03-wertzuweisung.html" title="3 · Wertzuweisung">3</a></li>
       <li class="done"><a href="04-vergleich.html" title="4 · Größer, kleiner, gleich">4</a></li>
       <li class="now"><span title="5 · Rätselspiel" aria-current="step">5</span></li>
@@ -56,12 +56,12 @@
   </nav>
 
 <section class="hero">
-    <h1>Robo denkt sich eine Zahl aus</h1>
+    <h1>Zahlenraten gegen den Computer</h1>
     <div class="meta">
       <span class="chip">Klasse 8 · Lektion 5</span>
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
-    <p class="erklaerung">Heute baust du ein Spiel, bei dem der Computer mitspielt: Robo denkt sich eine geheime Zahl aus, und du rätst. Dafür brauchst du drei Dinge. Eine <strong>Zufallszahl</strong>, damit das Spiel jedes Mal anders ist. Eine <strong>Schleife</strong>, die so lange fragt, bis du triffst. Und eine Variable, die deine <strong>Versuche zählt</strong>. Am Ende hast du ein Spiel, das du mit deiner Familie spielen kannst.</p>
+    <p class="erklaerung">Heute baust du ein Spiel, bei dem der Computer mitspielt: Er wählt eine geheime Zahl, und du rätst. Dafür brauchst du drei Dinge. Eine <strong>Zufallszahl</strong>, damit das Spiel jedes Mal anders ist. Eine <strong>Schleife</strong>, die so lange fragt, bis du triffst. Und eine Variable, die deine <strong>Versuche zählt</strong>. Am Ende hast du ein Spiel, das du mit anderen spielen kannst.</p>
   </section>
 
 <details class="card woerter">
@@ -139,7 +139,7 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Immer nur ein Versuch? <span class="chip">5 Minuten</span></h2>
-    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Robo sagt immer „Versuche: 1“. Spiel einmal und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle verrät sogar die geheime Zahl – heute darfst du spicken, du bist ja Detektiv.)</p>
+    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Robo sagt immer „Versuche: 1“. Spiel einmal und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle zeigt auch die geheime Zahl. Zum Testen ist das praktisch.)</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Schau in die Werte-Tabelle: Was passiert mit <em>Versuche</em> bei jedem Raten?</li>
@@ -197,7 +197,7 @@
     <ol class="howto">
       <li>Unter <em>Variablen</em>: <em>Neue Variable</em> → „Zahl“, dann noch eine: „Versuche“. Den Haken vor „Zahl“ wegklicken – dann ist sie geheim.</li>
       <li><em>Zufallszahl von 1 bis 10</em> findest du bei den <em>Operatoren</em>. Zieh sie in <em>setze Zahl auf</em>.</li>
-      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren; hinein kommen <em>Antwort</em> und <em>Zahl</em>, die 50 fällt weg), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Vergiss den Zähler nicht: <em>setze Versuche auf 0</em> vor die Schleife, <em>ändere Versuche um 1</em> hinein, <em>sage Geschafft!</em> dahinter. Spiel gegen jemanden aus deiner Familie!</li>
+      <li>Bau die Schleife mit <em>wiederhole bis</em> (Steuerung), <em>( ) = (50)</em> (Operatoren; hinein kommen <em>Antwort</em> und <em>Zahl</em>, die 50 fällt weg), <em>frage … und warte</em> und <em>Antwort</em> (Fühlen). Vergiss den Zähler nicht: <em>setze Versuche auf 0</em> vor die Schleife, <em>ändere Versuche um 1</em> hinein, <em>sage Geschafft!</em> dahinter. Lass jemand anderen dein Spiel testen!</li>
     </ol>
     <div class="jetzt-du">
       <h4>🎬 Jetzt du: Ist die Münze gezinkt? (zu zweit)</h4>

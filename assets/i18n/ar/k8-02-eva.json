@@ -161,5 +161,12 @@
 "Robo sagt {}. Das Doppelte von {} ist {}.": "يقول روبو {}. ضعف العدد {} هو {}.",
 "Was ist deine Lieblingsfarbe?": "Was ist deine Lieblingsfarbe? (ما لونك المفضّل؟)",
 "Robo soll zwei Fragen stellen.": "يجب أن يطرح روبو سؤالين.",
-"Robo soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "يجب أن يقول روبو «{} mag {}» (… يحب …). تلميح: <em>verbinde</em> داخل <em>verbinde</em>."
+"Robo soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "يجب أن يقول روبو «{} mag {}» (… يحب …). تلميح: <em>verbinde</em> داخل <em>verbinde</em>.",
+"🎬 Jetzt du: Die erfundene Schlagzeile": "🎬 الآن دورك: عنوان خبر من خيالك",
+"Eingabe, Verarbeitung, Ausgabe · Scratch-Kurs Klasse 8": "الإدخال، المعالجة، الإخراج · دورة Scratch للصف 8",
+"Was ist dein Lieblingssport?": "Was ist dein Lieblingssport? (ما رياضتك المفضّلة؟)",
+"Robo fragt nach deinem Namen und deinem Lieblingssport. Am Ende sagt er beides in einem Satz, z. B. „Kai mag Boxen“. Du brauchst eine Variable.": "يسأل روبو عن <strong>اسمك</strong> وعن <strong>رياضتك المفضّلة</strong>. في النهاية يقول الاثنين في جملة واحدة، مثلًا «Kai mag Boxen» (Kai يحب الملاكمة). تحتاج إلى متغير واحد.",
+"✔ Profil fertig – mit zwei Eingaben und einer Variable.": "✔ بطاقة التعريف جاهزة، بإدخالين ومتغير واحد.",
+"Üben Das Profil": "<span class=\"badge ueben\">تمارين</span> بطاقة تعريف",
+"★ Das Profil": "★ بطاقة تعريف"
 }

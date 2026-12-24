@@ -115,5 +115,10 @@
 "Im Struktogramm steht sage unter der Schleife, nicht eingerückt.": "В структурограмме <em>sage</em> стоит под циклом и не сдвинуто вправо.",
 "setze steht im Struktogramm ganz oben, vor der Schleife.": "<em>setze</em> стоит в структурограмме в самом верху, перед циклом.",
 "Robo sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Робо говорит {}. Сравни рамку за рамкой со структурограммой.",
-"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Робо радуется уже тогда, когда Punkte (очки) = {0}. Костюм должен меняться только начиная с 5 – с помощью <em>falls</em>.{9}"
+"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Робо радуется уже тогда, когда Punkte (очки) = {0}. Костюм должен меняться только начиная с 5 – с помощью <em>falls</em>.{9}",
+"✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn.": "✔ Начиная с 5 очков костюм меняется. Подсказка: со скриптом для ⚑ – setze Punkte auf 0 (задать «очки» значение 0), костюм Robo-a – можно каждый раз начинать сначала.",
+"Plus Ab 5 Punkten: neues Kostüm für Schnelle": "<span class=\"badge plus\">Плюс</span> Начиная с 5 очков: новый костюм <span class=\"chip\">если быстро справишься</span>",
+"Robo wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Робо меняет костюм уже тогда, когда Punkte (очки) = {0}. Костюм должен меняться только начиная с 5 – с помощью <em>falls</em>.{9}",
+"Startwerte setzen 3 Minuten": "Задай начальные значения <span class=\"chip\">3 минуты</span>",
+"Start-Check: Was sitzt aus Klasse 7?": "Стартовая проверка: что ты помнишь из 7 класса?"
 }

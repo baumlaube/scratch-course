@@ -78,5 +78,6 @@
 "Die Figur „Robo“ und alle Grafiken sind eigene Zeichnungen. Die Blöcke sehen aus wie in Scratch und heißen genauso, damit du dich in Scratch sofort zurechtfindest. Welche Klasse du zuletzt angeschaut hast, merkt sich nur dein Gerät.": "Робо и вся графика – собственные рисунки. Блоки выглядят и называются так же, как в Scratch, чтобы в Scratch тебе сразу было всё понятно. Какой класс был открыт в последний раз, запоминает только твоё устройство.",
 "Beispiel: ein Scratch-Skript mit Schleife": "Пример: скрипт Scratch с циклом",
 "Wähle deine Klasse": "Выбери свой класс",
-"Klassen": "Классы"
+"Klassen": "Классы",
+"5RätselspielZufallszahl, Schleife und ZählerZahlenraten": "<a href=\"k8/05-raetsel.html\"><span class=\"no\">5</span><span><strong>Игра-угадайка</strong><small>Случайное число, цикл и счётчик</small></span><span class=\"tag\">Угадай число</span></a>"
 }

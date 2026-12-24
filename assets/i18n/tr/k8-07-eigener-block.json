@@ -162,5 +162,6 @@
 "Prüf die Definition: falls Punkte = 3 → „Alles richtig!“, sonst → „Punkte: …“.": "Tanımı kontrol et: <em>Punkte = 3</em> (puan = 3) ise → “Alles richtig!” (hepsi doğru!), değilse → “Punkte: …” (puan: …).",
 "Super!": "Super! (Süper!)",
 "Für jede richtige Antwort 2 Punkte: Ändere in der Definition die Zahl bei ändere Punkte um.": "Her doğru cevaba 2 puan: Tanımda <em>ändere Punkte um</em> bloğundaki sayıyı değiştir.",
-"Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.": "Robo “Super!” (süper!) demeli – tam böyle yazılmış, ünlem işaretiyle."
+"Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.": "Robo “Super!” (süper!) demeli – tam böyle yazılmış, ünlem işaretiyle.",
+"Quiz und der erste eigene Block": "Bilgi yarışması ve kendi ilk bloğun"
 }

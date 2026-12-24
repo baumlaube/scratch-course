@@ -154,5 +154,6 @@
 "Bei {} Personen bekommt jeder 12 / {} = {} Stücke.": "Kişi sayısı: {}. Her kişiye düşen: 12 / {} = {} dilim.",
 "Runde 1: setze Zahl auf (Zahl * 3)": "1. tur: setze Zahl auf (Zahl * 3) (sayıyı (sayı * 3) yap)",
 "In jeder Runde: alter Wert mal 3.": "Her turda: eski değer çarpı 3.",
-"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Şimdi ikisinin de 8 puanı var. Kai’nin 3 puanı kayboldu. Onu önceden <em>Merker</em> (hafıza) değişkeninde sakla."
+"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Şimdi ikisinin de 8 puanı var. Kai’nin 3 puanı kayboldu. Onu önceden <em>Merker</em> (hafıza) değişkeninde sakla.",
+"Wertzuweisung: Rechnen mit Antworten": "Değer atama: Cevaplarla hesaplama"
 }

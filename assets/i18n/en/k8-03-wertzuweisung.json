@@ -154,5 +154,6 @@
 "Runde 1: setze Zahl auf (Zahl * 3)": "Round 1: setze Zahl auf (Zahl * 3) (set number to number * 3)",
 "In jeder Runde: alter Wert mal 3.": "In every round: old value times 3.",
 "Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Now both have 8 – Kai’s 3 is lost. Save it in <em>Merker</em> (memory) first.",
-"Eine Variable darf auch in ihrem eigenen Ausdruck stehen: ‹1›": "A variable can also be in its own expression: ‹1›"
+"Eine Variable darf auch in ihrem eigenen Ausdruck stehen: ‹1›": "A variable can also be in its own expression: ‹1›",
+"Wertzuweisung: Rechnen mit Antworten": "Assignment: calculating with answers"
 }

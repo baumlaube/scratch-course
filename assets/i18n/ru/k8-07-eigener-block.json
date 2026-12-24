@@ -162,5 +162,6 @@
 "Prüf die Definition: falls Punkte = 3 → „Alles richtig!“, sonst → „Punkte: …“.": "Проверь определение: если <em>Punkte = 3</em> (очки = 3) → «Alles richtig!» (всё верно!), иначе → «Punkte: …» (очки: …).",
 "Super!": "Super! (Отлично!)",
 "Für jede richtige Antwort 2 Punkte: Ändere in der Definition die Zahl bei ändere Punkte um.": "За каждый верный ответ 2 очка: измени в определении число в блоке <em>ändere Punkte um</em>.",
-"Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.": "Робо должен говорить «Super!» (отлично!) – написано точно так, с восклицательным знаком."
+"Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.": "Робо должен говорить «Super!» (отлично!) – написано точно так, с восклицательным знаком.",
+"Quiz und der erste eigene Block": "Викторина и первый собственный блок"
 }

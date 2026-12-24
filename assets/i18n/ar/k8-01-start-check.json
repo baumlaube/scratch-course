@@ -115,5 +115,10 @@
 "Im Struktogramm steht sage unter der Schleife, nicht eingerückt.": "في المخطط البنيوي توجد <em>sage</em> تحت الحلقة، لا داخلها.",
 "setze steht im Struktogramm ganz oben, vor der Schleife.": "اللبنة <em>setze</em> في أعلى المخطط البنيوي، قبل الحلقة.",
 "Robo sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "روبو يقول {}. قارن مع المخطط البنيوي مستطيلًا بعد مستطيل.",
-"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "روبو يفرح مبكرًا، وعدد النقاط الآن: {0}. يجب ألا يتغيّر المظهر إلا ابتداءً من 5 نقاط، وذلك باللبنة <em>falls</em>.{9}"
+"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "روبو يفرح مبكرًا، وعدد النقاط الآن: {0}. يجب ألا يتغيّر المظهر إلا ابتداءً من 5 نقاط، وذلك باللبنة <em>falls</em>.{9}",
+"✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn.": "✔ ابتداءً من 5 نقاط يتغيّر المظهر. تلميح: بمقطع برمجي يبدأ مع ⚑ (اجعل Punkte (النقاط) مساوية 0، والمظهر Robo-a) يمكنك أن تبدأ من جديد في كل مرة.",
+"Plus Ab 5 Punkten: neues Kostüm für Schnelle": "<span class=\"badge plus\">إضافي</span> مظهر جديد ابتداءً من 5 نقاط <span class=\"chip\">لمن ينتهي بسرعة</span>",
+"Robo wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "روبو يغيّر مظهره مبكرًا، وعدد النقاط الآن: {0}. يجب ألا يتغيّر المظهر إلا ابتداءً من 5 نقاط، وذلك باللبنة <em>falls</em>.{9}",
+"Startwerte setzen 3 Minuten": "ضبط القيم الابتدائية <span class=\"chip\">3 دقائق</span>",
+"Start-Check: Was sitzt aus Klasse 7?": "اختبار البداية: ماذا تتقن من الصف 7؟"
 }

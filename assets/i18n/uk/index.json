@@ -78,5 +78,6 @@
 "Die Figur „Robo“ und alle Grafiken sind eigene Zeichnungen. Die Blöcke sehen aus wie in Scratch und heißen genauso, damit du dich in Scratch sofort zurechtfindest. Welche Klasse du zuletzt angeschaut hast, merkt sich nur dein Gerät.": "Персонаж «Робо» і всі малюнки створено спеціально для цього курсу. Блоки виглядають і називаються так само, як у Scratch, щоб тобі було легко одразу там зорієнтуватися. Який клас було відкрито останнім, пам’ятає лише твій пристрій.",
 "Beispiel: ein Scratch-Skript mit Schleife": "Приклад: скрипт Scratch із циклом",
 "Wähle deine Klasse": "Обери свій клас",
-"Klassen": "Класи"
+"Klassen": "Класи",
+"5RätselspielZufallszahl, Schleife und ZählerZahlenraten": "<a href=\"k8/05-raetsel.html\"><span class=\"no\">5</span><span><strong>Гра-вгадайка</strong><small>Випадкове число, цикл і лічильник</small></span><span class=\"tag\">Вгадай число</span></a>"
 }

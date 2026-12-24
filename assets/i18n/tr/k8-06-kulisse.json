@@ -149,5 +149,6 @@
 "Das Lava-falls (wird Farbe Rot berührt?) gehört in die Schleife.": "Lav için olan <em>falls</em> bloğu (<em>wird Farbe Rot berührt?</em>) döngünün içinde olmalı.",
 "Bei Lava soll Robo ein Leben verlieren: ändere Leben um -1.": "Lava değince Robo bir can kaybetmeli: <em>ändere Leben um -1</em>.",
 "Nach der Lava soll Robo zurück zum Start: gehe zu x: -220 y: 0.": "Lava değdikten sonra Robo başlangıca dönmeli: <em>gehe zu x: -220 y: 0</em>.",
-"Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "İçinde “Game over!” (oyun bitti!) ve <em>stoppe alles</em> olan <em>falls Leben = 0</em> bloğu eksik mi? Lav için olan <em>falls</em> bloğunun içine uyar."
+"Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "İçinde “Game over!” (oyun bitti!) ve <em>stoppe alles</em> olan <em>falls Leben = 0</em> bloğu eksik mi? Lav için olan <em>falls</em> bloğunun içine uyar.",
+"Die Kulisse als Spielfeld": "Oyun alanı olarak dekor"
 }

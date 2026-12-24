@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.md)
 
-Ein freier Lernpfad für **Scratch** für die bayerische Mittelschule, Jahrgangsstufe 5 und 6 (später bis 9).
+Ein freier Lernpfad für **Scratch** für die bayerische Mittelschule, Jahrgangsstufe 5 bis 9 (10 bis 16 Jahre).
 Grundlage ist der LehrplanPLUS Informatik.
 
 **Live:** https://scratch.herrseibert.de
@@ -24,7 +24,8 @@ Grundlage ist der LehrplanPLUS Informatik.
 | Ordner | Was ist drin? |
 |---|---|
 | `index.html` | Kursübersicht |
-| `k5/`, `k6/` | Lektionen für Klasse 5 und 6 |
+| `k5/` … `k9/` | Lektionen für Klasse 5 bis 9 |
+| `extra/` | Freiwillige Zusatzmodule: Trickfilm, Kunst, Musik, Spiele |
 | `assets/` | Stile, Übungsbühne, Quiz, Sprachhilfe |
 | `downloads/` | Scratch-Dateien (`.sb3`) und Kopiervorlagen, wo nötig |
 

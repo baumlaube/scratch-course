@@ -153,5 +153,6 @@
 "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im falls?": "عندما يكون في الأعلى X X X، يجب أن يقول روبو «X gewinnt!» (فاز X!). هل الشرط كله داخل اللبنة <em>falls</em>؟",
 "Robo jubelt zu früh: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "يفرح روبو قبل الأوان: يجب أن تكون <strong>الخانات الثلاث كلها</strong> X. اربط المقارنات الثلاث بلبنتين <em>und</em>.",
 "Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "يجب أن يبدأ مرةً X ومرةً O: ضع <em>setze Spieler auf X</em> في الجزء <em>dann</em>، و <em>setze Spieler auf O</em> في الجزء <em>sonst</em>.",
-"gar nicht": "لا أضعه على 0 أبدًا"
+"gar nicht": "لا أضعه على 0 أبدًا",
+"Zu früh gewonnen: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "فوز قبل الأوان: يجب أن تكون <strong>الخانات الثلاث كلها</strong> X. اربط المقارنات الثلاث بلبنتين <em>und</em>."
 }

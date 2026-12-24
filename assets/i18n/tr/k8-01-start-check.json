@@ -115,5 +115,10 @@
 "Im Struktogramm steht sage unter der Schleife, nicht eingerückt.": "Yapı diyagramında <em>sage</em> döngünün altında duruyor, girintili değil.",
 "setze steht im Struktogramm ganz oben, vor der Schleife.": "<em>setze</em> yapı diyagramında en üstte, döngüden önce duruyor.",
 "Robo sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Robo şunu diyor: {}. Yapı diyagramıyla kutu kutu karşılaştır.",
-"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Robo erken seviniyor. Puan: {0}. Kostüm ancak 5 puandan itibaren değişmeli, <em>falls</em> bloğuyla.{9}"
+"Robo jubelt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Robo erken seviniyor. Puan: {0}. Kostüm ancak 5 puandan itibaren değişmeli, <em>falls</em> bloğuyla.{9}",
+"✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn.": "✔ 5 puandan itibaren kostüm değişiyor. İpucu: ⚑ ile başlayan bir kod dizisi yaparsan (<em>setze Punkte auf 0</em>, kostüm Robo-a) her zaman baştan başlayabilirsin.",
+"Plus Ab 5 Punkten: neues Kostüm für Schnelle": "<span class=\"badge plus\">Artı</span> 5 puandan itibaren yeni kostüm <span class=\"chip\">çabuk bitirirsen</span>",
+"Robo wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Robo kostümü erken değiştiriyor. Puan: {0}. Kostüm ancak 5 puandan itibaren değişmeli, <em>falls</em> bloğuyla.{9}",
+"Startwerte setzen 3 Minuten": "Başlangıç değerlerini ayarla <span class=\"chip\">3 dakika</span>",
+"Start-Check: Was sitzt aus Klasse 7?": "Başlangıç testi: 7. sınıftan neler aklında?"
 }

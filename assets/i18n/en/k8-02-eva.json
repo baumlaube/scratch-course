@@ -161,5 +161,12 @@
 "Robo soll zwei Fragen stellen.": "Robo should ask two questions.",
 "Robo soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Robo should say “{} mag {}” (… likes …). Tip: <em>verbinde</em> in <em>verbinde</em>.",
 "Der Block ‹1› zeigt eine Frage und wartet, bis du deine Antwort mit ✓ abschickst. Was du eintippst, liefert danach der runde Block ‹2›.": "The block ‹1› shows a question and <strong>waits</strong> until you send your answer with ✓. After that, the round block ‹2› gives what you typed.",
-"Antwort merkt sich nur die letzte Eingabe. Damit der Name nicht verloren geht, speichert Robo ihn in einer Variable. Im sage-Block steht vorn schon die Variable Name. Aber sie ist noch leer. Zieh ‹1› an die richtige Stelle. Dann klick auf ⚑ und probier es aus.": "<em>Antwort</em> only remembers the <strong>last</strong> input. Robo saves the name in a <strong>variable</strong>, so that it does not get lost. In the <em>sage</em> block, the variable <em>Name</em> (name) is already at the front. But it is still empty. Drag ‹1› to the correct place. Then click on ⚑ and try it."
+"Antwort merkt sich nur die letzte Eingabe. Damit der Name nicht verloren geht, speichert Robo ihn in einer Variable. Im sage-Block steht vorn schon die Variable Name. Aber sie ist noch leer. Zieh ‹1› an die richtige Stelle. Dann klick auf ⚑ und probier es aus.": "<em>Antwort</em> only remembers the <strong>last</strong> input. Robo saves the name in a <strong>variable</strong>, so that it does not get lost. In the <em>sage</em> block, the variable <em>Name</em> (name) is already at the front. But it is still empty. Drag ‹1› to the correct place. Then click on ⚑ and try it.",
+"🎬 Jetzt du: Die erfundene Schlagzeile": "🎬 Your turn: The made-up headline",
+"Eingabe, Verarbeitung, Ausgabe · Scratch-Kurs Klasse 8": "Input, processing, output · Scratch course Grade 8",
+"Was ist dein Lieblingssport?": "Was ist dein Lieblingssport? (What is your favorite sport?)",
+"Robo fragt nach deinem Namen und deinem Lieblingssport. Am Ende sagt er beides in einem Satz, z. B. „Kai mag Boxen“. Du brauchst eine Variable.": "Robo asks for your <strong>name</strong> and your <strong>favorite sport</strong>. At the end he says both in one sentence, e.g. “Kai mag Boxen” (Kai likes boxing). You need a variable.",
+"✔ Profil fertig – mit zwei Eingaben und einer Variable.": "✔ Profile finished – with two inputs and one variable.",
+"Üben Das Profil": "<span class=\"badge ueben\">Practice</span> The profile",
+"★ Das Profil": "★ The profile"
 }

@@ -144,5 +144,6 @@
 "Code?": "Code? (код?)",
 "Nach drei falschen Versuchen muss Schluss sein. Die Schleife braucht eine zweite Bedingung: oder Versuche = 3.": "После трёх неверных попыток всё должно закончиться. Циклу нужно второе условие: <em>oder Versuche = 3</em> (или попытки = 3).",
 "Mit dem richtigen Code soll die Schleife sofort enden: Antwort = 2580 gehört in die Bedingung von wiederhole bis.": "При правильном коде цикл должен сразу закончиться: место <em>Antwort = 2580</em> – в условии блока <em>wiederhole bis</em>.",
-"Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "После цикла решает <em>falls … sonst</em>: правильный код → «Entsperrt» (разблокировано), иначе – «Gesperrt» (заблокировано)."
+"Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "После цикла решает <em>falls … sonst</em>: правильный код → «Entsperrt» (разблокировано), иначе – «Gesperrt» (заблокировано).",
+"Nachlesen: Klasse 8 · Lektion 2: Eingabe, Verarbeitung, Ausgabe und Lektion 3: Wertzuweisung": "Повторить: <a href=\"../k8/02-eva.html\">8 класс · Урок 2: Ввод, обработка, вывод</a> и <a href=\"../k8/03-wertzuweisung.html\">Урок 3: Присваивание значения</a>"
 }

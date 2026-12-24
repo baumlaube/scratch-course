@@ -144,5 +144,6 @@
 "Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "After the loop, <em>falls … sonst</em> decides: correct code → “Entsperrt” (unlocked), otherwise “Gesperrt” (locked).",
 "@werte": {
 "Tempo": "speed"
-}
+},
+"Nachlesen: Klasse 8 · Lektion 2: Eingabe, Verarbeitung, Ausgabe und Lektion 3: Wertzuweisung": "Read again: <a href=\"../k8/02-eva.html\">Grade 8 · Lesson 2: Input, processing, output</a> and <a href=\"../k8/03-wertzuweisung.html\">Lesson 3: Assignment</a>"
 }

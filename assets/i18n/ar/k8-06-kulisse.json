@@ -149,5 +149,6 @@
 "Bei Lava soll Robo ein Leben verlieren: ändere Leben um -1.": "عند الحمم يجب أن يخسر روبو روحًا: <em>ändere Leben um -1</em>.",
 "Nach der Lava soll Robo zurück zum Start: gehe zu x: -220 y: 0.": "بعد لمس الحمم يجب أن يعود روبو إلى البداية: <em>gehe zu x: -220 y: 0</em>.",
 "Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "هل ما زالت <em>falls Leben = 0</em> مع «Game over!» (انتهت اللعبة!) و <em>stoppe alles</em> ناقصة؟ مكانها داخل لبنة <em>falls</em> الخاصة بالحمم.",
-"fehlt noch": "ما زال ناقصًا"
+"fehlt noch": "ما زال ناقصًا",
+"Die Kulisse als Spielfeld": "الخلفية كساحة لعب"
 }

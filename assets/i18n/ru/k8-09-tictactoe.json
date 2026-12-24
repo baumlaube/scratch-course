@@ -152,5 +152,6 @@
 "X gewinnt!": "X gewinnt! (X выигрывает!)",
 "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im falls?": "Если вверху X X X, Робо должен сказать «X gewinnt!» (X выигрывает!). Стоит ли всё условие в блоке <em>falls</em>?",
 "Robo jubelt zu früh: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "Робо радуется слишком рано: <strong>все три</strong> клетки должны быть X. Соедини три сравнения двумя блоками <em>und</em>.",
-"Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "Начинать должен то X, то O: <em>setze Spieler auf X</em> – в часть <em>dann</em>, <em>setze Spieler auf O</em> – в часть <em>sonst</em>."
+"Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "Начинать должен то X, то O: <em>setze Spieler auf X</em> – в часть <em>dann</em>, <em>setze Spieler auf O</em> – в часть <em>sonst</em>.",
+"Zu früh gewonnen: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "Победа слишком рано: <strong>все три</strong> клетки должны быть X. Соедини три сравнения двумя блоками <em>und</em>."
 }

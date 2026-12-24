@@ -154,5 +154,6 @@
 "Bei {} Personen bekommt jeder 12 / {} = {} Stücke.": "Если людей {}, каждый получает 12 / {} = {} (количество кусков).",
 "Runde 1: setze Zahl auf (Zahl * 3)": "Повтор 1: setze Zahl auf (Zahl * 3) (задать Zahl значение Zahl * 3)",
 "In jeder Runde: alter Wert mal 3.": "При каждом повторе: старое значение умножить на 3.",
-"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Теперь у обоих 8 – число 3, которое было у Kai, потерялось. Сначала сохрани его в <em>Merker</em> (память)."
+"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Теперь у обоих 8 – число 3, которое было у Kai, потерялось. Сначала сохрани его в <em>Merker</em> (память).",
+"Wertzuweisung: Rechnen mit Antworten": "Присваивание значения: считаем с ответами"
 }

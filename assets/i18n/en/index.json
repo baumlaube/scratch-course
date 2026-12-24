@@ -78,5 +78,6 @@
 "Beispiel: ein Scratch-Skript mit Schleife": "Example: a Scratch script with a loop",
 "Wähle deine Klasse": "Choose your grade",
 "Klassen": "Grades",
-"★SpielePong, eine weiche Landung und dein eigenes Abenteuer3 Teile · ab Klasse 7": "<a href=\"extra/spiele-1-pong.html\"><span class=\"no\">★</span><span><strong>Games</strong><small>Pong, a soft landing and your own adventure</small></span><span class=\"tag\">3 parts · Grade 7 and up</span></a>"
+"★SpielePong, eine weiche Landung und dein eigenes Abenteuer3 Teile · ab Klasse 7": "<a href=\"extra/spiele-1-pong.html\"><span class=\"no\">★</span><span><strong>Games</strong><small>Pong, a soft landing and your own adventure</small></span><span class=\"tag\">3 parts · Grade 7 and up</span></a>",
+"5RätselspielZufallszahl, Schleife und ZählerZahlenraten": "<a href=\"k8/05-raetsel.html\"><span class=\"no\">5</span><span><strong>Guessing game</strong><small>Random number, loop and counter</small></span><span class=\"tag\">Guess the number</span></a>"
 }

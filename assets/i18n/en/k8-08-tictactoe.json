@@ -147,5 +147,7 @@
 "O ist dran!": "O ist dran! (It is O’s turn!)",
 "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.": "There is a space missing before “ist”: “ ist dran”.",
 "Das Feld nennt den, der gerade gesetzt hat. Steht der sage-Block ganz am Ende – nach dem Wechsel?": "The field names the player who has just made a move. Is the <em>sage</em> block at the very end – after the change?",
-"Bau sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden ans Ende des Skripts.": "Put <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> at the end of the script."
+"Bau sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden ans Ende des Skripts.": "Put <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> at the end of the script.",
+"Zwischenstand nach dieser Stunde (neun Felder mit den Skripten aus den Schritten „Ein Feld programmieren“ und „Neues Spiel mit ⚑“, Variable „Spieler“ für alle Figuren): TicTacToe-Teil1.sb3. Damit steigen in Lektion 9 alle ein, die gefehlt haben oder deren Datei fehlt.": "Project after this lesson (nine fields with the scripts from the steps “Program one field” and “New game with ⚑”, variable “Spieler” (player) for all sprites): <a download=\"\" href=\"../downloads/TicTacToe-Teil1.sb3\">TicTacToe-Teil1.sb3</a>. With this file, everyone who was absent or does not have their file can start Lesson 9.",
+"Lea will statt X und O einen Blitz und einen Stern zeichnen. Überleg: Was muss gleich bleiben, damit das Spiel weiter funktioniert?": "Lea wants to draw a lightning bolt and a star instead of X and O. <strong>Think:</strong> What must stay the same so that the game still works?"
 }

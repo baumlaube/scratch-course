@@ -149,5 +149,6 @@
 "Bei Lava soll Robo ein Leben verlieren: ändere Leben um -1.": "При касании лавы Робо должен терять жизнь: <em>ändere Leben um -1</em>.",
 "Nach der Lava soll Robo zurück zum Start: gehe zu x: -220 y: 0.": "После лавы Робо должен вернуться на старт: <em>gehe zu x: -220 y: 0</em>.",
 "Fehlt noch falls Leben = 0 mit „Game over!“ und stoppe alles? Es passt in das Lava-falls.": "Не хватает ещё <em>falls Leben = 0</em> с «Game over!» (игра окончена!) и <em>stoppe alles</em>? Его место – внутри блока <em>falls</em> для лавы.",
-"fehlt noch": "ещё нет"
+"fehlt noch": "ещё нет",
+"Die Kulisse als Spielfeld": "Фон как игровое поле"
 }

@@ -152,5 +152,6 @@
 "X gewinnt!": "X gewinnt! (X kazandı!)",
 "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im falls?": "Üstte X X X olunca Robo “X gewinnt!” (X kazandı!) demeli. Koşulun tamamı <em>falls</em> bloğunun içinde mi?",
 "Robo jubelt zu früh: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "Robo çok erken seviniyor: <strong>Üç kutunun üçü de</strong> X olmalı. Üç karşılaştırmayı iki <em>und</em> bloğuyla bağla.",
-"Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "Bazen X, bazen O başlamalı: <em>setze Spieler auf X</em> bloğu <em>dann</em> bölümüne, <em>setze Spieler auf O</em> bloğu <em>sonst</em> bölümüne gelir."
+"Mal muss X, mal O anfangen: setze Spieler auf X in den dann-Teil, setze Spieler auf O in den sonst-Teil.": "Bazen X, bazen O başlamalı: <em>setze Spieler auf X</em> bloğu <em>dann</em> bölümüne, <em>setze Spieler auf O</em> bloğu <em>sonst</em> bölümüne gelir.",
+"Zu früh gewonnen: alle drei Felder müssen X sein. Verbinde die drei Vergleiche mit zwei und.": "Çok erken kazanıldı: <strong>Üç kutunun üçü de</strong> X olmalı. Üç karşılaştırmayı iki <em>und</em> bloğuyla bağla."
 }

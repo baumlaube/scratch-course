@@ -162,5 +162,6 @@
 "Prüf die Definition: falls Punkte = 3 → „Alles richtig!“, sonst → „Punkte: …“.": "راجع التعريف: إذا كان <em>Punkte = 3</em> (النقاط = 3)، يقول «Alles richtig!» (كل شيء صحيح!)، وإلا يقول «Punkte: …» (النقاط: …).",
 "Super!": "Super! (ممتاز!)",
 "Für jede richtige Antwort 2 Punkte: Ändere in der Definition die Zahl bei ändere Punkte um.": "نقطتان لكل إجابة صحيحة: غيّر في التعريف العدد في اللبنة <em>ändere Punkte um</em>.",
-"Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.": "يجب أن يقول روبو «Super!» (ممتاز!)، مكتوبة هكذا بالضبط مع علامة التعجب."
+"Robo soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.": "يجب أن يقول روبو «Super!» (ممتاز!)، مكتوبة هكذا بالضبط مع علامة التعجب.",
+"Quiz und der erste eigene Block": "المسابقة وأول لبنة من صنعك"
 }

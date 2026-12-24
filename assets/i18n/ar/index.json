@@ -78,5 +78,6 @@
 "Die Figur „Robo“ und alle Grafiken sind eigene Zeichnungen. Die Blöcke sehen aus wie in Scratch und heißen genauso, damit du dich in Scratch sofort zurechtfindest. Welche Klasse du zuletzt angeschaut hast, merkt sich nur dein Gerät.": "الشخصية «روبو» وكل الرسوم من رسمنا. تبدو اللبنات كما في Scratch وتحمل الأسماء نفسها، حتى تعرف طريقك في Scratch فورًا. جهازك وحده يتذكر آخر صف شاهدته.",
 "Beispiel: ein Scratch-Skript mit Schleife": "مثال: مقطع برمجي في Scratch فيه حلقة",
 "Wähle deine Klasse": "اختر صفك",
-"Klassen": "الصفوف"
+"Klassen": "الصفوف",
+"5RätselspielZufallszahl, Schleife und ZählerZahlenraten": "<a href=\"k8/05-raetsel.html\"><span class=\"no\">5</span><span><strong>لعبة التخمين</strong><small>عدد عشوائي وحلقة وعدّاد</small></span><span class=\"tag\">خمّن العدد</span></a>"
 }

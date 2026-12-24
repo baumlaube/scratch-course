@@ -154,5 +154,6 @@
 "Bei {} Personen bekommt jeder 12 / {} = {} Stücke.": "Якщо людей {}, то кожна людина отримує 12 / {} = {} (кількість шматків).",
 "Runde 1: setze Zahl auf (Zahl * 3)": "Коло 1: setze Zahl auf (Zahl * 3) (надати числу значення число * 3)",
 "In jeder Runde: alter Wert mal 3.": "У кожному колі: старе значення помножити на 3.",
-"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Тепер в обох 8 – число 3, яке було у Kai, втрачено. Спочатку збережи його в <em>Merker</em> (пам’ять)."
+"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "Тепер в обох 8 – число 3, яке було у Kai, втрачено. Спочатку збережи його в <em>Merker</em> (пам’ять).",
+"Wertzuweisung: Rechnen mit Antworten": "Присвоєння значення: рахуємо з відповідями"
 }

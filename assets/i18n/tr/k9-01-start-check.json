@@ -144,5 +144,6 @@
 "Code?": "Code? (kod?)",
 "Nach drei falschen Versuchen muss Schluss sein. Die Schleife braucht eine zweite Bedingung: oder Versuche = 3.": "Üç yanlış denemeden sonra bitmeli. Döngüye ikinci bir koşul gerekli: <em>oder Versuche = 3</em> (veya denemeler = 3).",
 "Mit dem richtigen Code soll die Schleife sofort enden: Antwort = 2580 gehört in die Bedingung von wiederhole bis.": "Doğru kod yazılınca döngü hemen bitmeli: <em>Antwort = 2580</em> koşulu <em>wiederhole bis</em> bloğunun içinde olmalı.",
-"Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "Döngüden sonra <em>falls … sonst</em> karar verir: Kod doğruysa “Entsperrt” (kilit açıldı), değilse “Gesperrt” (kilitlendi)."
+"Nach der Schleife entscheidet falls … sonst: richtiger Code → „Entsperrt“, sonst „Gesperrt“.": "Döngüden sonra <em>falls … sonst</em> karar verir: Kod doğruysa “Entsperrt” (kilit açıldı), değilse “Gesperrt” (kilitlendi).",
+"Nachlesen: Klasse 8 · Lektion 2: Eingabe, Verarbeitung, Ausgabe und Lektion 3: Wertzuweisung": "Tekrar oku: <a href=\"../k8/02-eva.html\">8. sınıf · 2. ders: Girdi, işleme, çıktı</a> ve <a href=\"../k8/03-wertzuweisung.html\">3. ders: Değer atama</a>"
 }

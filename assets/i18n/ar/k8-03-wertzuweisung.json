@@ -154,5 +154,6 @@
 "Bei {} Personen bekommt jeder 12 / {} = {} Stücke.": "عدد الأشخاص: {}. نصيب كل شخص من القطع: 12 / {} = {}.",
 "Runde 1: setze Zahl auf (Zahl * 3)": "الدورة 1: setze Zahl auf (Zahl * 3) (اجعل العدد مساويًا العدد * 3)",
 "In jeder Runde: alter Wert mal 3.": "في كل دورة: القيمة القديمة ضرب 3.",
-"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "الآن لدى كل منهما 8، وضاع العدد 3 الذي كان لدى Kai. احفظه قبل ذلك في <em>Merker</em> (للتذكّر)."
+"Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "الآن لدى كل منهما 8، وضاع العدد 3 الذي كان لدى Kai. احفظه قبل ذلك في <em>Merker</em> (للتذكّر).",
+"Wertzuweisung: Rechnen mit Antworten": "إسناد قيمة: الحساب بالإجابات"
 }
