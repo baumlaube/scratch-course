@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=b84f754dbe" data-page="extra-trickfilm-2-nachrichten" data-langs="de,en,uk,ru,ar"></script>
+<script src="../assets/i18n.js?v=0b659363ab" data-page="extra-trickfilm-2-nachrichten" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=cbfcd56447"></script>
 <script src="../assets/buehne.js?v=3118fe482a"></script>
@@ -89,7 +89,7 @@
     <h2><span class="step-no">2</span> Ein Dialog ohne Stoppuhr</h2>
     <p>Pixi antwortet auf „Pixi dran“ und gibt danach mit „Robo dran“ das Wort zurück:</p>
     <div id="p2"></div>
-    <p>Bau Robos Teil: Erst „Hallo Pixi!“, dann ist Pixi dran. Wenn Robo wieder dran ist, sagt er „Mir auch!“. <em>Wenn ich … empfange</em> ist ein Startblock – er beginnt ein neues Skript.</p>
+    <p>Bau Robos Teil: Erst „Hallo Pixi!“, dann ist Pixi dran. Wenn Robo wieder dran ist, sagt er „Finde ich auch!“. <em>Wenn ich … empfange</em> ist ein Startblock – er beginnt ein neues Skript.</p>
     <div id="b2"></div>
   </section>
 
@@ -112,7 +112,7 @@
     <p>Pixis Skript ist dasselbe wie im Schritt „Ein Dialog ohne Stoppuhr“. Trotzdem antwortet Pixi nicht. Starte, beobachte, wer was sagt, und repariere Robos Skript.</p>
     <div id="b5"></div>
     <ol class="howto">
-      <li>Robo sagt „Mir auch!“. Hat Pixi davor überhaupt etwas gesagt?</li>
+      <li>Robo sagt „Finde ich auch!“. Hat Pixi davor überhaupt etwas gesagt?</li>
       <li>Welche Nachricht schickt Robo? Auf welche Nachricht wartet Pixi (siehe Schritt „Ein Dialog ohne Stoppuhr“)? Ändere die Nachricht in Robos <em>sende</em>-Block.</li>
     </ol>
     <div id="hints5"></div>
@@ -129,7 +129,7 @@
     <p class="fb" id="fbr1"></p>
     <p><strong>Neu:</strong> Es gibt die Nachricht auch mit „und warte“. Robo schickt sie – und wartet, bis alle Skripte, die sie empfangen, <strong>fertig</strong> sind.</p>
     <div class="script-row"><div><p class="note">Robo</p><div id="s6a"></div></div><div><p class="note">Pixi</p><div id="s6b"></div></div></div>
-    <p><strong>Überleg:</strong> Wann sagt Robo „Mir auch!“?</p>
+    <p><strong>Überleg:</strong> Wann sagt Robo „Finde ich auch!“?</p>
     <div class="choices" id="r2">
       <button type="button" class="choice">Gleich nach dem Senden, während Pixi redet.</button>
       <button type="button" class="choice">Erst wenn Pixi ihren Satz fertig gesagt hat.</button>
@@ -236,19 +236,19 @@ document.addEventListener("DOMContentLoaded", () => {
   pixiZeigen($("p2"), PIXI);
   B.create($("b2"), film(PIXI, { mode: "puzzle",
     scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2]]],
-    palette: [["broadcast", "Pixi dran"], ["receive", "Robo dran"], ["say", "Mir auch!", 2]],
+    palette: [["broadcast", "Pixi dran"], ["receive", "Robo dran"], ["say", "Finde ich auch!", 2]],
     check(tr) {
       const r = reihe(tr);
       if (r === "RPR" && !tr.ueberlappt) return true;
       if (!tr.gesendet.includes("Pixi dran")) return null;
-      if (tr.ueberlappt) return "Zwei reden gleichzeitig. Schau, wo „Mir auch!“ hängt: Es gehört unter <em>Wenn ich Robo dran empfange</em>, nicht unter die Flagge.";
-      if (r === "RP") return "Pixi gibt das Wort zurück – aber Robo hört nicht hin. Unter welchen Startblock gehört „Mir auch!“?";
+      if (tr.ueberlappt) return "Zwei reden gleichzeitig. Schau, wo „Finde ich auch!“ hängt: Es gehört unter <em>Wenn ich Robo dran empfange</em>, nicht unter die Flagge.";
+      if (r === "RP") return "Pixi gibt das Wort zurück – aber Robo hört nicht hin. Unter welchen Startblock gehört „Finde ich auch!“?";
       return null;
     }, ok: "✔ Robo – Pixi – Robo. Keine einzige Wartezeit nötig." }));
 
   /* 3 · Länger reden */
   B.create($("b3"), film(PIXI, { edit: true,
-    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["!broadcast", "Pixi dran"]], [["!receive", "Robo dran"], ["!say", "Mir auch!", 2]]],
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["!broadcast", "Pixi dran"]], [["!receive", "Robo dran"], ["!say", "Finde ich auch!", 2]]],
     check(tr) {
       const s = Number(tr.skripte[0].find((n) => n.op === "say").args.s);
       if (reihe(tr) !== "RPR" || tr.ueberlappt) return null;
@@ -276,7 +276,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 5 · Detektiv */
   B.create($("b5"), film(PIXI, { detektiv: "Schau genau hin: Wer sagt was – und auf wen antwortet er? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.",
-    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["broadcast", "Robo dran"]], [["!receive", "Robo dran"], ["!say", "Mir auch!", 2]]],
+    scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2], ["broadcast", "Robo dran"]], [["!receive", "Robo dran"], ["!say", "Finde ich auch!", 2]]],
     check(tr) {
       const r = reihe(tr);
       if (r === "RPR" && !tr.ueberlappt) return true;
@@ -293,7 +293,7 @@ document.addEventListener("DOMContentLoaded", () => {
   pick($("r1"), { right: 0, fb: $("fbr1"),
     miss: [null, "Scratch rechnet nichts um – Pixis Skript hat gar keine Sekunden zum Warten.", "Pixis Satz ist gleich geblieben."],
     why: "Pixi reagiert auf ein <strong>Ereignis</strong>: Die Nachricht kommt genau dann, wenn Robo fertig ist." });
-  $("s6a").innerHTML = sm([["flag"], ["say", "Hallo Pixi!", 2], ["broadcastwait", "Pixi dran"], ["say", "Mir auch!", 2]]);
+  $("s6a").innerHTML = sm([["flag"], ["say", "Hallo Pixi!", 2], ["broadcastwait", "Pixi dran"], ["say", "Finde ich auch!", 2]]);
   $("s6b").innerHTML = sm([["receive", "Pixi dran"], ["say", "Schön, dich zu sehen!", 2]]);
   pick($("r2"), { right: 1, fb: $("fbr2"),
     miss: ["Ohne „und warte“ wäre das so. Mit „und warte“ hält Robo an.", null, "Mit „und warte“ braucht er kein zweites Skript – er wartet ja."],
@@ -335,11 +335,11 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Plus · und warte */
   B.create($("bplus"), film([[["receive", "Pixi dran"], ["say", "Schön, dich zu sehen!", 2]]], { mode: "puzzle",
     scripts: [["!flag", ["!goto", -100, -90], ["!say", "Hallo Pixi!", 2]]],
-    palette: [["broadcastwait", "Pixi dran"], ["say", "Mir auch!", 2]],
+    palette: [["broadcastwait", "Pixi dran"], ["say", "Finde ich auch!", 2]],
     check(tr) {
       const r = reihe(tr);
       if (r === "RPR" && !tr.ueberlappt) return true;
-      if (tr.ueberlappt) return "Zwei reden gleichzeitig. Steht „Mir auch!“ unter dem <em>sende … und warte</em>?";
+      if (tr.ueberlappt) return "Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem <em>sende … und warte</em>?";
       return null;
     }, ok: "✔ Robo wartet, bis Pixi fertig ist – ganz ohne zweites Skript." }));
 

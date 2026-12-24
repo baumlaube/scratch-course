@@ -130,7 +130,7 @@
 "Viel zu schnell – der Arm flackert nur. Nimm eine größere Zahl.": "Слишком быстро – рука только мерцает. Возьми число побольше.",
 "Robo winkt in Zeitlupe. Das wirkt nicht flüssig. Nimm eine kleinere Zahl.": "Робо машет рукой как в замедленной съёмке. Движение не плавное. Возьми число поменьше.",
 "warte steht nicht in der Schleife. Dann wartet Robo nur einmal.": "<em>warte</em> стоит не в цикле. Тогда Робо ждёт только один раз.",
-"Robo ist in gut einer Sekunde drüben – 36 Kostümwechsel in einer Sekunde sieht niemand.": "Робо проходит сцену чуть больше чем за секунду – 36 смен костюма за секунду никто не заметит.",
+"Robo ist in gut einer Sekunde drüben – 36 Kostümwechsel in so kurzer Zeit sieht niemand.": "Робо проходит сцену чуть больше чем за секунду – 36 смен костюма за секунду никто не заметит.",
 "Bei 👣 wartest du zwischen den Blöcken. Bei ⚑ wartet niemand.": "С 👣 паузы между блоками делаешь <strong>ты</strong>. С ⚑ пауз нет.",
 "Lösung: Zieh warte 0.1 Sekunden in die Schleife, unter wechsle zum nächsten Kostüm.": "Решение: перетащи <em>warte 0.1 Sekunden</em> в цикл, под <em>wechsle zum nächsten Kostüm</em>.",
 "Nimm wiederhole bis – Robo soll laufen, bis er den Rand berührt.": "Возьми <em>wiederhole bis</em> – Робо должен идти, пока не коснётся края.",

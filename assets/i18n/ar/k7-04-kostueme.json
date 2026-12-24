@@ -130,7 +130,7 @@
 "Viel zu schnell – der Arm flackert nur. Nimm eine größere Zahl.": "سريع جدًا: الذراع ترتعش فقط. خذ رقمًا أكبر.",
 "Robo winkt in Zeitlupe. Das wirkt nicht flüssig. Nimm eine kleinere Zahl.": "روبو يلوّح ببطء شديد. لا تبدو الحركة سلسة. خذ رقمًا أصغر.",
 "warte steht nicht in der Schleife. Dann wartet Robo nur einmal.": "اللبنة <em>warte</em> ليست في الحلقة، فينتظر روبو مرة واحدة فقط.",
-"Robo ist in gut einer Sekunde drüben – 36 Kostümwechsel in einer Sekunde sieht niemand.": "يصل روبو إلى الجهة الأخرى في أكثر من ثانية بقليل. لا أحد يستطيع أن يرى 36 تبديلًا للمظهر في ثانية واحدة.",
+"Robo ist in gut einer Sekunde drüben – 36 Kostümwechsel in so kurzer Zeit sieht niemand.": "يصل روبو إلى الجهة الأخرى في أكثر من ثانية بقليل. لا أحد يستطيع أن يرى 36 تبديلًا للمظهر في ثانية واحدة.",
 "Bei 👣 wartest du zwischen den Blöcken. Bei ⚑ wartet niemand.": "مع الزر 👣 تنتظر <strong>أنت</strong> بين اللبنات. مع ⚑ لا ينتظر أحد.",
 "Lösung: Zieh warte 0.1 Sekunden in die Schleife, unter wechsle zum nächsten Kostüm.": "الحل: اسحب اللبنة <em>warte 0.1 Sekunden</em> إلى داخل الحلقة، تحت <em>wechsle zum nächsten Kostüm</em>.",
 "Nimm wiederhole bis – Robo soll laufen, bis er den Rand berührt.": "استعمل اللبنة <em>wiederhole bis</em>: يجب أن يمشي روبو حتى يلامس الحافة.",

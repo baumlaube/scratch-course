@@ -130,7 +130,7 @@
 "Viel zu schnell – der Arm flackert nur. Nimm eine größere Zahl.": "Much too fast – the arm only flickers. Use a bigger number.",
 "Robo winkt in Zeitlupe. Das wirkt nicht flüssig. Nimm eine kleinere Zahl.": "Robo waves in slow motion. That does not look smooth. Use a smaller number.",
 "warte steht nicht in der Schleife. Dann wartet Robo nur einmal.": "<em>warte</em> is not in the loop. Then Robo waits only once.",
-"Robo ist in gut einer Sekunde drüben – 36 Kostümwechsel in einer Sekunde sieht niemand.": "Robo is on the other side in a little more than one second – nobody can see 36 costume changes in one second.",
+"Robo ist in gut einer Sekunde drüben – 36 Kostümwechsel in so kurzer Zeit sieht niemand.": "Robo is on the other side in a little more than one second – nobody can see 36 costume changes in one second.",
 "Bei 👣 wartest du zwischen den Blöcken. Bei ⚑ wartet niemand.": "With 👣 <strong>you</strong> wait between the blocks. With ⚑ nobody waits.",
 "Lösung: Zieh warte 0.1 Sekunden in die Schleife, unter wechsle zum nächsten Kostüm.": "Solution: Drag <em>warte 0.1 Sekunden</em> into the loop, under <em>wechsle zum nächsten Kostüm</em>.",
 "Nimm wiederhole bis – Robo soll laufen, bis er den Rand berührt.": "Use <em>wiederhole bis</em> – Robo should walk until he touches the edge.",

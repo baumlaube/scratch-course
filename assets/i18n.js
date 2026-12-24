@@ -90,7 +90,8 @@
   function blockSuche(text) {
     for (const b of bloecke) {
       const m = b.re.exec(text);
-      if (m && !(b.de[0] === "{" && !/^[(<]/.test(text)) && !m.slice(1).some((v) => /^\s*[·,]/.test(v))) return { b, vals: m.slice(1) };
+      if (m && !(b.de[0] === "{" && !/^[(<]/.test(text)) && !m.slice(1).some((v) => /^\s*[·,]/.test(v) || v.split("(").length !== v.split(")").length)
+        && !(/^Zufallszahl von \{0\} bis/.test(b.de) && / [=<>] /.test(m[2]))) return { b, vals: m.slice(1) };
     }
     return null;
   }
@@ -104,7 +105,7 @@
     }
     return false;
   }
-  const slot = (v, roh) => { v = v.trim(); return roh ? v : eigene[v] || werte[v] || blockName(v) || v; };
+  const slot = (v, roh) => { v = v.trim(); return roh ? v : /\) %$/.test(v) ? slot(v.slice(0, -2)) + " %" : eigene[v] || werte[v] || blockName(v) || v; };
   /** „setze Klicks auf 0“ → „set Klicks to 0“; null, wenn der Text kein Block ist (gleiche Regeln: namen_finder in tools/i18n_bloecke.py) */
   function blockName(text) {
     text = text.trim();
@@ -161,8 +162,11 @@
     if (isUnit(el)) {
       if (el.__tr === el.innerHTML) return;                     // schon übersetzt – sonst läuft der Beobachter im Kreis
       const t = T(el.innerHTML);
-      if (t !== el.innerHTML) { const src = [...el.querySelectorAll("img")].map((i) => i.getAttribute("src"));
-        el.innerHTML = t; el.querySelectorAll("img").forEach((i, n) => src[n] && i.setAttribute("src", src[n]));      // Bildpfad der Seite behalten
+      if (t !== el.innerHTML) { const src = [...el.querySelectorAll("img")].map((i) => i.getAttribute("src")), ziel = [...el.querySelectorAll("a[href]")].map((x) => x.getAttribute("href"));
+        el.innerHTML = t;
+        const links = el.querySelectorAll("a[href]");      // gleicher Text auf mehreren Seiten („Weiter zu Teil 2 →“): Linkziel der Seite behalten
+        if (ziel.length === 1 && links.length === 1 && !/creativecommons/.test(ziel[0])) links[0].setAttribute("href", ziel[0]);
+        el.querySelectorAll("img").forEach((i, n) => src[n] && i.setAttribute("src", src[n]));      // Bildpfad der Seite behalten
         el.__tr = el.innerHTML; el.setAttribute("data-tr", ""); return; }
       const x = el.tagName === "TD" && !el.children.length && blockName(el.textContent);      // Block-Zeile in einer Werte-Tabelle
       if (x) { el.insertAdjacentHTML("beforeend", ` <span class="bl-x" lang="${lang}">(${ltr(escH(x))})</span>`); el.__tr = el.innerHTML; return; }

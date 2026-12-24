@@ -1,0 +1,1690 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Dosya → Bilgisayarına kaydet"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Dosya → Bilgisayarından yükle"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"bu kuklaya tıklandığında"
+],
+[
+"stoppe andere Skripte der Figur",
+"kuklanın diğer kod dizilerini durdur"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"sonraki dekora geç"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"sonraki dekor"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"sahneye tıklandığında"
+],
+[
+"erzeuge Klon von mir selbst",
+"kendimin ikizini yarat"
+],
+[
+"wechsle zum nächsten Kostüm",
+"sonraki kostüme geç"
+],
+[
+"wechsle zum nächsten Kostüm",
+"sonraki kostüm"
+],
+[
+"Wenn ich als Klon entstehe",
+"ikiz olarak başladığımda"
+],
+[
+"schalte Grafikeffekte aus",
+"görsel etkileri temizle"
+],
+[
+"wird Mauszeiger berührt?",
+"fare imlecine değiyor mu?"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Düzenle → Turbo Modu"
+],
+[
+"schalte Klangeffekte aus",
+"ses etkilerini temizle"
+],
+[
+"spiele Schlaginstrument",
+"vurmalı çalgı çal"
+],
+[
+"Beschriftung hinzufügen",
+"Bir etiket ekle"
+],
+[
+"falls … , dann … sonst",
+"eğer … ise … değilse"
+],
+[
+"wird der Rand berührt?",
+"kenara değiyor mu?"
+],
+[
+"Wird der Rand berührt?",
+"kenara değiyor mu?"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"⚑ tıklandığında"
+],
+[
+"Wenn das Bühnenbild zu",
+"dekor … olduğunda"
+],
+[
+"Eingabefeld hinzufügen",
+"Bir girdi ekle"
+],
+[
+"Erweiterung hinzufügen",
+"Eklenti Ekle"
+],
+[
+"wiederhole fortlaufend",
+"sürekli tekrarla"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"⚑ e tıklandığında"
+],
+[
+"Alle Figuren verbergen",
+"tüm kuklaları gizle"
+],
+[
+"wird Farbe … berührt?",
+"… renge değiyor mu?"
+],
+[
+"wechsle zu Bühnenbild",
+"dekoruna geç"
+],
+[
+"vorheriges Bühnenbild",
+"önceki dekor"
+],
+[
+"zufälliges Bühnenbild",
+"rastgele dekor"
+],
+[
+"setze Stoppuhr zurück",
+"zamanlayıcıyı sıfırla"
+],
+[
+"setze Ziehbarkeit auf",
+"sürükleme modunu"
+],
+[
+"falls … dann … sonst",
+"eğer … ise … değilse"
+],
+[
+"stoppe dieses Skript",
+"bu kod dizisini durdur"
+],
+[
+"ändere Stiftfarbe um",
+"kalem rengini değiştir"
+],
+[
+"ändere Stiftdicke um",
+"kalem kalınlığını değiştir"
+],
+[
+"setze Stiftfarbe auf",
+"kalem rengini … yap"
+],
+[
+"setze Stiftdicke auf",
+"kalem kalınlığını … yap"
+],
+[
+"setze Lautstärke auf",
+"ses düzeyini … yap"
+],
+[
+"ändere Lautstärke um",
+"ses düzeyini değiştir"
+],
+[
+"setze Instrument auf",
+"çalgıyı … yap"
+],
+[
+"ändere Farbstärke um",
+"kalem tonunu"
+],
+[
+"setze Farbstärke auf",
+"kalem tonunu"
+],
+[
+"hinterlasse Abdruck",
+"damgala"
+],
+[
+"Maustaste gedrückt?",
+"fareye basılı mı?"
+],
+[
+"nächstes Bühnenbild",
+"sonraki dekor"
+],
+[
+"Maustaste gedrückt?",
+"fareye basılı mı?"
+],
+[
+"hinterlasse Abdruck",
+"damgala"
+],
+[
+"setze Richtung auf",
+"yönüne dön"
+],
+[
+"wird Rand berührt?",
+"kenara değiyor mu?"
+],
+[
+"pralle vom Rand ab",
+"kenara geldiyse sek"
+],
+[
+"ändere Stift Farbe",
+"kalem rengini değiştir"
+],
+[
+"stoppe alle Klänge",
+"tüm sesleri durdur"
+],
+[
+"Klänge → Aufnehmen",
+"Sesler → Kaydet"
+],
+[
+"lösche diesen Klon",
+"bu ikizi sil"
+],
+[
+"pralle vom Rand ab",
+"kenara geldiyse sek"
+],
+[
+"stoppe alle Klänge",
+"tüm sesleri durdur"
+],
+[
+"drehe dich rechts",
+"sağa dön ↻"
+],
+[
+"gehe 10er Schritt",
+"10 adım git"
+],
+[
+"wird ( ) berührt?",
+"şuna değiyor mu: ( )"
+],
+[
+"sende … und warte",
+"… mesajını gönder ve bekle"
+],
+[
+"wechsle zu Kostüm",
+"kostümüne geç"
+],
+[
+"setze Drehtyp auf",
+"dönüş stilini … yap"
+],
+[
+"schalte Stift ein",
+"kalemi indir"
+],
+[
+"schalte Stift aus",
+"kalemi kaldır"
+],
+[
+"Bühnenbild wählen",
+"Bir Dekor Seç"
+],
+[
+"schalte Stift ein",
+"kalemi bastır"
+],
+[
+"schalte Stift aus",
+"kalemi kaldır"
+],
+[
+"ändere Dehnung um",
+"esnekliği"
+],
+[
+"setze Dehnung auf",
+"esnekliği %"
+],
+[
+"drehe dich links",
+"sola dön ↺"
+],
+[
+"erzeuge Klon von",
+"ikizini yarat"
+],
+[
+"Wenn diese Figur",
+"bu kukla … dokunduğunda"
+],
+[
+"Stunde im Moment",
+"şu anki saat"
+],
+[
+"Für alle Figuren",
+"Tüm kuklalar için"
+],
+[
+"für alle Figuren",
+"Tüm kuklalar için"
+],
+[
+"Zufallszahl von",
+"rastgele sayı"
+],
+[
+"warte 1 Sekunde",
+"1 saniye bekle"
+],
+[
+"drehe dich ↻ um",
+"↻ derece dön"
+],
+[
+"drehe dich ↺ um",
+"↺ derece dön"
+],
+[
+"Bühnenbild Name",
+"dekor adı"
+],
+[
+"Zufallsposition",
+"rastgele konum"
+],
+[
+"wird … berührt?",
+"şuna değiyor mu: …"
+],
+[
+"nächstes Kostüm",
+"sonraki kostüm"
+],
+[
+"ändere Größe um",
+"boyutu değiştir"
+],
+[
+"setze Größe auf",
+"boyutu … yap"
+],
+[
+"setze Tempo auf",
+"tempoyu … yap"
+],
+[
+"ändere Tempo um",
+"tempoyu değiştir"
+],
+[
+"Maus x-Position",
+"farenin x konumu"
+],
+[
+"Maus y-Position",
+"farenin y konumu"
+],
+[
+"Maus x-Position",
+"farenin x i"
+],
+[
+"Maus y-Position",
+"farenin y si"
+],
+[
+"setze Richtung",
+"yönüne dön"
+],
+[
+"wiederhole bis",
+"… olana kadar tekrarla"
+],
+[
+"Entfernung von",
+"uzaklık"
+],
+[
+"Neue Nachricht",
+"Yeni mesaj"
+],
+[
+"verstecke dich",
+"gizlen"
+],
+[
+"Jahr im Moment",
+"şu anki yıl"
+],
+[
+"verstecke dich",
+"gizle"
+],
+[
+"Tage seit 2000",
+"2000 yılından beri geçen gün"
+],
+[
+"falls … sonst",
+"eğer … değilse"
+],
+[
+"Kostüm wählen",
+"Bir Kostüm Seç"
+],
+[
+"drehe dich zu",
+"şuraya dön"
+],
+[
+"ändere Effekt",
+"etkisini değiştir"
+],
+[
+"Neue Variable",
+"Bir Değişken Oluştur"
+],
+[
+"Vollbildmodus",
+"Tam ekran"
+],
+[
+"falls … dann",
+"eğer … ise"
+],
+[
+"stoppe alles",
+"tümünü durdur"
+],
+[
+"drehe dich ↻",
+"↻ dön"
+],
+[
+"drehe dich ↺",
+"↺ dön"
+],
+[
+"setze Effekt",
+"etkisini … yap"
+],
+[
+"ändere Stift",
+"kalemi değiştir"
+],
+[
+"spiele Klang",
+"sesi başlat"
+],
+[
+"Meine Blöcke",
+"Bloklarım"
+],
+[
+"Figur wählen",
+"Bir Kukla Seç"
+],
+[
+"Klang wählen",
+"Bir Ses Seç"
+],
+[
+"Bühnenbilder",
+"Dekorlar"
+],
+[
+"Benutzername",
+"kullanıcı adı"
+],
+[
+"lösche alles",
+"tümünü sil"
+],
+[
+"Zufallszahl",
+"rastgele sayı"
+],
+[
+"setze … auf",
+"… değişkenini … yap"
+],
+[
+"ändere … um",
+"… değişkenini … kadar değiştir"
+],
+[
+"Kostüm Name",
+"kostüm adı"
+],
+[
+"Duplizieren",
+"Kopyasını çıkart"
+],
+[
+"ändere x um",
+"x konumunu değiştir"
+],
+[
+"ändere y um",
+"y konumunu değiştir"
+],
+[
+"setze x auf",
+"x konumunu … yap"
+],
+[
+"setze y auf",
+"y konumunu … yap"
+],
+[
+"setze Größe",
+"boyutu … yap"
+],
+[
+"setze Stift",
+"kalemi ayarla"
+],
+[
+"Datei → Neu",
+"Dosya → Yeni"
+],
+[
+"Neuer Block",
+"Bir Blok Oluştur"
+],
+[
+"duplizieren",
+"kopyasını çıkart"
+],
+[
+"Großanzeige",
+"büyük gösterge"
+],
+[
+"ist online?",
+"çevrimiçi mi?"
+],
+[
+"Benutzer-ID",
+"kullanıcı kimliği"
+],
+[
+"drehe dich",
+"dön"
+],
+[
+"wiederhole",
+"tekrarla"
+],
+[
+"wird Farbe",
+"renge değiyor mu"
+],
+[
+"Wenn Taste",
+"tuşa basılınca"
+],
+[
+"zeige dich",
+"görün"
+],
+[
+"Stiftdicke",
+"kalem kalınlığı"
+],
+[
+"Lautstärke",
+"ses düzeyi"
+],
+[
+"spiele Ton",
+"nota çal"
+],
+[
+"Operatoren",
+"Operatörler"
+],
+[
+"Ereignisse",
+"Olaylar"
+],
+[
+"Mauszeiger",
+"fare imleci"
+],
+[
+"zeige dich",
+"göster"
+],
+[
+"x-Position",
+"x konumu"
+],
+[
+"y-Position",
+"y konumu"
+],
+[
+"Lautstärke",
+"ses yüksekliği"
+],
+[
+"Lautstärke",
+"ses düzeyi"
+],
+[
+"Definiere",
+"tanımla"
+],
+[
+"gleite in",
+"kayarak git"
+],
+[
+"warte bis",
+"… olana kadar bekle"
+],
+[
+"Länge von",
+"uzunluk"
+],
+[
+"Variablen",
+"Değişkenler"
+],
+[
+"Steuerung",
+"Kontrol"
+],
+[
+"Aufnehmen",
+"Kaydet"
+],
+[
+"Füllfarbe",
+"Doldur"
+],
+[
+"Steuerung",
+"Kontrol"
+],
+[
+"Kopieren",
+"Kopyala"
+],
+[
+"Einfügen",
+"Yapıştır"
+],
+[
+"Wenn ich",
+"mesajını aldığımda"
+],
+[
+"ändere x",
+"x konumunu değiştir"
+],
+[
+"ändere y",
+"y konumunu değiştir"
+],
+[
+"pausiere",
+"ara ver"
+],
+[
+"verbinde",
+"birleştir"
+],
+[
+"hebe auf",
+"topla"
+],
+[
+"Aussehen",
+"Görünüm"
+],
+[
+"Bewegung",
+"Hareket"
+],
+[
+"Malstift",
+"Kalem"
+],
+[
+"Rechteck",
+"Dikdörtgen"
+],
+[
+"Richtung",
+"yön"
+],
+[
+"Stoppuhr",
+"zamanlayıcı"
+],
+[
+"Malstift",
+"Kalem"
+],
+[
+"Löschen",
+"Sil"
+],
+[
+"gehe zu",
+"şuraya git"
+],
+[
+"setze x",
+"x konumunu … yap"
+],
+[
+"Zeichen",
+"karakter"
+],
+[
+"Antwort",
+"yanıt"
+],
+[
+"löschen",
+"sil"
+],
+[
+"Kostüme",
+"Kostümler"
+],
+[
+"Antwort",
+"yanıt"
+],
+[
+"stoppe",
+"durdur"
+],
+[
+"gleite",
+"kayarak git"
+],
+[
+"Fühlen",
+"Algılama"
+],
+[
+"Klänge",
+"Sesler"
+],
+[
+"stoppe",
+"durdur"
+],
+[
+"ändere",
+"değiştir"
+],
+[
+"falls",
+"eğer"
+],
+[
+"nicht",
+"değil"
+],
+[
+"Taste",
+"tuş"
+],
+[
+"sende",
+"gönder"
+],
+[
+"denke",
+"düşün"
+],
+[
+"frage",
+"sor"
+],
+[
+"warte",
+"bekle"
+],
+[
+"Größe",
+"boyut"
+],
+[
+"Klang",
+"Ses"
+],
+[
+"Malen",
+"Çizim"
+],
+[
+"Bühne",
+"Sahne"
+],
+[
+"Kreis",
+"Çember"
+],
+[
+"Linie",
+"Çizgi"
+],
+[
+"sonst",
+"değilse"
+],
+[
+"Größe",
+"büyüklük"
+],
+[
+"laut?",
+"gürültülü mü?"
+],
+[
+"Musik",
+"Müzik"
+],
+[
+"Tempo",
+"tempo"
+],
+[
+"setze",
+"ayarla"
+],
+[
+"dann",
+"ise"
+],
+[
+"oder",
+"veya"
+],
+[
+"gehe",
+"git"
+],
+[
+"wird",
+"değiyor mu"
+],
+[
+"sage",
+"söyle"
+],
+[
+"und",
+"ve"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"vurmalı çalgı {0}: {1} vuruş çal"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"{0} davulunu {1} vuruş çal"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"dekor {0} olduğunda"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"{0} dekoruna geç ve bekle"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"{1} öğesinin {0} öğesini {2} ile değiştir"
+],
+[
+"Wenn diese Figur {0} berührt",
+"bu kukla şuna dokunduğunda: {0}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"bu kukla {0} e dokunduğunda"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"{0} tuşuna basılınca"
+],
+[
+"setze Richtung auf {0} Grad",
+"{0} derece yönüne dön"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"{0} saniyede kayarak x: {1} y: {2} konumuna git"
+],
+[
+"sende {0} an alle und warte",
+"{0} mesajını herkese gönder ve bekle"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"{0} notasını {1} vuruş çal"
+],
+[
+"sende {0} an alle und warte",
+"{0} haberini sal ve bekle"
+],
+[
+"setze Richtung auf {0} Grad",
+"{0} yönüne dön"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"{0} saniyede x: {1} y: {2} konumuna git"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"{0} notasını {1} vuruşunda çal"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"dekor {0} olduğunda"
+],
+[
+"setze Lautstärke auf {0} %",
+"ses düzeyini %{0} yap"
+],
+[
+"falls {0}, dann … sonst …",
+"eğer {0} ise … değilse …"
+],
+[
+"ändere Stift Farbe um {0}",
+"kalem rengini {0} değiştir"
+],
+[
+"setze Stift Farbe auf {0}",
+"kalem rengini {0} yap"
+],
+[
+"setze Lautstärke auf {0}%",
+"ses düzeyini %{0} yap"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"{0} dekoruna geç"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"sürükleme modunu {0} yap"
+],
+[
+"setze Lautstärke auf {0}%",
+"ses düzeyini {0}% yap"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"{0} ile {1} arasında rastgele sayı"
+],
+[
+"ändere Stiftfarbe um {0}",
+"kalem rengini {0} değiştir"
+],
+[
+"ändere Stiftdicke um {0}",
+"kalem kalınlığını {0} değiştir"
+],
+[
+"setze Lautstärke auf {0}",
+"ses düzeyini {0} yap"
+],
+[
+"setze Instrument auf {0}",
+"çalgıyı {0} yap"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"↺ {0} derece dön"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"↻ {0} derece dön"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"{0} ile {1} arasında rastgele bir sayı seç"
+],
+[
+"ändere Lautstärke um {0}",
+"ses düzeyini {0} değiştir"
+],
+[
+"setze Instrument auf {0}",
+"çalgıyı {0} yap"
+],
+[
+"ändere Stiftfarbe um {0}",
+"kalem rengini {0} artır"
+],
+[
+"ändere Farbstärke um {0}",
+"kalem tonunu {0} artır"
+],
+[
+"ändere Stiftdicke um {0}",
+"kalem kalınlığını {0} artır"
+],
+[
+"setze Stiftfarbe auf {0}",
+"kalem rengini {0} yap"
+],
+[
+"setze Farbstärke auf {0}",
+"kalem tonunu {0} yap"
+],
+[
+"setze Stiftdicke auf {0}",
+"kalem kalınlığını {0} yap"
+],
+[
+"wird Farbe {0} berührt?",
+"{0} renge değiyor mu?"
+],
+[
+"denke {0} für {1} Sekunden",
+"{1} saniye boyunca {0} diye düşün"
+],
+[
+"setze Dehnung auf {0} %",
+"esnekliği % {0} yap"
+],
+[
+"wird Farbe {0} berührt?",
+"{0} rengine değiyor mu?"
+],
+[
+"drehe dich um {0} Grad",
+"{0} derece dön"
+],
+[
+"setze Richtung auf {0}",
+"{0} yönüne dön"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"{0} saniyede kayarak şuraya git: {1}"
+],
+[
+"sage {0} für {1} Sekunden",
+"{1} saniye boyunca {0} söyle"
+],
+[
+"verstecke Variable {0!}",
+"{0} değişkenini gizle"
+],
+[
+"sage {0} für {1} Sekunden",
+"{1} saniye boyunca {0} de"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"{0} saniyede {1} git"
+],
+[
+"Wenn ich {0} empfange",
+"{0} mesajını aldığımda"
+],
+[
+"wechsle zu Kostüm {0}",
+"{0} kostümüne geç"
+],
+[
+"setze Größe auf {0} %",
+"boyutu %{0} yap"
+],
+[
+"ändere Effekt {0} um {1}",
+"{0} etkisini {1} değiştir"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"{0} i {2} in {1} pozisyonuna ekle"
+],
+[
+"Wenn ich {0} empfange",
+"{0} haberini aldığımda"
+],
+[
+"ändere Effekt {0} um {1}",
+"{0} etkisini {1} değiştir"
+],
+[
+"setze Effekt {0} auf {1}",
+"{0} etkisini {1} yap"
+],
+[
+"ändere Dehnung um {0}",
+"esnekliği {0} kadar değiştir"
+],
+[
+"wechsle zu Kostüm {0}",
+"{0} kılığına geç"
+],
+[
+"setze Drehtyp auf {0}",
+"dönüş stilini {0} yap"
+],
+[
+"spiele Klang {0} ganz",
+"{0} sesini bitene kadar çal"
+],
+[
+"setze Dehnung auf {0}",
+"esnekliği % {0}"
+],
+[
+"erzeuge Klon von {0}",
+"şunun ikizini yarat: {0}"
+],
+[
+"Wenn diese Figur {0}",
+"bu kukla şuna dokunduğunda: {0}"
+],
+[
+"setze Größe auf {0}%",
+"boyutu %{0} yap"
+],
+[
+"ändere Stift {0} um {1}",
+"kalemin {0} değerini {1} değiştir"
+],
+[
+"setze Stift {0} auf {1}",
+"kalemin {0} değerini {1} yap"
+],
+[
+"pausiere {0} Schläge",
+"{0} vuruş ara ver"
+],
+[
+"erzeuge Klon von {0}",
+"{0} in ikizini yarat"
+],
+[
+"lösche alles aus {0!}",
+"{0} in her şeyini sil"
+],
+[
+"pausiere {0} Schläge",
+"{0} vuruş durakla"
+],
+[
+"ändere Stift {0} um {1}",
+"kalem {0} {1} artır"
+],
+[
+"setze Stift {0} auf {1}",
+"kalem {0} {1} yap"
+],
+[
+"drehe dich ↻ um {0}",
+"↻ {0} dön"
+],
+[
+"drehe dich ↺ um {0}",
+"↺ {0} dön"
+],
+[
+"Kostüm Nummer = {0}",
+"kostüm numarası = {0}"
+],
+[
+"Farbe {0} berührt {1}?",
+"{0} renk {1} renge değiyor mu?"
+],
+[
+"Taste {0} gedrückt?",
+"{0} tuşuna basıldı mı?"
+],
+[
+"setze Größe auf {0}",
+"boyutu {0} yap"
+],
+[
+"setze Tempo auf {0}",
+"tempoyu {0} yap"
+],
+[
+"ändere Tempo um {0}",
+"tempoyu {0} değiştir"
+],
+[
+"verstecke Liste {0!}",
+"{0} listesini gizle"
+],
+[
+"ändere Größe um {0}",
+"boyutu {0} birim değiştir"
+],
+[
+"setze Größe auf {0}",
+"boyutu {0} yap"
+],
+[
+"gehe {0} er Schritt",
+"{0} adım git"
+],
+[
+"Farbe {0} berührt {1}?",
+"{0} rengi {1} rengine değiyor mu?"
+],
+[
+"frage {0} und warte",
+"{0} diye sor ve bekle"
+],
+[
+"Taste {0} gedrückt?",
+"{0} tuşuna basıldı mı?"
+],
+[
+"ändere Tempo um {0}",
+"tempoyu {0} yap"
+],
+[
+"setze Tempo auf {0}",
+"tempoyu {0} yap"
+],
+[
+"wiederhole {0}-mal",
+"{0} defa tekrarla"
+],
+[
+"wiederhole bis {0}",
+"{0} olana kadar tekrarla"
+],
+[
+"Entfernung von {0}",
+"şuraya uzaklık: {0}"
+],
+[
+"x-Position von {0}",
+"{0} kuklasının x konumu"
+],
+[
+"y-Position von {0}",
+"{0} kuklasının y konumu"
+],
+[
+"wiederhole {0} mal",
+"{0} defa tekrarla"
+],
+[
+"warte {0} Sekunden",
+"{0} saniye bekle"
+],
+[
+"wiederhole bis {0}",
+"{0} olana kadar tekrarla"
+],
+[
+"zeige Variable {0!}",
+"{0} değişkenini göster"
+],
+[
+"füge {0!} zu {1} hinzu",
+"{0} i {1} ye ekle"
+],
+[
+"Nummer von {0!} in {1}",
+"{1} in {0} öğesinin # öğesi"
+],
+[
+"gehe zu x: {0} y: {1}",
+"x: {0} y: {1} konumuna git"
+],
+[
+"Entfernung von {0}",
+"{0} e mesafe"
+],
+[
+"drehe dich um {0}",
+"{0} dön"
+],
+[
+"gehe {0} Schritte",
+"{0} adım git"
+],
+[
+"drehe dich zu {0}",
+"şuraya dön: {0}"
+],
+[
+"wird {0} berührt?",
+"{0} kuklasına değiyor mu?"
+],
+[
+"sende {0} an alle",
+"{0} mesajını herkese gönder"
+],
+[
+"verbinde {0} und {1}",
+"{0} ile {1} birleştir"
+],
+[
+"sende {0} an alle",
+"{0} haberini sal"
+],
+[
+"drehe dich zu {0}",
+"{0} e doğru yönel"
+],
+[
+"verbinde {0} und {1}",
+"{0} i ve {1} ile birleştir"
+],
+[
+"wird {0} berührt?",
+"{0} e değiyor mu?"
+],
+[
+"falls {0} , dann",
+"eğer {0} ise"
+],
+[
+"falls {0}, dann {1}",
+"eğer {0} ise {1}"
+],
+[
+"Zeichen {0} von {1}",
+"{1} metninin {0}. karakteri"
+],
+[
+"Element {0!} von {1}",
+"{1}' in {0} öğesi"
+],
+[
+"Zeichen {0} von {1}",
+"{1} in {0}. harfi"
+],
+[
+"spiele Klang {0}",
+"{0} sesini başlat"
+],
+[
+"falls {0}, dann",
+"eğer {0} ise"
+],
+[
+"ändere x um {0}",
+"x konumunu {0} değiştir"
+],
+[
+"falls {0}, dann",
+"eğer {0} ise"
+],
+[
+"lösche {0!} aus {1}",
+"{1} in {0} ini sil"
+],
+[
+"zeige Liste {0!}",
+"{0} listesini göster"
+],
+[
+"ändere x um {0}",
+"x konumunu {0} değiştir"
+],
+[
+"setze x auf {0}",
+"x konumunu {0} yap"
+],
+[
+"ändere y um {0}",
+"y konumunu {0} değiştir"
+],
+[
+"setze y auf {0}",
+"y konumunu {0} yap"
+],
+[
+"drehe dich {0}",
+"{0} dön"
+],
+[
+"ändere {0!} um {1}",
+"{0} değişkenini {1} kadar değiştir"
+],
+[
+"wiederhole {0}",
+"{0} defa tekrarla"
+],
+[
+"wird Farbe {0}",
+"{0} renge değiyor mu?"
+],
+[
+"Wenn Taste {0}",
+"{0} tuşuna basılınca"
+],
+[
+"spiele Ton {0}",
+"{0} notasını çal"
+],
+[
+"setze {0!} auf {1}",
+"{0} değişkenini {1} yap"
+],
+[
+"ändere {0!} um {1}",
+"{0} i {1} kadar değiştir"
+],
+[
+"Bühnenbild {0}",
+"dekor {0}"
+],
+[
+"Definiere {0}",
+"{0} bloğunu tanımla"
+],
+[
+"setze {0!} auf",
+"{0} değişkenini … yap"
+],
+[
+"ändere {0!} um",
+"{0} değişkenini … kadar değiştir"
+],
+[
+"ändere um {0}",
+"{0} kadar değiştir"
+],
+[
+"setze auf {0}",
+"{0} yap"
+],
+[
+"warte bis {0}",
+"{0} olana kadar bekle"
+],
+[
+"Länge von {0}",
+"{0} uzunluğu"
+],
+[
+"warte bis {0}",
+"{0} olana kadar bekle"
+],
+[
+"Länge von {0!}",
+"{0} in uzunluğu"
+],
+[
+"{0!} enthält {1}?",
+"{0}, {1} i içeriyor mu?"
+],
+[
+"Länge von {0}",
+"{0} in uzunluğu"
+],
+[
+"{0} enthält {1}?",
+"{0}, {1} i içeriyor mu?"
+],
+[
+"{0} im Moment",
+"şu anki {0}"
+],
+[
+"Wenn ich {0}",
+"{0} mesajını aldığımda"
+],
+[
+"pausiere {0}",
+"{0} ara ver"
+],
+[
+"{0} gerundet",
+"yuvarla: {0}"
+],
+[
+"{0} gerundet",
+"{0} i yuvarla"
+],
+[
+"drehe ↻ {0}",
+"↻ {0} dön"
+],
+[
+"drehe ↺ {0}",
+"↺ {0} dön"
+],
+[
+"gehe zu {0}",
+"şuraya git: {0}"
+],
+[
+"Wenn {0} > {1}",
+"{0} > {1} olduğunda"
+],
+[
+"gehe zu {0}",
+"{0} e git"
+],
+[
+"Kostüm {0}",
+"kostüm {0}"
+],
+[
+"falls {0}",
+"eğer {0}"
+],
+[
+"drehe {0}",
+"{0} dön"
+],
+[
+"Taste {0}",
+"{0} tuşu"
+],
+[
+"sende {0}",
+"{0} mesajını gönder"
+],
+[
+"denke {0}",
+"{0} diye düşün"
+],
+[
+"frage {0}",
+"{0} diye sor"
+],
+[
+"warte {0}",
+"{0} bekle"
+],
+[
+"denke {0}",
+"{0} diye düşün"
+],
+[
+"{0} oder {1}",
+"{0} veya {1}"
+],
+[
+"nicht {0}",
+"{0} değil"
+],
+[
+"gehe {0}",
+"{0} adım git"
+],
+[
+"wird {0}",
+"{0} kuklasına değiyor mu?"
+],
+[
+"sage {0}",
+"{0} söyle"
+],
+[
+"{0} mod {1}",
+"{0} mod {1}"
+],
+[
+"{0} von {1}",
+"{1}: {0}"
+],
+[
+"sage {0}",
+"{0} de"
+],
+[
+"{0} und {1}",
+"{0} ve {1}"
+],
+[
+"{0} mod {1}",
+"{0} mod {1}"
+],
+[
+"{0} von {1}",
+"{1} in {0} i"
+]
+],
+"w": {
+"alles": "tümü",
+"dieses Skript": "bu kod dizisi",
+"andere Skripte der Figur": "kuklanın diğer kod dizileri",
+"mir selbst": "kendim",
+"Stoppuhr": "zamanlayıcı",
+"Lautstärke": "ses yüksekliği",
+"Leertaste": "boşluk",
+"Pfeil nach links": "sol ok",
+"Pfeil nach rechts": "sağ ok",
+"Pfeil nach unten": "aşağı ok",
+"Pfeil nach oben": "yukarı ok",
+"beliebiges": "herhangi bir",
+"Farbe": "renk",
+"Fischauge": "balık gözü",
+"Wirbel": "girdap",
+"Pixel": "pikselleşme",
+"Mosaik": "mozaik",
+"Helligkeit": "parlaklık",
+"Durchsichtigkeit": "hayalet (saydamlık)",
+"Nummer": "numarası",
+"links": "sol",
+"rechts": "sağ",
+"Mauszeiger": "fare imleci",
+"Zufallsrichtung": "rastgele yön",
+"Zufallsposition": "rastgele konum",
+"links-rechts": "sol-sağ",
+"nicht drehen": "dönmeyi kapat",
+"rundherum": "tüm yönlere dönebilir",
+"Rand": "kenar",
+"ziehbar": "sürüklenebilir",
+"nicht ziehbar": "sürüklenmez",
+"Jahr": "yıl",
+"Monat": "ay",
+"Datum": "tarih",
+"Wochentag": "haftanın günü",
+"Stunde": "saat",
+"Minute": "dakika",
+"Sekunde": "saniye",
+"Basstrommel": "Bas Davul",
+"Bongo": "Bongo",
+"Cabasa": "Cabasa",
+"Klangstäbe": "klaves (iki ahşap çubuk)",
+"Geschlossene Hi-Hat": "Kapalı Hi-Hat",
+"Konga": "Conga",
+"Kuhglocke": "çan",
+"Crash-Becken": "crash zil",
+"Cuíca": "Cuica",
+"Güiro": "Guiro",
+"Klatschen": "el çırpma",
+"Offene Hi-Hat": "Açık Hi-Hat",
+"Side-Stick": "side stick",
+"Snare-Drum": "Trampet",
+"Tamburin": "tef",
+"Triangel": "üçgen (çalgı)",
+"Vibraslap": "Vibraslap",
+"Holzblock": "tahta blok",
+"Bass-Gitarre": "Bas",
+"Fagott": "Fagot",
+"Cello": "Çello",
+"Chor": "Koro",
+"Klarinette": "Klarnet",
+"E-Gitarre": "Elektro Gitar",
+"E-Piano": "Elektro Piyano",
+"Querflöte": "Flüt",
+"Gitarre": "Gitar",
+"Marimba": "marimba",
+"Musikbox": "Müzik Kutusu",
+"Orgel": "Org",
+"Klavier": "Piyano",
+"Pizzicato": "pizzicato",
+"Saxophon": "Saksafon",
+"Steel-Drum": "Çelik Tambur",
+"Lead-Synthesizer": "Synth Lead",
+"Pad-Synthesizer": "Synth Pad",
+"Posaune": "Trombon",
+"Vibraphon": "Vibrafon",
+"Blockflöte": "Tahta Flüt",
+"Sättigung": "doygunluk",
+"Transparenz": "saydamlık",
+"rot": "kırmızı",
+"grün": "yeşil",
+"blau": "mavi",
+"gelb": "sarı",
+"lila": "mor",
+"orange": "turuncu",
+"schwarz": "siyah",
+"weiß": "beyaz",
+"Schwarz": "siyah",
+"Rot": "kırmızı",
+"Grün": "yeşil",
+"Pfeil …": "… ok",
+"Antwort": "yanıt"
+}
+}
