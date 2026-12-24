@@ -22,10 +22,11 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=bedc4bd4ed">
+<link rel="stylesheet" href="../assets/kurs.css?v=cb999c7de3">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <script src="../assets/i18n.js?v=0b659363ab" data-page="k6-05-wiederhole-bis" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
+<script src="../assets/film.js?v=283bd43df2"></script>
 <script src="../assets/register.js?v=97065f9845"></script>
 <script src="../assets/buehne.js?v=18e41ddcb8"></script>
 </head>
@@ -60,7 +61,7 @@
       <span class="chip">Klasse 6 · Lektion 5</span>
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
-    <p class="erklaerung">Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Beim Zähneputzen zählst du ja auch nicht genau 50 Bürstenstriche. Du putzt, bis die Zähne sauber sind. Dafür gibt es <em>wiederhole bis</em>: Robo wiederholt so lange, bis eine Bedingung erfüllt ist. Heute lernst du, die Bedingung so zu wählen, dass die Schleife auch wirklich aufhört.</p>
+    <p class="erklaerung">Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du <em>wiederhole bis</em> kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.</p>
   </section>
 
 <details class="card woerter">
@@ -84,7 +85,9 @@
 
   <section class="card" id="lern-2" data-tab="Wie oft?">
     <h2><span class="step-no">1</span> Überleg: Wie oft? <span class="chip">4 Minuten</span></h2>
-    <p>Beim Backen heißt es nicht „Rühre 50-mal“. Es heißt: <em>Rühre, <strong>bis</strong> der Teig glatt ist.</em><br>
+    <div id="film1"></div>
+    <div id="nachfilm" hidden>
+    <p>Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: <em>Pumpe, <strong>bis</strong> der Ballon voll ist.</em><br>
       Man weiß vorher nicht, wie oft. Man weiß nur, <strong>wann Schluss ist</strong>.</p>
     <p>Robo soll bis zur roten Wand laufen und <strong>dort anhalten</strong>. Die Wand steht mal weit weg, mal nah.
       <strong>Überleg:</strong> Welches Skript klappt <strong>immer</strong>?</p>
@@ -94,6 +97,7 @@
       <button type="button" class="choice"><span data-script='[["forever",[["move",10]]]]' data-small></span></button>
     </div>
     <p class="fb" id="fb1"></p>
+    </div>
   </section>
 
   <section class="card" id="lern-3" data-tab="Robo fragt vor jeder Runde">
@@ -278,6 +282,10 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* 1 · Welches Skript klappt immer? */
+  window.Film($("film1"), { datei: "../assets/filme/ballon-1", danach: $("nachfilm"),
+    alt: "Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.",
+    saetze: [[0, "Wie oft muss Robo pumpen?"], [2.5, "Auf dem Schild steht: 5-mal pumpen."], [5, "Gelber Ballon: Robo pumpt 5-mal."], [8.5, "Roter Ballon: Robo pumpt wieder 5-mal."],
+      [12.5, "Blauer Ballon: Robo pumpt wieder 5-mal."], [15, ""], [17, "5-mal ist nicht immer richtig."], [19.5, "Grüner Ballon: Wie oft muss Robo pumpen?"]] });
   pick($("pred1"), { right: 1, fb: $("fb1"),
     miss: ["10 Runden mal 10 Schritte = 100 Schritte. Das passt nur, wenn die Wand genau dort steht.", null,
       "<em>wiederhole fortlaufend</em> hört nie auf. Robo läuft durch die Wand – bis zum Rand."],

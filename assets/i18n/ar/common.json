@@ -654,5 +654,10 @@
 "Der Bot fragt nicht. Es fehlt die Eingabe.": "البوت لا يسأل. الإدخال ناقص.",
 "Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.": "انظر جيدًا: ما الذي يفعله البوت بشكل مختلف عن الخطة؟ الأسئلة والتلميحات تحت المنصة تساعدك في البحث.",
 "Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)": "البوت: توقف التنفيذ بعد عدد كبير جدًا من اللبنات. هل توجد حلقة لا تنتهي أبدًا؟ (في Scratch ستستمر بلا نهاية.)",
-"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "يبدأ مقطعك البرمجي عندما <b>تلمس البوت</b> (أو تنقر بالفأرة)."
+"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "يبدأ مقطعك البرمجي عندما <b>تلمس البوت</b> (أو تنقر بالفأرة).",
+"▶ Film ansehen": "▶ شاهد الفيلم",
+"Überspringen": "تخطَّ",
+"⏸ Pause": "⏸ إيقاف مؤقت",
+"▶ Weiter ansehen": "▶ تابع المشاهدة",
+"↻ Noch einmal ansehen": "↻ شاهد مرة أخرى"
 }

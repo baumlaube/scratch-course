@@ -654,5 +654,10 @@
 "Der Bot fragt nicht. Es fehlt die Eingabe.": "Bot soru sormuyor. Girdi eksik.",
 "Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.": "Dikkatle bak: bot neyi plandan farklı yapıyor? Sahnenin altındaki sorular ve ipuçları hatayı bulmana yardım eder.",
 "Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)": "Bot çok fazla bloktan sonra durdu. Hiç bitmeyen bir döngü mü var? (Scratch’te sonsuza kadar çalışırdı.)",
-"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Kod dizin, <b>bota dokununca</b> (veya tıklayınca) başlar."
+"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Kod dizin, <b>bota dokununca</b> (veya tıklayınca) başlar.",
+"▶ Film ansehen": "▶ Filmi izle",
+"Überspringen": "Atla",
+"⏸ Pause": "⏸ Duraklat",
+"▶ Weiter ansehen": "▶ İzlemeye devam et",
+"↻ Noch einmal ansehen": "↻ Bir daha izle"
 }

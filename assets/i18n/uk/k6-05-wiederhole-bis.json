@@ -168,5 +168,15 @@
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "Ще ні. Подивися з 🐢, де Робо повертає.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "Робо стоїть на місці. Умова істинна одразу – він же стоїть у воді. Він має йти, доки <strong>не</strong> вийде з води.",
 "Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Цикл ніколи не зупиняється. Чи стоїть у блоці <em>nicht</em> запитання про синій колір?",
-"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Робо чекає ще на старому місці. Він має спочатку перейти на своє стартове місце і чекати <strong>там</strong>."
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Робо чекає ще на старому місці. Він має спочатку перейти на своє стартове місце і чекати <strong>там</strong>.",
+"Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du wiederhole bis kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.": "Іноді ти заздалегідь не знаєш, скільки разів щось має відбутися. Тоді цикл із фіксованою кількістю повторень не підходить. Сьогодні ти познайомишся з <em>wiederhole bis</em>. Ти вибереш умову так, щоб цикл справді закінчився.",
+"Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: Pumpe, bis der Ballon voll ist. Man weiß vorher nicht, wie oft. Man weiß nur, wann Schluss ist.": "Фіксоване число підходить не для кожної кульки. На табличці мало б стояти: <em>Качай, <strong>доки</strong> кулька не стане повною.</em><br>Заздалегідь не знаєш, скільки разів. Знаєш лише, <strong>коли треба зупинитися</strong>.",
+"Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.": "Фільм: Робо накачує три кульки різного розміру. На табличці написано, що треба качнути 5 разів. Жовта стає повною, велика червона лишається млявою, маленька синя лопає.",
+"Wie oft muss Robo pumpen?": "Скільки разів Робо має качнути?",
+"Auf dem Schild steht: 5-mal pumpen.": "На табличці написано: качнути 5 разів.",
+"Gelber Ballon: Robo pumpt 5-mal.": "Жовта кулька: Робо качає 5 разів.",
+"Roter Ballon: Robo pumpt wieder 5-mal.": "Червона кулька: Робо знову качає 5 разів.",
+"Blauer Ballon: Robo pumpt wieder 5-mal.": "Синя кулька: Робо знову качає 5 разів.",
+"5-mal ist nicht immer richtig.": "5 разів – не завжди правильно.",
+"Grüner Ballon: Wie oft muss Robo pumpen?": "Зелена кулька: скільки разів Робо має качнути?"
 }

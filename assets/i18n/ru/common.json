@@ -654,5 +654,10 @@
 "Der Bot fragt nicht. Es fehlt die Eingabe.": "Бот не спрашивает. Не хватает ввода.",
 "Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.": "Посмотри внимательно: что бот делает не так, как задумано? Вопросы и подсказки под сценой помогут тебе искать.",
 "Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)": "Бот: остановка после очень большого числа блоков. Может быть, какой-то цикл никогда не заканчивается? (В Scratch он работал бы вечно.)",
-"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Твой скрипт запускается, когда ты <b>нажимаешь на бота</b> (пальцем или мышкой)."
+"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Твой скрипт запускается, когда ты <b>нажимаешь на бота</b> (пальцем или мышкой).",
+"▶ Film ansehen": "▶ Смотреть фильм",
+"Überspringen": "Пропустить",
+"⏸ Pause": "⏸ Пауза",
+"▶ Weiter ansehen": "▶ Смотреть дальше",
+"↻ Noch einmal ansehen": "↻ Посмотреть ещё раз"
 }

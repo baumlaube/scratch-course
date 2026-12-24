@@ -168,5 +168,15 @@
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "ليس بعد. شاهد بالزر 🐢 أين يستدير روبو.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "يبقى روبو واقفًا. الشرط صحيح من البداية، لأنه يقف في الماء. عليه أن يمشي حتى <strong>لا</strong> يبقى في الماء.",
 "Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "الحلقة لا تتوقف أبدًا. هل السؤال عن الأزرق موجود داخل <em>nicht</em>؟",
-"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "ما زال روبو ينتظر في المكان القديم. يجب أن يذهب أولًا إلى مكان البداية وينتظر <strong>هناك</strong>."
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "ما زال روبو ينتظر في المكان القديم. يجب أن يذهب أولًا إلى مكان البداية وينتظر <strong>هناك</strong>.",
+"Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du wiederhole bis kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.": "أحيانًا لا تعرف مسبقًا كم مرة يجب أن يحدث شيء ما. عندها لا تناسبك حلقة بعدد ثابت. اليوم تتعرّف على <em>wiederhole bis</em>. تختار الشرط بحيث تتوقف الحلقة فعلًا.",
+"Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: Pumpe, bis der Ballon voll ist. Man weiß vorher nicht, wie oft. Man weiß nur, wann Schluss ist.": "العدد الثابت لا يناسب كل بالون. كان يجب أن يُكتب على اللافتة: <em>انفخ <strong>حتى</strong> يمتلئ البالون.</em><br>لا نعرف مسبقًا كم مرة. نعرف فقط <strong>متى نتوقف</strong>.",
+"Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.": "فيلم: ينفخ روبو ثلاثة بالونات مختلفة الحجم. مكتوب على اللافتة أن ينفخ 5 مرات. يمتلئ الأصفر، ويبقى الأحمر الكبير مرتخيًا، وينفجر الأزرق الصغير.",
+"Wie oft muss Robo pumpen?": "كم مرة يجب أن ينفخ روبو؟",
+"Auf dem Schild steht: 5-mal pumpen.": "مكتوب على اللافتة: انفخ 5 مرات.",
+"Gelber Ballon: Robo pumpt 5-mal.": "البالون الأصفر: ينفخ روبو 5 مرات.",
+"Roter Ballon: Robo pumpt wieder 5-mal.": "البالون الأحمر: ينفخ روبو 5 مرات أيضًا.",
+"Blauer Ballon: Robo pumpt wieder 5-mal.": "البالون الأزرق: ينفخ روبو 5 مرات أيضًا.",
+"5-mal ist nicht immer richtig.": "5 مرات ليست صحيحة دائمًا.",
+"Grüner Ballon: Wie oft muss Robo pumpen?": "البالون الأخضر: كم مرة يجب أن ينفخ روبو؟"
 }

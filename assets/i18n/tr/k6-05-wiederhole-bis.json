@@ -168,5 +168,15 @@
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "Henüz olmadı. 🐢 ile Robo’nun nerede döndüğünü izle.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "Robo yerinde kalıyor. Koşul hemen doğru oluyor, çünkü Robo suyun içinde duruyor. Artık suya <strong>değmeyene</strong> kadar yürümeli.",
 "Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Döngü hiç durmuyor. <em>nicht</em> bloğunun içinde mavi sorusu var mı?",
-"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Robo hâlâ eski yerinde bekliyor. Önce başlangıç yerine gitmeli ve <strong>orada</strong> beklemeli."
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Robo hâlâ eski yerinde bekliyor. Önce başlangıç yerine gitmeli ve <strong>orada</strong> beklemeli.",
+"Manchmal weißt du vorher nicht, wie oft etwas passieren muss. Dann passt keine Schleife mit fester Anzahl. Heute lernst du wiederhole bis kennen. Du wählst die Bedingung so, dass die Schleife auch wirklich aufhört.": "Bazen bir şeyin kaç kez yapılması gerektiğini önceden bilmezsin. O zaman sabit sayılı bir döngü uymaz. Bugün <em>wiederhole bis</em> bloğunu tanıyorsun. Koşulu öyle seçiyorsun ki döngü gerçekten dursun.",
+"Eine feste Zahl passt nicht für jeden Ballon. Auf dem Schild müsste stehen: Pumpe, bis der Ballon voll ist. Man weiß vorher nicht, wie oft. Man weiß nur, wann Schluss ist.": "Sabit bir sayı her balona uymaz. Tabelada şöyle yazmalıydı: <em>Balon dolana <strong>kadar</strong> pompala.</em><br>Kaç kez olacağı önceden bilinmez. Yalnızca <strong>ne zaman durulacağı</strong> bilinir.",
+"Film: Robo pumpt drei verschieden große Luftballons auf. Auf dem Schild steht, dass er 5-mal pumpen soll. Der gelbe wird voll, der große rote bleibt schlaff, der kleine blaue platzt.": "Film: Robo farklı büyüklükte üç balonu şişiriyor. Tabelada 5 kez pompalaması gerektiği yazıyor. Sarı balon doluyor, büyük kırmızı balon gevşek kalıyor, küçük mavi balon patlıyor.",
+"Wie oft muss Robo pumpen?": "Robo kaç kez pompalamalı?",
+"Auf dem Schild steht: 5-mal pumpen.": "Tabelada yazıyor: 5 kez pompala.",
+"Gelber Ballon: Robo pumpt 5-mal.": "Sarı balon: Robo 5 kez pompalıyor.",
+"Roter Ballon: Robo pumpt wieder 5-mal.": "Kırmızı balon: Robo yine 5 kez pompalıyor.",
+"Blauer Ballon: Robo pumpt wieder 5-mal.": "Mavi balon: Robo yine 5 kez pompalıyor.",
+"5-mal ist nicht immer richtig.": "5 kez her zaman doğru değildir.",
+"Grüner Ballon: Wie oft muss Robo pumpen?": "Yeşil balon: Robo kaç kez pompalamalı?"
 }

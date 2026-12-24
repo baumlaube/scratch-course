@@ -458,3 +458,14 @@ details.woerter td { text-align: start; }
 .zahlenstrahl-text { margin: 0 0 14px; } .zahlenstrahl-text span { margin-right: 18px; font-weight: 700; }
 .zahlenstrahl-text span::before { content: "■ "; }
 .zahlenstrahl-text .hart::before { color: #e5484d; } .zahlenstrahl-text .sanft::before { color: #2fb344; }
+
+/* Kurzfilm mit Untertiteln (film.js) */
+.film { max-width: 640px; margin: 0 auto 1rem; }
+.film-bild { position: relative; border-radius: var(--radius); overflow: hidden; line-height: 0; }
+.film-bild video, .film-bild img { width: 100%; height: auto; display: block; }
+.film-bild video[hidden] { display: none; }
+.film-start { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); min-height: 56px; padding: .7em 1.3em; border: 0; border-radius: 999px; background: #1f2a44; color: #fff; font: inherit; font-size: 1.1rem; font-weight: 700; line-height: 1.3; cursor: pointer; }
+.film-start[hidden], .film-knopf .btn[hidden] { display: none; }
+.film-start:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.film-satz { min-height: 1.5em; margin: .6rem 0; text-align: center; font-size: 1.15rem; font-weight: 600; }
+.film-knopf { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; }
