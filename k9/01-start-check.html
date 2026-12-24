@@ -299,7 +299,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const h = tr.skripte[0];
       const iSet = h.findIndex((n) => n.op === "setvar"), iAsk = h.findIndex((n) => n.op === "ask");
       if (iSet > iAsk) return "<em>setze Summe auf 0</em> gehört an den Anfang – vor die erste Frage.";
-      if (t.says.join() === "Gesamt: 12") return "Ein <em>ändere</em> steht vor seiner Frage – dann wird eine Antwort doppelt gezählt.";
+      if (t.says.join() === "Gesamt: 12") return "Beide <em>ändere</em> stehen erst nach der zweiten Frage. <em>Antwort</em> enthält dann nur noch den zweiten Preis – er wird doppelt gezählt.";
+      if (t.says.join() === "Gesamt: 8") return "Beide <em>ändere</em> stehen vor der zweiten Frage. Der erste Preis wird doppelt gezählt, der zweite gar nicht.";
       return `Die App zeigt „${t.says.join() || "nichts"}“. Reihenfolge: Startwert, Frage 1, addieren, Frage 2, addieren, Ausgabe.`;
     }, ok: "✔ Gesamt: 10. Eingabe – Verarbeitung – Ausgabe." });
 

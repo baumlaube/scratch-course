@@ -164,5 +164,6 @@
 "Bisher {} von 27 Tönen. Weiter so!": "حتى الآن {} من 27 نغمة. تابع!",
 "Schöne Melodie! Such dir noch ein anderes Instrument als das Klavier aus.": "لحن جميل! اختر الآن آلة أخرى غير البيانو.",
 "Bisher {} Töne mit {} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.": "عدد النغمات حتى الآن: {}، وعدد الارتفاعات المختلفة: {}. الهدف: 8 نغمات و 4 ارتفاعات.",
-"Ton": "النغمة"
+"Ton": "النغمة",
+"Erfinde eine Melodie mit mindestens 8 Tönen und 4 verschiedenen Tonhöhen. Such dir ein anderes Instrument als das Klavier aus. Die Zahlen in den Blöcken kannst du ändern. Tipp: Melodien klingen oft gut, wenn sie auf dem Ton enden, mit dem sie angefangen haben.": "ألّف لحنًا فيه 8 نغمات على الأقل و 4 ارتفاعات مختلفة للنغمات. اختر آلة موسيقية أخرى غير البيانو. يمكنك تغيير الأعداد في اللبنات. تلميح: كثيرًا ما يكون اللحن جميلًا إذا انتهى بالنغمة التي بدأ بها."
 }

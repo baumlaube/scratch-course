@@ -108,5 +108,6 @@
 "Warten ändert nicht, wo die Katze anfängt.": "Ожидание не меняет место, с которого кот начинает.",
 "Mit gehe zu x: 0 y: 0 ganz oben fängt die Katze immer am selben Platz an.": "Когда <em>gehe zu x: 0 y: 0</em> стоит в самом верху, кот всегда начинает на одном и том же месте.",
 "✔ Dein Projekt läuft – mit Startblock, Blöcken der Reihe nach und Schleife!": "✔ Твой проект работает – есть начальный блок, блоки по порядку и цикл!",
-"Läuft! Jetzt fehlt noch eine Schleife.": "Работает! Теперь не хватает только цикла."
+"Läuft! Jetzt fehlt noch eine Schleife.": "Работает! Теперь не хватает только цикла.",
+"Unter Wenn ⚑ angeklickt wird: lösche alles, schalte Stift aus, gehe zu x: 0 y: 0, setze Richtung auf 90 Grad.": "Под <em>Wenn ⚑ angeklickt wird</em>: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90 Grad</em>."
 }

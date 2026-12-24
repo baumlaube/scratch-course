@@ -205,5 +205,10 @@
 "Der Bot hängt die Zahl an sich selbst an – verbinde rechnet nicht.": "The bot puts the number next to itself – <em>verbinde</em> does not calculate.",
 "Der Bot sagt {}. Das Doppelte von {} ist {}.": "The bot says {}. The double of {} is {}.",
 "Der Bot soll zwei Fragen stellen.": "The bot should ask two questions.",
-"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "The bot should say “{} mag {}” (… likes …). Tip: <em>verbinde</em> in <em>verbinde</em>."
+"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "The bot should say “{} mag {}” (… likes …). Tip: <em>verbinde</em> in <em>verbinde</em>.",
+"Hier wird nur gerechnet und gespeichert. Zu sehen ist noch nichts.": "Here the bot only calculates and stores. There is nothing to see yet.",
+"Bei {} stimmt es. Teste jetzt mit {}: Kommt {} heraus?": "It is correct for {}. Now test with {}: Do you get {}?",
+"Tipp bei beiden Fragen etwas ein.": "Type something for both questions.",
+"Beide Eingaben sind da. Es fehlt noch ein Wort dazwischen, zum Beispiel „ mag “.": "Both inputs are there. One word is still missing between them, for example “ mag ” (likes).",
+"In einem Satz sollen beide Eingaben vorkommen: „{}“ und „{}“. Tipp: verbinde in verbinde.": "Both inputs should be in one sentence: “{}” and “{}”. Tip: <em>verbinde</em> inside <em>verbinde</em>."
 }

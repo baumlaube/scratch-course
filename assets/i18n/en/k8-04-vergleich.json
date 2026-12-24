@@ -163,5 +163,6 @@
 "50 > 50 ist falsch – der Bot geht in den sonst-Weg.": "50 &gt; 50 is false – the bot takes the sonst (else) path.",
 "Der Bot sagt 7.": "The bot says 7.",
 "Bei 30 ist Antwort < 50 wahr. Was sagt der Bot dann? Was sollte er sagen?": "For 30, <em>Antwort &lt; 50</em> is true. What does the bot say then? What <strong>should</strong> he say?",
-"Der Bot soll zwei Personen fragen.": "The bot should ask two people."
+"Der Bot soll zwei Personen fragen.": "The bot should ask two people.",
+"Was ist falsch? Repariere das Skript: Zieh die Blöcke an den richtigen Platz. Teste dann alle drei Zahlen noch einmal.": "What is wrong? Repair the script: Drag the blocks to the correct place. Then test all three numbers again."
 }

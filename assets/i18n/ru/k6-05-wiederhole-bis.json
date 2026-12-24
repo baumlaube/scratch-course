@@ -167,5 +167,6 @@
 "Du brauchst zwei Schleifen: erst bis zur Wand, dann bis zum Stern.": "Нужны два цикла: сначала до стены, потом до звезды.",
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "Ещё нет. Посмотри с 🐢, где Робо поворачивает.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "Робо стоит на месте. Условие истинно сразу – он ведь стоит в воде. Он должен идти, пока <strong>не</strong> выйдет из воды.",
-"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Цикл никогда не останавливается. Стоит ли в блоке <em>nicht</em> вопрос о синем?"
+"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Цикл никогда не останавливается. Стоит ли в блоке <em>nicht</em> вопрос о синем?",
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Робо ждёт ещё на старом месте. Он должен сначала перейти на своё стартовое место и ждать <strong>там</strong>."
 }

@@ -152,5 +152,6 @@
 "5 Ecken → wiederhole 5 mal. Drehung: 360 : 5 = ?": "5 köşe → 5 defa tekrarla. Dönüş: 360 : 5 = ?",
 "Lösung: wiederhole 5 mal, darin gehe 80 er Schritt und drehe dich ↻ um 72 Grad.": "Çözüm: <em>wiederhole 5 mal</em>, içinde <em>gehe 80 er Schritt</em> ve <em>drehe dich ↻ um 72 Grad</em>.",
 "Schön rund – aber Robo ist noch nicht wieder am Anfang. Dreht er sich insgesamt 360 Grad?": "Güzel, yuvarlak! Ama Robo henüz başladığı yere dönmedi. Toplam 360 derece dönüyor mu?",
-"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "Döngüyü oluştur: 36 defa tekrarla, içinde 10 adım git ve 10 derece dön."
+"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "Döngüyü oluştur: 36 defa tekrarla, içinde 10 adım git ve 10 derece dön.",
+"Ändere nur die Zahl bei gehe: höchstens 25, sonst stößt Robo an den Rand. Schaffst du einen größeren Kreis?": "Sadece <em>gehe</em> bloğundaki sayıyı değiştir: en fazla 25, yoksa Robo kenara çarpar. Daha büyük bir çember yapabilir misin?"
 }

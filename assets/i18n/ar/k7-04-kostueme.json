@@ -138,5 +138,6 @@
 "Am Rand soll der Arm unten sein. Was gehört unter die Schleife?": "عند الحافة يجب أن تكون الذراع في الأسفل. ماذا نضع <strong>تحت</strong> الحلقة؟",
 "Nimm wiederhole 3 mal außen herum.": "ضع اللبنة <em>wiederhole 3 mal</em> حول الكل.",
 "In der Schleife sollen vier Wechsel stehen: Robo-c, Robo-b, Robo-c, Robo-a – und nach jedem ein warte.": "يجب أن تكون في الحلقة أربعة تبديلات: Robo-c، Robo-b، Robo-c، Robo-a، وبعد كل واحد منها warte (انتظر).",
-"Nach jedem Kostüm kurz warten – sonst flackert es.": "انتظر قليلًا بعد كل مظهر، وإلا ترتعش الصورة."
+"Nach jedem Kostüm kurz warten – sonst flackert es.": "انتظر قليلًا بعد كل مظهر، وإلا ترتعش الصورة.",
+"Robo soll beim Gehen winken. In die Schleife gehören: gehe, wechsle zum nächsten Kostüm und warte.": "يجب أن يلوّح روبو بيده وهو يمشي. مكان هذه اللبنات داخل الحلقة: <em>gehe</em> و <em>wechsle zum nächsten Kostüm</em> و <em>warte</em>."
 }

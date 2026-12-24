@@ -173,5 +173,6 @@
 "Zähl die langen Striche: So viele gleiche Teile gibt es. Das ist die Zahl der äußeren Schleife.": "Посчитай длинные чёрточки: столько и одинаковых частей. Это число для внешнего цикла.",
 "Zwischen zwei langen Strichen stehen immer gleich viele kurze. Das ist die Zahl der inneren Schleife.": "Между двумя длинными чёрточками всегда одинаковое число коротких. Это число для внутреннего цикла.",
 "Lösung: außen 4, innen 2, Drehung 360 : 12 = 30 Grad.": "Решение: снаружи <em>4</em>, внутри <em>2</em>, поворот 360 : 12 = <em>30</em> градусов.",
-"Für eine Blume brauchst du eine Schleife in der Schleife.": "Для цветка тебе нужен цикл в цикле."
+"Für eine Blume brauchst du eine Schleife in der Schleife.": "Для цветка тебе нужен цикл в цикле.",
+"In Scratch malt eine Katze statt Robo. Die ersten vier Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt: lösche alles wischt alte Linien weg, schalte Stift aus sorgt dafür, dass sie unterwegs nicht malt, gehe zu x: 0 y: 0 schickt sie in die Mitte, setze Richtung auf 90 Grad heißt: nach rechts schauen.": "В Scratch вместо Робо рисует кот. Первые четыре блока под флажком нужны, чтобы он всегда начинал одинаково: <em>lösche alles</em> стирает старые линии, <em>schalte Stift aus</em> нужен, чтобы по дороге он не рисовал, <em>gehe zu x: 0 y: 0</em> отправляет его в середину, <em>setze Richtung auf 90 Grad</em> означает: смотреть вправо."
 }

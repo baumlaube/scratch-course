@@ -192,7 +192,7 @@
 
     <section id="ueb-2" data-tab="Plus · Treffer zeigen" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Treffer sichtbar machen <span class="chip">für Schnelle</span></h3>
-    <p>In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken: verstecken, kurz warten, zeigen, kurz warten. Bau es in <em>prüfe Wände</em> ein und flieg gegen eine Wand.</p>
+    <p>In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken. Nimm dafür <em>wiederhole 3 mal</em>: verstecken, kurz warten, zeigen, kurz warten. Bau es in <em>prüfe Wände</em> ein und flieg gegen eine Wand.</p>
     <div id="bplus"></div>
   </section>
 
@@ -276,7 +276,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (andersWo) return "<em>setze Energie auf 3</em> gehört in <em>starte Spiel</em> – dort stehen die Startwerte.";
       const hatSetze = st.some((n) => n.op === "setvar" && n.args.v === "Energie" && Number(n.args.n) === 3);
       const hatGehe = st.some((n) => n.op === "goto");
-      if (hatSetze && hatGehe) return true;
+      if (hatSetze && hatGehe) return tr.vars.Energie < 3 ? true : "Eingebaut. Flieg jetzt gegen eine Wand.";
       if (hatSetze) return "Die Energie stimmt. Es fehlt noch der Startort: <em>gehe zu x: -200 y: 0</em>. In Scratch bleibt die Drohne nach ⚑ sonst dort, wo sie zuletzt war.";
       if (tr.vars.Energie < 0) return "Die Energie ist unter 0 gefallen – und kein Game over. Sie hat nie bei 3 angefangen.";
       return null;
@@ -377,10 +377,10 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["1", "2", "3", "0"], right: 0,
       miss: [null, "Es gab zwei Berührungen, nicht eine.", "Jede Berührung zieht etwas ab.", "Es gab nur zwei Berührungen."],
       why: "3 − 1 − 1 = 1." },
-    { q: "Die Wände sind grün gemalt, <em>prüfe Wände</em> fragt aber nach Lila. Was passiert?",
+    { q: "Die Wände sind blau gemalt, <em>prüfe Wände</em> fragt aber nach Lila. Was passiert?",
       options: ["Die Drohne fliegt durch die Wände, Energie bleibt gleich.", "Game over beim ersten Start.", "Die Wände werden lila.", "Die Drohne prallt ab."], right: 0,
-      miss: [null, "Ohne Berührung mit Lila wird nichts abgezogen.", "Das Programm ändert keine Bilder.", "Abprallen steht nirgends im Programm."],
-      why: "Die Bedingung fragt nach Lila. Grün zählt nicht – sie ist nie wahr." },
+      miss: [null, "Ohne Berührung mit Lila wird nichts abgezogen.", "Das Programm ändert keine Bilder.", "Kein Block im Programm reagiert auf Blau."],
+      why: "Die Bedingung fragt nach Lila. Blau zählt nicht – sie ist nie wahr." },
   ]);
 
   /* Plus · Treffer zeigen */
@@ -392,11 +392,12 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       const w = defOf(tr.skripte, "hf_waende"), f = wennLila(tr.skripte);
       const rep = alles([w]).find((n) => n.op === "repeat");
-      if (!rep) return alles(tr.skripte).some((n) => n.op === "hide") && !tr.visible ? "Die Drohne ist unsichtbar geblieben. Nach <em>verstecke dich</em> muss wieder <em>zeige dich</em> kommen." : null;
+      if (!rep) return alles(tr.skripte).some((n) => n.op === "hide") && !tr.visible ? "Die Drohne ist unsichtbar geblieben. Nach <em>verstecke dich</em> muss wieder <em>zeige dich</em> kommen." : alles(tr.skripte).some((n) => n.op === "hide") ? "Pack das Blinken in <em>wiederhole 3 mal</em>." : null;
       if (!f || !f.body.includes(rep)) return "Das Blinken steht außerhalb des <em>falls</em> – dann blinkt die Drohne immer, auch ohne Treffer.";
       const ops = rep.body.map((n) => n.op);
       if (!ops.includes("hide") || !ops.includes("show")) return "In die Schleife gehören <em>verstecke dich</em> und <em>zeige dich</em>.";
       if (ops.filter((o) => o === "wait").length < 2) return "Mit nur einem <em>warte</em> sieht man das Blinken kaum. Nach dem Verstecken <strong>und</strong> nach dem Zeigen kurz warten.";
+      if (ops.indexOf("show") < ops.indexOf("hide") || ops.indexOf("wait") !== ops.indexOf("hide") + 1) return "Die Reihenfolge in der Schleife: verstecken, warten, zeigen, warten.";
       return tr.vars.Energie < 3 && tr.visible ? true : null;
     }, ok: "✔ Treffer sichtbar. Das Spiel gibt jetzt eine Rückmeldung – ein wichtiger Teil von gutem Game-Design." }));
 

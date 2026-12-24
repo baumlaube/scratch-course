@@ -163,5 +163,6 @@
 "Der Bot zählt erst und sagt dann. Tausch sage und ändere in der Schleife.": "Bot önce sayıyor, sonra söylüyor. Döngüdeki <em>sage</em> ve <em>ändere</em> bloklarının yerini değiştir.",
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "Bot şunu diyor: {}. Olması gereken: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Bot şunu diyor: {}. Yapı diyagramıyla kutu kutu karşılaştır.",
-"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Bot kostümü erken değiştiriyor. Puan: {0}. Kostüm ancak 5 puandan itibaren değişmeli, <em>falls</em> bloğuyla.{9}"
+"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Bot kostümü erken değiştiriyor. Puan: {0}. Kostüm ancak 5 puandan itibaren değişmeli, <em>falls</em> bloğuyla.{9}",
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "5. puanda kostüm hemen değişmeli. Önce puanı ekle, sonra kontrol et."
 }

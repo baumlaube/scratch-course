@@ -163,5 +163,6 @@
 "50 > 50 ist falsch – der Bot geht in den sonst-Weg.": "50 &gt; 50 – ложно: бот идёт по пути «sonst» (иначе).",
 "Der Bot sagt 7.": "Бот говорит 7.",
 "Bei 30 ist Antwort < 50 wahr. Was sagt der Bot dann? Was sollte er sagen?": "При 30 условие <em>Antwort &lt; 50</em> истинно. Что тогда говорит бот? Что он <strong>должен</strong> сказать?",
-"Der Bot soll zwei Personen fragen.": "Бот должен задать вопрос двум людям."
+"Der Bot soll zwei Personen fragen.": "Бот должен задать вопрос двум людям.",
+"Was ist falsch? Repariere das Skript: Zieh die Blöcke an den richtigen Platz. Teste dann alle drei Zahlen noch einmal.": "Что неверно? Исправь скрипт: перетащи блоки на правильное место. Потом ещё раз проверь все три числа."
 }

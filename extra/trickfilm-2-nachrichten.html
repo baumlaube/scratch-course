@@ -241,6 +241,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const r = reihe(tr);
       if (r === "RPR" && !tr.ueberlappt) return true;
       if (!tr.gesendet.includes("Pixi dran")) return null;
+      const f0 = tr.skripte[0].map((n) => n.op);
+      if (f0.includes("broadcast") && f0.indexOf("broadcast") < f0.indexOf("say")) return "Robo gibt das Wort weiter, bevor er selbst geredet hat. <em>sende</em> gehört unter „Hallo Pixi!“.";
       if (tr.ueberlappt) return "Zwei reden gleichzeitig. Schau, wo „Finde ich auch!“ hängt: Es gehört unter <em>Wenn ich Robo dran empfange</em>, nicht unter die Flagge.";
       if (r === "RP") return "Pixi gibt das Wort zurück – aber Robo hört nicht hin. Unter welchen Startblock gehört „Finde ich auch!“?";
       return null;
@@ -252,7 +254,7 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       const s = Number(tr.skripte[0].find((n) => n.op === "say").args.s);
       if (reihe(tr) !== "RPR" || tr.ueberlappt) return null;
-      if (s < 4) return "Läuft. Jetzt ändere die 2 bei „Hallo Pixi!“ in eine 5 und starte noch einmal.";
+      if (s !== 5) return "Läuft. Stell jetzt die Sekunden bei „Hallo Pixi!“ auf 5 und starte noch einmal.";
       return true;
     }, ok: "✔ Pixi wartet von selbst, bis Robo fertig ist. Mit <em>warte</em> hättest du auch Pixis Skript ändern müssen." }));
 
@@ -270,6 +272,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (nacht >= 0 && nacht < sagt) return "Es wird dunkel, bevor Robo es ankündigt. <em>Nacht</em> gehört unter seinen Satz.";
       if (tr.bild !== "Nacht") return null;
       if (tag < 0) return "Nacht wird es richtig. Aber starte den Film in Scratch zweimal: Er beginnt dann schon in der Nacht. Setz <em>wechsle zu Bühnenbild Tag</em> an den Anfang.";
+      if (tag > flag.findIndex((n) => n.op === "say")) return "Beim zweiten Start redet Robo zuerst noch in der Nacht. <em>Tag</em> gehört an den Anfang, über „Hallo Pixi!“.";
       if (sk.some((st) => st.some((n) => n.op === "backdrop" && n.args.b === "Tag") && st !== flag)) return "<em>Tag</em> gehört an den Anfang des Films – unter die Flagge.";
       return true;
     }, ok: "✔ Der Film beginnt am Tag, und Pixi reagiert von selbst auf die Nacht." }));

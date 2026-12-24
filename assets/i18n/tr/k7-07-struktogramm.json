@@ -177,5 +177,12 @@
 "Der Countdown stimmt. Fängt Robo blau an und wird ab 3 rot?": "Geri sayım doğru. Robo mavi başlayıp 3’ten itibaren kırmızı oluyor mu?",
 "wiederhole 3-mal: wiederhole 4-mal gehe 30, drehe 90; danach drehe 120": "3 defa tekrarla: 4 defa tekrarla: 30 adım git, 90 dön; sonra 120 dön",
 "drehe dich um 120°": "drehe dich um 120° (120° dön)",
-"Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: {}": "Robo 2, 4, 6, 8, 10 demeli. Robo şunu diyor: {}"
+"Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: {}": "Robo 2, 4, 6, 8, 10 demeli. Robo şunu diyor: {}",
+"✔ Fall gelöst! Robo sagt die Zahl jetzt, bevor sie kleiner wird – wie im Struktogramm.": "✔ Olay çözüldü! Robo artık sayıyı küçülmeden önce söylüyor – yapı diyagramındaki gibi.",
+"saynow,wait,changevar": "saynow,wait,changevar",
+"Robo zählt richtig. Aber im Struktogramm stehen die drei Zeilen in der Schleife in einer anderen Reihenfolge.": "Robo doğru sayıyor. Ama yapı diyagramında döngünün içindeki üç satır başka bir sırada.",
+"Der Countdown stimmt. Robo soll aber blau anfangen: Der Block gehört vor die Schleife.": "Geri sayım doğru. Ama Robo mavi başlamalı: Bu blok döngüden önce gelmeli.",
+"Der Countdown stimmt. Im Struktogramm steht das Dreieck in der Schleife: Erst wenn Zeit kleiner als 4 ist, wird Robo rot.": "Geri sayım doğru. Yapı diyagramında üçgen döngünün içinde: Robo ancak <em>Zeit</em> (süre) 4’ten küçükse kırmızı olur.",
+"Robo wird noch nicht rot. Vergleich mit dem Struktogramm.": "Robo henüz kırmızı olmuyor. Yapı diyagramıyla karşılaştır.",
+"Der erste Start stimmt. Klick noch einmal auf ⚑: Mit welcher Zahl fängt Robo jetzt an?": "İlk başlatma doğru. ⚑ düğmesine bir kez daha tıkla: Robo şimdi hangi sayıyla başlıyor?"
 }

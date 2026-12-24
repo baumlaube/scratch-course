@@ -150,5 +150,11 @@
 "Ohne Startblock startet ein Skript nie – egal, was darin steht.": "Başlangıç bloğu olmadan bir kod dizisi hiç başlamaz, içinde ne olursa olsun.",
 "Lösung: Zieh Wenn ⚑ angeklickt wird ganz oben an das zweite Skript, über warte 4 Sekunden.": "Çözüm: <em>Wenn ⚑ angeklickt wird</em> bloğunu ikinci kod dizisinin en üstüne, <em>warte 4 Sekunden</em> bloğunun üzerine sürükle.",
 "Die dritte Stimme setzt nach {} Sekunden ein. Sie soll 4 Sekunden nach der zweiten beginnen.": "Üçüncü ses {} saniye sonra başlıyor. İkinciden 4 saniye sonra başlamalı.",
-"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "Şu ana kadar ses: {}, nota ve vuruş: {}. Hedef: aynı anda 3 kod dizisi, 20 nota ve vuruş, döngüyle."
+"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "Şu ana kadar ses: {}, nota ve vuruş: {}. Hedef: aynı anda 3 kod dizisi, 20 nota ve vuruş, döngüyle.",
+"Gründe deine eigene Band: mindestens drei Skripte, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Spiel zusammen mindestens 20 Töne und Schläge und nimm mindestens eine Schleife.": "Kendi müzik grubunu kur: aynı anda çalan en az <strong>üç kod dizisi</strong>, örneğin melodi, bas (kalın notalar) ve bateri. Hepsi birlikte en az 20 nota ve vuruş çalsın ve en az bir döngü kullan.",
+"12 Sekunden würde erst eine vierte Stimme warten.": "12 saniyeyi ancak dördüncü bir ses beklerdi.",
+"Das Skript mit Ton 64 und 67 hat keinen Startblock. Weder ⚑ noch die Leertaste startet es.": "64 ve 67 notalı kod dizisinin başlangıç bloğu yok. Onu ne ⚑ ne de boşluk tuşu başlatır.",
+"Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte. In Scratch braucht dafür jede Stimme eine eigene Figur.": "Her ses en başta kendi çalgısını ayarlar, örneğin piyano ve flüt. Scratch’te bunun için her sese ayrı bir kukla gerekir.",
+"✔ Drei Stimmen im Kanon. Schau auf die Notenrolle: Es singen immer höchstens zwei zugleich. Wenn die dritte beginnt, ist die erste gerade fertig.": "✔ Üç sesli kanon. Nota şeridine bak: Aynı anda en fazla iki ses çalıyor. Üçüncü başladığında birinci tam bitmiş oluyor.",
+"Ohne Startblock startet ein Skript nicht, wenn man auf ⚑ klickt – egal, was darin steht.": "Başlangıç bloğu olmayan bir kod dizisi, ⚑ tıklanınca başlamaz – içinde ne olursa olsun."
 }

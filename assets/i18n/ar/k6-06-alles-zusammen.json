@@ -160,5 +160,10 @@
 "Das Sechseck im falls ist leer.": "الشكل السداسي في لبنة <em>falls</em> فارغ.",
 "Die kleine Schleife (2 mal) gehört in das falls: Nur auf dem Trampolin wird gehüpft.": "مكان الحلقة الصغيرة (2 mal، أي مرتان) هو <strong>داخل</strong> لبنة <em>falls</em>: لا يقفز روبو إلا على الترامبولين.",
 "Hoch und runter gehören in die kleine Schleife.": "مكان الصعود والنزول هو داخل الحلقة الصغيرة.",
-"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "الحلقة لا تتوقف. هل تسأل عن الحافة؟"
+"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "الحلقة لا تتوقف. هل تسأل عن الحافة؟",
+"Robo taucht zuerst ab. Er soll erst hoch und dann wieder runter.": "ينزل روبو أولًا. يجب أن <strong>يصعد</strong> أولًا ثم ينزل مرة أخرى.",
+"Ein falls steckt im anderen falls. Dann fragt Robo dort nur, wenn die erste Antwort „ja“ ist. Setz es darunter.": "إحدى لبنتي <em>falls</em> موجودة داخل الأخرى. عندها يسأل روبو هناك فقط إذا كانت الإجابة الأولى «نعم». ضعها أسفلها.",
+"Eine Taste geht schon! Das andere falls steht noch vor der Schleife.": "أحد المفتاحين يعمل! لبنة <em>falls</em> الأخرى ما زالت قبل الحلقة.",
+"Am Stern! Bau noch die Fragen für die anderen Pfeile – jede direkt in die Schleife.": "عند النجمة! أضف الأسئلة عن الأسهم الأخرى، وكل سؤال مباشرة داخل الحلقة.",
+"In jeder Runde soll Robo zuerst gehen und dann melden, wo er steht.": "في كل دورة يجب أن يمشي روبو <strong>أولًا</strong> ثم يخبرنا أين يقف."
 }

@@ -205,5 +205,10 @@
 "Der Bot hängt die Zahl an sich selbst an – verbinde rechnet nicht.": "Бот приставляет число к самому себе – <em>verbinde</em> не считает.",
 "Der Bot sagt {}. Das Doppelte von {} ist {}.": "Бот говорит {}. Если {} умножить на два, получится {}.",
 "Der Bot soll zwei Fragen stellen.": "Бот должен задать два вопроса.",
-"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Бот должен сказать «{} mag {}» (… любит …). Подсказка: <em>verbinde</em> в <em>verbinde</em>."
+"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Бот должен сказать «{} mag {}» (… любит …). Подсказка: <em>verbinde</em> в <em>verbinde</em>.",
+"Hier wird nur gerechnet und gespeichert. Zu sehen ist noch nichts.": "Здесь только вычисляют и сохраняют. Пока ничего не видно.",
+"Bei {} stimmt es. Teste jetzt mit {}: Kommt {} heraus?": "Для {} верно. Теперь проверь с {}: получается {}?",
+"Tipp bei beiden Fragen etwas ein.": "Введи что-нибудь на оба вопроса.",
+"Beide Eingaben sind da. Es fehlt noch ein Wort dazwischen, zum Beispiel „ mag “.": "Оба ввода есть. Не хватает ещё слова между ними, например « mag » (любит).",
+"In einem Satz sollen beide Eingaben vorkommen: „{}“ und „{}“. Tipp: verbinde in verbinde.": "В одном предложении должны быть оба ввода: «{}» и «{}». Подсказка: <em>verbinde</em> внутри <em>verbinde</em>."
 }

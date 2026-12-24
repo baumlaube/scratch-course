@@ -133,5 +133,6 @@
 "Alle Sterne sind gleich groß. Die Stiftdicke soll zufällig sein – und in jeder Runde neu.": "Bütün yıldızlar aynı büyüklükte. Kalem kalınlığı rastgele olsun ve her turda yeniden seçilsin.",
 "Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "Şu ana kadar çizgi: {}, renk: {}. En az 100 çizgi ve 10 renk olunca başardın.",
 "vor die Schleife": "döngüden önceye",
-"hinter die Schleife": "döngüden sonraya"
+"hinter die Schleife": "döngüden sonraya",
+"Das sind noch keine Kreise. In die Schleife mit 18 gehören beide Blöcke: gehe 8 und drehe dich um 20 Grad.": "Bunlar henüz çember değil. 18 yazan döngünün içine iki blok da gelmeli: <em>gehe 8</em> ve <em>drehe dich um 20 Grad</em>."
 }

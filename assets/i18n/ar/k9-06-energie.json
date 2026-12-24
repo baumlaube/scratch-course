@@ -183,5 +183,11 @@
 "Die Drohne ist unsichtbar geblieben. Nach verstecke dich muss wieder zeige dich kommen.": "بقيت الطائرة مخفية. بعد <em>verstecke dich</em> يجب أن تأتي <em>zeige dich</em>.",
 "Das Blinken steht außerhalb des falls – dann blinkt die Drohne immer, auch ohne Treffer.": "الوميض موجود خارج <em>falls</em>، فتومض الطائرة دائمًا، حتى من دون إصابة.",
 "In die Schleife gehören verstecke dich und zeige dich.": "داخل الحلقة نضع <em>verstecke dich</em> و <em>zeige dich</em>.",
-"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "مع لبنة <em>warte</em> واحدة لا يكاد الوميض يُرى. انتظر قليلًا بعد الإخفاء <strong>وبعد</strong> الإظهار أيضًا."
+"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "مع لبنة <em>warte</em> واحدة لا يكاد الوميض يُرى. انتظر قليلًا بعد الإخفاء <strong>وبعد</strong> الإظهار أيضًا.",
+"In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken. Nimm dafür wiederhole 3 mal: verstecken, kurz warten, zeigen, kurz warten. Bau es in prüfe Wände ein und flieg gegen eine Wand.": "في الألعاب تومض الشخصية لحظةً عندما تُصاب، فيلاحظ اللاعب ذلك فورًا. بعد العودة إلى البداية يجب أن تومض الطائرة ثلاث مرات. استعمل لذلك <em>wiederhole 3 mal</em>: إخفاء، انتظار قصير، إظهار، انتظار قصير. ركّب ذلك في <em>prüfe Wände</em> (افحص الجدران) واصطدم بجدار.",
+"Die Wände sind blau gemalt, prüfe Wände fragt aber nach Lila. Was passiert?": "الجدران مرسومة بالأزرق، لكن <em>prüfe Wände</em> (افحص الجدران) تسأل عن البنفسجي. ماذا يحدث؟",
+"Kein Block im Programm reagiert auf Blau.": "لا توجد لبنة في البرنامج تستجيب للأزرق.",
+"Die Bedingung fragt nach Lila. Blau zählt nicht – sie ist nie wahr.": "الشرط يسأل عن البنفسجي. الأزرق لا يُحسب، فلا يصبح الشرط صحيحًا أبدًا.",
+"Pack das Blinken in wiederhole 3 mal.": "ضع الوميض داخل <em>wiederhole 3 mal</em>.",
+"Die Reihenfolge in der Schleife: verstecken, warten, zeigen, warten.": "الترتيب داخل الحلقة: إخفاء، انتظار، إظهار، انتظار."
 }

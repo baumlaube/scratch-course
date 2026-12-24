@@ -177,5 +177,12 @@
 "Der Countdown stimmt. Fängt Robo blau an und wird ab 3 rot?": "Обратный отсчёт верный. Робо сначала синий, а начиная с 3 становится красным?",
 "wiederhole 3-mal: wiederhole 4-mal gehe 30, drehe 90; danach drehe 120": "повторить 3 раза: повторить 4 раза идти 30, повернуть на 90; потом повернуть на 120",
 "drehe dich um 120°": "drehe dich um 120° (повернуть на 120°)",
-"Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: {}": "Робо должен сказать 2, 4, 6, 8, 10. Робо говорит: {}"
+"Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: {}": "Робо должен сказать 2, 4, 6, 8, 10. Робо говорит: {}",
+"✔ Fall gelöst! Robo sagt die Zahl jetzt, bevor sie kleiner wird – wie im Struktogramm.": "✔ Дело раскрыто! Теперь Робо называет число до того, как оно уменьшится, – как в структурограмме.",
+"saynow,wait,changevar": "saynow,wait,changevar",
+"Robo zählt richtig. Aber im Struktogramm stehen die drei Zeilen in der Schleife in einer anderen Reihenfolge.": "Робо считает верно. Но в структурограмме три строки в цикле стоят в другом порядке.",
+"Der Countdown stimmt. Robo soll aber blau anfangen: Der Block gehört vor die Schleife.": "Обратный отсчёт верный. Но Робо должен начинать синим: место этого блока – перед циклом.",
+"Der Countdown stimmt. Im Struktogramm steht das Dreieck in der Schleife: Erst wenn Zeit kleiner als 4 ist, wird Robo rot.": "Обратный отсчёт верный. В структурограмме треугольник стоит в цикле: Робо становится красным, только когда <em>Zeit</em> (время) меньше 4.",
+"Robo wird noch nicht rot. Vergleich mit dem Struktogramm.": "Робо ещё не становится красным. Сравни со структурограммой.",
+"Der erste Start stimmt. Klick noch einmal auf ⚑: Mit welcher Zahl fängt Robo jetzt an?": "Первый запуск верный. Нажми на ⚑ ещё раз: с какого числа Робо начинает теперь?"
 }

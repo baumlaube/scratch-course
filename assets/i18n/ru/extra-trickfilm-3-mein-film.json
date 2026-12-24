@@ -167,5 +167,6 @@
 "In die Schleife gehört ändere Größe um 5.": "В цикле должен стоять <em>ändere Größe um 5</em>.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "Без <em>warte</em> Робо растёт так быстро, что этого почти не видно.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "Робо растёт – а при следующем запуске ещё больше. Не хватает начального состояния: поставь <em>setze Größe auf 50 %</em> в начало.",
-"setze Größe auf 50 % gehört vor die Schleife.": "<em>setze Größe auf 50 %</em> должен стоять <strong>перед</strong> циклом."
+"setze Größe auf 50 % gehört vor die Schleife.": "<em>setze Größe auf 50 %</em> должен стоять <strong>перед</strong> циклом.",
+"zeige dich kommt zu spät: Robo gleitet noch unsichtbar. Es gehört an den Anfang.": "<em>zeige dich</em> стоит слишком поздно: Робо скользит ещё невидимым. Место этого блока – в начале."
 }

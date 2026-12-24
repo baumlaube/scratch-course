@@ -160,5 +160,8 @@
 "Lösung: Stell im Block sende … an alle die Nachricht „Pixi dran“ ein (auf ▾ tippen).": "Çözüm: <em>sende … an alle</em> bloğunda “Pixi dran” (sıra Pixi’de) mesajını seç (▾ işaretine dokun).",
 "Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem sende … und warte?": "İkisi aynı anda konuşuyor. “Finde ich auch!” (bence de!) bloğu <em>sende … und warte</em> bloğunun altında mı?",
 "gar nicht": "hiç beklememeli",
-"nichts": "hiçbir şeyi"
+"nichts": "hiçbir şeyi",
+"Robo gibt das Wort weiter, bevor er selbst geredet hat. sende gehört unter „Hallo Pixi!“.": "Robo kendisi konuşmadan sözü Pixi’ye veriyor. <em>sende</em> bloğunun yeri “Hallo Pixi!” altında.",
+"Läuft. Stell jetzt die Sekunden bei „Hallo Pixi!“ auf 5 und starte noch einmal.": "Çalışıyor. Şimdi “Hallo Pixi!” süresini 5 saniye yap ve yeniden başlat.",
+"Beim zweiten Start redet Robo zuerst noch in der Nacht. Tag gehört an den Anfang, über „Hallo Pixi!“.": "İkinci başlatmada Robo önce hâlâ gecede konuşuyor. <em>Tag</em> (gündüz) en başa, “Hallo Pixi!” bloğunun üstüne gelmeli."
 }

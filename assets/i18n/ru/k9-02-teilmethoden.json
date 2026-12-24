@@ -170,5 +170,8 @@
 "Lösung: Zieh drehe dich ↺ um 90 Grad aus der Schleife zu den Blöcken und setz drehe dich ↻ um 90 Grad an seine Stelle.": "Решение: перетащи <em>drehe dich ↺ um 90 Grad</em> из цикла обратно к блокам и поставь на его место <em>drehe dich ↻ um 90 Grad</em>.",
 "setze Richtung auf 0": "setze Richtung auf 0 (повернуться в направлении 0)",
 "Bau zuerst die Definition von zeichne Turm: wie zeichne Hochhaus, nur 200 hoch.": "Сначала собери определение блока <em>zeichne Turm</em> (нарисуй башню): как <em>zeichne Hochhaus</em> (нарисуй небоскрёб), только высотой 200.",
-"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "Определение есть, но главный скрипт ещё не вызывает <em>zeichne Turm</em> (нарисуй башню)."
+"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "Определение есть, но главный скрипт ещё не вызывает <em>zeichne Turm</em> (нарисуй башню).",
+"Das Hauptskript ruft zeichne Hochhaus und rücke weiter 4-mal im Wechsel auf. Wie wird das Hauptskript kürzer, ohne dass sich die Zeichnung ändert?": "Главный скрипт 4 раза по очереди вызывает <em>zeichne Hochhaus</em> (нарисуй небоскрёб) и <em>rücke weiter</em> (сдвинься дальше). Как сделать главный скрипт короче, чтобы рисунок не изменился?",
+"zeichne Hochhaus noch einmal definieren": "ещё раз определить <em>zeichne Hochhaus</em> (нарисуй небоскрёб)",
+"Dieselbe Definition doppelt spart im Hauptskript keinen Aufruf.": "То же определение дважды не уменьшает число вызовов в главном скрипте."
 }

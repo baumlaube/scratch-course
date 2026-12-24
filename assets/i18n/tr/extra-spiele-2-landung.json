@@ -201,5 +201,9 @@
 "Richtig gebaut! Aber: auf den Felsen gelandet. Tempo {}. Versuch es noch einmal.": "Doğru yaptın! Ama: Kayalıklara indin. Hız: {}. Bir daha dene.",
 "Das war noch die alte Schwerkraft. Ändere die Zahl im ersten Block der Schleife.": "Bu hâlâ eski yer çekimiydi. Döngünün ilk bloğundaki sayıyı değiştir.",
 "Mit dieser Zahl fällt nichts nach unten. Die Schwerkraft braucht ein Minus.": "Bu sayıyla hiçbir şey aşağı düşmez. Yer çekiminin önüne eksi gerekir.",
-"Bruchlandung mit Tempo {}. Versuch es noch einmal.": "Kapsül yere çakıldı. Hız: {}. Bir daha dene."
+"Bruchlandung mit Tempo {}. Versuch es noch einmal.": "Kapsül yere çakıldı. Hız: {}. Bir daha dene.",
+"Zieh beide Blöcke in die Schleife: Tempo ändern und Höhe ändern. Die Kapsel soll fallen, bis sie den grünen Boden berührt.": "İki bloğu da döngünün içine sürükle: hızı değiştir ve yüksekliği değiştir. Kapsül yeşil zemine değene kadar düşsün.",
+"Die Kapsel kommt mit −1.4 an. Das ist nicht gleich −2.": "Kapsül −1.4 ile iniyor. Bu, −2’ye eşit değil.",
+"Der Treibstoff wird auch weniger, wenn du nicht bremst. Der Block gehört in das falls.": "Yakıt, fren yapmadığında da azalıyor. Bloğun yeri <em>falls</em> bloğunun içi.",
+"Nimm −0.03 (Mond) oder −0.2 (Jupiter).": "−0.03 (Ay) ya da −0.2 (Jüpiter) kullan."
 }

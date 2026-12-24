@@ -160,5 +160,7 @@
 "Lösung: Zieh drehe dich ↺ um 90 Grad unter gehe 120 er Schritt.": "Çözüm: <em>drehe dich ↺ um 90 Grad</em> bloğunu <em>gehe 120 er Schritt</em> bloğunun <strong>altına</strong> sürükle.",
 "Robo kommt noch nicht beim Stern an. Schau mit 🐢 zu.": "Robo henüz yıldıza ulaşmıyor. 🐢 ile izle.",
 "Robo ist beim Stern – aber er schaut noch nicht nach rechts →. Wie dreht er sich zurück?": "Robo yıldızda ama henüz sağa → bakmıyor. Geri nasıl döner?",
-"Dein Tanz hat {} Blöcke unter der Flagge. Schaffst du 8?": "Dansında bayrağın altındaki blok sayısı: {}. 8 blok yapabilir misin?"
+"Dein Tanz hat {} Blöcke unter der Flagge. Schaffst du 8?": "Dansında bayrağın altındaki blok sayısı: {}. 8 blok yapabilir misin?",
+"Robo läuft geradeaus am Stern vorbei. Wann muss er abbiegen?": "Robo dümdüz yürüyüp yıldızı geçiyor. Ne zaman dönmeli?",
+"Robo schaut nach unten, das stimmt. Finde jetzt eine Zahl, die größer als 360 ist.": "Robo aşağı bakıyor, bu doğru. Şimdi 360’tan büyük bir sayı bul."
 }

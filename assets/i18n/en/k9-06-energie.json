@@ -183,5 +183,11 @@
 "Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "With only one <em>warte</em> you can hardly see the blinking. Wait a moment after hiding <strong>and</strong> after showing.",
 "@werte": {
 "Tempo": "speed"
-}
+},
+"In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken. Nimm dafür wiederhole 3 mal: verstecken, kurz warten, zeigen, kurz warten. Bau es in prüfe Wände ein und flieg gegen eine Wand.": "In games, the sprite blinks for a moment when it is hit – so you notice it at once. After it is back at the start, the drone should blink three times. Use <em>wiederhole 3 mal</em> for this: hide, wait a moment, show, wait a moment. Build this into <em>prüfe Wände</em> (check walls) and fly into a wall.",
+"Die Wände sind blau gemalt, prüfe Wände fragt aber nach Lila. Was passiert?": "The walls are painted blue, but <em>prüfe Wände</em> (check walls) asks about purple. What happens?",
+"Kein Block im Programm reagiert auf Blau.": "No block in the program reacts to blue.",
+"Die Bedingung fragt nach Lila. Blau zählt nicht – sie ist nie wahr.": "The condition asks about purple. Blue does not count – the condition is never true.",
+"Pack das Blinken in wiederhole 3 mal.": "Put the blinking into <em>wiederhole 3 mal</em>.",
+"Die Reihenfolge in der Schleife: verstecken, warten, zeigen, warten.": "The order inside the loop: hide, wait, show, wait."
 }

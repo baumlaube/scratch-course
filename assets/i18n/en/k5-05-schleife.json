@@ -152,5 +152,6 @@
 "5 Ecken → wiederhole 5 mal. Drehung: 360 : 5 = ?": "5 corners → repeat 5 times. Turn: 360 : 5 = ?",
 "Lösung: wiederhole 5 mal, darin gehe 80 er Schritt und drehe dich ↻ um 72 Grad.": "Solution: <em>wiederhole 5 mal</em>, inside it <em>gehe 80 er Schritt</em> and <em>drehe dich ↻ um 72 Grad</em>.",
 "Schön rund – aber Robo ist noch nicht wieder am Anfang. Dreht er sich insgesamt 360 Grad?": "Nice and round – but Robo is not back at the start yet. Does he turn 360 degrees in total?",
-"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "Build the loop: repeat 36 times, inside it move 10 and turn 10 degrees."
+"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "Build the loop: repeat 36 times, inside it move 10 and turn 10 degrees.",
+"Ändere nur die Zahl bei gehe: höchstens 25, sonst stößt Robo an den Rand. Schaffst du einen größeren Kreis?": "Change only the number in <em>gehe</em>: 25 at most, or Robo will hit the edge. Can you make a bigger circle?"
 }

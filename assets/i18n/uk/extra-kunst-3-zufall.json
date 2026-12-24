@@ -131,5 +131,6 @@
 "Lange Linien: Der Kreis muss nach schalte Stift ein kommen, nicht vor dem Sprung.": "Довгі лінії: кружечок має йти <strong>після</strong> <em>schalte Stift ein</em>, а не перед стрибком.",
 "Noch nicht alle Kreise sind rund. In den Kreis gehören gehe 8 und drehe dich um 20 Grad.": "Ще не всі кружечки круглі. Для кружечка потрібні <em>gehe 8</em> і <em>drehe dich um 20 Grad</em>.",
 "Alle Sterne sind gleich groß. Die Stiftdicke soll zufällig sein – und in jeder Runde neu.": "Усі зорі однакового розміру. Товщина олівця має бути випадковою – і новою в кожному колі.",
-"Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "Поки що ліній: {}, кольорів: {}. Завдання виконано, якщо є щонайменше 100 ліній і 10 кольорів."
+"Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "Поки що ліній: {}, кольорів: {}. Завдання виконано, якщо є щонайменше 100 ліній і 10 кольорів.",
+"Das sind noch keine Kreise. In die Schleife mit 18 gehören beide Blöcke: gehe 8 und drehe dich um 20 Grad.": "Це ще не кола. У цикл із числом 18 треба поставити обидва блоки: <em>gehe 8</em> і <em>drehe dich um 20 Grad</em>."
 }

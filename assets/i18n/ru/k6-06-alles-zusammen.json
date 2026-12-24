@@ -160,5 +160,10 @@
 "Das Sechseck im falls ist leer.": "Шестиугольник в блоке <em>falls</em> пустой.",
 "Die kleine Schleife (2 mal) gehört in das falls: Nur auf dem Trampolin wird gehüpft.": "Маленький цикл (2 раза) должен стоять <strong>внутри</strong> <em>falls</em>: прыгать нужно только на батуте.",
 "Hoch und runter gehören in die kleine Schleife.": "«Вверх» и «вниз» должны стоять внутри маленького цикла.",
-"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "Цикл не останавливается. Спрашивает ли он о крае?"
+"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "Цикл не останавливается. Спрашивает ли он о крае?",
+"Robo taucht zuerst ab. Er soll erst hoch und dann wieder runter.": "Робо сначала движется вниз. А должен сначала <strong>вверх</strong> и потом снова вниз.",
+"Ein falls steckt im anderen falls. Dann fragt Robo dort nur, wenn die erste Antwort „ja“ ist. Setz es darunter.": "Один <em>falls</em> стоит внутри другого <em>falls</em>. Тогда Робо спрашивает там, только если первый ответ «да». Поставь его ниже.",
+"Eine Taste geht schon! Das andere falls steht noch vor der Schleife.": "Одна клавиша уже работает! Второй <em>falls</em> ещё стоит перед циклом.",
+"Am Stern! Bau noch die Fragen für die anderen Pfeile – jede direkt in die Schleife.": "У звезды! Добавь ещё вопросы для других стрелок – каждый прямо в цикл.",
+"In jeder Runde soll Robo zuerst gehen und dann melden, wo er steht.": "При каждом повторе Робо должен <strong>сначала</strong> идти, а потом сообщать, где он стоит."
 }

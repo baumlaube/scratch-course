@@ -171,5 +171,6 @@
 },
 "erste": "first",
 "zweite": "second",
-"dritte": "third"
+"dritte": "third",
+"Stünde vorn eine 80, wäre schon das erste Hochhaus falsch. Es liegt am übergebenen Wert.": "If there were an 80 at the front, the very first skyscraper would be wrong. It depends on the value that is passed."
 }

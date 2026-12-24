@@ -88,5 +88,7 @@
 "Schau mit 👣 zu, wenn Robo in der Pfütze steht. Neben dem falls steht dann wahr.": "Robo su birikintisindeyken 👣 ile adım adım izle. O sırada falls (eğer) bloğunun yanında <span class=\"sb-val wahr\">doğru</span> yazar.",
 "Robo sagt sofort „See!“. Die Bedingung ist schon am Anfang wahr: Er steht ja auf Rot!": "Robo hemen “See!” (göl!) diyor. Koşul daha başta doğru: Çünkü kırmızının üzerinde duruyor!",
 "Robo hat nur ganz am Anfang nach den Tasten gefragt. Die Fragen gehören in die Schleife.": "Robo tuşları yalnızca <strong>en başta</strong> sordu. Sorular döngünün <strong>içine</strong> gelmeli.",
-"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "İki falls (eğer) bloğu ne zaman çalışıyor? Ondan sonra döngüde ne oluyor?"
+"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "İki falls (eğer) bloğu ne zaman çalışıyor? Ondan sonra döngüde ne oluyor?",
+"Robo ist am Stern, aber mit einer anderen Taste. Es soll mit ▲ gehen.": "Robo yıldızda, ama başka bir tuşla. ▲ ile gitmeli.",
+"Robo ist am Stern. Aber ▶ soll ihn nach rechts bringen und ▲ nach oben.": "Robo yıldızda. Ama ▶ onu sağa, ▲ ise yukarı götürmeli."
 }

@@ -203,5 +203,7 @@
 "Mit < hört der Bot auf, sobald deine Zahl kleiner ist. Er soll aber aufhören, wenn sie gleich ist.": "&lt; ile bot, senin sayın <strong>daha küçük</strong> olunca durur. Oysa sayılar <strong>eşit</strong> olunca durmalı.",
 "Der Bot gibt noch keine Tipps. Bau ein falls mit Antwort > Zahl in die Schleife, unter die Frage.": "Bot henüz ipucu vermiyor. Döngünün içine, sorunun altına <em>Antwort &gt; Zahl</em> koşuluyla bir <em>falls</em> bloğu koy.",
 "Beim Treffer sagt der Bot noch einen Tipp. Mit falls … sonst landet der Treffer im sonst – nimm zwei einzelne falls.": "Sayıyı bilince bot yine de bir ipucu veriyor. <em>falls … sonst</em> kullanınca doğru tahmin sonst (değilse) bölümüne düşer. Bunun yerine iki ayrı <em>falls</em> bloğu kullan.",
-"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "İpuçlarını kontrol et: Sayı çok büyükse bot “Zu groß!” (çok büyük!), çok küçükse “Zu klein!” (çok küçük!) demeli."
+"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "İpuçlarını kontrol et: Sayı çok büyükse bot “Zu groß!” (çok büyük!), çok küçükse “Zu klein!” (çok küçük!) demeli.",
+"So viele brauchst du ungefähr im Durchschnitt, wenn du der Reihe nach rätst. Mit der Mitte geht es viel schneller.": "Sayıları sırayla tahmin edersen ortalama olarak aşağı yukarı bu kadar deneme gerekir. Ortadan başlamak çok daha hızlıdır.",
+"Vor dem Spiel muss der Zähler auf 0. Es fehlt setze Versuche auf 0.": "Oyundan önce sayaç 0 olmalı. <em>setze Versuche auf 0</em> eksik."
 }

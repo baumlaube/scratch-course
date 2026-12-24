@@ -266,7 +266,10 @@ document.addEventListener("DOMContentLoaded", () => {
   B.create($("b3"), { mode: "frei", variablen: { Punkte: 0 }, start: { x: 0, y: 0, dir: 90 },
     scripts: [fest(["flag", ["setvar", "Punkte", 0], ["forever", [["gotorandom", "zufall"], ["wait", 1]]]])],
     palette: [["click"], ["changevar", "Punkte", 1], ["gotorandom", "zufall"]],
-    check(tr) { return tr.vars.Punkte >= 3 ? true : null; },
+    check(tr) {
+      if (tr.vars.Punkte < 3) return null;
+      return allOps(skript(tr, "click"), "gotorandom").length ? true : "Die Punkte stimmen. Nach dem Antippen soll Robo aber sofort wegspringen. Welcher Block fehlt?";
+    },
     ok: "✔ 3 Punkte! Zwei Skripte laufen gleichzeitig: die Spielschleife und das Antippen." });
 
   /* 4 · Countdown mit Lücken */
@@ -341,7 +344,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["nach etwa 10 Sekunden", "nach 1 Sekunde", "sofort", "nie"], right: 0,
       miss: [null, "In jeder Runde geht nur 1 weg.", "Am Anfang steht 10 drin, nicht 0.", "Mit −1 pro Runde wird die Zeit kleiner."],
       why: "Jede Sekunde 1 weniger: 10 Runden, also etwa 10 Sekunden." },
-    { q: "Welche Schleife lässt den Countdown laufen, bis die Zeit um ist?",
+    { q: "Zeit startet bei 10. In jeder Runde wird sie um 1 kleiner. Welche Schleife läuft, bis die Zeit um ist?",
       options: ["wiederhole bis Zeit = 0", "wiederhole bis Zeit = 10", "wiederhole bis Punkte = 0", "wiederhole 1 mal"], right: 0,
       miss: [null, "Die Zeit startet bei 10 – die Schleife wäre sofort fertig.", "Die Punkte haben mit dem Countdown nichts zu tun.", "Dann läuft der Countdown nur eine Sekunde."],
       why: "Die Schleife läuft, bis die Bedingung wahr ist: bis die Zeit bei 0 ist." },

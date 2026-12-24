@@ -340,6 +340,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (tr.anlass !== "click") return null;
       ampel.push(tr.kostuem);
       const n = allOps(tr.skripte[0], "costume").length;
+      if (n && allOps(tr.skripte[0], "costumeto").length) return "<em>wechsle zu Kostüm gelb</em> steht noch im Skript. Robo wird bei jedem Antippen zuerst wieder gelb. Zieh den Block weg.";
       if (n && new Set(ampel.slice(-3)).size === 3) return true;
       if (n) return "Gut! Tipp noch ein paar Mal – kommen alle drei Farben?";
       return "Robo bleibt gelb. <em>wechsle zu Kostüm gelb</em> wählt bei jedem Antippen dasselbe Kostüm.";
@@ -360,10 +361,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const fe = allOps(tr.skripte[0], "ifelse")[0];
       const gut = fe && fe.args.b && fe.args.b.op === "eq" && fe.args.b.args.a && fe.args.b.args.a.op === "kostuemnr";
       const wechsel = vorher !== null && vorher !== tr.kostuem;
+      const erster = vorher === null;
       vorher = tr.kostuem;
       if (gut && wechsel) return true;
       if (!gut) return "Bau das Sechseck <em>Kostüm Nummer = 1</em> in das falls … sonst.";
-      return "Tipp Robo noch einmal an.";
+      return erster ? "Tipp Robo noch einmal an." : "Robo behält seine Farbe. Bei Kostüm-Nummer 1 ist er blau. Zu welcher Farbe soll er dann wechseln?";
     },
     ok: "✔ Ein Klick für beides: Robo fragt sein eigenes Attribut ab und entscheidet." });
 

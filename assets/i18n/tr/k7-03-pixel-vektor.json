@@ -175,5 +175,7 @@
 "Welcher Block steht unter Wenn diese Figur angeklickt wird? Welches Kostüm wählt er – jedes Mal?": "<em>Wenn diese Figur angeklickt wird</em> bloğunun altında hangi blok var? Her seferinde hangi kostümü seçiyor?",
 "Lösung: Zieh wechsle zu Kostüm gelb weg (zurück zu den Blöcken) und setz wechsle zum nächsten Kostüm ein.": "Çözüm: <em>wechsle zu Kostüm gelb</em> bloğunu çıkar (blokların yanına geri sürükle) ve yerine <em>wechsle zum nächsten Kostüm</em> koy.",
 "Bau das Sechseck Kostüm Nummer = 1 in das falls … sonst.": "<em>Kostüm Nummer = 1</em> altıgenini falls … sonst (eğer … değilse) bloğunun içine koy.",
-"Tipp Robo noch einmal an.": "Robo’ya bir kez daha dokun."
+"Tipp Robo noch einmal an.": "Robo’ya bir kez daha dokun.",
+"wechsle zu Kostüm gelb steht noch im Skript. Robo wird bei jedem Antippen zuerst wieder gelb. Zieh den Block weg.": "<em>wechsle zu Kostüm gelb</em> hâlâ kod dizisinde duruyor. Robo her dokunuşta önce yeniden sarı oluyor. Bu bloğu çıkar.",
+"Robo behält seine Farbe. Bei Kostüm-Nummer 1 ist er blau. Zu welcher Farbe soll er dann wechseln?": "Robo’nun rengi değişmiyor. Kostüm numarası 1 iken mavidir. O zaman hangi renge geçmeli?"
 }

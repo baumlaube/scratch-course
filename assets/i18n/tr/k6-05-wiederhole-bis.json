@@ -167,5 +167,6 @@
 "Du brauchst zwei Schleifen: erst bis zur Wand, dann bis zum Stern.": "İki döngü gerekiyor: önce duvara kadar, sonra yıldıza kadar.",
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "Henüz olmadı. 🐢 ile Robo’nun nerede döndüğünü izle.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "Robo yerinde kalıyor. Koşul hemen doğru oluyor, çünkü Robo suyun içinde duruyor. Artık suya <strong>değmeyene</strong> kadar yürümeli.",
-"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Döngü hiç durmuyor. <em>nicht</em> bloğunun içinde mavi sorusu var mı?"
+"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Döngü hiç durmuyor. <em>nicht</em> bloğunun içinde mavi sorusu var mı?",
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Robo hâlâ eski yerinde bekliyor. Önce başlangıç yerine gitmeli ve <strong>orada</strong> beklemeli."
 }

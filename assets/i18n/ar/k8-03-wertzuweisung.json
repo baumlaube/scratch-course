@@ -170,5 +170,7 @@
 "Elif will zwei Eingaben zusammenzählen. Sie tippt 1 und 2. Der Bot sagt aber nur 2. Warum?": "تريد Elif أن تجمع إدخالين. تكتب 1 و 2. لكن البوت يقول 2 فقط. لماذا؟",
 "Der Bot sagt den Preis, bevor er ihn ausgerechnet hat. Erst rechnen, dann sagen.": "يقول البوت السعر قبل أن يحسبه. الحساب أولًا، ثم القول.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "يقول البوت السعر الأخير فقط. في كل دورة تضع <em>setze Summe auf (Antwort)</em> قيمة جديدة مكان القديمة.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "يقول البوت «{}». المطلوب: Zusammen: {} (المجموع)."
+"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "يقول البوت «{}». المطلوب: Zusammen: {} (المجموع).",
+"Bei {} Personen stimmt es. Teste jetzt mit {}: Bekommt jeder {} Stücke?": "النتيجة صحيحة لهذا العدد من الأشخاص: {}. اختبر الآن مع {}: هل يحصل كل شخص على هذا العدد من القطع: {}؟",
+"Jetzt haben beide 3 – die 8 von Elif ist verloren gegangen. Merk sie dir vorher in Merker.": "الآن قيمة الاثنين 3، وضاعت القيمة 8 من <em>Elif</em>. احفظها أولًا في <em>Merker</em> (للتذكّر)."
 }

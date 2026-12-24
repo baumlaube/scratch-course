@@ -173,5 +173,7 @@
 "Robo dreht noch nicht an beiden Wänden um. Schau mit 🐢 zu.": "Robo does not turn around at both walls yet. Watch with 🐢.",
 "{}Skript B": "<figure>{}<figcaption>Script B</figcaption></figure></div>",
 "Robo fragt jetzt nach dem Rand. Den berührt er hier nie. Wähl, was Robo unterwegs trifft.": "Now Robo asks about the edge. He never touches it here. Choose what Robo meets on his way.",
-"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "Now Robo asks about the mouse pointer. Choose what Robo meets on his way."
+"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "Now Robo asks about the mouse pointer. Choose what Robo meets on his way.",
+"Robo läuft jetzt durch die Wand. Wo muss der drehe-Block stehen, damit er genau an der Wand läuft?": "Now Robo walks through the wall. Where must the <em>drehe dich</em> block be so that it runs exactly at the wall?",
+"Am Stern! Für ▶ und für ◀ braucht Robo aber je ein eigenes falls. Beide gehören direkt in die Schleife, nicht ineinander.": "At the star! But Robo needs one <em>falls</em> for ▶ and another one for ◀. Both belong directly inside the loop, not inside each other."
 }

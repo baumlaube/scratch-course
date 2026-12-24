@@ -130,5 +130,7 @@
 "Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "One triangle: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (repeat 3 – move 60, turn 120 degrees).",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "After each triangle Robo turns 90 degrees. Then he draws the next one.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Solution: <em>wiederhole 4 mal</em> → inside it <em>wiederhole 3 mal</em> (with <em>gehe 60</em> and <em>drehe dich ↻ um 120 Grad</em>) and below that <em>drehe dich ↻ um 90 Grad</em>.",
-"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "The stairs are right! But you have {} blocks. You can do it with 7: What repeats?"
+"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "The stairs are right! But you have {} blocks. You can do it with 7: What repeats?",
+"Robo soll alle drei Sterne besuchen und dabei genau die graue Treppe malen. Schaffst du es mit höchstens 7 Blöcken? Der Startblock zählt mit.": "Robo should visit all three stars and draw <strong>exactly the gray stairs</strong> on the way. Can you do it with <strong>7 blocks or fewer</strong>? The start block counts too.",
+"Die Richtungen stimmen. Nach rechts geht Robo aber zu kurz und nach oben zu weit. Welche Zahl kommt zuerst: 120 oder 160?": "The directions are correct. But Robo does not go far enough to the right, and he goes too far up. Which number comes first: 120 or 160?"
 }

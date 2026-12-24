@@ -202,5 +202,7 @@
 "Prüf dein falls: Berührt der Bot Schwarz, soll er zum Start springen.": "Перевір свій блок <em>falls</em>: якщо бот торкається чорного, він має перестрибнути на старт.",
 "Das Skript fragt nur wird Farbe Schwarz berührt?. Blau ist für den Bot keine Wand.": "Скрипт запитує лише <em>wird Farbe Schwarz berührt?</em>. Синє для бота – не стіна.",
 "Bei Lava soll der Bot ein Leben verlieren: ändere Leben um -1.": "Через лаву бот має втрачати одне життя: <em>ändere Leben um -1</em>.",
-"Nach der Lava soll der Bot zurück zum Start: gehe zu x: -220 y: 0.": "Після лави бот має повернутися на старт: <em>gehe zu x: -220 y: 0</em>."
+"Nach der Lava soll der Bot zurück zum Start: gehe zu x: -220 y: 0.": "Після лави бот має повернутися на старт: <em>gehe zu x: -220 y: 0</em>.",
+"Der Bot kommt noch nicht zum Ziel. Lass einen Gang frei.": "Бот ще не може дійти до цілі. Залиш вільний прохід.",
+"Erst ein Leben abziehen, dann prüfen, ob noch eins da ist.": "Спочатку забери одне життя, потім перевір, чи ще залишилося хоч одне."
 }

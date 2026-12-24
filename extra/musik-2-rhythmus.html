@@ -249,7 +249,7 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["drum", "6", 0.5], ["repeat", 4], ["drum", "1", 0.5], ["drum", "2", 0.5], ["drum", "6", 0.5]],
     check(tr) {
       const n = tr.noten.length;
-      if (n === 4) return "Das Muster stimmt schon fast – aber es kommt nur einmal. Was gehört in die Schleife?";
+      if (n === 4 && !hat(tr, "repeat")) return "Das Muster stimmt schon fast – aber es kommt nur einmal. Was gehört in die Schleife?";
       if (n === 16 && tr.noten.slice(0, 4).map((x) => x.drum).join() !== "2,6,1,6") return "Alle Schläge sind da, aber in falscher Reihenfolge: Bass – Hi-Hat – Snare – Hi-Hat.";
       if (n > 0 && n < 16 && hat(tr, "repeat")) return "Es fehlen Schläge. Stehen alle vier Schlaginstrumente in der Schleife?";
       return null;

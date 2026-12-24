@@ -150,5 +150,11 @@
 "Ohne Startblock startet ein Skript nie – egal, was darin steht.": "Без начального блока скрипт никогда не запускается – что бы в нём ни стояло.",
 "Lösung: Zieh Wenn ⚑ angeklickt wird ganz oben an das zweite Skript, über warte 4 Sekunden.": "Решение: перетащи блок <em>Wenn ⚑ angeklickt wird</em> в самый верх второго скрипта, над <em>warte 4 Sekunden</em>.",
 "Die dritte Stimme setzt nach {} Sekunden ein. Sie soll 4 Sekunden nach der zweiten beginnen.": "Третий голос вступает через столько секунд: {}. Он должен начать через 4 секунды после второго.",
-"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "Пока голосов: {}, нот и ударов: {}. Цель: 3 скрипта одновременно, 20 нот и ударов, с циклом."
+"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "Пока голосов: {}, нот и ударов: {}. Цель: 3 скрипта одновременно, 20 нот и ударов, с циклом.",
+"Gründe deine eigene Band: mindestens drei Skripte, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Spiel zusammen mindestens 20 Töne und Schläge und nimm mindestens eine Schleife.": "Создай собственную группу: не меньше <strong>трёх скриптов</strong>, которые играют одновременно, – например, мелодия, бас (низкие ноты) и ударные. Вместе должно быть не меньше 20 нот и ударов и хотя бы один цикл.",
+"12 Sekunden würde erst eine vierte Stimme warten.": "12 секунд ждал бы только четвёртый голос.",
+"Das Skript mit Ton 64 und 67 hat keinen Startblock. Weder ⚑ noch die Leertaste startet es.": "У скрипта с нотами 64 и 67 нет начального блока. Его не запускает ни ⚑, ни пробел.",
+"Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte. In Scratch braucht dafür jede Stimme eine eigene Figur.": "Каждый голос в начале устанавливает свой инструмент, например пианино и флейту. В Scratch для этого каждому голосу нужен свой спрайт.",
+"✔ Drei Stimmen im Kanon. Schau auf die Notenrolle: Es singen immer höchstens zwei zugleich. Wenn die dritte beginnt, ist die erste gerade fertig.": "✔ Три голоса в каноне. Посмотри на запись нот: одновременно звучат не больше двух голосов. Когда третий начинает, первый как раз закончил.",
+"Ohne Startblock startet ein Skript nicht, wenn man auf ⚑ klickt – egal, was darin steht.": "Без начального блока скрипт не запускается при нажатии на ⚑ – неважно, что в нём есть."
 }

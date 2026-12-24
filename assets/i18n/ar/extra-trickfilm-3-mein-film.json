@@ -167,5 +167,6 @@
 "In die Schleife gehört ändere Größe um 5.": "مكان اللبنة <em>ändere Größe um 5</em> في الحلقة.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "دون اللبنة <em>warte</em> يكبر روبو بسرعة كبيرة، فلا نكاد نرى ذلك.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "يكبر روبو – وعند التشغيل التالي يكبر أكثر. الحالة الابتدائية ناقصة: ضع اللبنة <em>setze Größe auf 50 %</em> في البداية.",
-"setze Größe auf 50 % gehört vor die Schleife.": "مكان اللبنة <em>setze Größe auf 50 %</em> <strong>قبل</strong> الحلقة."
+"setze Größe auf 50 % gehört vor die Schleife.": "مكان اللبنة <em>setze Größe auf 50 %</em> <strong>قبل</strong> الحلقة.",
+"zeige dich kommt zu spät: Robo gleitet noch unsichtbar. Es gehört an den Anfang.": "تأتي <em>zeige dich</em> متأخرة: ينزلق روبو وهو ما زال مخفيًا. مكانها في البداية."
 }

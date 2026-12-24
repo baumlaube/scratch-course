@@ -134,5 +134,9 @@
 "Der Block steht unter der großen Schleife. Er muss hinein.": "اللبنة موجودة تحت الحلقة الكبيرة. يجب أن تكون داخلها.",
 "Lösung: Zieh ändere Stift Farbe um 8 in die äußere Schleife, unter drehe dich um 30 Grad.": "الحل: اسحب اللبنة <em>ändere Stift Farbe um 8</em> إلى الحلقة الخارجية، تحت اللبنة <em>drehe dich um 30 Grad</em>.",
 "Die Dicke ändert sich – aber nicht bei jedem Quadrat. Steht der Block in der äußeren Schleife?": "السُمك يتغير – لكن ليس مع كل مربع. هل اللبنة موجودة في الحلقة الخارجية؟",
-"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "حتى الآن: عدد الخطوط {}، عدد الألوان {}. للعمل الفني تحتاج إلى 60 خطًا و 6 ألوان."
+"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "حتى الآن: عدد الخطوط {}، عدد الألوان {}. للعمل الفني تحتاج إلى 60 خطًا و 6 ألوان.",
+"{} × {}° = {}°. Das ist mehr als einmal herum. Gesucht ist genau einmal: Anzahl × Winkel = 360.": "{} × {}° = {}°. هذا أكثر من لفّة كاملة. المطلوب لفّة واحدة بالضبط: العدد × الزاوية = 360.",
+"Jetzt wechselt die Farbe bei jeder Seite. Sie soll erst nach jedem ganzen Quadrat wechseln: Zieh den Block aus der kleinen in die große Schleife.": "الآن يتغير اللون عند كل ضلع. يجب أن يتغير بعد كل مربع كامل فقط: اسحب اللبنة من الحلقة الصغيرة إلى الحلقة الكبيرة.",
+"Die Rosette ist noch einfarbig. Der Block läuft nur einmal, weil er nicht in der Schleife steht.": "ما زالت الوردة بلون واحد. تعمل اللبنة مرة واحدة فقط، لأنها ليست داخل الحلقة.",
+"Jetzt wird jede Seite dicker. Die Dicke soll erst nach jedem ganzen Quadrat um 1 wachsen.": "الآن يزداد سُمك كل ضلع. يجب أن يزداد السُمك 1 بعد كل مربع كامل فقط."
 }

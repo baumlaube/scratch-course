@@ -148,5 +148,7 @@
 "Robo hat jetzt {} Leben. Bei 0 soll Schluss sein – klick auf ⚑ für ein neues Spiel.": "Жизни Робо: {}. Когда будет 0, игра должна закончиться – нажми ⚑, чтобы начать новую игру.",
 "Robo ist schon versteckt, wenn er „Game over“ sagt. Dann sieht man die Sprechblase nicht. Tausch die Reihenfolge.": "Робо уже спрятался, когда говорит «Game over». Тогда облачко с текстом не видно. Поменяй порядок.",
 "Leben ist 0 – aber Robo sagt nicht „Game over“ oder versteckt sich nicht.": "Leben (жизни) = 0 – но Робо не говорит «Game over» или не прячется.",
-"Unter Stopp! fehlt noch: falls Klicks > Rekord, dann setze Rekord auf (Klicks).": "Под <em>Stopp!</em> (стоп!) ещё не хватает: <em>falls Klicks > Rekord, dann setze Rekord auf (Klicks)</em>."
+"Unter Stopp! fehlt noch: falls Klicks > Rekord, dann setze Rekord auf (Klicks).": "Под <em>Stopp!</em> (стоп!) ещё не хватает: <em>falls Klicks > Rekord, dann setze Rekord auf (Klicks)</em>.",
+"Robo geht in 20er-Schritten, bis er den Rand berührt. Dabei zählt er mit. Am Ende sagt er, wie viele 20er-Schritte es waren. Zieh den runden Block Schritte in das Feld von sage.": "Робо идёт шагами по 20, пока не коснётся края. При этом он считает. В конце он говорит, сколько было таких шагов по 20. Перетащи круглый блок <em>Schritte</em> (шаги) в поле блока <em>sage</em>.",
+"✔ 21-mal ein 20er-Schritt! Robo hat mitgezählt – du musstest nicht rechnen.": "✔ 21 раз по 20! Робо посчитал сам – тебе не пришлось вычислять."
 }

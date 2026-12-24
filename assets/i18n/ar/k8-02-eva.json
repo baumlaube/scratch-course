@@ -205,5 +205,10 @@
 "Der Bot hängt die Zahl an sich selbst an – verbinde rechnet nicht.": "البوت يكتب العدد مرتين متتاليتين، لأن اللبنة <em>verbinde</em> تربط ولا تحسب.",
 "Der Bot sagt {}. Das Doppelte von {} ist {}.": "يقول البوت {}. ضعف العدد {} هو {}.",
 "Der Bot soll zwei Fragen stellen.": "يجب أن يطرح البوت سؤالين.",
-"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "يجب أن يقول البوت «{} mag {}» (… يحب …). تلميح: <em>verbinde</em> داخل <em>verbinde</em>."
+"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "يجب أن يقول البوت «{} mag {}» (… يحب …). تلميح: <em>verbinde</em> داخل <em>verbinde</em>.",
+"Hier wird nur gerechnet und gespeichert. Zu sehen ist noch nichts.": "هنا حساب وحفظ فقط. لا يظهر أي شيء بعد.",
+"Bei {} stimmt es. Teste jetzt mit {}: Kommt {} heraus?": "النتيجة صحيحة مع {}. اختبر الآن مع {}: هل تحصل على {}؟",
+"Tipp bei beiden Fragen etwas ein.": "اكتب شيئًا عند السؤالين.",
+"Beide Eingaben sind da. Es fehlt noch ein Wort dazwischen, zum Beispiel „ mag “.": "الإدخالان موجودان. ما زالت تنقص كلمة بينهما، مثلًا « mag » (يحب).",
+"In einem Satz sollen beide Eingaben vorkommen: „{}“ und „{}“. Tipp: verbinde in verbinde.": "يجب أن يظهر الإدخالان معًا في جملة واحدة: «{}» و «{}». تلميح: <em>verbinde</em> داخل <em>verbinde</em>."
 }

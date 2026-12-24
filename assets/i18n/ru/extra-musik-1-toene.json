@@ -163,5 +163,6 @@
 "Lösung: Ändere beim vierten Ton 66 in 65.": "Решение: измени в четвёртой ноте <em>66</em> на <em>65</em>.",
 "Bisher {} von 27 Tönen. Weiter so!": "Пока нот: {} из 27. Так держать!",
 "Schöne Melodie! Such dir noch ein anderes Instrument als das Klavier aus.": "Красивая мелодия! Выбери теперь другой инструмент, не пианино.",
-"Bisher {} Töne mit {} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.": "Пока нот: {}, разных высот: {}. Цель: 8 нот, 4 высоты."
+"Bisher {} Töne mit {} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.": "Пока нот: {}, разных высот: {}. Цель: 8 нот, 4 высоты.",
+"Erfinde eine Melodie mit mindestens 8 Tönen und 4 verschiedenen Tonhöhen. Such dir ein anderes Instrument als das Klavier aus. Die Zahlen in den Blöcken kannst du ändern. Tipp: Melodien klingen oft gut, wenn sie auf dem Ton enden, mit dem sie angefangen haben.": "Придумай мелодию, в которой не меньше 8 нот и 4 разных высот. Выбери другой инструмент, не пианино. Числа в блоках можно менять. Подсказка: мелодии часто звучат хорошо, если заканчиваются той же нотой, с которой начались."
 }

@@ -166,5 +166,6 @@
 "Bisher {} Töne mit {} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.": "Şu ana kadar nota: {}, farklı yükseklik: {}. Hedef: 8 nota, 4 farklı yükseklik.",
 "Ton": "Nota",
 "Tempo": "Tempo",
-"Weiter zu Teil 2 →": "<a class=\"btn\" href=\"musik-2-rhythmus.html\">2. bölüme geç →</a>"
+"Weiter zu Teil 2 →": "<a class=\"btn\" href=\"musik-2-rhythmus.html\">2. bölüme geç →</a>",
+"Erfinde eine Melodie mit mindestens 8 Tönen und 4 verschiedenen Tonhöhen. Such dir ein anderes Instrument als das Klavier aus. Die Zahlen in den Blöcken kannst du ändern. Tipp: Melodien klingen oft gut, wenn sie auf dem Ton enden, mit dem sie angefangen haben.": "En az 8 notalı bir melodi bul. İçinde en az 4 farklı nota yüksekliği olsun. Piyanodan başka bir çalgı seç. Bloklardaki sayıları değiştirebilirsin. İpucu: Melodiler başladıkları notayla biterse çoğu zaman kulağa hoş gelir."
 }

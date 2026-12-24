@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const sk = tr.skripte[0], ops = sk.map((n) => n.op);
       const z = ops.indexOf("show");
       if (z < 0) return "Beim zweiten Start ist Robo unsichtbar. Er hat sich am Ende versteckt – und niemand zeigt ihn wieder.";
-      if (z > ops.indexOf("say")) return "<em>zeige dich</em> kommt zu spät – Robo gleitet und redet unsichtbar. Es gehört an den Anfang.";
+      if (z > ops.indexOf("glide")) return "<em>zeige dich</em> kommt zu spät: Robo gleitet noch unsichtbar. Es gehört an den Anfang.";
       return true;
     }, ok: "✔ Fall gelöst: <em>zeige dich</em> am Anfang macht das <em>verstecke dich</em> vom Ende rückgängig." });
   hints($("hints3"), [

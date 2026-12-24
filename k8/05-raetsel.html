@@ -248,7 +248,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const bis = (n) => Array.from({ length: n }, (_, i) => String(i + 1));
   const AUF = bis(10), AB = bis(10).reverse();
   const V = () => ({ Zahl: 0, Versuche: 0 });
-  const sim = (sk, antworten, seed) => B.simulateAll(sk, S0, { antworten, variablen: V(), seed: seed || 5 });
+  const sim = (sk, antworten, seed) => B.simulateAll(sk, S0, { antworten, variablen: { ...V(), Versuche: 7 }, seed: seed || 5 }   /* 7 = Rest vom letzten Spiel */);
   const ZUFALL = ["!setvar", "Zahl", ["!random", 1, 10]];
   const ALLE = (list, fn) => { const out = []; const w = (l) => l.forEach((n) => { if (fn(n)) out.push(n); ["body", "body2"].forEach((k) => n[k] && w(n[k])); }); w(list); return out; };
 
@@ -307,6 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (a.vars.Versuche === z && sim(tr.skripte, AB, 3).vars.Versuche === 11 - z) return true;
     const top = tr.script, schleife = top.find((n) => n.op === "until");
     const setz = ALLE(top, (n) => n.op === "setvar" && n.args.v === "Versuche")[0], aend = ALLE(top, (n) => n.op === "changevar")[0];
+    if (!setz) return "Vor dem Spiel muss der Zähler auf 0. Es fehlt <em>setze Versuche auf 0</em>.";
     if (setz && schleife && schleife.body.includes(setz)) return "<em>setze Versuche auf 0</em> steht in der Schleife – so fängt der Zähler jede Runde wieder bei 0 an. Er gehört <strong>vor</strong> die Schleife.";
     if (setz && top.indexOf(setz) > top.indexOf(schleife)) return "<em>setze Versuche auf 0</em> steht hinter der Schleife. Er gehört <strong>vor</strong> die Schleife – vor dem Spiel.";
     if (!aend || (schleife && !schleife.body.includes(aend))) return "Jeder Rateversuch soll zählen: <em>ändere Versuche um 1</em> gehört <strong>in</strong> die Schleife.";
@@ -383,7 +384,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Freiwillig */
   pick($("predS"), { right: 1, fb: $("fbS"),
-    miss: ["So viele brauchst du, wenn du nur der Reihe nach rätst. Mit der Mitte geht es viel schneller.", null, "Das wäre der schlimmste Fall ohne Tipps."],
+    miss: ["So viele brauchst du ungefähr im Durchschnitt, wenn du der Reihe nach rätst. Mit der Mitte geht es viel schneller.", null, "Das wäre der schlimmste Fall ohne Tipps."],
     why: "Jeder Versuch halbiert die Zahlen, die noch übrig sind: 100 → 50 → 25 → 12 → 6 → 3 → 1. Nach höchstens <strong>7</strong> Versuchen hast du sie." });
   B.create($("blimit"), { mode: "frei", edit: "gaps", variablen: V(), anzeige: ["Versuche"], antwortKnoepfe: AUF, start: S0,
     script: ["!flag", ZUFALL, ["!setvar", "Versuche", 0],

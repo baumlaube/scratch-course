@@ -158,5 +158,9 @@
 "Schau mit 👣 zu: An welcher Ecke biegt Robo anders ab als vorher?": "Посмотри по шагам с 👣: на каком углу Робо сворачивает не так, как раньше?",
 "Schau dir die Pfeile in den drehe-Blöcken an: ↻ und ↺. Einer passt nicht zu den anderen.": "Посмотри на стрелки в блоках drehe dich (повернуть): ↻ и ↺. Одна не подходит к остальным.",
 "Lösung: Zieh drehe dich ↺ um 90 Grad zu den Blöcken und setz an seine Stelle drehe dich ↻ um 90 Grad.": "Решение: перетащи <em>drehe dich ↺ um 90 Grad</em> к блокам и поставь на его место <em>drehe dich ↻ um 90 Grad</em>.",
-"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "Пока видно не очень много. Для буквы нужно не меньше 2 линий."
+"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "Пока видно не очень много. Для буквы нужно не меньше 2 линий.",
+"Schau dir das Quadrat-Skript noch einmal an. Mit der letzten Drehung hat es 10 Blöcke:": "Посмотри ещё раз на скрипт квадрата. С последним поворотом в нём <strong>10 блоков</strong>:",
+"pendown,move,pendown,move,penup,move": "pendown,move,pendown,move,penup,move",
+"Die Lücke fehlt noch. Nach dem ersten Strich muss der Stift aus sein.": "Промежутка ещё нет. После первой линии перо должно быть <strong>поднято</strong>.",
+"Noch kein Buchstabe. Jeder dieser Buchstaben hat eine Linie nach unten und eine Linie quer dazu.": "Это ещё не буква. В каждой из этих букв есть линия вниз и линия поперёк."
 }

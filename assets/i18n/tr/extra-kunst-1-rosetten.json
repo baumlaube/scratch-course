@@ -137,5 +137,9 @@
 "Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "Şu ana kadar çizgi sayısı: {}, renk sayısı: {}. Bir sanat eseri için: 60 çizgi, 6 renk.",
 "Weiter zu Teil 2 →": "<a class=\"btn\" href=\"kunst-2-spiralen.html\">2. bölüme geç →</a>",
 "vor die Schleife": "döngüden önceye",
-"hinter die Schleife": "döngüden sonraya"
+"hinter die Schleife": "döngüden sonraya",
+"{} × {}° = {}°. Das ist mehr als einmal herum. Gesucht ist genau einmal: Anzahl × Winkel = 360.": "{} × {}° = {}°. Bu, bir tam dönüşten fazla. Tam bir dönüş gerekiyor: kare sayısı × açı = 360.",
+"Jetzt wechselt die Farbe bei jeder Seite. Sie soll erst nach jedem ganzen Quadrat wechseln: Zieh den Block aus der kleinen in die große Schleife.": "Şimdi renk her kenarda değişiyor. Oysa ancak her tam kareden sonra değişmeli: Bloğu küçük döngüden büyük döngüye sürükle.",
+"Die Rosette ist noch einfarbig. Der Block läuft nur einmal, weil er nicht in der Schleife steht.": "Rozet hâlâ tek renkli. Blok döngünün içinde olmadığı için yalnızca bir kez çalışıyor.",
+"Jetzt wird jede Seite dicker. Die Dicke soll erst nach jedem ganzen Quadrat um 1 wachsen.": "Şimdi her kenar kalınlaşıyor. Kalınlık ancak her tam kareden sonra 1 artmalı."
 }

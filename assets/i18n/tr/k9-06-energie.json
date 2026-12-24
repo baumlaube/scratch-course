@@ -183,5 +183,11 @@
 "Die Drohne ist unsichtbar geblieben. Nach verstecke dich muss wieder zeige dich kommen.": "Dron görünmez kaldı. <em>verstecke dich</em> bloğundan sonra yine <em>zeige dich</em> gelmeli.",
 "Das Blinken steht außerhalb des falls – dann blinkt die Drohne immer, auch ohne Treffer.": "Yanıp sönme <em>falls</em> bloğunun dışında duruyor – o zaman dron çarpma olmasa da sürekli yanıp söner.",
 "In die Schleife gehören verstecke dich und zeige dich.": "Döngünün içine <em>verstecke dich</em> ve <em>zeige dich</em> blokları konmalı.",
-"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "Tek bir <em>warte</em> ile yanıp sönme neredeyse görünmez. Hem gizlendikten <strong>hem de</strong> göründükten sonra kısa bir süre bekle."
+"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "Tek bir <em>warte</em> ile yanıp sönme neredeyse görünmez. Hem gizlendikten <strong>hem de</strong> göründükten sonra kısa bir süre bekle.",
+"In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken. Nimm dafür wiederhole 3 mal: verstecken, kurz warten, zeigen, kurz warten. Bau es in prüfe Wände ein und flieg gegen eine Wand.": "Oyunlarda karakter bir darbe alınca kısaca yanıp söner – böylece hemen fark edersin. Dron başlangıca döndükten sonra üç kez yanıp sönsün. Bunun için <em>wiederhole 3 mal</em> kullan: gizlen, kısa bekle, görün, kısa bekle. Bunu <em>prüfe Wände</em> (duvarları kontrol et) içine yerleştir ve bir duvara uç.",
+"Die Wände sind blau gemalt, prüfe Wände fragt aber nach Lila. Was passiert?": "Duvarlar maviye boyanmış, ama <em>prüfe Wände</em> (duvarları kontrol et) moru soruyor. Ne olur?",
+"Kein Block im Programm reagiert auf Blau.": "Programda maviye tepki veren bir blok yok.",
+"Die Bedingung fragt nach Lila. Blau zählt nicht – sie ist nie wahr.": "Koşul moru soruyor. Mavi sayılmaz – koşul hiçbir zaman doğru olmaz.",
+"Pack das Blinken in wiederhole 3 mal.": "Yanıp sönmeyi <em>wiederhole 3 mal</em> içine koy.",
+"Die Reihenfolge in der Schleife: verstecken, warten, zeigen, warten.": "Döngünün içindeki sıra: gizlen, bekle, görün, bekle."
 }

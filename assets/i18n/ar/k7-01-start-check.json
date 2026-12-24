@@ -88,5 +88,7 @@
 "Schau mit 👣 zu, wenn Robo in der Pfütze steht. Neben dem falls steht dann wahr.": "شاهد بالزر 👣 عندما يقف روبو في بركة الماء. بجانب لبنة <em>falls</em> يظهر عندها <span class=\"sb-val wahr\">wahr</span> (صحيح).",
 "Robo sagt sofort „See!“. Die Bedingung ist schon am Anfang wahr: Er steht ja auf Rot!": "يقول روبو «See!» (بحيرة!) فورًا. الشرط صحيح منذ البداية: إنه يقف على الأحمر!",
 "Robo hat nur ganz am Anfang nach den Tasten gefragt. Die Fragen gehören in die Schleife.": "سأل روبو عن المفاتيح في <strong>البداية فقط</strong>. مكان الأسئلة هو <strong>داخل</strong> الحلقة.",
-"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "متى تُنفَّذ لبنتا <em>falls</em>؟ وماذا يحدث بعد ذلك في الحلقة؟"
+"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "متى تُنفَّذ لبنتا <em>falls</em>؟ وماذا يحدث بعد ذلك في الحلقة؟",
+"Robo ist am Stern, aber mit einer anderen Taste. Es soll mit ▲ gehen.": "روبو عند النجمة، لكن بمفتاح آخر. يجب أن يعمل بالمفتاح ▲.",
+"Robo ist am Stern. Aber ▶ soll ihn nach rechts bringen und ▲ nach oben.": "روبو عند النجمة. لكن يجب أن يحرّكه ▶ إلى اليمين و ▲ إلى الأعلى."
 }

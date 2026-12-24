@@ -108,5 +108,6 @@
 "Warten ändert nicht, wo die Katze anfängt.": "Beklemek, kedinin nereden başladığını değiştirmez.",
 "Mit gehe zu x: 0 y: 0 ganz oben fängt die Katze immer am selben Platz an.": "En üstte <em>gehe zu x: 0 y: 0</em> olunca kedi hep aynı yerden başlar.",
 "✔ Dein Projekt läuft – mit Startblock, Blöcken der Reihe nach und Schleife!": "✔ Projen çalışıyor: başlangıç bloğuyla, sırayla çalışan bloklarla ve döngüyle!",
-"Läuft! Jetzt fehlt noch eine Schleife.": "Çalışıyor! Şimdi yalnızca bir döngü eksik."
+"Läuft! Jetzt fehlt noch eine Schleife.": "Çalışıyor! Şimdi yalnızca bir döngü eksik.",
+"Unter Wenn ⚑ angeklickt wird: lösche alles, schalte Stift aus, gehe zu x: 0 y: 0, setze Richtung auf 90 Grad.": "<em>Wenn ⚑ angeklickt wird</em> altına: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90 Grad</em>."
 }

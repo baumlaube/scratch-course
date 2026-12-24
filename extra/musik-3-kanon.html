@@ -161,7 +161,7 @@
 
     <section id="ueb-3" data-tab="★ Deine Band" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Deine Band</h3>
-    <p>Gründe deine eigene Band: mindestens <strong>drei Skripte</strong>, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Nutze Schleifen.</p>
+    <p>Gründe deine eigene Band: mindestens <strong>drei Skripte</strong>, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Spiel zusammen mindestens 20 Töne und Schläge und nimm mindestens eine Schleife.</p>
     <div id="bfrei"></div>
     <p class="note">💾 <strong>Als Musik speichern</strong> macht eine Tondatei (WAV), die auf jedem Handy, Tablet und Computer läuft – zum Vorspielen. 🎹 <strong>Als Noten speichern</strong> macht eine MIDI-Datei zum Weiterbearbeiten, zum Beispiel in GarageBand oder MuseScore. Normale Musik-Player spielen MIDI oft nicht ab – zum Anhören nimm die WAV-Datei. Speichere, bevor du die Seite schließt: Die Seite merkt sich dein Skript nicht.</p>
     </section>
@@ -177,7 +177,7 @@
     <ul>
       <li>In einem Skript läuft alles nacheinander (Sequenz).</li>
       <li>Mehrere Skripte mit <em>Wenn ⚑ angeklickt wird</em> starten gleichzeitig (parallel).</li>
-      <li>Ein Skript ohne Startblock läuft nie.</li>
+      <li>Ein Skript ohne Startblock startet nicht, wenn man auf ⚑ klickt.</li>
       <li>Kanon: gleiche Melodie in mehreren Skripten, jedes mit einer anderen Wartezeit am Anfang.</li>
     </ul>
   </section>
@@ -269,7 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }, ok: "✔ Fall gelöst: Ohne Startblock weiß das Skript nicht, wann es losgehen soll. Jetzt singen beide." });
   hints($("hints4"), [
     "Das erste Skript beginnt mit einem gelben Block. Das zweite nicht.",
-    "Ohne Startblock startet ein Skript nie – egal, was darin steht.",
+    "Ohne Startblock startet ein Skript nicht, wenn man auf ⚑ klickt – egal, was darin steht.",
     "Lösung: Zieh <em>Wenn ⚑ angeklickt wird</em> ganz oben an das zweite Skript, über <em>warte 4 Sekunden</em>.",
   ]);
 
@@ -289,12 +289,12 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Beide laufen gleichzeitig: Nach 4 Sekunden sind beide fertig." },
     { q: "Ein Kanon mit drei Stimmen, alle starten mit ⚑. Die zweite wartet am Anfang 4 Sekunden. Die dritte setzt 4 Sekunden nach der zweiten ein. Wie lange wartet sie ab ⚑?",
       options: ["8 Sekunden", "4 Sekunden", "12 Sekunden"], right: 0,
-      miss: [null, "Dann singen zweite und dritte Stimme genau gleich.", "Das wäre der Abstand zur vierten Stimme."],
+      miss: [null, "Dann singen zweite und dritte Stimme genau gleich.", "12 Sekunden würde erst eine vierte Stimme warten."],
       why: "Jede Stimme setzt 4 Sekunden nach der vorigen ein: 0, 4, 8." },
     { q: "Du klickst auf ⚑ und drückst danach die Leertaste. Welches dieser drei Skripte läuft trotzdem nicht?", html: `<div class="skript-paar">${sm([["flag"], ["note", 60, 1]])}${sm([["note", 64, 1], ["note", 67, 1]])}${sm([["key", "leertaste"], ["drum", "1", 1]])}</div>`,
       options: ["das mit Ton 64 und Ton 67", "das mit Ton 60", "das mit dem Schlaginstrument"], right: 0,
       miss: [null, "Das Skript mit Ton 60 startet mit der Flagge.", "Das Schlaginstrument startet, wenn du die Leertaste drückst."],
-      why: "Das Skript mit Ton 64 und 67 hat keinen Startblock – es startet nie." },
+      why: "Das Skript mit Ton 64 und 67 hat keinen Startblock. Weder ⚑ noch die Leertaste startet es." },
     { q: "Wie spielen zwei Stimmen <strong>gleichzeitig</strong>?", options: ["zwei Skripte, beide mit Wenn ⚑ angeklickt wird", "alle Töne in ein Skript", "ein Skript mit doppeltem Tempo", "zwei Töne in einem Block"], right: 0,
       miss: [null, "In einem Skript kommt ein Ton nach dem anderen.", "Schneller ist nicht gleichzeitig.", "Ein Ton-Block spielt nur einen Ton."],
       why: "Jedes Skript mit Flagge startet zur selben Zeit." },
@@ -307,7 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "<em>wiederhole fortlaufend</em> hört nicht von selbst auf – bis jemand auf Stopp klickt." },
     { q: "Zwei Stimmen sollen nach verschiedenen Instrumenten klingen. Welcher Block?", options: ["setze Instrument auf …", "setze Tempo auf …", "spiele Schlaginstrument …", "pausiere … Schläge"], right: 0,
       miss: [null, "Das ändert die Geschwindigkeit.", "Das spielt Trommel, nicht die Melodie.", "Das ist Stille."],
-      why: "Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte." },
+      why: "Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte. In Scratch braucht dafür jede Stimme eine eigene Figur." },
     { q: "Zweite Stimme: <em>warte 4 Sekunden</em> fehlt. Wie klingt der Kanon?", options: ["beide spielen genau gleichzeitig dieselbe Melodie", "die zweite Stimme spielt gar nicht", "die zweite Stimme spielt später", "es klingt wie vorher"], right: 0,
       miss: [null, "Sie startet ja mit der Flagge.", "Ohne warte gibt es keinen Abstand.", "Der Abstand macht den Kanon aus."],
       why: "Ohne Wartezeit startet die zweite Stimme sofort – das ist kein Kanon mehr, sondern einstimmig." },
@@ -323,7 +323,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const e = einsatz(tr, 2);
       if (e !== 8) return `Die dritte Stimme setzt nach ${e} Sekunden ein. Sie soll 4 Sekunden nach der zweiten beginnen.`;
       return null;
-    }, ok: "✔ Drei Stimmen im Kanon. Hörst du, wie alle drei Zeilen zusammenklingen?" });
+    }, ok: "✔ Drei Stimmen im Kanon. Schau auf die Notenrolle: Es singen immer höchstens zwei zugleich. Wenn die dritte beginnt, ist die erste gerade fertig." });
 
   /* ★ Deine Band */
   B.create($("bfrei"), { ...MU, tonumfang: [45, 76], trommel: true, mehrereFlaggen: true, dauer: 8, dauerMax: 60, studio: "Meine Band",

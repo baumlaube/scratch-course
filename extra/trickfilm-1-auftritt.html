@@ -252,7 +252,9 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["wait", 2], ["wait", 1]],
     check(tr) {
       const r = reihe(tr);
-      if (r === "RPRP" && !tr.ueberlappt) return true;
+      const sk = tr.skripte[0], g = sk.findIndex((n) => n.op === "glide"), h = sk.findIndex((n) => n.op === "say");
+      const zuhoeren = sk.slice(h + 1, g).filter((n) => n.op === "wait").reduce((s, n) => s + Number(n.args.s), 0);
+      if (r === "RPRP" && !tr.ueberlappt) return zuhoeren >= 2 ? true : "Niemand redet mehr dazwischen. Aber Robo geht los, während Pixi noch spricht. Wohin gehört das <em>warte</em>, und wie lang muss es sein?";
       if (tr.ueberlappt) return "Immer noch reden zwei gleichzeitig. Robo muss Pixi zuhören, bevor er losgeht: Pixi redet von Sekunde 2 bis 4.";
       return "Die Reihenfolge stimmt noch nicht: Robo, Pixi, Robo, Pixi.";
     }, ok: "✔ Fall gelöst: Robo hört Pixi zu, bevor er losgeht. Gleiten kostet auch Zeit – die muss man mitrechnen." }));

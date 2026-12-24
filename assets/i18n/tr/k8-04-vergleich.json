@@ -164,5 +164,6 @@
 "50 > 50 ist falsch – der Bot geht in den sonst-Weg.": "50 &gt; 50 yanlıştır. Bot sonst (değilse) yoluna girer.",
 "Der Bot sagt 7.": "Bot 7 der.",
 "Bei 30 ist Antwort < 50 wahr. Was sagt der Bot dann? Was sollte er sagen?": "30 için <em>Antwort &lt; 50</em> doğrudur. Bot o zaman ne diyor? Ne <strong>demeliydi</strong>?",
-"Der Bot soll zwei Personen fragen.": "Bot iki kişiye sormalı."
+"Der Bot soll zwei Personen fragen.": "Bot iki kişiye sormalı.",
+"Was ist falsch? Repariere das Skript: Zieh die Blöcke an den richtigen Platz. Teste dann alle drei Zahlen noch einmal.": "Yanlış olan ne? Kod dizisini onar: Blokları doğru yere sürükle. Sonra üç sayının hepsini bir daha test et."
 }

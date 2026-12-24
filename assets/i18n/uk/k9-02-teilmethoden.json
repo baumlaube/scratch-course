@@ -170,5 +170,8 @@
 "Lösung: Zieh drehe dich ↺ um 90 Grad aus der Schleife zu den Blöcken und setz drehe dich ↻ um 90 Grad an seine Stelle.": "Розв’язок: перетягни <em>drehe dich ↺ um 90 Grad</em> із циклу назад до блоків, а на його місце постав <em>drehe dich ↻ um 90 Grad</em>.",
 "setze Richtung auf 0": "setze Richtung auf 0 (повернути в напрямку 0)",
 "Bau zuerst die Definition von zeichne Turm: wie zeichne Hochhaus, nur 200 hoch.": "Спочатку склади визначення блока <em>zeichne Turm</em> (намалювати вежу): як <em>zeichne Hochhaus</em> (намалювати хмарочос), тільки заввишки 200.",
-"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "Визначення вже є – але головний скрипт ще не викликає <em>zeichne Turm</em> (намалювати вежу)."
+"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "Визначення вже є – але головний скрипт ще не викликає <em>zeichne Turm</em> (намалювати вежу).",
+"Das Hauptskript ruft zeichne Hochhaus und rücke weiter 4-mal im Wechsel auf. Wie wird das Hauptskript kürzer, ohne dass sich die Zeichnung ändert?": "Головний скрипт 4 рази по черзі викликає <em>zeichne Hochhaus</em> (намалювати хмарочос) і <em>rücke weiter</em> (посунутися далі). Як зробити головний скрипт коротшим, щоб малюнок не змінився?",
+"zeichne Hochhaus noch einmal definieren": "ще раз визначити <em>zeichne Hochhaus</em> (намалювати хмарочос)",
+"Dieselbe Definition doppelt spart im Hauptskript keinen Aufruf.": "Те саме визначення двічі не зменшує кількості викликів у головному скрипті."
 }

@@ -171,5 +171,8 @@
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Робо стрибає так швидко, що цього зовсім не видно. Що треба поставити <strong>між</strong> рухом угору й рухом униз?",
 "Hui!": "Hui! (ух!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Тепер натисни на Робо (пальцем або мишкою).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Робо повертається. А чи каже він «Hui!» (ух!)?"
+"Robo dreht sich. Sagt er auch „Hui!“?": "Робо повертається. А чи каже він «Hui!» (ух!)?",
+"Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Робо тримає олівець. Склади пульт керування, яким можна малювати: коли натиснути ⚑, олівець опускається, а стрілками ти водиш Робо. Намалюй так літеру з прямих ліній, наприклад L, E або H. Потрібен проміжок? Якщо додати <strong>пробіл</strong> і <em>schalte Stift aus</em>, Робо рухається, не малюючи. Щоб малювати далі, потрібна ще одна клавіша з блоком <em>schalte Stift ein</em>, наприклад <strong>a</strong>. Щоб її вибрати, натисни на поле клавіші в початковому блоці.",
+"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Ще не все: Робо має повернутися і сказати «Hui!» (ух!).",
+"Robo sagt „Hui!“. Dreht er sich auch?": "Робо каже «Hui!» (ух!). А чи він повертається?"
 }

@@ -203,5 +203,7 @@
 "Mit < hört der Bot auf, sobald deine Zahl kleiner ist. Er soll aber aufhören, wenn sie gleich ist.": "مع Antwort &lt; Zahl يتوقف البوت عندما يكون عددك <strong>أصغر</strong>. لكنه يجب أن يتوقف عندما يكون <strong>مساويًا</strong>.",
 "Der Bot gibt noch keine Tipps. Bau ein falls mit Antwort > Zahl in die Schleife, unter die Frage.": "لا يعطي البوت تلميحات بعد. ضع لبنة <em>falls</em> مع <em>Antwort &gt; Zahl</em> داخل الحلقة، تحت السؤال.",
 "Beim Treffer sagt der Bot noch einen Tipp. Mit falls … sonst landet der Treffer im sonst – nimm zwei einzelne falls.": "عندما تصيب ما زال البوت يقول تلميحًا. مع <em>falls … sonst</em> يصل التخمين الصحيح إلى طريق sonst (وإلا). استخدم لبنتين منفصلتين <em>falls</em>.",
-"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "تحقّق من التلميحات: إذا كان العدد أكبر من اللازم، يجب أن يقول البوت «Zu groß!» (أكبر من اللازم!)، وإذا كان أصغر من اللازم، يقول «Zu klein!» (أصغر من اللازم!)."
+"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "تحقّق من التلميحات: إذا كان العدد أكبر من اللازم، يجب أن يقول البوت «Zu groß!» (أكبر من اللازم!)، وإذا كان أصغر من اللازم، يقول «Zu klein!» (أصغر من اللازم!).",
+"So viele brauchst du ungefähr im Durchschnitt, wenn du der Reihe nach rätst. Mit der Mitte geht es viel schneller.": "هذا تقريبًا عدد المحاولات التي تحتاجها في المتوسط إذا خمّنت الأعداد بالترتيب. بطريقة المنتصف الأمر أسرع بكثير.",
+"Vor dem Spiel muss der Zähler auf 0. Es fehlt setze Versuche auf 0.": "قبل اللعبة يجب أن يعود العدّاد إلى 0. الناقص هو <em>setze Versuche auf 0</em>."
 }

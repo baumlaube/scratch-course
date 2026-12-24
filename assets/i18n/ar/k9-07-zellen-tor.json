@@ -199,5 +199,11 @@
 "In prüfe Wände steht noch ein eigenes gehe zu. Ersetze es durch den Aufruf zurück zum Start.": "في <em>prüfe Wände</em> (افحص الجدران) ما زالت توجد لبنة <em>gehe zu</em>. ضع مكانها الاستدعاء <em>zurück zum Start</em> (ارجع إلى البداية).",
 "starte Spiel setzt die Drohne nicht mehr an den Start. Dort fehlt der Aufruf.": "لم تعد <em>starte Spiel</em> (ابدأ اللعبة) تضع الطائرة في مكان البداية. الاستدعاء ناقص هناك.",
 "Nach einer Berührung bleibt die Drohne in der Wand. In prüfe Wände fehlt der Aufruf.": "بعد اللمس تبقى الطائرة في الجدار. الاستدعاء ناقص في <em>prüfe Wände</em> (افحص الجدران).",
-"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "تم التركيب. اختبر الآن: اصطدم بجدار."
+"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "تم التركيب. اختبر الآن: اصطدم بجدار.",
+"Dann hätte jede der drei Zellen ihre eigene Variable. Jede zählt nur bis 1 – die 3 wird nie erreicht.": "عندها يكون لكل خلية من الخلايا الثلاث متغيرها الخاص. كل واحد يعدّ حتى 1 فقط، ولا نصل إلى 3 أبدًا.",
+"Es ist nicht egal: Nur bei „Für alle Figuren“ zählen alle drei Zellen in dieselbe Variable.": "بل هذا مهم: فقط مع «Für alle Figuren» (لكل الشخصيات) تعدّ الخلايا الثلاث كلها في المتغير نفسه.",
+"Dann hätte jede Zelle ihren eigenen Zähler, und das Tor ginge nie auf.": "عندها يكون لكل خلية عدّادها الخاص، ولن تُفتح البوابة أبدًا.",
+"Gewinnen klappt. Was passiert mit weniger als 3 Zellen? Füll auch den sonst-Teil.": "الفوز يعمل. ماذا يحدث عندما تكون الخلايا أقل من 3؟ املأ أيضًا الجزء <em>sonst</em>.",
+"Das wirkt: einmal am Anfang. Damit alle Startwerte an einer Stelle stehen, zieh den Block noch in starte Spiel.": "هذا يعمل: مرة واحدة في البداية. لكي تكون كل القيم الابتدائية في مكان واحد، اسحب اللبنة إلى <em>starte Spiel</em> (ابدأ اللعبة).",
+"Nach einem Sieg stimmt es jetzt. Aber nach einem Game over mit 2 Zellen beginnt das neue Spiel mit 2. Setz den Startwert in starte Spiel.": "بعد الفوز أصبح كل شيء صحيحًا. لكن بعد خسارة اللعبة مع خليتين تبدأ اللعبة الجديدة من 2. ضع القيمة الابتدائية في <em>starte Spiel</em> (ابدأ اللعبة)."
 }

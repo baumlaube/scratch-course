@@ -171,5 +171,8 @@
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Robo o kadar hızlı zıplıyor ki hiç göremiyorsun. Yukarı ile aşağının <strong>arasına</strong> ne gelir?",
 "Hui!": "Hui! (vay!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Şimdi Robo’ya dokun (ya da tıkla).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Robo dönüyor. “Hui!” (vay!) da diyor mu?"
+"Robo dreht sich. Sagt er auch „Hui!“?": "Robo dönüyor. “Hui!” (vay!) da diyor mu?",
+"Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Robo’nun elinde kalem var. Çizim yapabileceğin bir uzaktan kumanda yap: ⚑ ile kalem iner, oklarla Robo dolaşır. Bununla düz çizgilerden oluşan bir harf çiz, örneğin L, E ya da H. Boşluk mu bırakmak istiyorsun? <strong>Boşluk tuşu</strong> ve <em>schalte Stift aus</em> bloğuyla Robo çizmeden ilerler. Çizmeye devam etmek için <em>schalte Stift ein</em> bloklu bir tuş daha gerekir, örneğin <strong>a</strong>. Tuşu seçmek için başlangıç bloğundaki tuş alanına dokun.",
+"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Hâlâ eksik var: Robo dönmeli ve “Hui!” (vay!) demeli.",
+"Robo sagt „Hui!“. Dreht er sich auch?": "Robo “Hui!” (vay!) diyor. Dönüyor mu da?"
 }

@@ -134,5 +134,9 @@
 "Der Block steht unter der großen Schleife. Er muss hinein.": "Блок стоїть під великим циклом. Він має бути всередині.",
 "Lösung: Zieh ändere Stift Farbe um 8 in die äußere Schleife, unter drehe dich um 30 Grad.": "Розв’язок: перетягни блок <em>ändere Stift Farbe um 8</em> у зовнішній цикл, під блок <em>drehe dich um 30 Grad</em>.",
 "Die Dicke ändert sich – aber nicht bei jedem Quadrat. Steht der Block in der äußeren Schleife?": "Товщина змінюється – але не з кожним квадратом. Чи стоїть блок у зовнішньому циклі?",
-"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "Поки що ліній: {}, кольорів: {}. Для витвору мистецтва треба: 60 ліній, 6 кольорів."
+"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "Поки що ліній: {}, кольорів: {}. Для витвору мистецтва треба: 60 ліній, 6 кольорів.",
+"{} × {}° = {}°. Das ist mehr als einmal herum. Gesucht ist genau einmal: Anzahl × Winkel = 360.": "{} × {}° = {}°. Це більше за один оберт. Потрібен рівно один: кількість × кут = 360.",
+"Jetzt wechselt die Farbe bei jeder Seite. Sie soll erst nach jedem ganzen Quadrat wechseln: Zieh den Block aus der kleinen in die große Schleife.": "Тепер колір змінюється після кожної сторони. А має змінюватися лише після кожного цілого квадрата: перетягни блок із малого циклу у великий.",
+"Die Rosette ist noch einfarbig. Der Block läuft nur einmal, weil er nicht in der Schleife steht.": "Розетка поки що одноколірна. Блок виконується лише раз, бо стоїть не в циклі.",
+"Jetzt wird jede Seite dicker. Die Dicke soll erst nach jedem ganzen Quadrat um 1 wachsen.": "Тепер товщою стає кожна сторона. А товщина має зростати на 1 лише після кожного цілого квадрата."
 }

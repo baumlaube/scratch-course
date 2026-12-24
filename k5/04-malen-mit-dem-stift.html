@@ -229,7 +229,7 @@
 
   <section class="card">
     <h2><span class="step-no">→</span> Fällt dir was auf? <span class="chip">1 Minute</span></h2>
-    <p>Schau dir dein Quadrat-Skript noch einmal an. Es hat <strong>10 Blöcke</strong>:</p>
+    <p>Schau dir das Quadrat-Skript noch einmal an. Mit der letzten Drehung hat es <strong>10 Blöcke</strong>:</p>
     <div class="script-row">
       <figure><div data-script='["flag",["pendown"],["move",100],["right",90],["move",100],["right",90],["move",100],["right",90],["move",100],["right",90]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
@@ -301,6 +301,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (B.sameDrawing(tr.segs, LANG)) return "Robo malt eine durchgehende Linie. Wo muss der Stift aus sein?";
       if (ops(tr)[0] !== "pendown") return "Der erste Strich fehlt. Der Stift muss schon <strong>vor</strong> dem ersten Gehen eingeschaltet sein.";
       if (tr.segs.length === 1) return "Nur ein Strich ist da. Nach der Lücke muss der Stift wieder an sein.";
+      if (ops(tr).join() === "pendown,move,pendown,move,penup,move") return "Die Lücke fehlt noch. Nach dem ersten Strich muss der Stift <strong>aus</strong> sein.";
       if (ops(tr).length === 6) return "Strich, Lücke, Strich – das stimmt schon. Schau auf die Längen: Welche Zahl passt zum kurzen Strich, welche zur Lücke, welche zum langen Strich?";
       return null;
     },
@@ -424,7 +425,10 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Freiwillig */
   B.create($("bbuchstabe"), { mode: "frei", edit: true, start: { x: -40, y: 80, dir: 180 },
     palette: ["flag", ["pendown"], ["penup"], ["move", 80], ["move", 40], ["right", 90], ["left", 90], ["right", 180]],
-    check(tr) { return tr.segs.length >= 2 ? true : "Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien."; },
+    check(tr) {
+      const quer = tr.segs.some((g) => Math.abs(g[0] - g[2]) > 1), hoch = tr.segs.some((g) => Math.abs(g[1] - g[3]) > 1);
+      return quer && hoch ? true : "Noch kein Buchstabe. Jeder dieser Buchstaben hat eine Linie nach unten und eine Linie quer dazu.";
+    },
     ok: "✔ Schön! Kann dein Nachbar erraten, welcher Buchstabe das ist?" });
   B.create($("bplus2"), { mode: "frei", edit: true, start: { x: 0, y: 0, dir: 90 },
     palette: ["flag", ["pendown"], ["move", 60], ["move", 120], ["right", 90], ["left", 90], ["right", 180]],

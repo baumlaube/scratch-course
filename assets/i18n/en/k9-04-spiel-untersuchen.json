@@ -183,5 +183,6 @@
 "Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "Structogram: if color green is touched, then say Geschafft (you made it) and stop all, else change x by minus 40 and say Erst alle Zellen einsammeln (collect all cells first).",
 "@werte": {
 "Tempo": "speed"
-}
+},
+"Die Energie stimmt. Stell das Tempo wieder auf 4: Es soll sich nur eine Sache ändern.": "The energy is correct. Set the speed back to 4: Only one thing should change."
 }

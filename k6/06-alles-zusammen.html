@@ -89,7 +89,7 @@
     <h2><span class="step-no">1</span> Überleg: Was steckt worin? <span class="chip">4 Minuten</span></h2>
     <p class="note">💡 <strong>Innen:</strong> Ein Block mit Lücke (Schleife, falls) nimmt andere Blöcke <strong>in sich</strong> auf. Die Blöcke darin sind ein Stück nach rechts gerückt.</p>
     <div class="script-row">
-      <figure><div data-script='[["repeat",5,[["move",20],["if",["touch","rand"],[["right",180]]]]]]' data-small></div><figcaption>A: falls <strong>in</strong> der Schleife</figcaption></figure>
+      <figure><div data-script='["flag",["repeat",5,[["move",20],["if",["touch","rand"],[["right",180]]]]]]' data-small></div><figcaption>A: falls <strong>in</strong> der Schleife</figcaption></figure>
       <div style="flex:1;min-width:220px">
         <p><strong>Überleg:</strong> Wie oft fragt Robo bei Skript A: <em>Wird der Rand berührt?</em></p>
         <div class="choices" id="pred1">
@@ -101,7 +101,7 @@
       </div>
     </div>
     <div class="script-row">
-      <figure><div data-script='[["if",["color","gruen"],[["repeat",4,[["right",90]]]]]]' data-small></div><figcaption>B: Schleife <strong>im</strong> falls</figcaption></figure>
+      <figure><div data-script='["flag",["if",["color","gruen"],[["repeat",4,[["right",90]]]]]]' data-small></div><figcaption>B: Schleife <strong>im</strong> falls</figcaption></figure>
       <div style="flex:1;min-width:220px">
         <p><strong>Überleg:</strong> Robo steht <strong>nicht</strong> auf Grün. Wie oft dreht er sich bei Skript B?</p>
         <div class="choices" id="pred1b">
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: [sm([["until", ["touch", "Stern"], []]]), sm([["repeat", 10, []]]), sm([["if", ["touch", "Stern"], []]])], right: 0,
       miss: [null, "Hier musst du vorher wissen, wie oft. Du weißt aber nur, wann Schluss ist.", "<em>falls</em> fragt nur einmal und wiederholt nichts."],
       why: "<em>wiederhole bis</em> läuft, bis die Bedingung wahr ist." },
-    { q: "Robo steht auf Grün. Was sagt er?", html: sm([["ifelse", ["color", "gruen"], [["say", "Wiese!", 2]], [["say", "Weg!", 2]]]]),
+    { q: "Robo steht auf Grün. Was sagt er?", html: sm(["flag", ["ifelse", ["color", "gruen"], [["say", "Wiese!", 2]], [["say", "Weg!", 2]]]]),
       options: ["„Wiese!“", "„Weg!“", "beides"], right: 0,
       miss: [null, "Auf Grün ist die Bedingung wahr – dann läuft der obere Weg.", "Bei falls … sonst läuft immer genau ein Weg."],
       why: "Die Bedingung ist wahr: Der Weg bei <em>dann</em> läuft." },
@@ -313,6 +313,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (last(wr) === "ifelse:sonst") return "Die Schleife steht bei <em>sonst</em>. Dann hüpft Robo nur, wenn er <strong>nicht</strong> auf dem Trampolin steht.";
       const auf = where(s, "changey", (n) => Number(n.args.n) === 40), ab = where(s, "changey", (n) => Number(n.args.n) === -40);
       if (last(auf) !== "repeat" || last(ab) !== "repeat") return "Hoch und runter gehören beide <strong>in</strong> die Schleife – sonst hüpft Robo nicht dreimal.";
+      const inh = findOp(s, "repeat").body.map((n) => Number(n.args.n));
+      if (inh.indexOf(-40) < inh.indexOf(40)) return "Robo taucht zuerst ab. Er soll erst <strong>hoch</strong> und dann wieder runter.";
       if (last(where(s, "say")) !== "ifelse:sonst") return "<em>sage Kein Trampolin!</em> gehört in die Lücke bei <em>sonst</em>.";
       const daneben = B.simulateAll(tr.skripte, { x: 160, y: -100, dir: 90 }, { felder: TRAMP });
       if (tr.says.length === 0 && daneben.says.join() === "Kein Trampolin!" && daneben.y === -100) return true;
@@ -344,11 +346,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 5 · Fehlerdetektiv: Tasten-Frage vor der Schleife */
   const taste = (k) => (n) => n.args.b && n.args.b.args.k === k;
-  const innen = (s) => ["rechts", "links"].every((k) => (where(s, "if", taste(k)) || []).includes("forever"));
+  const innen = (s) => ["rechts", "links"].every((k) => last(where(s, "if", taste(k))) === "forever");
   B.create($("b5"), { mode: "frei", edit: false, start: { x: -160, y: 0, dir: 90 }, objekte: [{ name: "Stern", x: 160, y: 0 }],
     script: ["!flag", ["if", ["!keypressed", "rechts"], [["!changex", 5]]], ["if", ["!keypressed", "links"], [["!changex", -5]]], ["!forever", []]],
     check(tr) {
       if (innen(tr.script) && tr.beruehrt("Stern")) return true;
+      const drin = ["rechts", "links"].filter((k) => (where(tr.script, "if", taste(k)) || []).includes("forever")).length;
+      if (tr.live && tr.tasten > 0 && drin === 2 && !innen(tr.script)) return "Ein falls steckt im anderen falls. Dann fragt Robo dort nur, wenn die erste Antwort „ja“ ist. Setz es darunter.";
+      if (tr.live && tr.tasten > 0 && drin === 1) return "Eine Taste geht schon! Das andere falls steht noch vor der Schleife.";
       if (tr.live && tr.tasten > 0 && !innen(tr.script))
         return "Robo hat nur <strong>ganz am Anfang</strong> nach den Tasten gefragt – einmal. Da hast du noch nicht gedrückt. Jetzt dreht sich die Schleife leer.";
       return null;
@@ -371,18 +376,20 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!wr || last(wr) !== "if") return "Die kleine Schleife (2 mal) gehört <strong>in</strong> das falls: Nur auf dem Trampolin wird gehüpft.";
       if (last(where(s, "changey", (n) => Number(n.args.n) === 40)) !== "repeat" || last(where(s, "changey", (n) => Number(n.args.n) === -40)) !== "repeat")
         return "Hoch und runter gehören in die kleine Schleife.";
+      const y = (z) => { let i = -1; const w = (l) => l.forEach((n) => { if (n.op === "repeat" && n.args.n == 2) i = n.body.findIndex((x) => x.op === "changey" && Number(x.args.n) === z); [n.body, n.body2].forEach((b) => b && w(b)); }); w(s); return i; };
+      if (y(-40) < y(40)) return "Robo taucht zuerst ab. Er soll erst <strong>hoch</strong> und dann wieder runter.";
       return tr.conds.wahr === 2 && Math.abs(tr.y) < 1 ? true : "Noch nicht. Schau mit 🐢 zu.";
     },
     ok: "✔ Drei Schachteln: Schleife – falls – Schleife. Robo hüpft nur auf den Trampolinen." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [
-    { q: "Robo steht <strong>nicht</strong> auf Grün. Wie oft läuft <em>drehe dich</em>?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
+    { q: "Robo steht <strong>nicht</strong> auf Grün. Wie oft läuft <em>drehe dich</em>?", html: sm(["flag", ["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
       options: ["0-mal", "4-mal", "1-mal"], right: 0,
       miss: [null, "Die Schleife steckt im falls. Die Bedingung ist falsch – also wird die ganze Schleife übersprungen.",
         "Auch eine Runde läuft nicht. Alles im falls wird übersprungen."],
       why: "Die Bedingung ist falsch. Die Schleife im falls läuft gar nicht." },
-    { q: "Wie oft fragt Robo: <em>Wird der Rand berührt?</em>", html: sm([["repeat", 10, [["move", 10], ["if", ["touch", "rand"], [["right", 180]]]]]]),
+    { q: "Wie oft fragt Robo: <em>Wird der Rand berührt?</em>", html: sm(["flag", ["repeat", 10, [["move", 10], ["if", ["touch", "rand"], [["right", 180]]]]]]),
       options: ["10-mal", "1-mal", "nur, wenn er am Rand ist"], right: 0,
       miss: [null, "Das falls steckt in der Schleife. Wie oft läuft die Schleife?",
         "Robo <strong>fragt</strong> in jeder Runde. Am Rand ist nur die <strong>Antwort</strong> ja."],
@@ -402,7 +409,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Untereinander hieße: eins nach dem anderen. Hier steckt ein Block im C des anderen.",
         "Schau genau: Ein Block sitzt im C eines anderen."],
       why: "Außen: <em>wiederhole fortlaufend</em>. Darin: das falls. Darin: <em>ändere x um 5</em>." },
-    { q: "Robo steht <strong>auf</strong> Grün. Wie oft läuft <em>drehe dich</em>?", html: sm([["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
+    { q: "Robo steht <strong>auf</strong> Grün. Wie oft läuft <em>drehe dich</em>?", html: sm(["flag", ["if", ["color", "gruen"], [["repeat", 4, [["right", 90]]]]]]),
       options: ["0-mal", "1-mal", "4-mal", "90-mal"], right: 2,
       miss: ["Robo steht auf Grün. Die Bedingung ist also wahr.", "Im falls steckt eine Schleife. Sie läuft mehr als eine Runde.", null,
         "90 ist der Winkel, nicht die Zahl der Drehungen."],
@@ -430,7 +437,10 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!goto", -200, -140], ["!forever", [["!if", ["!color", "rot"], [["!goto", -200, -140]]]]]],
     palette: [["if"], ["keypressed", "rechts"], ["keypressed", "links"], ["keypressed", "oben"], ["keypressed", "unten"],
       ["changex", 5], ["changex", -5], ["changey", 5], ["changey", -5]],
-    check(tr) { return tr.beruehrt("Stern") ? true : null; },
+    check(tr) {
+      if (!tr.beruehrt("Stern")) return null;
+      return ["rechts", "links", "oben", "unten"].every((k) => last(where(tr.script, "if", taste(k))) === "forever") ? true : "Am Stern! Bau noch die Fragen für die anderen Pfeile – jede direkt in die Schleife.";
+    },
     ok: "✔ Am Stern! Vier Fragen in der Schleife – vier Richtungen. Genau so steuerst du im Fangspiel." });
   B.create($("bexp"), { mode: "frei", limit: 300, start: { x: -210, y: 0, dir: 90 }, felder: PFUETZEN, script: ["!flag"],
     palette: [["until"], ["touch", "rand"], ["move", 50], ["ifelse"], ["color", "blau"], ["say", "Platsch!", 0.5], ["say", "Trocken.", 0.5]],
@@ -438,6 +448,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const s = tr.script, u = findOp(s, "until"), wi = where(s, "ifelse");
       if (!u) return "Außen fehlt die Schleife <em>wiederhole bis</em>.";
       if (!wi || !wi.includes("until")) return "Das falls … sonst gehört <strong>in</strong> die Schleife.";
+      if (u.body.findIndex((n) => n.op === "ifelse") < u.body.findIndex((n) => n.op === "move")) return "In jeder Runde soll Robo <strong>zuerst</strong> gehen und dann melden, wo er steht.";
       const p = tr.says.filter((t) => t === "Platsch!").length, t = tr.says.filter((x) => x === "Trocken.").length;
       if (tr.endlos) return "Die Schleife hört nicht auf. Fragt sie nach dem Rand?";
       if (p === 2 && t >= 5 && tr.beruehrt("rand")) return true;

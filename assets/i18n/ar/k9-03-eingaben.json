@@ -171,5 +171,6 @@
 "Der Winkel: 360 geteilt durch die Zahl der Ecken.": "مقدار الاستدارة: 360 مقسومًا على عدد الزوايا.",
 "erste": "الأولى",
 "zweite": "الثانية",
-"dritte": "الثالثة"
+"dritte": "الثالثة",
+"Stünde vorn eine 80, wäre schon das erste Hochhaus falsch. Es liegt am übergebenen Wert.": "لو كان العدد 80 في البداية، لكانت ناطحة السحاب الأولى نفسها خاطئة. السبب هو القيمة الممرَّرة."
 }

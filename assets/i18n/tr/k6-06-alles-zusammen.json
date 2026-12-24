@@ -160,5 +160,10 @@
 "Das Sechseck im falls ist leer.": "<em>falls</em> bloğundaki altıgen boş.",
 "Die kleine Schleife (2 mal) gehört in das falls: Nur auf dem Trampolin wird gehüpft.": "Küçük döngü (2 kez) <em>falls</em> bloğunun <strong>içine</strong> gelir: Yalnızca trambolinde zıplanır.",
 "Hoch und runter gehören in die kleine Schleife.": "Yukarı ve aşağı hareketleri küçük döngünün içine gelir.",
-"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "Döngü durmuyor. Kenarı soruyor mu?"
+"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "Döngü durmuyor. Kenarı soruyor mu?",
+"Robo taucht zuerst ab. Er soll erst hoch und dann wieder runter.": "Robo önce aşağı iniyor. Önce <strong>yukarı</strong>, sonra yeniden aşağı gitmeli.",
+"Ein falls steckt im anderen falls. Dann fragt Robo dort nur, wenn die erste Antwort „ja“ ist. Setz es darunter.": "Bir <em>falls</em> bloğu diğer <em>falls</em> bloğunun içinde. O zaman Robo orada yalnızca ilk cevap “evet” ise sorar. Onu altına koy.",
+"Eine Taste geht schon! Das andere falls steht noch vor der Schleife.": "Bir tuş şimdiden çalışıyor! Diğer <em>falls</em> bloğu hâlâ döngüden önce duruyor.",
+"Am Stern! Bau noch die Fragen für die anderen Pfeile – jede direkt in die Schleife.": "Yıldızdasın! Şimdi diğer oklar için de soruları ekle – her biri doğrudan döngünün içinde olsun.",
+"In jeder Runde soll Robo zuerst gehen und dann melden, wo er steht.": "Robo her turda <strong>önce</strong> yürümeli, sonra nerede durduğunu söylemeli."
 }

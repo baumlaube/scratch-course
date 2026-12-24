@@ -170,5 +170,7 @@
 "Elif will zwei Eingaben zusammenzählen. Sie tippt 1 und 2. Der Bot sagt aber nur 2. Warum?": "Elif wants to add two inputs. She types 1 and 2. But the bot only says 2. Why?",
 "Der Bot sagt den Preis, bevor er ihn ausgerechnet hat. Erst rechnen, dann sagen.": "The bot says the price before he has calculated it. First calculate, then say.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "The bot only says the last price. In every round, <em>setze Summe auf (Antwort)</em> overwrites the old value.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "The bot says “{}”. He should say: Zusammen: {} (in total)."
+"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "The bot says “{}”. He should say: Zusammen: {} (in total).",
+"Bei {} Personen stimmt es. Teste jetzt mit {}: Bekommt jeder {} Stücke?": "It is correct for {} people. Now test with {}: Does everyone get {} pieces?",
+"Jetzt haben beide 3 – die 8 von Elif ist verloren gegangen. Merk sie dir vorher in Merker.": "Now both have 3 – the 8 from <em>Elif</em> is lost. Store it in <em>Merker</em> (memory) first."
 }

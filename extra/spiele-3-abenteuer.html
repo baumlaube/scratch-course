@@ -278,7 +278,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (ops.indexOf("call") < ops.length - 1) return "Der Aufruf kommt zu früh: Was darunter steht, läuft erst, wenn die ganze übrige Geschichte vorbei ist.";
       if (!ops.includes("say") || !ops.includes("backdrop")) return "Der Rückweg klappt. Es fehlt noch ein Block für den Ort selbst.";
       if (ops.indexOf("say") < ops.indexOf("backdrop")) return "Robo sagt den Satz noch am Waldrand. Zuerst soll das Bild vom Fluss kommen.";
-      return tr.eingaben.includes("links") ? true : "Richtig gebaut! Teste jetzt den neuen Ort: Antworte am Waldrand mit „links“.";
+      return tr.eingaben.some((e) => String(e).trim().toLowerCase() === "links") ? true : "Richtig gebaut! Teste jetzt den neuen Ort: Antworte am Waldrand mit „links“.";
     }, ok: "✔ Robo kehrt um und darf neu wählen, so oft er will." });
 
   /* 4 · Höhle */

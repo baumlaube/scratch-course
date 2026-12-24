@@ -163,5 +163,6 @@
 "Der Bot zählt erst und sagt dann. Tausch sage und ändere in der Schleife.": "The bot counts first and then speaks. Swap <em>sage</em> and <em>ändere</em> in the loop.",
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "The bot says: {}. He should say: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "The bot says {}. Compare with the structogram, box by box.",
-"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "The bot already changes when Punkte (points) is {0}. The costume should only change from 5 – with <em>falls</em>.{9}"
+"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "The bot already changes when Punkte (points) is {0}. The costume should only change from 5 – with <em>falls</em>.{9}",
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "At the 5th point, the costume should change at once. First count the point, then check."
 }

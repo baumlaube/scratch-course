@@ -144,5 +144,6 @@
 "Lösung: Zieh warte 2 Sekunden direkt unter Robos „Hallo Pixi!“.": "Розв’язок: перетягни <em>warte 2 Sekunden</em> одразу під «Hallo Pixi!» у скрипті Робо.",
 "Der Arm geht erst hoch, wenn Robo schon fertig geredet hat. Heb ihn vor dem Sprechen.": "Рука піднімається лише тоді, коли Робо вже все сказав. Підніми її <strong>перед</strong> словами.",
 "Robo hebt den Arm – und lässt ihn oben. Nach dem Satz: wechsle zu Kostüm Robo-a.": "Робо піднімає руку – і лишає її вгорі. Після речення: <em>wechsle zu Kostüm Robo-a</em>.",
-"Der Arm geht wieder runter, bevor Robo redet. Robo-a gehört unter den sage-Block.": "Рука опускається раніше, ніж Робо заговорить. <em>Robo-a</em> має стояти під блоком <em>sage</em>."
+"Der Arm geht wieder runter, bevor Robo redet. Robo-a gehört unter den sage-Block.": "Рука опускається раніше, ніж Робо заговорить. <em>Robo-a</em> має стояти під блоком <em>sage</em>.",
+"Niemand redet mehr dazwischen. Aber Robo geht los, während Pixi noch spricht. Wohin gehört das warte, und wie lang muss es sein?": "Ніхто більше не перебиває. Але Робо рушає, коли Pixi ще говорить. Де має стояти блок <em>warte</em> і скільки він має тривати?"
 }

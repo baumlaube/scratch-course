@@ -305,7 +305,20 @@ document.addEventListener("DOMContentLoaded", () => {
       buehnen.forEach((a) => { if (!a.laeuft) a.reset(); });
       try { localStorage.setItem("k8-06-maler", JSON.stringify(Array.from({ length: 9 }, (_, r) => Array.from({ length: 12 }, (_, c) => { const f = m.an(r, c); return f === "S" ? "S" : Object.keys(ZEICHEN).find((k) => ZEICHEN[k] === f) || "."; }).join("")))); } catch (e) { /* egal */ }
       const w = m.zaehle("schwarz"), z = m.zaehle("gruen");
-      if (w >= 8 && z >= 1) {
+      const weg = () => {                             // kommt der Bot vom Start zum Ziel?
+        const offen = [], war = new Set();
+        for (let r = 0; r < 9; r++) for (let c = 0; c < 12; c++) if (m.an(r, c) === "S") offen.push([r, c]);
+        while (offen.length) {
+          const [r, c] = offen.pop(), k = r + "," + c;
+          if (r < 0 || r > 8 || c < 0 || c > 11 || war.has(k) || m.an(r, c) === "schwarz") continue;
+          if (m.an(r, c) === "gruen") return true;
+          war.add(k); offen.push([r + 1, c], [r - 1, c], [r, c + 1], [r, c - 1]);
+        }
+        return false;
+      };
+      if (w >= 8 && z >= 1 && !weg()) {
+        $("fbm1").className = "fb show hint"; $("fbm1").innerHTML = "Der Bot kommt noch nicht zum Ziel. Lass einen Gang frei.";
+      } else if (w >= 8 && z >= 1) {
         $("fbm1").className = "fb show ok"; $("fbm1").innerHTML = "✔ Dein Labyrinth ist fertig. Im nächsten Schritt läuft der Bot los.";
         if (!fertig1) { fertig1 = true; window.Register.done("lern-2"); }
       } else { $("fbm1").className = "fb show hint"; $("fbm1").innerHTML = `Wand-Kästchen: ${w} (mindestens 8) · Ziel: ${z ? "✔" : "fehlt noch"}`; }
@@ -407,7 +420,12 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   /* Plus · Lava */
+  const lavaFolge = (kopf) => {                       // erst ein Leben abziehen, dann prüfen
+    const f = kopf.find((n) => n.op === "forever"), l = f && f.body.find((n) => n.op === "if" && n.args.b && n.args.b.op === "color" && n.args.b.args.f === "rot");
+    return !l || !l.body.some((n) => n.op === "if") || l.body.findIndex((n) => n.op === "changevar") < l.body.findIndex((n) => n.op === "if");
+  };
   function lavaTest(sk) {
+    if (!lavaFolge(sk[0])) return false;
     const t = rechts(sk, SPALTE("rot"), { variablen: { Leben: 0 } });
     return t.gestoppt && t.says.includes("Game over!") && t.vars.Leben === 0 && zielTest(sk);
   }
@@ -417,6 +435,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!kopf.some((n) => n.op === "setvar")) return "<em>setze Leben auf 3</em> gehört vor die Schleife – oben zum Start. In der Schleife würden die Leben immer wieder aufgefüllt.";
     if (!lava) return "Das Lava-<em>falls</em> (<em>wird Farbe Rot berührt?</em>) gehört in die Schleife.";
     if (!lava.body.some((n) => n.op === "changevar")) return "Bei Lava soll der Bot ein Leben verlieren: <em>ändere Leben um -1</em>.";
+    if (!lavaFolge(kopf)) return "Erst ein Leben abziehen, dann prüfen, ob noch eins da ist.";
     if (!lava.body.some((n) => n.op === "goto")) return "Nach der Lava soll der Bot zurück zum Start: <em>gehe zu x: -220 y: 0</em>.";
     return "Fehlt noch <em>falls Leben = 0</em> mit „Game over!“ und <em>stoppe alles</em>? Es passt in das Lava-<em>falls</em>.";
   }

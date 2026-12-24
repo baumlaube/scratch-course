@@ -170,5 +170,8 @@
 "Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "The definition is there – but the main script does not call <em>zeichne Turm</em> (draw tower) yet.",
 "@werte": {
 "Tempo": "speed"
-}
+},
+"Das Hauptskript ruft zeichne Hochhaus und rücke weiter 4-mal im Wechsel auf. Wie wird das Hauptskript kürzer, ohne dass sich die Zeichnung ändert?": "The main script calls <em>zeichne Hochhaus</em> (draw skyscraper) and <em>rücke weiter</em> (move on) in turn, 4 times each. How can the main script be shorter without changing the drawing?",
+"zeichne Hochhaus noch einmal definieren": "Define <em>zeichne Hochhaus</em> (draw skyscraper) a second time",
+"Dieselbe Definition doppelt spart im Hauptskript keinen Aufruf.": "The same definition twice does not save any call in the main script."
 }

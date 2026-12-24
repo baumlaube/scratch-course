@@ -310,7 +310,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const b2 = B.create($("b2"), { mode: "lesen", figur: true, start: { x: -100, y: 0, dir: 90 },
     script: ["flag", ["goto", -100, 0], ["setsize", 100], ["repeat", 3, [["changex", 50], ["changesize", 20]]], ["hide"]] });
   $("pruef2").addEventListener("click", () => {
-    const x = Number(String($("k2x").value).replace(",", ".").replace("−", "-")), g = Number(String($("k2g").value).replace(",", ".")), sv = $("k2s").value;
+    const x = Number(String($("k2x").value).replace(",", ".").replace("−", "-")), g = Number(String($("k2g").value).replace(",", ".").replace("%", "")), sv = $("k2s").value;
     const fehler = [];
     if (x !== 50) fehler.push(x === 150 ? "x: Robo startet bei −100, nicht bei 0. −100 + 3 × 50 = ?" : "x: Robo startet bei −100 und geht 3-mal 50 nach rechts.");
     if (g !== 160) fehler.push(g === 120 ? "Größe: Die Schleife läuft 3 Runden – in jeder wird Robo um 20 größer." : "Größe: Start 100, dann 3-mal +20.");
@@ -389,9 +389,9 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["60", "30", "0", "90"], right: 0,
       miss: [null, "Es gibt zwei Blöcke. Beide ändern x.", "<em>ändere</em> rechnet etwas dazu. x bleibt nicht gleich.", "Zähl nur die Blöcke, die da sind."],
       why: "0 + 30 = 30, dann 30 + 30 = 60." },
-    { q: "Robo war sichtbar. Was steht danach in der Objektkarte?", html: sm([["hide"]]),
-      options: ["sichtbar = nein", "sichtbar = ja", "Größe = 0", "x = 0"], right: 0,
-      miss: [null, "<em>verstecke dich</em> ändert ein Attribut. Welches?", "Robo wird nicht kleiner. Er bleibt so groß, man sieht ihn nur nicht.", "Robo bleibt, wo er ist."],
+    { q: "Robo war sichtbar. Was ändert dieser Block in der Objektkarte?", html: sm([["hide"]]),
+      options: ["sichtbar wird nein", "sichtbar wird ja", "Größe wird 0", "x wird 0"], right: 0,
+      miss: [null, "Robo war schon sichtbar. Der Block versteckt ihn.", "Robo wird nicht kleiner. Er bleibt so groß, man sieht ihn nur nicht.", "Robo bleibt, wo er ist."],
       why: "Die Methode <em>verstecke dich</em> setzt das Attribut sichtbar auf nein." },
     { q: "Robo hat Größe 100. Welchen Wert hat Größe danach?", html: sm([["setsize", 50], ["changesize", 10]]),
       options: ["60", "160", "110", "50"], right: 0,
@@ -404,7 +404,9 @@ document.addEventListener("DOMContentLoaded", () => {
   B.create($("bversteck"), { mode: "frei", figur: true, start: { x: 0, y: 0, dir: 90 }, script: [],
     palette: ["flag", ["hide"], ["key", "leertaste"], ["show"], ["setsize", 200], ["setsize", 100]],
     check(tr) {
-      if (tr.anlass === "key" && tr.visible && tr.size === 200) return true;
+      const hat = (hut, op) => tr.skripte.some((st) => st[0] && st[0].op === hut && where(st, op));
+      if (tr.anlass === "key" && tr.visible && !hat("flag", "hide")) return "Bei ⚑ soll sich Robo zuerst verstecken. Dafür brauchst du ein eigenes Skript.";
+      if (tr.anlass === "key" && tr.visible && tr.size === 200) return hat("key", "show") ? true : "Welcher Block macht Robo bei der Leertaste wieder sichtbar?";
       if (tr.anlass === "key" && !tr.visible) return "Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?";
       return null;
     },

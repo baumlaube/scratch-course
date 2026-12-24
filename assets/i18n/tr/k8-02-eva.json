@@ -205,5 +205,10 @@
 "Der Bot hängt die Zahl an sich selbst an – verbinde rechnet nicht.": "Bot sayıyı kendisinin arkasına ekliyor. <em>verbinde</em> hesap yapmaz.",
 "Der Bot sagt {}. Das Doppelte von {} ist {}.": "Bot şunu diyor: {}. Sayı: {}, iki katı: {}.",
 "Der Bot soll zwei Fragen stellen.": "Bot iki soru sormalı.",
-"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Bot “{} mag {}” (… şunu sever: …) demeli. İpucu: <em>verbinde</em> içinde <em>verbinde</em>."
+"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Bot “{} mag {}” (… şunu sever: …) demeli. İpucu: <em>verbinde</em> içinde <em>verbinde</em>.",
+"Hier wird nur gerechnet und gespeichert. Zu sehen ist noch nichts.": "Burada yalnızca hesaplanıyor ve kaydediliyor. Henüz görünen bir şey yok.",
+"Bei {} stimmt es. Teste jetzt mit {}: Kommt {} heraus?": "{} ile doğru. Şimdi {} ile test et: Sonuç {} oluyor mu?",
+"Tipp bei beiden Fragen etwas ein.": "İki soruya da bir şey yaz.",
+"Beide Eingaben sind da. Es fehlt noch ein Wort dazwischen, zum Beispiel „ mag “.": "İki girdi de var. Aralarında bir kelime daha eksik, örneğin “ mag ” (sever).",
+"In einem Satz sollen beide Eingaben vorkommen: „{}“ und „{}“. Tipp: verbinde in verbinde.": "İki girdi de tek cümlede geçmeli: “{}” ve “{}”. İpucu: <em>verbinde</em> içinde <em>verbinde</em>."
 }

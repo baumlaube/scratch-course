@@ -150,5 +150,11 @@
 "Ohne Startblock startet ein Skript nie – egal, was darin steht.": "Without a start block, a script never starts – no matter what is in it.",
 "Lösung: Zieh Wenn ⚑ angeklickt wird ganz oben an das zweite Skript, über warte 4 Sekunden.": "Solution: Drag <em>Wenn ⚑ angeklickt wird</em> to the very top of the second script, above <em>warte 4 Sekunden</em>.",
 "Die dritte Stimme setzt nach {} Sekunden ein. Sie soll 4 Sekunden nach der zweiten beginnen.": "The third voice starts after {} seconds. It should begin 4 seconds after the second one.",
-"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "So far {} voices and {} notes and hits. Goal: 3 scripts at the same time, 20 notes and hits, with a loop."
+"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "So far {} voices and {} notes and hits. Goal: 3 scripts at the same time, 20 notes and hits, with a loop.",
+"Gründe deine eigene Band: mindestens drei Skripte, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Spiel zusammen mindestens 20 Töne und Schläge und nimm mindestens eine Schleife.": "Start your own band: at least <strong>three scripts</strong> that play at the same time – for example melody, bass (low notes) and drums. Together, play at least 20 notes and beats, and use at least one loop.",
+"12 Sekunden würde erst eine vierte Stimme warten.": "Only a fourth voice would wait 12 seconds.",
+"Das Skript mit Ton 64 und 67 hat keinen Startblock. Weder ⚑ noch die Leertaste startet es.": "The script with notes 64 and 67 has no start block. Neither ⚑ nor the space bar starts it.",
+"Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte. In Scratch braucht dafür jede Stimme eine eigene Figur.": "Each voice sets its own instrument at the beginning, for example piano and flute. In Scratch, each voice needs its own sprite for this.",
+"✔ Drei Stimmen im Kanon. Schau auf die Notenrolle: Es singen immer höchstens zwei zugleich. Wenn die dritte beginnt, ist die erste gerade fertig.": "✔ Three voices in a canon. Look at the piano roll: There are never more than two voices at the same time. When the third one begins, the first one has just finished.",
+"Ohne Startblock startet ein Skript nicht, wenn man auf ⚑ klickt – egal, was darin steht.": "Without a start block, a script does not start when you click on ⚑ – no matter what is in it."
 }

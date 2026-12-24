@@ -175,5 +175,7 @@
 "Welcher Block steht unter Wenn diese Figur angeklickt wird? Welches Kostüm wählt er – jedes Mal?": "أي لبنة توجد تحت <em>Wenn diese Figur angeklickt wird</em>؟ وأي مظهر تختار في كل مرة؟",
 "Lösung: Zieh wechsle zu Kostüm gelb weg (zurück zu den Blöcken) und setz wechsle zum nächsten Kostüm ein.": "الحل: اسحب اللبنة <em>wechsle zu Kostüm gelb</em> بعيدًا (أعدها إلى اللبنات) وضع مكانها <em>wechsle zum nächsten Kostüm</em>.",
 "Bau das Sechseck Kostüm Nummer = 1 in das falls … sonst.": "ضع الشكل السداسي <em>Kostüm Nummer = 1</em> في اللبنة falls … sonst (إذا … وإلا).",
-"Tipp Robo noch einmal an.": "المس روبو مرة أخرى."
+"Tipp Robo noch einmal an.": "المس روبو مرة أخرى.",
+"wechsle zu Kostüm gelb steht noch im Skript. Robo wird bei jedem Antippen zuerst wieder gelb. Zieh den Block weg.": "<em>wechsle zu Kostüm gelb</em> ما زالت في المقطع البرمجي. عند كل لمسة يصبح روبو أصفر من جديد أولًا. أبعد هذه اللبنة.",
+"Robo behält seine Farbe. Bei Kostüm-Nummer 1 ist er blau. Zu welcher Farbe soll er dann wechseln?": "يحتفظ روبو بلونه. عندما يكون رقم المظهر 1 يكون أزرق. إلى أي لون يجب أن يتغير عندئذ؟"
 }

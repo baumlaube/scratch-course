@@ -163,5 +163,6 @@
 "50 > 50 ist falsch – der Bot geht in den sonst-Weg.": "المقارنة 50 &gt; 50 خطأ، فيسلك البوت طريق sonst (وإلا).",
 "Der Bot sagt 7.": "يقول البوت 7.",
 "Bei 30 ist Antwort < 50 wahr. Was sagt der Bot dann? Was sollte er sagen?": "عند 30 يكون <em>Antwort &lt; 50</em> صحيحًا. ماذا يقول البوت عندئذٍ؟ وماذا <strong>يجب</strong> أن يقول؟",
-"Der Bot soll zwei Personen fragen.": "يجب أن يسأل البوت شخصين."
+"Der Bot soll zwei Personen fragen.": "يجب أن يسأل البوت شخصين.",
+"Was ist falsch? Repariere das Skript: Zieh die Blöcke an den richtigen Platz. Teste dann alle drei Zahlen noch einmal.": "ما الخطأ؟ أصلح المقطع البرمجي: اسحب اللبنات إلى المكان الصحيح. ثم اختبر الأعداد الثلاثة كلها مرة أخرى."
 }

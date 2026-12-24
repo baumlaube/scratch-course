@@ -152,5 +152,6 @@
 "5 Ecken → wiederhole 5 mal. Drehung: 360 : 5 = ?": "5 زوايا، إذن كرِّر 5 مرات. الاستدارة: 360 : 5 = ?",
 "Lösung: wiederhole 5 mal, darin gehe 80 er Schritt und drehe dich ↻ um 72 Grad.": "الحل: <em>wiederhole 5 mal</em>، وداخلها <em>gehe 80 er Schritt</em> و <em>drehe dich ↻ um 72 Grad</em>.",
 "Schön rund – aber Robo ist noch nicht wieder am Anfang. Dreht er sich insgesamt 360 Grad?": "شكل دائري جميل – لكن روبو لم يعد إلى البداية بعد. هل يستدير في المجموع 360 درجة؟",
-"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "ركّب الحلقة: كرِّر 36 مرة، وداخلها تحرك 10 واستدر 10 درجات."
+"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "ركّب الحلقة: كرِّر 36 مرة، وداخلها تحرك 10 واستدر 10 درجات.",
+"Ändere nur die Zahl bei gehe: höchstens 25, sonst stößt Robo an den Rand. Schaffst du einen größeren Kreis?": "غيّر العدد في اللبنة <em>gehe</em> فقط: 25 على الأكثر، وإلا يصطدم روبو بالحافة. هل تستطيع أن ترسم دائرة أكبر؟"
 }

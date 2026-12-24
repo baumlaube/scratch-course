@@ -147,5 +147,7 @@
 "Spiel vorbei. In die Spielschleife gehört noch: falls Punkte > 4, dann warte 0.5 – sonst warte 1.": "Oyun bitti. Oyun döngüsünde şu eksik: falls Punkte > 4, dann warte 0.5 – sonst warte 1 (puan > 4 ise 0.5 bekle – değilse 1 bekle).",
 "Gebaut! Du hattest {} Punkte. Hol mehr als 5 – dann merkst du, wie Robo schneller wird.": "Oldu! Puanın: {}. 5’ten fazla puan topla. O zaman Robo’nun nasıl hızlandığını fark edersin.",
 "Spiel vorbei. Bau ändere Größe um −10 in das Antipp-Skript.": "Oyun bitti. <em>ändere Größe um −10</em> bloğunu dokunma kod dizisine ekle.",
-"Spiel vorbei. Vor stoppe alles fehlt noch: falls Punkte > Rekord, dann setze Rekord auf (Punkte).": "Oyun bitti. <em>stoppe alles</em> bloğundan önce şu eksik: falls Punkte > Rekord, dann setze Rekord auf (Punkte) (puan > rekor ise rekoru (puan) yap)."
+"Spiel vorbei. Vor stoppe alles fehlt noch: falls Punkte > Rekord, dann setze Rekord auf (Punkte).": "Oyun bitti. <em>stoppe alles</em> bloğundan önce şu eksik: falls Punkte > Rekord, dann setze Rekord auf (Punkte) (puan > rekor ise rekoru (puan) yap).",
+"Zeit startet bei 10. In jeder Runde wird sie um 1 kleiner. Welche Schleife läuft, bis die Zeit um ist?": "<em>Zeit</em> (süre) 10’dan başlıyor. Her turda 1 azalıyor. Hangi döngü süre bitene kadar çalışır?",
+"Die Punkte stimmen. Nach dem Antippen soll Robo aber sofort wegspringen. Welcher Block fehlt?": "Puanlar doğru. Ama Robo dokunduktan sonra hemen başka yere sıçramalı. Hangi blok eksik?"
 }

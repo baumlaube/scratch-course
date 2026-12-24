@@ -134,5 +134,9 @@
 "Der Block steht unter der großen Schleife. Er muss hinein.": "Блок стоит под большим циклом. Его нужно поставить внутрь.",
 "Lösung: Zieh ändere Stift Farbe um 8 in die äußere Schleife, unter drehe dich um 30 Grad.": "Решение: перетащи блок <em>ändere Stift Farbe um 8</em> во внешний цикл, под <em>drehe dich um 30 Grad</em>.",
 "Die Dicke ändert sich – aber nicht bei jedem Quadrat. Steht der Block in der äußeren Schleife?": "Толщина меняется – но не с каждым квадратом. Стоит ли блок во внешнем цикле?",
-"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "Пока линий: {}, цветов: {}. Для произведения искусства нужно: 60 линий, 6 цветов."
+"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "Пока линий: {}, цветов: {}. Для произведения искусства нужно: 60 линий, 6 цветов.",
+"{} × {}° = {}°. Das ist mehr als einmal herum. Gesucht ist genau einmal: Anzahl × Winkel = 360.": "{} × {}° = {}°. Это больше одного полного круга. Нужен ровно один: число квадратов × угол = 360.",
+"Jetzt wechselt die Farbe bei jeder Seite. Sie soll erst nach jedem ganzen Quadrat wechseln: Zieh den Block aus der kleinen in die große Schleife.": "Теперь цвет меняется на каждой стороне. А должен меняться только после каждого целого квадрата: перетащи блок из маленького цикла в большой.",
+"Die Rosette ist noch einfarbig. Der Block läuft nur einmal, weil er nicht in der Schleife steht.": "Розетка пока одноцветная. Блок выполняется только один раз, потому что стоит не в цикле.",
+"Jetzt wird jede Seite dicker. Die Dicke soll erst nach jedem ganzen Quadrat um 1 wachsen.": "Теперь толще становится каждая сторона. А толщина должна расти на 1 только после каждого целого квадрата."
 }

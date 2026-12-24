@@ -312,6 +312,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const o = ops(tr);
       if (o.length < 4) return "Es fehlen noch Blöcke.";
       if (!at(tr, 0, 0)) return o[0] === "left" ? "Robo dreht sich zu früh und läuft nach oben. Was soll er zuerst tun?"
+        : o.indexOf("left") > o.lastIndexOf("move") ? "Robo läuft geradeaus am Stern vorbei. Wann muss er abbiegen?"
         : "Robo kommt nicht beim Stern an. Schau mit 🐢 zu: Welcher gehe-Block muss zuerst kommen?";
       if (o[3] !== "say") return "Robo sagt „Geschafft!“ zu früh. Er soll es erst <strong>beim</strong> Stern sagen.";
       return true;
@@ -420,7 +421,11 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Toller Tanz! Zeig ihn deinem Nachbarn." });
   B.create($("bdreh"), { mode: "frei", edit: true, start: { x: 0, y: 0, dir: 90 },
     script: ["!flag", ["!right", 360]],
-    check(tr) { return tr.dir === 180 ? true : null; },
+    check(tr) {
+      if (tr.dir !== 180) return null;
+      const g = tr.script.filter((n) => n.op === "right" || n.op === "left").reduce((m, n) => Math.max(m, Math.abs(Number(n.args.g))), 0);
+      return g > 360 ? true : "Robo schaut nach unten, das stimmt. Finde jetzt eine Zahl, die größer als 360 ist.";
+    },
     ok: "✔ Robo schaut nach unten! Zum Beispiel bei 450 Grad: einmal ganz herum und noch 90 Grad." });
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */

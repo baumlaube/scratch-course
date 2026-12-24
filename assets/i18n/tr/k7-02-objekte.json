@@ -174,5 +174,13 @@
 "Scratch merkt sich die Größe vom letzten Lauf. Robo braucht am Anfang einen festen Startwert.": "Scratch son çalıştırmadaki boyutu aklında tutar. Robo’ya başta sabit bir başlangıç değeri gerekiyor.",
 "Lösung: Zieh setze Größe auf 100 % direkt unter Wenn ⚑ angeklickt wird – vor die Schleife.": "Çözüm: <em>setze Größe auf 100 %</em> bloğunu <em>Wenn ⚑ angeklickt wird</em> bloğunun hemen altına sürükle – döngüden önceye.",
 "Robo sagt noch nicht seine Größe. Zieh den runden Block Größe in das Feld von sage.": "Robo henüz boyutunu söylemiyor. Yuvarlak <em>Größe</em> bloğunu <em>sage</em> bloğunun alanına sürükle.",
-"Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?": "Robo gizli kalıyor. Hangi blok onu yeniden görünür yapar?"
+"Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?": "Robo gizli kalıyor. Hangi blok onu yeniden görünür yapar?",
+"Robo war sichtbar. Was ändert dieser Block in der Objektkarte?": "Robo görünüyordu. Bu blok nesne kartında neyi değiştirir?",
+"sichtbar wird nein": "<em>sichtbar</em> (görünür) <em>nein</em> (hayır) olur",
+"sichtbar wird ja": "<em>sichtbar</em> (görünür) <em>ja</em> (evet) olur",
+"Größe wird 0": "<em>Größe</em> (boyut) 0 olur",
+"x wird 0": "x 0 olur",
+"Robo war schon sichtbar. Der Block versteckt ihn.": "Robo zaten görünüyordu. Bu blok onu gizler.",
+"Bei ⚑ soll sich Robo zuerst verstecken. Dafür brauchst du ein eigenes Skript.": "⚑ ile Robo önce gizlenmeli. Bunun için ayrı bir kod dizisi gerekir.",
+"Welcher Block macht Robo bei der Leertaste wieder sichtbar?": "Boşluk tuşuna basınca Robo’yu hangi blok yeniden görünür yapar?"
 }

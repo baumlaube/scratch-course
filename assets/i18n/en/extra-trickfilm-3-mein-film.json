@@ -167,5 +167,6 @@
 "‹1› er mindestens 2 Szenen hat.": "<label>‹1› it has at least 2 scenes.</label>",
 "‹1› keine Figur einer anderen dazwischenredet.": "<label>‹1› no sprite talks while another one is talking.</label>",
 "‹1› er beim zweiten und dritten Start genauso läuft wie beim ersten.": "<label>‹1› it runs the same way the second and third time as the first time.</label>",
-"‹1› jemand anderes ihn angeschaut hat, ohne dass du etwas erklären musstest.": "<label>‹1› someone else has watched it and you did not have to explain anything.</label>"
+"‹1› jemand anderes ihn angeschaut hat, ohne dass du etwas erklären musstest.": "<label>‹1› someone else has watched it and you did not have to explain anything.</label>",
+"zeige dich kommt zu spät: Robo gleitet noch unsichtbar. Es gehört an den Anfang.": "<em>zeige dich</em> comes too late: Robo is still invisible while he glides. It belongs at the beginning."
 }

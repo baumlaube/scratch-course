@@ -171,5 +171,6 @@
 "Der Winkel: 360 geteilt durch die Zahl der Ecken.": "Açı: 360 bölü köşe sayısı.",
 "erste": "birinci",
 "zweite": "ikinci",
-"dritte": "üçüncü"
+"dritte": "üçüncü",
+"Stünde vorn eine 80, wäre schon das erste Hochhaus falsch. Es liegt am übergebenen Wert.": "Başta 80 dursaydı daha ilk gökdelen yanlış olurdu. Bu, aktarılan değere bağlı."
 }

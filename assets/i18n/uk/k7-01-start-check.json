@@ -88,5 +88,7 @@
 "Schau mit 👣 zu, wenn Robo in der Pfütze steht. Neben dem falls steht dann wahr.": "Подивися з 👣, що буде, коли Робо стоїть у калюжі. Поруч із блоком <em>falls</em> тоді написано <span class=\"sb-val wahr\">wahr</span> (істинно).",
 "Robo sagt sofort „See!“. Die Bedingung ist schon am Anfang wahr: Er steht ja auf Rot!": "Робо одразу каже «See!» (озеро!). Умова істинна вже на початку: він же стоїть на червоному!",
 "Robo hat nur ganz am Anfang nach den Tasten gefragt. Die Fragen gehören in die Schleife.": "Робо запитав про клавіші лише <strong>на самому початку</strong>. Запитання мають бути <strong>в</strong> циклі.",
-"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "Коли виконуються обидва блоки <em>falls</em>? І що потім відбувається в циклі?"
+"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "Коли виконуються обидва блоки <em>falls</em>? І що потім відбувається в циклі?",
+"Robo ist am Stern, aber mit einer anderen Taste. Es soll mit ▲ gehen.": "Робо біля зірки, але за допомогою іншої клавіші. Має працювати ▲.",
+"Robo ist am Stern. Aber ▶ soll ihn nach rechts bringen und ▲ nach oben.": "Робо біля зірки. Але ▶ має рухати його праворуч, а ▲ – вгору."
 }

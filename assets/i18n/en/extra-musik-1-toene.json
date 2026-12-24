@@ -164,5 +164,6 @@
 "Lösung: Ändere beim vierten Ton 66 in 65.": "Solution: In the fourth note, change <em>66</em> to <em>65</em>.",
 "Bisher {} von 27 Tönen. Weiter so!": "So far {} of 27 notes. Keep going!",
 "Schöne Melodie! Such dir noch ein anderes Instrument als das Klavier aus.": "Beautiful melody! Now choose another instrument, not the piano.",
-"Bisher {} Töne mit {} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.": "So far {} notes with {} different pitches. Goal: 8 notes, 4 pitches."
+"Bisher {} Töne mit {} verschiedenen Tonhöhen. Ziel: 8 Töne, 4 Tonhöhen.": "So far {} notes with {} different pitches. Goal: 8 notes, 4 pitches.",
+"Erfinde eine Melodie mit mindestens 8 Tönen und 4 verschiedenen Tonhöhen. Such dir ein anderes Instrument als das Klavier aus. Die Zahlen in den Blöcken kannst du ändern. Tipp: Melodien klingen oft gut, wenn sie auf dem Ton enden, mit dem sie angefangen haben.": "Invent a melody with at least 8 notes and 4 different pitches. Choose an instrument other than the piano. You can change the numbers in the blocks. Tip: Melodies often sound good when they end on the note they started with."
 }

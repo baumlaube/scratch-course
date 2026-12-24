@@ -165,5 +165,9 @@
 "Gewonnen – aber ohne Turbo. Das falls … sonst mit der Leertaste gehört in das falls für ▶: dann x um 10, sonst x um 5.": "Перемога – але без турбо. Блок <em>falls … sonst</em> з пробілом має бути <strong>в</strong> блоці <em>falls</em> для ▶: тоді x на 10, інакше x на 5.",
 "Gewonnen – aber Robo ist einfach durch die Wände geflogen. Bau falls wird Farbe rot berührt?, dann gehe zu x: −200 y: 0 in die Spielschleife.": "Перемога – але Робо просто пролетів крізь стіни. Постав <em>falls wird Farbe rot berührt?, dann gehe zu x: −200 y: 0</em> в ігровий цикл.",
 "Halt die Leertaste, wenn ein Meteor kommt.": "Тримай пробіл, коли наближається метеор.",
-"Gewonnen – aber noch ohne Schutzschild. Ins falls für den Meteor gehört ein zweites falls: nicht Taste Leertaste gedrückt? – erst dann stoppe alles.": "Перемога – але ще без захисного щита. У блоці <em>falls</em> для метеора має бути другий <em>falls</em>: <em>nicht Taste Leertaste gedrückt?</em> – і лише тоді <em>stoppe alles</em>."
+"Gewonnen – aber noch ohne Schutzschild. Ins falls für den Meteor gehört ein zweites falls: nicht Taste Leertaste gedrückt? – erst dann stoppe alles.": "Перемога – але ще без захисного щита. У блоці <em>falls</em> для метеора має бути другий <em>falls</em>: <em>nicht Taste Leertaste gedrückt?</em> – і лише тоді <em>stoppe alles</em>.",
+"Das Spiel stoppt sofort, auch ohne Meteor. stoppe alles gehört in das falls mit dem Meteor.": "Гра зупиняється одразу, навіть без метеора. Місце <em>stoppe alles</em> – <strong>усередині</strong> <em>falls</em> з метеором.",
+"Das Spiel stoppt. Setz die Frage nach dem Meteor direkt in die Spielschleife – nicht in ein anderes falls.": "Гра зупиняється. Постав запитання про метеор прямо в ігровий цикл – не в інший <em>falls</em>.",
+"Das Spiel stoppt. Robo soll aber vorher noch Autsch! sagen.": "Гра зупиняється. Але перед цим Робо має ще сказати <em>Autsch!</em> (ой!).",
+"Der Schutzschild wirkt. Aber Robo ruft trotzdem „Autsch!“. Zieh auch sage Autsch! in das neue falls.": "Щит діє. Але Робо все одно каже «Autsch!» (ой!). Перетягни в новий <em>falls</em> ще й <em>sage Autsch!</em>."
 }

@@ -171,5 +171,8 @@
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "يقفز روبو بسرعة كبيرة فلا نرى القفزة أبدًا. ما الذي مكانه <strong>بين</strong> الصعود والنزول؟",
 "Hui!": "Hui! (يا سلام!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "الآن المس روبو (أو انقر عليه).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "روبو يستدير. هل يقول أيضًا «Hui!» (يا سلام!)؟"
+"Robo dreht sich. Sagt er auch „Hui!“?": "روبو يستدير. هل يقول أيضًا «Hui!» (يا سلام!)؟",
+"Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "روبو يمسك القلم. ابنِ جهاز تحكم ترسم به: عند ⚑ يُنزَل القلم، وبالأسهم يتحرك روبو. ارسم به حرفًا لاتينيًا من خطوط مستقيمة، مثل L أو E أو H. هل تريد فراغًا؟ بواسطة <strong>مفتاح المسافة</strong> واللبنة <em>schalte Stift aus</em> يتحرك روبو دون أن يرسم. لمتابعة الرسم تحتاج إلى مفتاح آخر مع <em>schalte Stift ein</em>، مثلًا <strong>a</strong>. لاختياره المس حقل المفتاح في لبنة البداية.",
+"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "ما زال شيء ناقصًا: يجب أن يستدير روبو ويقول «Hui!» (يا سلام!).",
+"Robo sagt „Hui!“. Dreht er sich auch?": "يقول روبو «Hui!» (يا سلام!). هل يستدير أيضًا؟"
 }

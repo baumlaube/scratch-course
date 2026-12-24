@@ -167,5 +167,6 @@
 "Du brauchst zwei Schleifen: erst bis zur Wand, dann bis zum Stern.": "تحتاج إلى حلقتين: الأولى حتى الجدار، والثانية حتى النجمة.",
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "ليس بعد. شاهد بالزر 🐢 أين يستدير روبو.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "يبقى روبو واقفًا. الشرط صحيح من البداية، لأنه يقف في الماء. عليه أن يمشي حتى <strong>لا</strong> يبقى في الماء.",
-"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "الحلقة لا تتوقف أبدًا. هل السؤال عن الأزرق موجود داخل <em>nicht</em>؟"
+"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "الحلقة لا تتوقف أبدًا. هل السؤال عن الأزرق موجود داخل <em>nicht</em>؟",
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "ما زال روبو ينتظر في المكان القديم. يجب أن يذهب أولًا إلى مكان البداية وينتظر <strong>هناك</strong>."
 }

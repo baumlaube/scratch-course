@@ -145,5 +145,6 @@
 "Der Arm geht erst hoch, wenn Robo schon fertig geredet hat. Heb ihn vor dem Sprechen.": "ترتفع الذراع بعد أن ينتهي روبو من الكلام. ارفعها <strong>قبل</strong> الكلام.",
 "Robo hebt den Arm – und lässt ihn oben. Nach dem Satz: wechsle zu Kostüm Robo-a.": "يرفع روبو ذراعه – ويتركها في الأعلى. بعد الجملة: <em>wechsle zu Kostüm Robo-a</em>.",
 "Der Arm geht wieder runter, bevor Robo redet. Robo-a gehört unter den sage-Block.": "تنزل الذراع قبل أن يتكلم روبو. مكان <em>Robo-a</em> تحت اللبنة <em>sage</em>.",
-"gar nicht": "بلا انتظار"
+"gar nicht": "بلا انتظار",
+"Niemand redet mehr dazwischen. Aber Robo geht los, während Pixi noch spricht. Wohin gehört das warte, und wie lang muss es sein?": "لم يعد أحد يقاطع الآخر. لكن روبو ينطلق بينما Pixi ما زالت تتكلم. أين مكان اللبنة <em>warte</em>، وكم يجب أن تكون مدتها؟"
 }

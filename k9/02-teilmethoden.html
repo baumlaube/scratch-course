@@ -300,7 +300,7 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       if (sig(tr.skripte) === sig4) return "Vergleich mit der grauen Vorlage: Was ist bei allen drei Hochhäusern falsch? Die Fragen unter der Bühne helfen dir beim Suchen.";
       const def = tr.skripte.find((st) => st[0] && st[0].args.p === "zeichne Hochhaus") || [];
-      if (alles([def]).some((n) => n.op === "left")) return "In der Definition steht noch ein <em>drehe dich ↺</em>. Ein Rechteck dreht immer in dieselbe Richtung.";
+      if (alles([def]).some((n) => n.op === "left" && Number(n.args.g) === 90)) return "In der Definition steht noch ein <em>drehe dich ↺</em>. Ein Rechteck dreht immer in dieselbe Richtung.";
       return null;
     }, ok: "✔ Eine Stelle repariert – alle drei Hochhäuser stimmen." });
   const sig4 = sig(b4.scripts);
@@ -355,9 +355,9 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Bei jedem Hochhaus fehlt die rechte Wand. Wo reparierst du?", options: ["in der Definition von <em>zeichne Hochhaus</em>", "in jedem Aufruf einzeln", "im Startblock", "in der Blockpalette"], right: 0,
       miss: [null, "Die Aufrufe zeichnen selbst nichts. Sie starten nur die Definition.", "Der Startblock zeichnet nichts.", "Die Palette ist nur das Lager."],
       why: "Der Fehler steckt in der Definition. Dort reparieren – alle Aufrufe sind dann richtig." },
-    { q: "Das Hauptskript ruft <em>zeichne Hochhaus</em> und <em>rücke weiter</em> 4-mal im Wechsel auf. Wie wird es kürzer?",
-      options: ["<em>wiederhole 4 mal</em> mit beiden Aufrufen darin", "Die Aufrufe weglassen", "Eine zweite Definition bauen", "Gar nicht – das geht nur so lang."], right: 0,
-      miss: [null, "Dann wird nichts gezeichnet.", "Eine zweite Definition macht es länger, nicht kürzer.", "Was sich wiederholt, gehört in eine Schleife."],
+    { q: "Das Hauptskript ruft <em>zeichne Hochhaus</em> und <em>rücke weiter</em> 4-mal im Wechsel auf. Wie wird das Hauptskript kürzer, ohne dass sich die Zeichnung ändert?",
+      options: ["<em>wiederhole 4 mal</em> mit beiden Aufrufen darin", "Die Aufrufe weglassen", "<em>zeichne Hochhaus</em> noch einmal definieren", "Gar nicht – das geht nur so lang."], right: 0,
+      miss: [null, "Dann wird nichts gezeichnet.", "Dieselbe Definition doppelt spart im Hauptskript keinen Aufruf.", "Was sich wiederholt, gehört in eine Schleife."],
       why: "Teilmethoden und Schleifen passen zusammen: zwei Aufrufe in der Schleife statt acht untereinander." },
   ]);
 

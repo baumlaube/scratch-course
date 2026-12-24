@@ -242,7 +242,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (n > 72) return "So viele Quadrate dauern sehr lange. Nimm höchstens 72.";
       if (n * w === 360) return n >= 3 ? true : "Das sind zu wenige Quadrate für eine Rosette. Nimm mindestens 3.";
       if (n * w < 360) return `${n} × ${w}° = ${n * w}°. Für einmal rundherum fehlen noch ${360 - n * w}° – es bleibt eine Lücke.`;
-      return `${n} × ${w}° = ${n * w}°. Das ist mehr als einmal herum – manche Quadrate liegen übereinander. Für gleichmäßig: Anzahl × Winkel = 360.`;
+      return `${n} × ${w}° = ${n * w}°. Das ist mehr als einmal herum. Gesucht ist genau einmal: Anzahl × Winkel = 360.`;
     }, ok: "✔ Gleichmäßig rundherum: Anzahl × Winkel = 360°. Probier auch andere Paare aus – 8 und 45, 36 und 10 …" });
 
   /* 4 · Detektiv */
@@ -250,8 +250,9 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!pensize", 3], ["!pendown"], ["!repeat", 12, [["!repeat", 4, [["!move", 70], ["!right", 90]]], ["!right", 30]]], ["changepen", 8]],
     palette: [],
     check(tr) {
-      if (farben(tr) >= 6) return true;
-      return "Die Rosette ist immer noch einfarbig. Die Farbe ändert sich erst, wenn alles fertig ist.";
+      if (farben(tr) >= 6) return tr.segs.every((s, i) => s[4] === tr.segs[i - (i % 4)][4]) ? true
+        : "Jetzt wechselt die Farbe bei jeder Seite. Sie soll erst nach jedem ganzen Quadrat wechseln: Zieh den Block aus der kleinen in die große Schleife.";
+      return "Die Rosette ist noch einfarbig. Der Block läuft nur einmal, weil er nicht in der Schleife steht.";
     }, ok: "✔ Fall gelöst: <em>ändere Stift Farbe</em> steht jetzt in der Schleife – in jeder Runde eine neue Farbe." });
   hints($("hints4"), [
     "Die Farbe ändert sich genau einmal – aber erst, wenn Robo mit Malen fertig ist.",
@@ -304,7 +305,8 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["changepensize", 1]],
     check(tr) {
       const d = new Set(tr.segs.map((s) => s[5])).size;
-      if (d >= 10) return true;
+      if (d === 12) return true;
+      if (d > 12) return "Jetzt wird jede Seite dicker. Die Dicke soll erst nach jedem ganzen Quadrat um 1 wachsen.";
       if (d > 1) return "Die Dicke ändert sich – aber nicht bei jedem Quadrat. Steht der Block in der äußeren Schleife?";
       return null;
     }, ok: "✔ Jedes Quadrat ist dicker als das vorige." });

@@ -183,7 +183,7 @@
     <section id="ueb-4" data-tab="★ Die Zaubertafel" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Die Zaubertafel</h3>
     <p>Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum.
-      Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der <strong>Leertaste</strong> und <em>schalte Stift aus</em> fährt Robo, ohne zu malen.</p>
+      Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der <strong>Leertaste</strong> und <em>schalte Stift aus</em> fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit <em>schalte Stift ein</em>, zum Beispiel <strong>a</strong>. Tipp dafür im Startblock auf das Tasten-Feld.</p>
     <div id="bzauber"></div>
     </section>
 
@@ -400,7 +400,9 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["click"], ["right", 90], ["say", "Hui!", 1]],
     check(tr) {
       if (tr.anlass !== "click") return tr.skripte.some((s) => s[0] && s[0].op === "click") ? "Jetzt tipp auf Robo (oder klick ihn an)." : null;
-      return tr.says.includes("Hui!") ? true : "Robo dreht sich. Sagt er auch „Hui!“?";
+      const dreht = tr.skripte.some((s) => s[0] && s[0].op === "click" && s.some((n) => n.op === "right"));
+      if (!tr.says.includes("Hui!")) return dreht ? "Robo dreht sich. Sagt er auch „Hui!“?" : "Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.";
+      return dreht ? true : "Robo sagt „Hui!“. Dreht er sich auch?";
     },
     ok: "✔ Robo reagiert aufs Antippen – das geht auch am iPad ohne Tastatur." });
   B.create($("bzauber"), { mode: "frei", start: { x: -120, y: 80, dir: 90 },

@@ -134,5 +134,9 @@
 "Der Block steht unter der großen Schleife. Er muss hinein.": "The block is below the big loop. It must go inside.",
 "Lösung: Zieh ändere Stift Farbe um 8 in die äußere Schleife, unter drehe dich um 30 Grad.": "Solution: Drag <em>ändere Stift Farbe um 8</em> into the outer loop, below <em>drehe dich um 30 Grad</em>.",
 "Die Dicke ändert sich – aber nicht bei jedem Quadrat. Steht der Block in der äußeren Schleife?": "The thickness changes – but not with every square. Is the block in the outer loop?",
-"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "So far {} lines in {} colors. For a work of art: 60 lines, 6 colors."
+"Bisher {} Linien in {} Farben. Für ein Kunstwerk: 60 Linien, 6 Farben.": "So far {} lines in {} colors. For a work of art: 60 lines, 6 colors.",
+"{} × {}° = {}°. Das ist mehr als einmal herum. Gesucht ist genau einmal: Anzahl × Winkel = 360.": "{} × {}° = {}°. That is more than once around. You need exactly once: number × angle = 360.",
+"Jetzt wechselt die Farbe bei jeder Seite. Sie soll erst nach jedem ganzen Quadrat wechseln: Zieh den Block aus der kleinen in die große Schleife.": "Now the color changes at every side. It should only change after each whole square: Drag the block out of the small loop into the big loop.",
+"Die Rosette ist noch einfarbig. Der Block läuft nur einmal, weil er nicht in der Schleife steht.": "The rosette still has only one color. The block runs only once because it is not inside the loop.",
+"Jetzt wird jede Seite dicker. Die Dicke soll erst nach jedem ganzen Quadrat um 1 wachsen.": "Now every side gets thicker. The thickness should only grow by 1 after each whole square."
 }

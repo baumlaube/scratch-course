@@ -201,5 +201,9 @@
 "Richtig gebaut! Aber: auf den Felsen gelandet. Tempo {}. Versuch es noch einmal.": "Собрано правильно! Но капсула села на скалы. Скорость: {}. Попробуй ещё раз.",
 "Das war noch die alte Schwerkraft. Ändere die Zahl im ersten Block der Schleife.": "Это была ещё старая сила тяжести. Измени число в первом блоке цикла.",
 "Mit dieser Zahl fällt nichts nach unten. Die Schwerkraft braucht ein Minus.": "С этим числом ничего не падает вниз. Силе тяжести нужен минус.",
-"Bruchlandung mit Tempo {}. Versuch es noch einmal.": "Капсула разбилась, скорость {}. Попробуй ещё раз."
+"Bruchlandung mit Tempo {}. Versuch es noch einmal.": "Капсула разбилась, скорость {}. Попробуй ещё раз.",
+"Zieh beide Blöcke in die Schleife: Tempo ändern und Höhe ändern. Die Kapsel soll fallen, bis sie den grünen Boden berührt.": "Перетащи оба блока в цикл: изменить скорость и изменить высоту. Капсула должна падать, пока не коснётся зелёной поверхности.",
+"Die Kapsel kommt mit −1.4 an. Das ist nicht gleich −2.": "Капсула садится со скоростью −1.4. Это не равно −2.",
+"Der Treibstoff wird auch weniger, wenn du nicht bremst. Der Block gehört in das falls.": "Топливо уменьшается и тогда, когда ты не тормозишь. Место этого блока – внутри <em>falls</em>.",
+"Nimm −0.03 (Mond) oder −0.2 (Jupiter).": "Возьми −0.03 (Луна) или −0.2 (Юпитер)."
 }

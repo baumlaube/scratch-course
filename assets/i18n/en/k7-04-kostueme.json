@@ -139,5 +139,6 @@
 "Nimm wiederhole 3 mal außen herum.": "Put <em>wiederhole 3 mal</em> around it.",
 "Robo-a,Robo-c,Robo-b,Robo-c": "Robo-a,Robo-c,Robo-b,Robo-c",
 "Nach jedem Kostüm kurz warten – sonst flackert es.": "Wait for a short time after every costume – otherwise it flickers.",
-"In der Schleife sollen vier Wechsel stehen: Robo-c, Robo-b, Robo-c, Robo-a – und nach jedem ein warte.": "There should be four changes in the loop: Robo-c, Robo-b, Robo-c, Robo-a – and a <em>warte</em> after each one."
+"In der Schleife sollen vier Wechsel stehen: Robo-c, Robo-b, Robo-c, Robo-a – und nach jedem ein warte.": "There should be four changes in the loop: Robo-c, Robo-b, Robo-c, Robo-a – and a <em>warte</em> after each one.",
+"Robo soll beim Gehen winken. In die Schleife gehören: gehe, wechsle zum nächsten Kostüm und warte.": "Robo should wave while he walks. These belong inside the loop: <em>gehe</em>, <em>wechsle zum nächsten Kostüm</em> and <em>warte</em>."
 }

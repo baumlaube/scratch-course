@@ -170,5 +170,8 @@
 "Lösung: Zieh drehe dich ↺ um 90 Grad aus der Schleife zu den Blöcken und setz drehe dich ↻ um 90 Grad an seine Stelle.": "الحل: اسحب اللبنة <em>drehe dich ↺ um 90 Grad</em> من الحلقة إلى اللبنات، وضع اللبنة <em>drehe dich ↻ um 90 Grad</em> في مكانها.",
 "setze Richtung auf 0": "setze Richtung auf 0 (اتجه نحو الاتجاه 0)",
 "Bau zuerst die Definition von zeichne Turm: wie zeichne Hochhaus, nur 200 hoch.": "ابنِ أولًا تعريف اللبنة <em>zeichne Turm</em> (ارسم برجًا): مثل <em>zeichne Hochhaus</em> (ارسم ناطحة سحاب)، لكن بالارتفاع 200.",
-"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "التعريف موجود، لكن المقطع البرمجي الرئيسي لا يستدعي اللبنة <em>zeichne Turm</em> (ارسم برجًا) بعد."
+"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "التعريف موجود، لكن المقطع البرمجي الرئيسي لا يستدعي اللبنة <em>zeichne Turm</em> (ارسم برجًا) بعد.",
+"Das Hauptskript ruft zeichne Hochhaus und rücke weiter 4-mal im Wechsel auf. Wie wird das Hauptskript kürzer, ohne dass sich die Zeichnung ändert?": "يستدعي المقطع البرمجي الرئيسي اللبنتين <em>zeichne Hochhaus</em> (ارسم ناطحة سحاب) و <em>rücke weiter</em> (انتقل إلى المكان التالي) بالتناوب 4 مرات. كيف يصبح المقطع الرئيسي أقصر دون أن يتغير الرسم؟",
+"zeichne Hochhaus noch einmal definieren": "تعريف <em>zeichne Hochhaus</em> (ارسم ناطحة سحاب) مرة ثانية",
+"Dieselbe Definition doppelt spart im Hauptskript keinen Aufruf.": "تكرار التعريف نفسه لا يوفّر أي استدعاء في المقطع البرمجي الرئيسي."
 }

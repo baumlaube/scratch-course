@@ -286,8 +286,9 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       const st = defOf(tr.skripte, "hf_start").find((n) => n.op === "setvar" && n.args.v === "Energie");
       const w = st && Number(st.args.n);
-      if (w === 5) return tr.live ? true : null;
       const ruf = alles([tr.skripte[0]]).find((n) => n.op === "hf_steuere");
+      if (w === 5 && ruf && Number(ruf.args.Tempo) !== 4) return "Die Energie stimmt. Stell das Tempo wieder auf 4: Es soll sich nur eine Sache ändern.";
+      if (w === 5) return tr.live ? true : null;
       if (ruf && Number(ruf.args.Tempo) !== 4) return "Das ist das Tempo. Gesucht ist die Energie am Anfang – welche Teilmethode setzt die Startwerte?";
       return null;
     }, ok: "✔ Eine Zahl in <em>starte Spiel</em> geändert – die Drohne startet mit 5 Energie." }));

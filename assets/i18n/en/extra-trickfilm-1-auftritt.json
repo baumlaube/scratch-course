@@ -144,5 +144,6 @@
 "Lösung: Zieh warte 2 Sekunden direkt unter Robos „Hallo Pixi!“.": "Solution: Drag <em>warte 2 Sekunden</em> directly below Robo's “Hallo Pixi!”.",
 "Der Arm geht erst hoch, wenn Robo schon fertig geredet hat. Heb ihn vor dem Sprechen.": "The arm only goes up when Robo has already finished talking. Raise it <strong>before</strong> he talks.",
 "Robo hebt den Arm – und lässt ihn oben. Nach dem Satz: wechsle zu Kostüm Robo-a.": "Robo raises his arm – and leaves it up. After the sentence: <em>wechsle zu Kostüm Robo-a</em>.",
-"Der Arm geht wieder runter, bevor Robo redet. Robo-a gehört unter den sage-Block.": "The arm goes down again before Robo talks. <em>Robo-a</em> belongs below the <em>sage</em> block."
+"Der Arm geht wieder runter, bevor Robo redet. Robo-a gehört unter den sage-Block.": "The arm goes down again before Robo talks. <em>Robo-a</em> belongs below the <em>sage</em> block.",
+"Niemand redet mehr dazwischen. Aber Robo geht los, während Pixi noch spricht. Wohin gehört das warte, und wie lang muss es sein?": "Nobody interrupts anymore. But Robo starts to move while Pixi is still talking. Where does the <em>warte</em> block belong, and how long must it be?"
 }

@@ -148,5 +148,7 @@
 "Robo hat jetzt {} Leben. Bei 0 soll Schluss sein – klick auf ⚑ für ein neues Spiel.": "عدد أرواح روبو الآن: {}. عند 0 يجب أن تنتهي اللعبة. انقر على ⚑ للعبة جديدة.",
 "Robo ist schon versteckt, wenn er „Game over“ sagt. Dann sieht man die Sprechblase nicht. Tausch die Reihenfolge.": "عندما يقول روبو «Game over» (انتهت اللعبة) يكون قد اختفى، فلا نرى فقاعة الكلام. بدّل الترتيب.",
 "Leben ist 0 – aber Robo sagt nicht „Game over“ oder versteckt sich nicht.": "قيمة Leben (الأرواح) هي 0، لكن روبو لا يقول «Game over» (انتهت اللعبة) أو لا يختفي.",
-"Unter Stopp! fehlt noch: falls Klicks > Rekord, dann setze Rekord auf (Klicks).": "تحت <em>Stopp!</em> (قف!) ما زال ينقص: <em>falls Klicks > Rekord, dann setze Rekord auf (Klicks)</em>."
+"Unter Stopp! fehlt noch: falls Klicks > Rekord, dann setze Rekord auf (Klicks).": "تحت <em>Stopp!</em> (قف!) ما زال ينقص: <em>falls Klicks > Rekord, dann setze Rekord auf (Klicks)</em>.",
+"Robo geht in 20er-Schritten, bis er den Rand berührt. Dabei zählt er mit. Am Ende sagt er, wie viele 20er-Schritte es waren. Zieh den runden Block Schritte in das Feld von sage.": "خطوات روبو كبيرة: في كل خطوة يتحرك 20 دفعة واحدة. يمشي حتى يلامس الحافة ويعدّ خطواته. في النهاية يقول كم خطوة كبيرة مشى. اسحب اللبنة المستديرة <em>Schritte</em> (الخطوات) إلى حقل اللبنة <em>sage</em>.",
+"✔ 21-mal ein 20er-Schritt! Robo hat mitgezählt – du musstest nicht rechnen.": "✔ 21 مرة خطوة من 20! عدّ روبو بنفسه، ولم تحتج إلى الحساب."
 }

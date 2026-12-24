@@ -160,5 +160,10 @@
 "Das Sechseck im falls ist leer.": "Шестикутник у блоці <em>falls</em> порожній.",
 "Die kleine Schleife (2 mal) gehört in das falls: Nur auf dem Trampolin wird gehüpft.": "Малий цикл (2 рази) має бути <strong>в</strong> блоці <em>falls</em>: Робо стрибає лише на батуті.",
 "Hoch und runter gehören in die kleine Schleife.": "Угору і вниз мають бути в малому циклі.",
-"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "Цикл не зупиняється. Чи запитує він про межу?"
+"Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "Цикл не зупиняється. Чи запитує він про межу?",
+"Robo taucht zuerst ab. Er soll erst hoch und dann wieder runter.": "Робо спочатку рухається вниз. А має спочатку <strong>вгору</strong> і потім знову вниз.",
+"Ein falls steckt im anderen falls. Dann fragt Robo dort nur, wenn die erste Antwort „ja“ ist. Setz es darunter.": "Один <em>falls</em> стоїть усередині іншого <em>falls</em>. Тоді Робо запитує там лише тоді, коли перша відповідь «так». Постав його нижче.",
+"Eine Taste geht schon! Das andere falls steht noch vor der Schleife.": "Одна клавіша вже працює! Другий <em>falls</em> ще стоїть перед циклом.",
+"Am Stern! Bau noch die Fragen für die anderen Pfeile – jede direkt in die Schleife.": "Біля зірки! Додай ще запитання для інших стрілок – кожне прямо в цикл.",
+"In jeder Runde soll Robo zuerst gehen und dann melden, wo er steht.": "У кожному колі Робо має <strong>спочатку</strong> йти, а потім повідомляти, де він стоїть."
 }

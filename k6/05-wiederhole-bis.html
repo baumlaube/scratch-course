@@ -267,7 +267,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Weißt du noch? */
   quiz($("wdh"), [
-    { q: "Robo steht <strong>nicht</strong> am Rand. Was sagt er?", html: sm([["ifelse", ["touch", "rand"], [["say", "Rand!", 2]], [["say", "Frei!", 2]]]]),
+    { q: "Robo steht <strong>nicht</strong> am Rand. Was sagt er?", html: sm(["flag", ["ifelse", ["touch", "rand"], [["say", "Rand!", 2]], [["say", "Frei!", 2]]]]),
       options: ["„Frei!“", "„Rand!“", "gar nichts"], right: 0,
       miss: [null, "Die Bedingung ist falsch. Dann läuft der Weg bei <em>sonst</em>.", "Bei falls … sonst läuft immer ein Weg."],
       why: "Die Bedingung ist falsch – also läuft der sonst-Weg: „Frei!“." },
@@ -355,6 +355,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const s = tr.script, iw = s.findIndex((n) => n.op === "waituntil"), iu = s.findIndex((n) => n.op === "until");
       if (iw < 0) return (where(s, "waituntil") ? "<em>warte bis</em> steht in der Schleife. Dann wartet Robo vor jedem Schritt. Er soll nur einmal am Anfang warten." : "Robo läuft sofort los. Er soll auf dein Startsignal warten.");
       if (!s[iw].args.b) return "Das Sechseck in <em>warte bis</em> ist leer. Worauf soll Robo warten?";
+      if (iw < s.findIndex((n) => n.op === "goto")) return "Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und <strong>dort</strong> warten.";
       if (iw > iu) return "Robo wartet erst am Rand – zu spät. <em>warte bis</em> gehört <strong>vor</strong> die Schleife.";
       return tr.says.includes("Rand!") ? true : null;
     },
@@ -368,7 +369,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["wenn ich nicht weiß, wie oft – aber wann Schluss ist", "wenn ich genau weiß, wie oft", "wenn es nie aufhören soll"], right: 0,
       miss: [null, "Dann passt <em>wiederhole 10 mal</em> mit der richtigen Zahl.", "Dafür gibt es <em>wiederhole fortlaufend</em>."],
       why: "<em>wiederhole bis</em> braucht eine Bedingung: Sie sagt, wann Schluss ist." },
-    { q: "Robo steht schon am Rand. Wie oft läuft <em>gehe 10 er Schritt</em>?", html: sm([["until", ["touch", "rand"], [["move", 10]]]]),
+    { q: "Robo steht schon am Rand. Wie oft läuft <em>gehe 10 er Schritt</em>?", html: sm(["flag", ["until", ["touch", "rand"], [["move", 10]]]]),
       options: ["0-mal", "1-mal", "10-mal"], right: 0,
       miss: [null, "Robo fragt <strong>vor</strong> der Runde. Die Antwort ist schon wahr – also keine Runde.", "Hier steht keine Zahl für die Runden. Die Bedingung entscheidet."],
       why: "Die Bedingung ist schon am Anfang wahr. Die Schleife läuft 0-mal." },

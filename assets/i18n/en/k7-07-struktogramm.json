@@ -180,5 +180,12 @@
 "Fertig, wenn das Spiel nach 20 Sekunden von selbst endet und nach ⚑ wieder mit 20 Sekunden beginnt. Speicher es wieder, du brauchst es in Lektion 8.": "<strong>Done when</strong> the game ends by itself after 20 seconds and starts with 20 seconds again after ⚑. Save it again, you need it in lesson 8.",
 "Leg die Variable Zeit an. Der Freund bekommt noch ein Skript mit Wenn ⚑ angeklickt wird. Die anderen Skripte bleiben, wie sie sind.": "Make the variable <strong>Zeit</strong> (time). The friend gets one more script with <em>Wenn ⚑ angeklickt wird</em>. The other scripts stay as they are.",
 "Darunter kommt der Countdown aus dieser Lektion, aber mit setze Zeit auf 20.": "Below it goes the countdown from this lesson, but with <em>setze Zeit auf 20</em>.",
-"Unter die Schleife: sage (verbinde Punkte: und (Punkte)) für 2 Sekunden, danach stoppe alles (Steuerung). Ohne die 2 Sekunden verschwindet die Sprechblase sofort.": "Below the loop: <em>sage (verbinde Punkte: und (Punkte)) für 2 Sekunden</em>, then <em>stoppe alles</em> (in Steuerung, Control). Without the 2 seconds the speech bubble disappears immediately."
+"Unter die Schleife: sage (verbinde Punkte: und (Punkte)) für 2 Sekunden, danach stoppe alles (Steuerung). Ohne die 2 Sekunden verschwindet die Sprechblase sofort.": "Below the loop: <em>sage (verbinde Punkte: und (Punkte)) für 2 Sekunden</em>, then <em>stoppe alles</em> (in Steuerung, Control). Without the 2 seconds the speech bubble disappears immediately.",
+"✔ Fall gelöst! Robo sagt die Zahl jetzt, bevor sie kleiner wird – wie im Struktogramm.": "✔ Case solved! Robo now says the number before it gets smaller – like in the structogram.",
+"saynow,wait,changevar": "saynow,wait,changevar",
+"Robo zählt richtig. Aber im Struktogramm stehen die drei Zeilen in der Schleife in einer anderen Reihenfolge.": "Robo counts correctly. But in the structogram, the three lines inside the loop are in a different order.",
+"Der Countdown stimmt. Robo soll aber blau anfangen: Der Block gehört vor die Schleife.": "The countdown is correct. But Robo should start blue: The block belongs before the loop.",
+"Der Countdown stimmt. Im Struktogramm steht das Dreieck in der Schleife: Erst wenn Zeit kleiner als 4 ist, wird Robo rot.": "The countdown is correct. In the structogram, the triangle is inside the loop: Robo only turns red when <em>Zeit</em> (time) is less than 4.",
+"Robo wird noch nicht rot. Vergleich mit dem Struktogramm.": "Robo does not turn red yet. Compare with the structogram.",
+"Der erste Start stimmt. Klick noch einmal auf ⚑: Mit welcher Zahl fängt Robo jetzt an?": "The first start is correct. Click on ⚑ once more: Which number does Robo begin with now?"
 }

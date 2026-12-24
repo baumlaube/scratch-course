@@ -138,5 +138,6 @@
 "Am Rand soll der Arm unten sein. Was gehört unter die Schleife?": "Kenarda kol aşağıda olmalı. Döngünün <strong>altına</strong> ne gelir?",
 "Nimm wiederhole 3 mal außen herum.": "Hepsinin dışına <em>wiederhole 3 mal</em> koy.",
 "In der Schleife sollen vier Wechsel stehen: Robo-c, Robo-b, Robo-c, Robo-a – und nach jedem ein warte.": "Döngünün içinde dört değişiklik olmalı: Robo-c, Robo-b, Robo-c, Robo-a – ve her birinden sonra bir warte (bekle).",
-"Nach jedem Kostüm kurz warten – sonst flackert es.": "Her kostümden sonra kısa süre bekle – yoksa görüntü titrer."
+"Nach jedem Kostüm kurz warten – sonst flackert es.": "Her kostümden sonra kısa süre bekle – yoksa görüntü titrer.",
+"Robo soll beim Gehen winken. In die Schleife gehören: gehe, wechsle zum nächsten Kostüm und warte.": "Robo yürürken el sallamalı. Döngünün içinde bunlar olmalı: <em>gehe</em>, <em>wechsle zum nächsten Kostüm</em> ve <em>warte</em>."
 }

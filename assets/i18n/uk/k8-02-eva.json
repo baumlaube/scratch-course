@@ -205,5 +205,10 @@
 "Der Bot hängt die Zahl an sich selbst an – verbinde rechnet nicht.": "Бот приєднує число до самого себе – <em>verbinde</em> не рахує.",
 "Der Bot sagt {}. Das Doppelte von {} ist {}.": "Бот каже {}. Удвічі більше за {} – це {}.",
 "Der Bot soll zwei Fragen stellen.": "Бот має поставити два запитання.",
-"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Бот має сказати «{} mag {}» (… любить …). Підказка: <em>verbinde</em> у <em>verbinde</em>."
+"Der Bot soll „{} mag {}“ sagen. Tipp: verbinde in verbinde.": "Бот має сказати «{} mag {}» (… любить …). Підказка: <em>verbinde</em> у <em>verbinde</em>.",
+"Hier wird nur gerechnet und gespeichert. Zu sehen ist noch nichts.": "Тут лише обчислюють і зберігають. Поки що нічого не видно.",
+"Bei {} stimmt es. Teste jetzt mit {}: Kommt {} heraus?": "Для {} правильно. Тепер перевір із {}: чи виходить {}?",
+"Tipp bei beiden Fragen etwas ein.": "Введи щось на обидва запитання.",
+"Beide Eingaben sind da. Es fehlt noch ein Wort dazwischen, zum Beispiel „ mag “.": "Обидва введення є. Бракує ще слова між ними, наприклад « mag » (любить).",
+"In einem Satz sollen beide Eingaben vorkommen: „{}“ und „{}“. Tipp: verbinde in verbinde.": "В одному реченні мають бути обидва введення: «{}» і «{}». Підказка: <em>verbinde</em> у <em>verbinde</em>."
 }

@@ -175,5 +175,7 @@
 "Tipp Robo noch einmal an.": "Tap Robo once more.",
 "Zoom: ‹1› ‹2›": "<label for=\"zRegler\"><strong>Zoom:</strong> ‹1›</label><br/> ‹2›",
 "kopf : Rechteck": "kopf : Rechteck <span class=\"bl-x\">(head : rectangle)</span>",
-"Breite = 44Höhe = 36Ecken = abgerundetFüllfarbe = orangeRandfarbe = dunkelblauRandbreite = 3": "Breite = 44 <span class=\"bl-x\">(width)</span><br/>Höhe = 36 <span class=\"bl-x\">(height)</span><br/>Ecken = abgerundet <span class=\"bl-x\">(corners = rounded)</span><br/>Füllfarbe = orange <span class=\"bl-x\">(fill color)</span><br/>Randfarbe = dunkelblau <span class=\"bl-x\">(outline color = dark blue)</span><br/>Randbreite = 3 <span class=\"bl-x\">(outline width)</span>"
+"Breite = 44Höhe = 36Ecken = abgerundetFüllfarbe = orangeRandfarbe = dunkelblauRandbreite = 3": "Breite = 44 <span class=\"bl-x\">(width)</span><br/>Höhe = 36 <span class=\"bl-x\">(height)</span><br/>Ecken = abgerundet <span class=\"bl-x\">(corners = rounded)</span><br/>Füllfarbe = orange <span class=\"bl-x\">(fill color)</span><br/>Randfarbe = dunkelblau <span class=\"bl-x\">(outline color = dark blue)</span><br/>Randbreite = 3 <span class=\"bl-x\">(outline width)</span>",
+"wechsle zu Kostüm gelb steht noch im Skript. Robo wird bei jedem Antippen zuerst wieder gelb. Zieh den Block weg.": "<em>wechsle zu Kostüm gelb</em> is still in the script. Robo first turns yellow again at every tap. Drag the block away.",
+"Robo behält seine Farbe. Bei Kostüm-Nummer 1 ist er blau. Zu welcher Farbe soll er dann wechseln?": "Robo keeps his color. At costume number 1 he is blue. Which color should he change to then?"
 }

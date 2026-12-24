@@ -108,5 +108,6 @@
 "Warten ändert nicht, wo die Katze anfängt.": "الانتظار لا يغيّر المكان الذي تبدأ منه القطة.",
 "Mit gehe zu x: 0 y: 0 ganz oben fängt die Katze immer am selben Platz an.": "بوجود <em>gehe zu x: 0 y: 0</em> في الأعلى تبدأ القطة دائمًا من المكان نفسه.",
 "✔ Dein Projekt läuft – mit Startblock, Blöcken der Reihe nach und Schleife!": "✔ مشروعك يعمل – فيه لبنة بداية ولبنات بالترتيب وحلقة!",
-"Läuft! Jetzt fehlt noch eine Schleife.": "يعمل! الآن تنقص حلقة فقط."
+"Läuft! Jetzt fehlt noch eine Schleife.": "يعمل! الآن تنقص حلقة فقط.",
+"Unter Wenn ⚑ angeklickt wird: lösche alles, schalte Stift aus, gehe zu x: 0 y: 0, setze Richtung auf 90 Grad.": "أسفل <em>Wenn ⚑ angeklickt wird</em>: <em>lösche alles</em>، <em>schalte Stift aus</em>، <em>gehe zu x: 0 y: 0</em>، <em>setze Richtung auf 90 Grad</em>."
 }

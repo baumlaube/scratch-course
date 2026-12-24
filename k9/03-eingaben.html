@@ -339,7 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: ["Die Vorlage ist nur zum Vergleichen da – das Programm kennt sie nicht.", null, "Jeder Aufruf hatte eine andere Höhe – da hilft kein Merken."],
     why: "Der <strong>Aufruf</strong> übergibt den Wert an das <strong>Eingabefeld</strong> (Fachwort: Parameter). In der Definition steht dafür der rosa Block <em>Höhe</em>. Darum musstest du die Definition nicht anfassen." });
   pick($("r2"), { right: 0, fb: $("fbr2"),
-    miss: [null, "Die Reihenfolge spielt keine Rolle – nur der übergebene Wert.", "Groß oder klein spielt keine Rolle."],
+    miss: [null, "Stünde vorn eine 80, wäre schon das erste Hochhaus falsch. Es liegt am übergebenen Wert.", "Groß oder klein spielt keine Rolle."],
     why: "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit <strong>mehreren</strong> verschiedenen Werten." });
   const row = (x, call) => `<div class="nsd-row${call ? " nsd-call" : ""}">${x}</div>`;
   const titel = (x) => `<div class="nsd-titel">${x}</div>`;

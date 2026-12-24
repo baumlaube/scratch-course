@@ -165,5 +165,9 @@
 "Gewonnen – aber ohne Turbo. Das falls … sonst mit der Leertaste gehört in das falls für ▶: dann x um 10, sonst x um 5.": "فزت، لكن بدون توربو. مكان لبنة <em>falls … sonst</em> مع مفتاح المسافة هو <strong>داخل</strong> لبنة <em>falls</em> الخاصة بالمفتاح ▶: عندئذٍ غيّر x بمقدار 10، وإلا غيّر x بمقدار 5.",
 "Gewonnen – aber Robo ist einfach durch die Wände geflogen. Bau falls wird Farbe rot berührt?, dann gehe zu x: −200 y: 0 in die Spielschleife.": "فزت، لكن روبو طار عبر الجدران ببساطة. ضع <em>falls wird Farbe rot berührt?, dann gehe zu x: −200 y: 0</em> في حلقة اللعبة.",
 "Halt die Leertaste, wenn ein Meteor kommt.": "اضغط مفتاح المسافة باستمرار عندما يأتي نيزك.",
-"Gewonnen – aber noch ohne Schutzschild. Ins falls für den Meteor gehört ein zweites falls: nicht Taste Leertaste gedrückt? – erst dann stoppe alles.": "فزت، لكن بدون درع واقٍ حتى الآن. داخل لبنة <em>falls</em> الخاصة بالنيزك يجب أن تكون لبنة <em>falls</em> ثانية: <em>nicht Taste Leertaste gedrückt?</em>، وبعدها فقط <em>stoppe alles</em>."
+"Gewonnen – aber noch ohne Schutzschild. Ins falls für den Meteor gehört ein zweites falls: nicht Taste Leertaste gedrückt? – erst dann stoppe alles.": "فزت، لكن بدون درع واقٍ حتى الآن. داخل لبنة <em>falls</em> الخاصة بالنيزك يجب أن تكون لبنة <em>falls</em> ثانية: <em>nicht Taste Leertaste gedrückt?</em>، وبعدها فقط <em>stoppe alles</em>.",
+"Das Spiel stoppt sofort, auch ohne Meteor. stoppe alles gehört in das falls mit dem Meteor.": "تتوقف اللعبة فورًا، حتى من دون نيزك. مكان <em>stoppe alles</em> <strong>داخل</strong> لبنة <em>falls</em> الخاصة بالنيزك.",
+"Das Spiel stoppt. Setz die Frage nach dem Meteor direkt in die Spielschleife – nicht in ein anderes falls.": "تتوقف اللعبة. ضع السؤال عن النيزك مباشرة داخل حلقة اللعبة، وليس داخل <em>falls</em> أخرى.",
+"Das Spiel stoppt. Robo soll aber vorher noch Autsch! sagen.": "تتوقف اللعبة. لكن يجب أن يقول روبو قبل ذلك <em>Autsch!</em> (آخ!).",
+"Der Schutzschild wirkt. Aber Robo ruft trotzdem „Autsch!“. Zieh auch sage Autsch! in das neue falls.": "الدرع يعمل. لكن روبو يقول «Autsch!» (آخ!) رغم ذلك. اسحب <em>sage Autsch!</em> أيضًا إلى <em>falls</em> الجديدة."
 }

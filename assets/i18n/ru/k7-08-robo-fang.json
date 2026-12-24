@@ -147,5 +147,7 @@
 "Spiel vorbei. In die Spielschleife gehört noch: falls Punkte > 4, dann warte 0.5 – sonst warte 1.": "Игра окончена. В игровом цикле ещё не хватает: falls Punkte > 4, dann warte 0.5 – sonst warte 1 (если очки > 4, то ждать 0.5 – иначе ждать 1).",
 "Gebaut! Du hattest {} Punkte. Hol mehr als 5 – dann merkst du, wie Robo schneller wird.": "Собрано! Твои очки: {}. Набери больше 5 – тогда заметишь, как Робо ускоряется.",
 "Spiel vorbei. Bau ändere Größe um −10 in das Antipp-Skript.": "Игра окончена. Вставь <em>ändere Größe um −10</em> в скрипт для нажатия.",
-"Spiel vorbei. Vor stoppe alles fehlt noch: falls Punkte > Rekord, dann setze Rekord auf (Punkte).": "Игра окончена. Перед <em>stoppe alles</em> ещё не хватает: falls Punkte > Rekord, dann setze Rekord auf (Punkte) (если очки > рекорд, то задать переменной «рекорд» значение «очки»)."
+"Spiel vorbei. Vor stoppe alles fehlt noch: falls Punkte > Rekord, dann setze Rekord auf (Punkte).": "Игра окончена. Перед <em>stoppe alles</em> ещё не хватает: falls Punkte > Rekord, dann setze Rekord auf (Punkte) (если очки > рекорд, то задать переменной «рекорд» значение «очки»).",
+"Zeit startet bei 10. In jeder Runde wird sie um 1 kleiner. Welche Schleife läuft, bis die Zeit um ist?": "<em>Zeit</em> (время) начинается с 10. При каждом повторе оно уменьшается на 1. Какой цикл выполняется, пока время не закончится?",
+"Die Punkte stimmen. Nach dem Antippen soll Robo aber sofort wegspringen. Welcher Block fehlt?": "Очки верные. Но после нажатия Робо должен сразу отпрыгнуть. Какого блока не хватает?"
 }

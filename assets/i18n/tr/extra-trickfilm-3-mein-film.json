@@ -167,5 +167,6 @@
 "In die Schleife gehört ändere Größe um 5.": "Döngünün içinde <em>ändere Größe um 5</em> olmalı.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "<em>warte</em> olmadan Robo o kadar hızlı büyür ki neredeyse görülmez.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "Robo büyüyor, sonraki başlatmada daha da büyüyor. Başlangıç durumu eksik: <em>setze Größe auf 50 %</em> bloğunu başa koy.",
-"setze Größe auf 50 % gehört vor die Schleife.": "<em>setze Größe auf 50 %</em> döngüden <strong>önce</strong> gelmeli."
+"setze Größe auf 50 % gehört vor die Schleife.": "<em>setze Größe auf 50 %</em> döngüden <strong>önce</strong> gelmeli.",
+"zeige dich kommt zu spät: Robo gleitet noch unsichtbar. Es gehört an den Anfang.": "<em>zeige dich</em> çok geç geliyor: Robo kayarken hâlâ görünmez. Bu blok en başa gelmeli."
 }

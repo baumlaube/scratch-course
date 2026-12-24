@@ -177,5 +177,12 @@
 "Der Countdown stimmt. Fängt Robo blau an und wird ab 3 rot?": "العد التنازلي صحيح. هل يبدأ روبو أزرق ويصبح أحمر ابتداءً من 3؟",
 "wiederhole 3-mal: wiederhole 4-mal gehe 30, drehe 90; danach drehe 120": "كرّر 3 مرات: كرّر 4 مرات: تحرك 30، استدر 90؛ بعد ذلك استدر 120",
 "drehe dich um 120°": "drehe dich um 120° (استدر 120°)",
-"Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: {}": "يجب أن يقول روبو 2، 4، 6، 8، 10. لكنه يقول: {}"
+"Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: {}": "يجب أن يقول روبو 2، 4، 6، 8، 10. لكنه يقول: {}",
+"✔ Fall gelöst! Robo sagt die Zahl jetzt, bevor sie kleiner wird – wie im Struktogramm.": "✔ حُلّت القضية! الآن يقول روبو العدد قبل أن ينقص، كما في المخطط البنيوي.",
+"saynow,wait,changevar": "saynow,wait,changevar",
+"Robo zählt richtig. Aber im Struktogramm stehen die drei Zeilen in der Schleife in einer anderen Reihenfolge.": "يعدّ روبو بشكل صحيح. لكن الأسطر الثلاثة داخل الحلقة مرتّبة في المخطط البنيوي ترتيبًا آخر.",
+"Der Countdown stimmt. Robo soll aber blau anfangen: Der Block gehört vor die Schleife.": "العد التنازلي صحيح. لكن يجب أن يبدأ روبو باللون الأزرق: مكان اللبنة قبل الحلقة.",
+"Der Countdown stimmt. Im Struktogramm steht das Dreieck in der Schleife: Erst wenn Zeit kleiner als 4 ist, wird Robo rot.": "العد التنازلي صحيح. في المخطط البنيوي يوجد المثلث داخل الحلقة: لا يصبح روبو أحمر إلا عندما تكون <em>Zeit</em> (الوقت) أصغر من 4.",
+"Robo wird noch nicht rot. Vergleich mit dem Struktogramm.": "لم يصبح روبو أحمر بعد. قارن مع المخطط البنيوي.",
+"Der erste Start stimmt. Klick noch einmal auf ⚑: Mit welcher Zahl fängt Robo jetzt an?": "البداية الأولى صحيحة. انقر على ⚑ مرة أخرى: بأي عدد يبدأ روبو الآن؟"
 }

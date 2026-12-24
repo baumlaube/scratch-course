@@ -199,5 +199,11 @@
 "In prüfe Wände steht noch ein eigenes gehe zu. Ersetze es durch den Aufruf zurück zum Start.": "У <em>prüfe Wände</em> (перевірити стіни) ще стоїть окремий блок <em>gehe zu</em>. Заміни його на виклик <em>zurück zum Start</em> (назад на старт).",
 "starte Spiel setzt die Drohne nicht mehr an den Start. Dort fehlt der Aufruf.": "<em>starte Spiel</em> (почати гру) більше не ставить дрон на старт. Там бракує виклику.",
 "Nach einer Berührung bleibt die Drohne in der Wand. In prüfe Wände fehlt der Aufruf.": "Після дотику дрон залишається у стіні. У <em>prüfe Wände</em> (перевірити стіни) бракує виклику.",
-"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "Вставлено. Тепер протестуй: влети в стіну."
+"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "Вставлено. Тепер протестуй: влети в стіну.",
+"Dann hätte jede der drei Zellen ihre eigene Variable. Jede zählt nur bis 1 – die 3 wird nie erreicht.": "Тоді кожна з трьох комірок мала б власну змінну. Кожна рахує лише до 1 – до 3 ніколи не дійде.",
+"Es ist nicht egal: Nur bei „Für alle Figuren“ zählen alle drei Zellen in dieselbe Variable.": "Це не байдуже: лише з «Für alle Figuren» (для всіх спрайтів) усі три комірки рахують в одну й ту саму змінну.",
+"Dann hätte jede Zelle ihren eigenen Zähler, und das Tor ginge nie auf.": "Тоді кожна комірка мала б власний лічильник, і ворота ніколи б не відчинилися.",
+"Gewinnen klappt. Was passiert mit weniger als 3 Zellen? Füll auch den sonst-Teil.": "Виграти вже можна. Що відбувається, коли комірок менше ніж 3? Заповни й частину <em>sonst</em>.",
+"Das wirkt: einmal am Anfang. Damit alle Startwerte an einer Stelle stehen, zieh den Block noch in starte Spiel.": "Це працює: один раз на початку. Щоб усі початкові значення були в одному місці, перетягни цей блок у <em>starte Spiel</em> (почати гру).",
+"Nach einem Sieg stimmt es jetzt. Aber nach einem Game over mit 2 Zellen beginnt das neue Spiel mit 2. Setz den Startwert in starte Spiel.": "Після перемоги тепер усе правильно. Але після програшу з 2 комірками нова гра починається з 2. Постав початкове значення в <em>starte Spiel</em> (почати гру)."
 }

@@ -220,9 +220,9 @@
       <li>Bau die Blume aus 6 Quadraten nach. Die beiden Schleifen findest du bei <strong>Steuerung</strong>.</li>
       <li>Klick auf die grüne Flagge ⚑. Probier dann andere Zahlen: Schaffst du eine Blume aus 8 Quadraten?</li>
     </ol>
-    <div data-script='["flag",["clear"],["goto",0,0],["dir",90],["pendown"],["repeat",6,[["repeat",4,[["move",70],["right",90]]],["right",60]]]]' data-small></div>
-    <p class="note">In Scratch malt eine Katze statt Robo. Die drei Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt:
-      <em>lösche alles</em> wischt alte Linien weg, <em>gehe zu x: 0 y: 0</em> schickt sie in die Mitte, <em>setze Richtung auf 90 Grad</em> heißt: nach rechts schauen.</p>
+    <div data-script='["flag",["clear"],["penup"],["goto",0,0],["dir",90],["pendown"],["repeat",6,[["repeat",4,[["move",70],["right",90]]],["right",60]]]]' data-small></div>
+    <p class="note">In Scratch malt eine Katze statt Robo. Die ersten vier Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt:
+      <em>lösche alles</em> wischt alte Linien weg, <em>schalte Stift aus</em> sorgt dafür, dass sie unterwegs nicht malt, <em>gehe zu x: 0 y: 0</em> schickt sie in die Mitte, <em>setze Richtung auf 90 Grad</em> heißt: nach rechts schauen.</p>
     <div class="jetzt-du">
       <h4>🎬 Jetzt du: Der Salto</h4>
       <p class="note">Fang dafür ein neues Projekt an: <em>Datei → Neu</em>. Sonst läuft dein altes Skript mit.</p>
@@ -321,7 +321,6 @@ document.addEventListener("DOMContentLoaded", () => {
       if (t90 && t90.parent !== inner) return "<em>drehe dich um 90 Grad</em> gehört in die <strong>innere</strong> Schleife – das sind die Ecken des Quadrats.";
       if (t60 && t60.parent === inner) return "<em>drehe dich um 60 Grad</em> steht in der inneren Schleife. Dann wird das Quadrat schief. Robo soll sich erst drehen, wenn das Quadrat <strong>fertig</strong> ist.";
       if (t60 && t60.parent === null) return "Du siehst nur ein Quadrat: Alle 6 liegen genau übereinander! <em>drehe dich um 60 Grad</em> muss in die <strong>äußere</strong> Schleife – unter die innere.";
-      if (t60 && outer.body.indexOf(t60.node) < outer.body.indexOf(inner)) return "Fast! Robo dreht sich jetzt <strong>vor</strong> jedem Quadrat. Zieh <em>drehe dich um 60 Grad</em> <strong>unter</strong> die innere Schleife.";
       return null;
     },
     ok: "✔ Wunderschön! 6 Quadrate, jedes um 60 Grad gedreht. Der Block <em>gehe</em> lief 6 × 4 = 24-mal." });
@@ -354,7 +353,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 5 · Fehlerdetektiv: gehe 60 in der falschen Schleife */
   const KETTE = ["flag", ["pendown"], ["repeat", 4, [["repeat", 4, [["move", 40], ["right", 90]]], ["move", 60]]]];
   const kStart = { x: -150, y: 60, dir: 90 };
-  B.create($("b5"), { mode: "frei", edit: false, start: kStart, ziel: KETTE,
+  B.create($("b5"), { detektiv: true, mode: "frei", edit: false, start: kStart, ziel: KETTE,
     script: ["!flag", "!pendown", ["!repeat", 4, [["!repeat", 4, [["!move", 40], ["!right", 90], ["move", 60]]]]]],
     check(tr) {
       const s = tr.script, outer = loops(s)[0], inner = loops(outer.body)[0], m = where(s, isMove(60));

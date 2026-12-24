@@ -174,5 +174,13 @@
 "robo : Figur": "robo : Figur <span class=\"bl-x\">(sprite)</span>",
 "x = −120y = 0Richtung = 90Größe = 100Kostüm = Robo-asichtbar = ja": "x = −120<br/>y = 0<br/>Richtung = 90 <span class=\"bl-x\">(direction)</span><br/>Größe = 100 <span class=\"bl-x\">(size)</span><br/>Kostüm = Robo-a <span class=\"bl-x\">(costume)</span><br/>sichtbar = ja <span class=\"bl-x\">(visible = yes)</span>",
 "x = 0 · y = 0 · Richtung = 90Größe = 100 · Kostüm = Robo-a · sichtbar = ja": "x = 0 · y = 0 · Richtung = 90 <span class=\"bl-x\">(direction)</span><br/>Größe = 100 <span class=\"bl-x\">(size)</span> · Kostüm = Robo-a <span class=\"bl-x\">(costume)</span> · sichtbar = ja <span class=\"bl-x\">(visible = yes)</span>",
-"Methoden: gehe, drehe dich, setze Größe auf, ändere Größe um, zeige dich, verstecke dich, wechsle zu Kostüm …": "<strong>Methoden (methods):</strong> <em>gehe</em>, <em>drehe dich</em>, <em>setze Größe auf</em>, <em>ändere Größe um</em>, <em>zeige dich</em>, <em>verstecke dich</em>, <em>wechsle zu Kostüm</em> …"
+"Methoden: gehe, drehe dich, setze Größe auf, ändere Größe um, zeige dich, verstecke dich, wechsle zu Kostüm …": "<strong>Methoden (methods):</strong> <em>gehe</em>, <em>drehe dich</em>, <em>setze Größe auf</em>, <em>ändere Größe um</em>, <em>zeige dich</em>, <em>verstecke dich</em>, <em>wechsle zu Kostüm</em> …",
+"Robo war sichtbar. Was ändert dieser Block in der Objektkarte?": "Robo was visible. What does this block change on the object card?",
+"sichtbar wird nein": "<em>sichtbar</em> (visible) becomes <em>nein</em> (no)",
+"sichtbar wird ja": "<em>sichtbar</em> (visible) becomes <em>ja</em> (yes)",
+"Größe wird 0": "<em>Größe</em> (size) becomes 0",
+"x wird 0": "x becomes 0",
+"Robo war schon sichtbar. Der Block versteckt ihn.": "Robo was already visible. The block hides him.",
+"Bei ⚑ soll sich Robo zuerst verstecken. Dafür brauchst du ein eigenes Skript.": "With ⚑, Robo should hide first. You need a separate script for this.",
+"Welcher Block macht Robo bei der Leertaste wieder sichtbar?": "Which block makes Robo visible again when you press the space bar?"
 }

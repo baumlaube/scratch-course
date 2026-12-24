@@ -183,5 +183,11 @@
 "Die Drohne ist unsichtbar geblieben. Nach verstecke dich muss wieder zeige dich kommen.": "Дрон залишився невидимим. Після <em>verstecke dich</em> знову має йти <em>zeige dich</em>.",
 "Das Blinken steht außerhalb des falls – dann blinkt die Drohne immer, auch ohne Treffer.": "Блимання стоїть поза <em>falls</em> – тоді дрон блимає завжди, навіть без зіткнення.",
 "In die Schleife gehören verstecke dich und zeige dich.": "У циклі мають стояти <em>verstecke dich</em> і <em>zeige dich</em>.",
-"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "Лише з одним блоком <em>warte</em> блимання майже не видно. Почекай трохи і після того, як дрон сховався, <strong>і</strong> після того, як він з’явився."
+"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "Лише з одним блоком <em>warte</em> блимання майже не видно. Почекай трохи і після того, як дрон сховався, <strong>і</strong> після того, як він з’явився.",
+"In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken. Nimm dafür wiederhole 3 mal: verstecken, kurz warten, zeigen, kurz warten. Bau es in prüfe Wände ein und flieg gegen eine Wand.": "В іграх персонаж коротко блимає після зіткнення – так це одразу помітно. Після повернення на старт дрон має блимнути тричі. Візьми для цього <em>wiederhole 3 mal</em>: сховатися, трохи почекати, показатися, трохи почекати. Встав це в <em>prüfe Wände</em> (перевірити стіни) і влети в стіну.",
+"Die Wände sind blau gemalt, prüfe Wände fragt aber nach Lila. Was passiert?": "Стіни намальовано синім, але <em>prüfe Wände</em> (перевірити стіни) запитує про фіолетовий. Що станеться?",
+"Kein Block im Programm reagiert auf Blau.": "Жоден блок у програмі не реагує на синій.",
+"Die Bedingung fragt nach Lila. Blau zählt nicht – sie ist nie wahr.": "Умова запитує про фіолетовий. Синій не рахується – вона ніколи не буде істинною.",
+"Pack das Blinken in wiederhole 3 mal.": "Постав блимання в <em>wiederhole 3 mal</em>.",
+"Die Reihenfolge in der Schleife: verstecken, warten, zeigen, warten.": "Порядок у циклі: сховатися, почекати, показатися, почекати."
 }

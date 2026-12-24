@@ -290,7 +290,8 @@ document.addEventListener("DOMContentLoaded", () => {
   B.create($("b3"), { mode: "puzzle", limit: 80, variablen: { Zeit: 0 }, start: { x: 0, y: 0, dir: 90 }, script: ["!flag"],
     palette: [["setvar", "Zeit", 5], ["until"], ["eq", ["var", "Zeit"], 0], ["saynow", ["var", "Zeit"]], ["wait", 1], ["changevar", "Zeit", -1], ["saynow", "Start!"]],
     check(tr) {
-      if (tr.says.join() === SAGT) return true;
+      const kern = (tr.script.find((n) => n.op === "until") || { body: [] }).body.map((n) => n.op).join();
+      if (tr.says.join() === SAGT) return kern === "saynow,wait,changevar" ? true : "Robo zählt richtig. Aber im Struktogramm stehen die drei Zeilen in der Schleife in einer anderen Reihenfolge.";
       const ws = where(tr.script, "setvar");
       if (ws && ws.length) return "<em>setze Zeit auf 5</em> steht in der Schleife. Im Struktogramm steht es <strong>über</strong> dem Schleifenkopf.";
       if (tr.endlos) return "Der Countdown hört nicht auf. Steht <em>Zeit = 0</em> im Kopf der Schleife? Steht <em>ändere Zeit um −1</em> in der Schleife?";
@@ -304,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
   B.create($("b4"), { mode: "frei", edit: false, variablen: { Zeit: 0 }, start: { x: 0, y: 0, dir: 90 },
     script: ["!flag", ["!setvar", "Zeit", 5], ["!until", ["!eq", ["!var", "Zeit"], 0], [["changevar", "Zeit", -1], ["!saynow", ["!var", "Zeit"]], ["!wait", 1]]], ["!saynow", "Start!"]],
     check(tr) { return tr.says.join() === SAGT ? true : `Robo sagt ${tr.says.join(", ")}. Im Struktogramm kommt <em>sage Zeit</em> vor <em>ändere Zeit um −1</em>.`; },
-    ok: "✔ Fall gelöst! Erst sagen, dann warten, dann eins weniger – wie im Struktogramm." });
+    ok: "✔ Fall gelöst! Robo sagt die Zahl jetzt, bevor sie kleiner wird – wie im Struktogramm." });
   hints($("hints4"), [
     "Vergleich die Blöcke in der Schleife mit den drei Zeilen im Struktogramm: Was steht zuerst?",
     "Lösung: Zieh <em>ändere Zeit um −1</em> nach unten – unter <em>warte 1 Sekunden</em>.",
@@ -336,7 +337,11 @@ document.addEventListener("DOMContentLoaded", () => {
       ["saynow", ["var", "Zeit"]], ["wait", 1], ["changevar", "Zeit", -1]],
     check(tr) {
       if (tr.says.join() !== "5,4,3,2,1") return "Robo soll 5, 4, 3, 2, 1 sagen. Vergleich mit dem Struktogramm.";
-      return tr.kostuem === "rot" && tr.script[1] && tr.script[1].op === "costumeto" ? true : "Der Countdown stimmt. Fängt Robo blau an und wird ab 3 rot?";
+      const s = tr.script, rot = where(s, "costumeto", (n) => n.args.c === "rot") || [];
+      const kopf = s.slice(1, s.findIndex((n) => n.op === "until"));
+      if (!kopf.some((n) => n.op === "costumeto" && n.args.c === "blau")) return "Der Countdown stimmt. Robo soll aber blau anfangen: Der Block gehört vor die Schleife.";
+      if (!rot.includes("until") || !rot.includes("if")) return "Der Countdown stimmt. Im Struktogramm steht das Dreieck in der Schleife: Erst wenn Zeit kleiner als 4 ist, wird Robo rot.";
+      return tr.kostuem === "rot" ? true : "Robo wird noch nicht rot. Vergleich mit dem Struktogramm.";
     },
     ok: "✔ Countdown mit Warnfarbe: Verzweigung in der Wiederholung." });
 
@@ -382,7 +387,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
   B.create($("bexp"), { mode: "frei", variablen: { Zahl: 0 }, start: { x: 0, y: 0, dir: 90 }, script: ["!flag"],
     palette: [["setvar", "Zahl", 0], ["repeat", 5], ["changevar", "Zahl", 2], ["say", ["var", "Zahl"], 0.5]],
-    check: (tr) => (tr.says.join() === "2,4,6,8,10" ? true : `Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: ${tr.says.join(", ") || "–"}`),
+    check: (tr) => (tr.says.join() === "2,4,6,8,10" ? (B.simulateAll(tr.skripte, { x: 0, y: 0, dir: 90 }, { variablen: { Zahl: 10 } }).says.join() === "2,4,6,8,10" ? true : "Der erste Start stimmt. Klick noch einmal auf ⚑: Mit welcher Zahl fängt Robo jetzt an?") : `Robo soll 2, 4, 6, 8, 10 sagen. Robo sagt: ${tr.says.join(", ") || "–"}`),
     ok: "✔ 2, 4, 6, 8, 10!" });
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */

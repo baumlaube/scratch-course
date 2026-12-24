@@ -356,7 +356,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const wr = where(tr.script, "right");
       if (wr && wr.includes("if")) return tr.x < 120 ? true : "Fast! Schau mit 👣 zu, ob Robo an der Wand umdreht.";
       if (wr && wr.includes("repeat")) return "Robo dreht sich nach <strong>jedem</strong> Schritt: hin, zurück, hin, zurück. Der drehe-Block läuft immer – egal, was die Bedingung sagt.";
-      return "Robo dreht sich jetzt gar nicht mehr. Wo muss der drehe-Block stehen, damit er nur an der Wand läuft?";
+      return "Robo läuft jetzt durch die Wand. Wo muss der drehe-Block stehen, damit er genau an der Wand läuft?";
     },
     ok: "✔ Fall gelöst! Der drehe-Block stand unter dem falls und lief bei jedem Schritt. Jetzt steht er im falls und läuft nur an der Wand." });
   hints($("hints5"), [
@@ -444,7 +444,12 @@ document.addEventListener("DOMContentLoaded", () => {
     ok: "✔ Robo hat den Stern gemeldet!" });
   B.create($("bexp"), { mode: "frei", start: { x: -160, y: 0, dir: 90 }, objekte: [{ name: "Stern", x: 160, y: 0 }],
     script: ["!flag", ["!forever", []]], palette: [["if"], ["keypressed", "rechts"], ["keypressed", "links"], ["changex", 5], ["changex", -5]],
-    check(tr) { return tr.beruehrt("Stern") ? true : null; },
+    check(tr) {
+      if (!tr.beruehrt("Stern")) return null;
+      const f = tr.script.find((n) => n.op === "forever");
+      const da = (k, z) => f && f.body.some((n) => n.op === "if" && n.args.b && n.args.b.args.k === k && n.body.some((m) => m.op === "changex" && Math.sign(m.args.n) === z));
+      return da("rechts", 1) && da("links", -1) ? true : "Am Stern! Für ▶ und für ◀ braucht Robo aber je ein eigenes falls. Beide gehören direkt in die Schleife, nicht ineinander.";
+    },
     ok: "✔ Am Stern! Die Schleife fragt 30-mal pro Sekunde: Ist die Taste gedrückt?" });
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */

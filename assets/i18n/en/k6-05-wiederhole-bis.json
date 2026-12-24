@@ -167,5 +167,6 @@
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "Not yet. Watch with 🐢 where Robo turns.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "Robo does not move. The condition is true at once – he is standing in the water. He should walk until he is <strong>not</strong> in the water anymore.",
 "Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "The loop never stops. Is the question about blue inside <em>nicht</em>?",
-"zu wenige oder zu viele Runden": "too few or too many rounds"
+"zu wenige oder zu viele Runden": "too few or too many rounds",
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Robo is still waiting at the old place. He should first go to his starting place and wait <strong>there</strong>."
 }

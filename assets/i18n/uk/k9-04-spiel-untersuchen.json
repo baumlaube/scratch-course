@@ -183,5 +183,6 @@
 "sage Geschafft! für 2 Sek.": "sage Geschafft! für 2 Sek. (говорити Вдалося! 2 сек)",
 "sage Erst alle Zellen einsammeln.": "sage Erst alle Zellen einsammeln. (говорити Спочатку збери всі комірки.)",
 "Struktogramm: falls Zellen gleich 3: falls Farbe grün berührt, dann sage Geschafft und stoppe alles. Sonst nichts.": "Структурограма: якщо комірки дорівнюють 3: якщо є дотик до зеленого кольору, то сказати Geschafft (вдалося) і зупинити все. Інакше нічого.",
-"Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "Структурограма: якщо є дотик до зеленого кольору, то сказати Geschafft (вдалося) і зупинити все, інакше змінити x на мінус 40 і сказати Erst alle Zellen einsammeln (спочатку збери всі комірки)."
+"Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "Структурограма: якщо є дотик до зеленого кольору, то сказати Geschafft (вдалося) і зупинити все, інакше змінити x на мінус 40 і сказати Erst alle Zellen einsammeln (спочатку збери всі комірки).",
+"Die Energie stimmt. Stell das Tempo wieder auf 4: Es soll sich nur eine Sache ändern.": "Енергія правильна. Постав швидкість знову на 4: змінитися має лише щось одне."
 }

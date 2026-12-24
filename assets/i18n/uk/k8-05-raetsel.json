@@ -203,5 +203,7 @@
 "Mit < hört der Bot auf, sobald deine Zahl kleiner ist. Er soll aber aufhören, wenn sie gleich ist.": "Зі знаком &lt; бот зупиняється, щойно твоє число <strong>менше</strong>. А має зупинятися, коли числа <strong>однакові</strong>.",
 "Der Bot gibt noch keine Tipps. Bau ein falls mit Antwort > Zahl in die Schleife, unter die Frage.": "Бот ще не дає підказок. Постав у цикл, під запитання, блок <em>falls</em> з умовою <em>Antwort &gt; Zahl</em>.",
 "Beim Treffer sagt der Bot noch einen Tipp. Mit falls … sonst landet der Treffer im sonst – nimm zwei einzelne falls.": "Коли число вгадано, бот все одно дає підказку. З <em>falls … sonst</em> правильна відповідь потрапляє в частину sonst (інакше) – візьми два окремі блоки <em>falls</em>.",
-"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "Перевір підказки: якщо число завелике, бот має сказати «Zu groß!» (Завелике!), якщо замале – «Zu klein!» (Замале!)."
+"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "Перевір підказки: якщо число завелике, бот має сказати «Zu groß!» (Завелике!), якщо замале – «Zu klein!» (Замале!).",
+"So viele brauchst du ungefähr im Durchschnitt, wenn du der Reihe nach rätst. Mit der Mitte geht es viel schneller.": "Приблизно стільки спроб у середньому потрібно, якщо називати числа підряд. Із серединою виходить набагато швидше.",
+"Vor dem Spiel muss der Zähler auf 0. Es fehlt setze Versuche auf 0.": "Перед грою лічильник має стати 0. Бракує <em>setze Versuche auf 0</em>."
 }

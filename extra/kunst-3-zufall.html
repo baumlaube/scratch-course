@@ -241,6 +241,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!kreise.length) return null;
       const aussen = tr.skripte[0].find((n) => n.op === "repeat" && Number(n.args.n) === 12);
       if (!aussen.body.includes(kreise[0])) return "Der Kreis steht außerhalb der großen Schleife – dann gibt es nur einen. Zieh ihn hinein, unter <em>schalte Stift ein</em>.";
+      const k = kreise[0].body.map((n) => n.op);
+      if (!k.includes("move") || !k.includes("right")) return "Das sind noch keine Kreise. In die Schleife mit 18 gehören beide Blöcke: <em>gehe 8</em> und <em>drehe dich um 20 Grad</em>.";
       if (tr.segs.some((s) => laenge(s) > 10)) return "Lange Linien: Der Kreis muss <strong>nach</strong> <em>schalte Stift ein</em> kommen, nicht vor dem Sprung.";
       if (farben(tr) < 6) return null;
       return tr.segs.length >= 12 * 18 ? true : "Noch nicht alle Kreise sind rund. In den Kreis gehören <em>gehe 8</em> und <em>drehe dich um 20 Grad</em>.";

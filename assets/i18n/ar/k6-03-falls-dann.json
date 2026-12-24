@@ -173,5 +173,7 @@
 "Robo dreht noch nicht an beiden Wänden um. Schau mit 🐢 zu.": "روبو لا يستدير عند الجدارين كليهما بعد. شاهد باستعمال 🐢.",
 "{}Skript B": "<figure>{}<figcaption>المقطع البرمجي B</figcaption></figure></div>",
 "Robo fragt jetzt nach dem Rand. Den berührt er hier nie. Wähl, was Robo unterwegs trifft.": "يسأل روبو الآن عن الحافة. لكنه لا يلامسها هنا أبدًا. اختر ما يلاقيه روبو في طريقه.",
-"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "يسأل روبو الآن عن مؤشر الفأرة. اختر ما يلاقيه روبو في طريقه."
+"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "يسأل روبو الآن عن مؤشر الفأرة. اختر ما يلاقيه روبو في طريقه.",
+"Robo läuft jetzt durch die Wand. Wo muss der drehe-Block stehen, damit er genau an der Wand läuft?": "الآن يمشي روبو عبر الجدار. أين يجب أن تكون لبنة الاستدارة حتى تعمل عند الجدار بالضبط؟",
+"Am Stern! Für ▶ und für ◀ braucht Robo aber je ein eigenes falls. Beide gehören direkt in die Schleife, nicht ineinander.": "عند النجمة! لكن روبو يحتاج إلى لبنة <em>falls</em> خاصة بالمفتاح ▶ وأخرى خاصة بالمفتاح ◀. مكان الاثنتين مباشرة داخل الحلقة، وليس إحداهما داخل الأخرى."
 }

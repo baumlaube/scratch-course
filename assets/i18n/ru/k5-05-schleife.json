@@ -152,5 +152,6 @@
 "5 Ecken → wiederhole 5 mal. Drehung: 360 : 5 = ?": "5 углов → повторить 5 раз. Поворот: 360 : 5 = ?",
 "Lösung: wiederhole 5 mal, darin gehe 80 er Schritt und drehe dich ↻ um 72 Grad.": "Решение: <em>wiederhole 5 mal</em>, внутри <em>gehe 80 er Schritt</em> и <em>drehe dich ↻ um 72 Grad</em>.",
 "Schön rund – aber Robo ist noch nicht wieder am Anfang. Dreht er sich insgesamt 360 Grad?": "Красиво и кругло – но Робо ещё не вернулся в начало. Поворачивается ли он в сумме на 360 градусов?",
-"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "Собери цикл: повторить 36 раз, внутри идти 10 шагов и повернуть на 10 градусов."
+"Bau die Schleife: wiederhole 36 mal, darin gehe 10 und drehe dich 10 Grad.": "Собери цикл: повторить 36 раз, внутри идти 10 шагов и повернуть на 10 градусов.",
+"Ändere nur die Zahl bei gehe: höchstens 25, sonst stößt Robo an den Rand. Schaffst du einen größeren Kreis?": "Измени только число в блоке <em>gehe</em>: не больше 25, иначе Робо ударится о край. Получится круг побольше?"
 }

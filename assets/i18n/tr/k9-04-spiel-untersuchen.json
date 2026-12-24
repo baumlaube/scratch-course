@@ -183,5 +183,6 @@
 "sage Geschafft! für 2 Sek.": "sage Geschafft! für 2 Sek. (2 saniye “başardın!” söyle)",
 "sage Erst alle Zellen einsammeln.": "sage Erst alle Zellen einsammeln. (“önce bütün hücreleri topla” söyle)",
 "Struktogramm: falls Zellen gleich 3: falls Farbe grün berührt, dann sage Geschafft und stoppe alles. Sonst nichts.": "Yapı diyagramı: Hücreler eşittir 3 ise: yeşil renge değiyorsa Geschafft (başardın) söyle ve tümünü durdur. Değilse hiçbir şey yapma.",
-"Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "Yapı diyagramı: Yeşil renge değiyorsa Geschafft (başardın) söyle ve tümünü durdur, değilse x konumunu eksi 40 kadar değiştir ve Erst alle Zellen einsammeln (önce bütün hücreleri topla) söyle."
+"Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "Yapı diyagramı: Yeşil renge değiyorsa Geschafft (başardın) söyle ve tümünü durdur, değilse x konumunu eksi 40 kadar değiştir ve Erst alle Zellen einsammeln (önce bütün hücreleri topla) söyle.",
+"Die Energie stimmt. Stell das Tempo wieder auf 4: Es soll sich nur eine Sache ändern.": "Enerji doğru. Hızı yeniden 4 yap: Yalnızca bir şey değişmeli."
 }

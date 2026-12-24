@@ -173,5 +173,7 @@
 "Robo dreht noch nicht an beiden Wänden um. Schau mit 🐢 zu.": "Robo henüz iki duvarda da geri dönmüyor. 🐢 ile izle.",
 "{}Skript B": "<figure>{}<figcaption>Kod dizisi B</figcaption></figure></div>",
 "Robo fragt jetzt nach dem Rand. Den berührt er hier nie. Wähl, was Robo unterwegs trifft.": "Robo şimdi kenarı soruyor. Burada kenara hiç değmiyor. Robo’nun yolda neyle karşılaştığını seç.",
-"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "Robo şimdi fare imlecini soruyor. Robo’nun yolda neyle karşılaştığını seç."
+"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "Robo şimdi fare imlecini soruyor. Robo’nun yolda neyle karşılaştığını seç.",
+"Robo läuft jetzt durch die Wand. Wo muss der drehe-Block stehen, damit er genau an der Wand läuft?": "Robo şimdi duvarın içinden geçiyor. <em>drehe dich</em> bloğu tam duvarda çalışsın diye nerede olmalı?",
+"Am Stern! Für ▶ und für ◀ braucht Robo aber je ein eigenes falls. Beide gehören direkt in die Schleife, nicht ineinander.": "Yıldızdasın! Ama Robo’ya ▶ için ve ◀ için ayrı birer <em>falls</em> bloğu gerekir. İkisi de doğrudan döngünün içine gelmeli, birbirinin içine değil."
 }

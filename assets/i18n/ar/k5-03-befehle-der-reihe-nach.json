@@ -160,5 +160,7 @@
 "Lösung: Zieh drehe dich ↺ um 90 Grad unter gehe 120 er Schritt.": "الحل: اسحب <em>drehe dich ↺ um 90 Grad</em> إلى <strong>تحت</strong> اللبنة <em>gehe 120 er Schritt</em>.",
 "Robo kommt noch nicht beim Stern an. Schau mit 🐢 zu.": "لم يصل روبو إلى النجمة بعد. شاهد مع 🐢.",
 "Robo ist beim Stern – aber er schaut noch nicht nach rechts →. Wie dreht er sich zurück?": "روبو عند النجمة – لكنه لا ينظر إلى اليمين → بعد. كيف يستدير عائدًا؟",
-"Dein Tanz hat {} Blöcke unter der Flagge. Schaffst du 8?": "عدد اللبنات تحت العلم في رقصتك: {}. هل تصل إلى 8؟"
+"Dein Tanz hat {} Blöcke unter der Flagge. Schaffst du 8?": "عدد اللبنات تحت العلم في رقصتك: {}. هل تصل إلى 8؟",
+"Robo läuft geradeaus am Stern vorbei. Wann muss er abbiegen?": "يمشي روبو مستقيمًا ويتجاوز النجمة. متى يجب أن يستدير؟",
+"Robo schaut nach unten, das stimmt. Finde jetzt eine Zahl, die größer als 360 ist.": "روبو ينظر إلى الأسفل، هذا صحيح. الآن جِد عددًا أكبر من 360."
 }

@@ -159,5 +159,8 @@
 "Robo schickt „Robo dran“. Wer empfängt diese Nachricht?": "يرسل روبو «Robo dran» (دور روبو). من يستقبل هذه الرسالة؟",
 "Lösung: Stell im Block sende … an alle die Nachricht „Pixi dran“ ein (auf ▾ tippen).": "الحل: اختر في اللبنة <em>sende … an alle</em> الرسالة «Pixi dran» (دور Pixi) (المس ▾).",
 "Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem sende … und warte?": "اثنان يتكلمان في الوقت نفسه. هل توجد «Finde ich auch!» (وأنا أيضًا!) تحت اللبنة <em>sende … und warte</em>؟",
-"gar nicht": "بلا انتظار"
+"gar nicht": "بلا انتظار",
+"Robo gibt das Wort weiter, bevor er selbst geredet hat. sende gehört unter „Hallo Pixi!“.": "يعطي روبو الدور قبل أن يتكلم هو نفسه. مكان <em>sende</em> أسفل «Hallo Pixi!».",
+"Läuft. Stell jetzt die Sekunden bei „Hallo Pixi!“ auf 5 und starte noch einmal.": "يعمل. الآن اضبط ثواني «Hallo Pixi!» على 5 وابدأ مرة أخرى.",
+"Beim zweiten Start redet Robo zuerst noch in der Nacht. Tag gehört an den Anfang, über „Hallo Pixi!“.": "عند البداية الثانية يتكلم روبو أولًا بينما ما زال الوقت ليلًا. مكان <em>Tag</em> (النهار) في البداية، فوق «Hallo Pixi!»."
 }

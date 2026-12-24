@@ -343,7 +343,7 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["say", "Hallo!", 1], ["join", "Apfel", "Banane"], ["var", "Spieler"]],
     check(tr) {
       const t = klick(tr.skripte, 0, "X"), s = (t.says[0] || "").replace(/\s+/g, " ").trim();
-      if (s === "O ist dran" || s === "O ist dran!") return true;
+      if (s === "O ist dran" || s === "O ist dran!") return /^X ist dran/.test((klick(tr.skripte, 0, "O").says[0] || "").replace(/\s+/g, " ").trim()) ? true : "Nach O muss „X ist dran“ kommen. Nimm die Variable <em>Spieler</em>, keinen festen Buchstaben.";
       if (/^Oist/.test(s)) return "Vor „ist“ fehlt ein Leerzeichen: „ ist dran“.";
       if (/^X/.test(s)) return "Das Feld nennt den, der gerade gesetzt hat. Steht der <em>sage</em>-Block ganz am Ende – nach dem Wechsel?";
       return "Bau <em>sage (verbinde (Spieler) und ( ist dran)) für 1 Sekunden</em> ans Ende des Skripts.";

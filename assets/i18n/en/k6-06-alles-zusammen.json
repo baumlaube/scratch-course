@@ -160,5 +160,10 @@
 "Die kleine Schleife (2 mal) gehört in das falls: Nur auf dem Trampolin wird gehüpft.": "The small loop (2 times) belongs <strong>inside</strong> the <em>falls</em> block: Robo only jumps on the trampoline.",
 "Hoch und runter gehören in die kleine Schleife.": "Up and down belong inside the small loop.",
 "Die Schleife hört nicht auf. Fragt sie nach dem Rand?": "The loop does not stop. Does it ask about the edge?",
-"Damit Robo immer wieder fragt – auch dann, wenn man später drückt.": "So that Robo asks again and again – even if you press later."
+"Damit Robo immer wieder fragt – auch dann, wenn man später drückt.": "So that Robo asks again and again – even if you press later.",
+"Robo taucht zuerst ab. Er soll erst hoch und dann wieder runter.": "Robo goes down first. He should first go <strong>up</strong> and then down again.",
+"Ein falls steckt im anderen falls. Dann fragt Robo dort nur, wenn die erste Antwort „ja“ ist. Setz es darunter.": "One <em>falls</em> is inside the other <em>falls</em>. Then Robo only asks there if the first answer is “yes”. Put it below.",
+"Eine Taste geht schon! Das andere falls steht noch vor der Schleife.": "One key already works! The other <em>falls</em> is still before the loop.",
+"Am Stern! Bau noch die Fragen für die anderen Pfeile – jede direkt in die Schleife.": "At the star! Now build the questions for the other arrows – each one directly inside the loop.",
+"In jeder Runde soll Robo zuerst gehen und dann melden, wo er steht.": "In every round, Robo should walk <strong>first</strong> and then report where he is."
 }

@@ -130,5 +130,7 @@
 "Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "Bir üçgen: 3 defa tekrarla. İçinde: 60 adım git, 120 derece dön.",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "Robo her üçgenden sonra 90 derece döner. Sonra bir sonraki üçgeni çizer.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Çözüm: <em>wiederhole 4 mal</em> → içinde <em>wiederhole 3 mal</em> (içinde <em>gehe 60</em> ve <em>drehe dich ↻ um 120 Grad</em>), altında <em>drehe dich ↻ um 90 Grad</em>.",
-"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Merdiven doğru! Ama kullandığın blok sayısı: {}. 7 blokla da olur: Tekrarlanan ne?"
+"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Merdiven doğru! Ama kullandığın blok sayısı: {}. 7 blokla da olur: Tekrarlanan ne?",
+"Robo soll alle drei Sterne besuchen und dabei genau die graue Treppe malen. Schaffst du es mit höchstens 7 Blöcken? Der Startblock zählt mit.": "Robo üç yıldızın hepsine gitsin ve giderken <strong>tam olarak gri merdiveni</strong> çizsin. Bunu <strong>en fazla 7 blokla</strong> yapabilir misin? Başlangıç bloğu da sayılır.",
+"Die Richtungen stimmen. Nach rechts geht Robo aber zu kurz und nach oben zu weit. Welche Zahl kommt zuerst: 120 oder 160?": "Yönler doğru. Ama Robo sağa çok az, yukarı ise çok fazla gidiyor. Hangi sayı önce gelmeli: 120 mi, 160 mı?"
 }

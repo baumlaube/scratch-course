@@ -170,5 +170,8 @@
 "Lösung: Zieh drehe dich ↺ um 90 Grad aus der Schleife zu den Blöcken und setz drehe dich ↻ um 90 Grad an seine Stelle.": "Çözüm: <em>drehe dich ↺ um 90 Grad</em> bloğunu döngüden çıkarıp blokların yanına sürükle. Yerine <em>drehe dich ↻ um 90 Grad</em> bloğunu koy.",
 "setze Richtung auf 0": "setze Richtung auf 0 (0 yönüne dön)",
 "Bau zuerst die Definition von zeichne Turm: wie zeichne Hochhaus, nur 200 hoch.": "Önce <em>zeichne Turm</em> (kule çiz) tanımını oluştur: <em>zeichne Hochhaus</em> (gökdelen çiz) gibi, ama yüksekliği 200.",
-"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "Tanım hazır. Ama ana kod dizisi <em>zeichne Turm</em> (kule çiz) bloğunu henüz çağırmıyor."
+"Die Definition ist da – aber das Hauptskript ruft zeichne Turm noch nicht auf.": "Tanım hazır. Ama ana kod dizisi <em>zeichne Turm</em> (kule çiz) bloğunu henüz çağırmıyor.",
+"Das Hauptskript ruft zeichne Hochhaus und rücke weiter 4-mal im Wechsel auf. Wie wird das Hauptskript kürzer, ohne dass sich die Zeichnung ändert?": "Ana kod dizisi <em>zeichne Hochhaus</em> (gökdelen çiz) ve <em>rücke weiter</em> (yana kay) bloklarını dönüşümlü olarak 4 kez çağırıyor. Çizim değişmeden ana kod dizisi nasıl kısalır?",
+"zeichne Hochhaus noch einmal definieren": "<em>zeichne Hochhaus</em> (gökdelen çiz) bloğunu bir kez daha tanımlamak",
+"Dieselbe Definition doppelt spart im Hauptskript keinen Aufruf.": "Aynı tanımı iki kez yapmak, ana kod dizisinde hiçbir çağrıyı azaltmaz."
 }

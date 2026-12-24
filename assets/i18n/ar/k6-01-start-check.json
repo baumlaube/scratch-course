@@ -130,5 +130,7 @@
 "Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "المثلث الواحد: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (كرِّر 3 مرات – تحرك 60، استدر 120 درجة).",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "بعد كل مثلث يستدير روبو 90 درجة. ثم يرسم المثلث التالي.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "الحل: <em>wiederhole 4 mal</em> ← بداخلها <em>wiederhole 3 mal</em> (مع <em>gehe 60</em> و <em>drehe dich ↻ um 120 Grad</em>) وتحتها <em>drehe dich ↻ um 90 Grad</em>.",
-"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "الدَّرَج صحيح! لكن عدد لبناتك: {}. يمكن ذلك باستعمال 7: ما الذي يتكرّر؟"
+"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "الدَّرَج صحيح! لكن عدد لبناتك: {}. يمكن ذلك باستعمال 7: ما الذي يتكرّر؟",
+"Robo soll alle drei Sterne besuchen und dabei genau die graue Treppe malen. Schaffst du es mit höchstens 7 Blöcken? Der Startblock zählt mit.": "على روبو أن يزور النجوم الثلاث كلها ويرسم في طريقه <strong>الدَّرَج الرمادي نفسه بالضبط</strong>. هل تستطيع ذلك باستعمال <strong>7 لبنات على الأكثر</strong>؟ لبنة البداية تُحسب أيضًا.",
+"Die Richtungen stimmen. Nach rechts geht Robo aber zu kurz und nach oben zu weit. Welche Zahl kommt zuerst: 120 oder 160?": "الاتجاهات صحيحة. لكن روبو يمشي إلى اليمين مسافة أقصر من اللازم، وإلى الأعلى مسافة أطول من اللازم. أي عدد يأتي أولًا: 120 أم 160؟"
 }

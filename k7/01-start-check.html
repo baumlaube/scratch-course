@@ -223,7 +223,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { thema: "Tasten und Ereignisse", q: "Bau ein Skript: Bei ▲ geht Robo 40 Schritte nach oben. Dann bring ihn mit ▲ zum Stern (Taste oder Knopf).",
       buehne: { mode: "frei", start: { x: 0, y: -40, dir: 90 }, sterne: [[0, 40]], script: [],
         palette: [["key", "oben"], ["key", "unten"], ["changey", 40], ["changey", -40], ["changex", 40]],
-        check: (tr) => (tr.anlass === "key" && at(tr, 0, 40) ? true : tr.anlass === "key" && tr.y < -40 ? "Robo läuft nach unten. Nach oben wird y größer." : null),
+        check: (tr) => (tr.anlass === "key" && at(tr, 0, 40) ? (tr.skripte.some((st) => st[0] && st[0].op === "key" && st[0].args.k === "oben" && where(st, "changey")) ? true : "Robo ist am Stern, aber mit einer anderen Taste. Es soll mit ▲ gehen.") : tr.anlass === "key" && tr.y < -40 ? "Robo läuft nach unten. Nach oben wird y größer." : null),
         ok: "✔ Mit der Taste am Stern!" } },
     { thema: "falls … dann", q: "Robo steht in der Mitte der Bühne. Wie oft sagt er „Rand!“?",
       html: sm(["flag", ["repeat", 3, [["if", ["touch", "rand"], [["say", "Rand!", 1]]]]]]),
@@ -289,7 +289,11 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- Stationen ---------- */
   B.create($("bA"), { mode: "frei", start: { x: -80, y: -80, dir: 90 }, sterne: [[40, 80]], script: [],
     palette: [["key", "rechts"], ["key", "oben"], ["changex", 40], ["changey", 40]],
-    check: (tr) => (tr.anlass === "key" && at(tr, 40, 80) ? true : null),
+    check(tr) {
+      if (tr.anlass !== "key" || !at(tr, 40, 80)) return null;
+      const taste = (k, op) => tr.skripte.some((st) => st[0] && st[0].op === "key" && st[0].args.k === k && where(st, op));
+      return taste("rechts", "changex") && taste("oben", "changey") ? true : "Robo ist am Stern. Aber ▶ soll ihn nach rechts bringen und ▲ nach oben.";
+    },
     ok: "✔ Ferngesteuert zum Stern! Jede Taste hat ihr eigenes Skript." });
 
   const PF = [[-130, -40, -90, 40, "blau"], [70, -40, 110, 40, "blau"]], PS = { x: -210, y: 0, dir: 90 };

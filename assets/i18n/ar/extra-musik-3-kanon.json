@@ -150,5 +150,11 @@
 "Ohne Startblock startet ein Skript nie – egal, was darin steht.": "من دون لبنة بداية لا يبدأ المقطع البرمجي أبدًا، مهما كان فيه.",
 "Lösung: Zieh Wenn ⚑ angeklickt wird ganz oben an das zweite Skript, über warte 4 Sekunden.": "الحل: اسحب <em>Wenn ⚑ angeklickt wird</em> إلى أعلى المقطع البرمجي الثاني، فوق <em>warte 4 Sekunden</em>.",
 "Die dritte Stimme setzt nach {} Sekunden ein. Sie soll 4 Sekunden nach der zweiten beginnen.": "يبدأ الصوت الثالث بعد عدد من الثواني: {}. يجب أن يبدأ بعد الثاني بـ 4 ثوانٍ.",
-"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "عدد الأصوات حتى الآن: {}، وعدد النغمات والضربات: {}. الهدف: 3 مقاطع برمجية في الوقت نفسه، و 20 نغمة وضربة، مع حلقة."
+"Bisher {} Stimmen und {} Töne und Schläge. Ziel: 3 Skripte gleichzeitig, 20 Töne und Schläge, mit Schleife.": "عدد الأصوات حتى الآن: {}، وعدد النغمات والضربات: {}. الهدف: 3 مقاطع برمجية في الوقت نفسه، و 20 نغمة وضربة، مع حلقة.",
+"Gründe deine eigene Band: mindestens drei Skripte, die gleichzeitig spielen – zum Beispiel Melodie, Bass (tiefe Töne) und Schlagzeug. Spiel zusammen mindestens 20 Töne und Schläge und nimm mindestens eine Schleife.": "أسّس فرقتك الخاصة: <strong>ثلاثة مقاطع برمجية</strong> على الأقل تعزف في الوقت نفسه، مثلًا لحن وباص (نغمات منخفضة) وآلات إيقاع. اعزف في المجموع 20 نغمة وضربة على الأقل، واستعمل حلقة واحدة على الأقل.",
+"12 Sekunden würde erst eine vierte Stimme warten.": "الصوت الرابع فقط هو الذي ينتظر 12 ثانية.",
+"Das Skript mit Ton 64 und 67 hat keinen Startblock. Weder ⚑ noch die Leertaste startet es.": "المقطع البرمجي الذي فيه النغمتان 64 و 67 ليس له لبنة بداية. لا يشغّله ⚑ ولا مفتاح المسافة.",
+"Jede Stimme setzt am Anfang ihr eigenes Instrument, z. B. Klavier und Flöte. In Scratch braucht dafür jede Stimme eine eigene Figur.": "يضبط كل صوت في البداية آلته الخاصة، مثلًا البيانو والناي. في Scratch يحتاج كل صوت لذلك إلى شخصية خاصة به.",
+"✔ Drei Stimmen im Kanon. Schau auf die Notenrolle: Es singen immer höchstens zwei zugleich. Wenn die dritte beginnt, ist die erste gerade fertig.": "✔ كانون بثلاثة أصوات. انظر إلى شريط النغمات: لا يُسمع أبدًا أكثر من صوتين في الوقت نفسه. عندما يبدأ الثالث يكون الأول قد انتهى للتو.",
+"Ohne Startblock startet ein Skript nicht, wenn man auf ⚑ klickt – egal, was darin steht.": "من دون لبنة بداية لا يبدأ المقطع البرمجي عند النقر على ⚑، مهما كان فيه."
 }

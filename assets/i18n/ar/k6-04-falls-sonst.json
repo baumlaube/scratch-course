@@ -166,5 +166,7 @@
 "Noch nicht. Robo soll sagen: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp!": "ليس بعد. يجب أن يقول روبو: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp! (Stopp = قف، Los = انطلق)",
 "Weiter!": "Weiter! (تابع!)",
 "Das Feld in nicht ist leer. Zieh wird Farbe blau berührt? hinein.": "الحقل في اللبنة <em>nicht</em> فارغ. اسحب إليه <em>wird Farbe blau berührt?</em>.",
-"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "ما زال الأمر معكوسًا. أخرج الشرط، وضع <em>nicht</em> في لبنة <em>falls</em>، ثم ضع الشرط في اللبنة <em>nicht</em>."
+"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "ما زال الأمر معكوسًا. أخرج الشرط، وضع <em>nicht</em> في لبنة <em>falls</em>، ثم ضع الشرط في اللبنة <em>nicht</em>.",
+"Am Stern! Prüf noch die beiden Wege: Leertaste gedrückt – Robo steigt. Sonst – er sinkt.": "عند النجمة! افحص الطريقين أيضًا: عند الضغط على مفتاح المسافة يصعد روبو، وإلا ينزل.",
+"Am Stern – aber Robo ist nur geradeaus geflogen. Bau falls … sonst mit der Leertaste in die Schleife: gedrückt steigt er, sonst sinkt er.": "عند النجمة، لكن روبو طار إلى الأمام فقط. ركّب <em>falls … sonst</em> مع مفتاح المسافة داخل الحلقة: عند الضغط يصعد، وإلا ينزل."
 }

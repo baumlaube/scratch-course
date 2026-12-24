@@ -166,5 +166,7 @@
 "Noch nicht. Robo soll sagen: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp!": "Henüz olmadı. Robo şunları söylemeli: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp! (Stopp = dur, Los = haydi)",
 "Weiter!": "Weiter! (devam!)",
 "Das Feld in nicht ist leer. Zieh wird Farbe blau berührt? hinein.": "<em>nicht</em> bloğundaki alan boş. İçine <em>wird Farbe blau berührt?</em> bloğunu sürükle.",
-"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Hâlâ ters. Koşulu dışarı sürükle, <em>nicht</em> bloğunu <em>falls</em> bloğunun içine, koşulu da <em>nicht</em> bloğunun içine koy."
+"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Hâlâ ters. Koşulu dışarı sürükle, <em>nicht</em> bloğunu <em>falls</em> bloğunun içine, koşulu da <em>nicht</em> bloğunun içine koy.",
+"Am Stern! Prüf noch die beiden Wege: Leertaste gedrückt – Robo steigt. Sonst – er sinkt.": "Yıldızdasın! İki yolu da kontrol et: Boşluk tuşu basılı – Robo yükselir. Değilse – alçalır.",
+"Am Stern – aber Robo ist nur geradeaus geflogen. Bau falls … sonst mit der Leertaste in die Schleife: gedrückt steigt er, sonst sinkt er.": "Yıldızdasın – ama Robo sadece dümdüz uçtu. Döngünün içine boşluk tuşuyla <em>falls … sonst</em> ekle: Tuş basılıyken yükselir, değilse alçalır."
 }

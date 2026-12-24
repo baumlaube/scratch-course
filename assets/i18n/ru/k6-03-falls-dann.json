@@ -173,5 +173,7 @@
 "Robo dreht noch nicht an beiden Wänden um. Schau mit 🐢 zu.": "Робо пока разворачивается не у обеих стен. Посмотри с 🐢.",
 "{}Skript B": "<figure>{}<figcaption>Скрипт B</figcaption></figure></div>",
 "Robo fragt jetzt nach dem Rand. Den berührt er hier nie. Wähl, was Robo unterwegs trifft.": "Теперь Робо спрашивает о крае. Но здесь он его никогда не касается. Выбери то, что Робо встретит по пути.",
-"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "Теперь Робо спрашивает об указателе мыши. Выбери то, что Робо встретит по пути."
+"Robo fragt jetzt nach dem Mauszeiger. Wähl, was Robo unterwegs trifft.": "Теперь Робо спрашивает об указателе мыши. Выбери то, что Робо встретит по пути.",
+"Robo läuft jetzt durch die Wand. Wo muss der drehe-Block stehen, damit er genau an der Wand läuft?": "Теперь Робо проходит сквозь стену. Где должен стоять блок <em>drehe dich</em>, чтобы он выполнялся именно у стены?",
+"Am Stern! Für ▶ und für ◀ braucht Robo aber je ein eigenes falls. Beide gehören direkt in die Schleife, nicht ineinander.": "У звезды! Но для ▶ и для ◀ Робо нужны два отдельных блока <em>falls</em>. Оба должны стоять прямо в цикле, а не один в другом."
 }

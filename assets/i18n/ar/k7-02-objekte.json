@@ -174,5 +174,13 @@
 "Scratch merkt sich die Größe vom letzten Lauf. Robo braucht am Anfang einen festen Startwert.": "يتذكّر Scratch الحجم من التشغيل الأخير. يحتاج روبو في البداية إلى قيمة ابتدائية ثابتة.",
 "Lösung: Zieh setze Größe auf 100 % direkt unter Wenn ⚑ angeklickt wird – vor die Schleife.": "الحل: اسحب <em>setze Größe auf 100 %</em> مباشرة تحت <em>Wenn ⚑ angeklickt wird</em>، أي قبل الحلقة.",
 "Robo sagt noch nicht seine Größe. Zieh den runden Block Größe in das Feld von sage.": "لا يقول روبو حجمه بعد. اسحب اللبنة المستديرة <em>Größe</em> إلى الحقل في اللبنة <em>sage</em>.",
-"Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?": "يبقى روبو مختفيًا. أي لبنة تجعله ظاهرًا من جديد؟"
+"Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?": "يبقى روبو مختفيًا. أي لبنة تجعله ظاهرًا من جديد؟",
+"Robo war sichtbar. Was ändert dieser Block in der Objektkarte?": "كان روبو ظاهرًا. ماذا تغيّر هذه اللبنة في بطاقة الكائن؟",
+"sichtbar wird nein": "<em>sichtbar</em> (ظاهر) تصبح <em>nein</em> (لا)",
+"sichtbar wird ja": "<em>sichtbar</em> (ظاهر) تصبح <em>ja</em> (نعم)",
+"Größe wird 0": "<em>Größe</em> (الحجم) يصبح 0",
+"x wird 0": "x يصبح 0",
+"Robo war schon sichtbar. Der Block versteckt ihn.": "كان روبو ظاهرًا من قبل. هذه اللبنة تخفيه.",
+"Bei ⚑ soll sich Robo zuerst verstecken. Dafür brauchst du ein eigenes Skript.": "عند ⚑ يجب أن يختفي روبو أولًا. لذلك تحتاج إلى مقطع برمجي خاص.",
+"Welcher Block macht Robo bei der Leertaste wieder sichtbar?": "أي لبنة تُظهر روبو من جديد عند الضغط على مفتاح المسافة؟"
 }

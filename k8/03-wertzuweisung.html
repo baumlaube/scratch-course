@@ -383,7 +383,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!tr.fragen.length) return "Der Bot fragt nicht. Es fehlt die Eingabe.";
       if (!isNum(tr.antwort) || N(tr.antwort) === 0) return "Tipp eine Zahl ein (nicht 0).";
       const soll = 12 / N(tr.antwort), st = N(tr.vars["Stücke"]);
-      if (Math.abs(st - soll) < 1e-6 && Math.abs(N(tr.says[0]) - soll) < 1e-6) return true;
+      if (Math.abs(st - soll) < 1e-6 && Math.abs(N(tr.says[0]) - soll) < 1e-6) return ["3", "4"].every((z) => Math.abs(N(B.simulateAll(tr.skripte, S0, { antworten: [z], variablen: { "Stücke": 0 } }).says[0]) - 12 / z) < 1e-6) ? true : `Bei ${tr.antwort} Personen stimmt es. Teste jetzt mit ${N(tr.antwort) === 3 ? 4 : 3}: Bekommt jeder ${N(tr.antwort) === 3 ? 3 : 4} Stücke?`;
       if (Math.abs(st - N(tr.antwort) / 12) < 1e-6) return "Andersherum: 12 Stücke geteilt durch die Anzahl.";
       return `Bei ${tr.antwort} Personen bekommt jeder 12 / ${tr.antwort} = ${Math.round(soll * 100) / 100} Stücke.`;
     }, ok: "✔ Gerecht geteilt! Bei 5 Personen gibt es übrigens 2.4 Stücke – Scratch rechnet mit Kommazahlen (mit Punkt geschrieben)." });
@@ -394,10 +394,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Expedition · Werte tauschen */
   B.create($("bexp"), { mode: "frei", variablen: { Kai: 3, Elif: 8, Merker: 0 }, start: S0, script: ["!flag", ["!setvar", "Kai", 3], ["!setvar", "Elif", 8]],
-    palette: [["setvar", "Kai", ["var", "Elif"]], ["setvar", "Elif", ["var", "Kai"]], ["setvar", "Merker", ["var", "Kai"]], ["setvar", "Elif", ["var", "Merker"]]],
+    palette: [["setvar", "Kai", ["var", "Elif"]], ["setvar", "Elif", ["var", "Kai"]], ["setvar", "Merker", ["var", "Kai"]], ["setvar", "Elif", ["var", "Merker"]], ["setvar", "Merker", ["var", "Elif"]], ["setvar", "Kai", ["var", "Merker"]]],
     check(tr) {
       if (tr.vars.Kai === 8 && tr.vars.Elif === 3) return true;
       if (tr.vars.Kai === 8 && tr.vars.Elif === 8) return "Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in <em>Merker</em>.";
+      if (tr.vars.Kai === 3 && tr.vars.Elif === 3) return "Jetzt haben beide 3 – die 8 von Elif ist verloren gegangen. Merk sie dir vorher in <em>Merker</em>.";
       return null;
     }, ok: "✔ Getauscht! Der Merker hebt den alten Wert auf, bevor er überschrieben wird." });
 

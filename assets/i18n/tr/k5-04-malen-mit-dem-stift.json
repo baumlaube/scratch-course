@@ -158,5 +158,9 @@
 "Schau mit 👣 zu: An welcher Ecke biegt Robo anders ab als vorher?": "👣 ile izle: Robo hangi köşede öncekilerden farklı dönüyor?",
 "Schau dir die Pfeile in den drehe-Blöcken an: ↻ und ↺. Einer passt nicht zu den anderen.": "drehe (dön) bloklarındaki oklara bak: ↻ ve ↺. Biri diğerlerine uymuyor.",
 "Lösung: Zieh drehe dich ↺ um 90 Grad zu den Blöcken und setz an seine Stelle drehe dich ↻ um 90 Grad.": "Çözüm: <em>drehe dich ↺ um 90 Grad</em> bloğunu Bloklar kutusuna sürükle ve onun yerine <em>drehe dich ↻ um 90 Grad</em> bloğunu koy.",
-"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "Henüz pek bir şey görünmüyor. Bir harf için en az 2 çizgi gerekir."
+"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "Henüz pek bir şey görünmüyor. Bir harf için en az 2 çizgi gerekir.",
+"Schau dir das Quadrat-Skript noch einmal an. Mit der letzten Drehung hat es 10 Blöcke:": "Kare kod dizisine bir daha bak. Son dönüşle birlikte <strong>10 bloğu</strong> var:",
+"pendown,move,pendown,move,penup,move": "pendown,move,pendown,move,penup,move",
+"Die Lücke fehlt noch. Nach dem ersten Strich muss der Stift aus sein.": "Boşluk henüz yok. İlk çizgiden sonra kalem <strong>kalkmış</strong> olmalı.",
+"Noch kein Buchstabe. Jeder dieser Buchstaben hat eine Linie nach unten und eine Linie quer dazu.": "Bu henüz bir harf değil. Bu harflerin hepsinde aşağı inen bir çizgi ve yatay bir çizgi var."
 }

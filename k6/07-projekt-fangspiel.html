@@ -266,7 +266,9 @@ document.addEventListener("DOMContentLoaded", () => {
     for (const k of keys) {
       const fi = allOps(s, "if").find((n) => n.args.b && n.args.b.op === "keypressed" && n.args.b.args.k === k);
       if (!fi) return null;                                              // noch nicht gebaut: kein Hinweis
-      if (!(where(s, "if", (n) => n === fi) || []).includes("forever")) return `Die Frage nach ${PFEIL[k]} steht nicht <strong>in</strong> der Spielschleife. Dann fragt Robo nur einmal ganz am Anfang.`;
+      const weg = where(s, "if", (n) => n === fi) || [];
+      if (weg.includes("forever") && (weg.includes("if") || weg.includes("ifelse"))) return `Das falls für ${PFEIL[k]} steckt in einem anderen falls. Dann fragt Robo nur, wenn dort die Antwort „ja“ ist. Setz es darunter.`;
+      if (!weg.includes("forever")) return `Die Frage nach ${PFEIL[k]} steht nicht <strong>in</strong> der Spielschleife. Dann fragt Robo nur einmal ganz am Anfang.`;
       const [op, sg, txt, z] = RICHTUNG[k];
       const m = fi.body.find((n) => n.op === "changex" || n.op === "changey");
       if (!m) return `Im falls für ${PFEIL[k]} fehlt noch, was Robo tun soll.`;

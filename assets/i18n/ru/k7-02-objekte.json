@@ -174,5 +174,13 @@
 "Scratch merkt sich die Größe vom letzten Lauf. Robo braucht am Anfang einen festen Startwert.": "Scratch запоминает размер с прошлого запуска. Робо нужно постоянное начальное значение в самом начале.",
 "Lösung: Zieh setze Größe auf 100 % direkt unter Wenn ⚑ angeklickt wird – vor die Schleife.": "Решение: перетащи <em>setze Größe auf 100 %</em> сразу под <em>Wenn ⚑ angeklickt wird</em> – перед циклом.",
 "Robo sagt noch nicht seine Größe. Zieh den runden Block Größe in das Feld von sage.": "Робо пока не называет свой размер. Перетащи круглый блок <em>Größe</em> в поле блока <em>sage</em>.",
-"Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?": "Робо так и не появился. Какой блок снова делает его видимым?"
+"Robo bleibt versteckt. Welcher Block macht ihn wieder sichtbar?": "Робо так и не появился. Какой блок снова делает его видимым?",
+"Robo war sichtbar. Was ändert dieser Block in der Objektkarte?": "Робо было видно. Что меняет этот блок в карточке объекта?",
+"sichtbar wird nein": "<em>sichtbar</em> (видимый) становится <em>nein</em> (нет)",
+"sichtbar wird ja": "<em>sichtbar</em> (видимый) становится <em>ja</em> (да)",
+"Größe wird 0": "<em>Größe</em> (размер) становится 0",
+"x wird 0": "x становится 0",
+"Robo war schon sichtbar. Der Block versteckt ihn.": "Робо уже было видно. Этот блок его прячет.",
+"Bei ⚑ soll sich Robo zuerst verstecken. Dafür brauchst du ein eigenes Skript.": "При нажатии на ⚑ Робо должен сначала спрятаться. Для этого нужен отдельный скрипт.",
+"Welcher Block macht Robo bei der Leertaste wieder sichtbar?": "Какой блок снова делает Робо видимым при нажатии на пробел?"
 }

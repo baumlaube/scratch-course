@@ -173,5 +173,6 @@
 "Zähl die langen Striche: So viele gleiche Teile gibt es. Das ist die Zahl der äußeren Schleife.": "Uzun çizgileri say: Kaç uzun çizgi varsa o kadar eşit bölüm vardır. Bu, dıştaki döngünün sayısıdır.",
 "Zwischen zwei langen Strichen stehen immer gleich viele kurze. Das ist die Zahl der inneren Schleife.": "İki uzun çizginin arasında hep aynı sayıda kısa çizgi vardır. Bu, içteki döngünün sayısıdır.",
 "Lösung: außen 4, innen 2, Drehung 360 : 12 = 30 Grad.": "Çözüm: Dışta <em>4</em>, içte <em>2</em>, dönüş 360 : 12 = <em>30</em> derece.",
-"Für eine Blume brauchst du eine Schleife in der Schleife.": "Çiçek için döngü içinde döngü gerekiyor."
+"Für eine Blume brauchst du eine Schleife in der Schleife.": "Çiçek için döngü içinde döngü gerekiyor.",
+"In Scratch malt eine Katze statt Robo. Die ersten vier Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt: lösche alles wischt alte Linien weg, schalte Stift aus sorgt dafür, dass sie unterwegs nicht malt, gehe zu x: 0 y: 0 schickt sie in die Mitte, setze Richtung auf 90 Grad heißt: nach rechts schauen.": "Scratch’te Robo yerine bir kedi çiziyor. Bayrağın altındaki ilk dört blok sayesinde kedi hep aynı şekilde başlar: <em>lösche alles</em> bloğu eski çizgileri siler. <em>schalte Stift aus</em> bloğu yolda çizmesini önler. <em>gehe zu x: 0 y: 0</em> bloğu kediyi ortaya gönderir. <em>setze Richtung auf 90 Grad</em> ise “sağa bak” demektir."
 }

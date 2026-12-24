@@ -381,7 +381,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Plus · zweiter Spieler */
   pick($("predP"), { right: 1, fb: $("fbP"),
     miss: ["Dann teilen sich beide eine Energie – trifft einer die Wand, verliert auch der andere.", null, "Ohne Energie gäbe es kein Game over mehr."],
-    why: "Nur für diese Figur: Jede Drohne hat ihre eigene <em>Energie</em>, auch wenn beide gleich heißen. <em>Zellen</em> bleibt für alle Figuren – das sammelt ihr gemeinsam." });
+    why: "Nur für diese Figur: Jede Drohne hat ihre eigene <em>Energie</em>, auch wenn beide gleich heißen. <em>Zellen</em> bleibt für alle Figuren – das sammelt ihr gemeinsam. In Scratch: Lösch zuerst die alte <em>Energie</em>, leg sie dann bei jeder Drohne mit „Nur für diese Figur“ neu an und setz die Blöcke wieder ein." });
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
   window.Register(document.getElementById("lernen"), { key: "k9-08", after: "ueben", nr: "9.8" });

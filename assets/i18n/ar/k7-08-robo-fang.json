@@ -147,5 +147,7 @@
 "Spiel vorbei. In die Spielschleife gehört noch: falls Punkte > 4, dann warte 0.5 – sonst warte 1.": "انتهت اللعبة. ما زال ينقص في حلقة اللعبة: falls Punkte > 4, dann warte 0.5 – sonst warte 1 (إذا كانت النقاط > 4، عندئذٍ انتظر 0.5، وإلا انتظر 1).",
 "Gebaut! Du hattest {} Punkte. Hol mehr als 5 – dann merkst du, wie Robo schneller wird.": "ركّبتها! عدد نقاطك: {}. اجمع أكثر من 5 نقاط، وستلاحظ كيف يصبح روبو أسرع.",
 "Spiel vorbei. Bau ändere Größe um −10 in das Antipp-Skript.": "انتهت اللعبة. ضع اللبنة <em>ändere Größe um −10</em> في مقطع اللمس.",
-"Spiel vorbei. Vor stoppe alles fehlt noch: falls Punkte > Rekord, dann setze Rekord auf (Punkte).": "انتهت اللعبة. قبل اللبنة <em>stoppe alles</em> ما زال ينقص: falls Punkte > Rekord, dann setze Rekord auf (Punkte) (إذا كانت النقاط > الرقم القياسي، عندئذٍ اجعل الرقم القياسي مساويًا للنقاط)."
+"Spiel vorbei. Vor stoppe alles fehlt noch: falls Punkte > Rekord, dann setze Rekord auf (Punkte).": "انتهت اللعبة. قبل اللبنة <em>stoppe alles</em> ما زال ينقص: falls Punkte > Rekord, dann setze Rekord auf (Punkte) (إذا كانت النقاط > الرقم القياسي، عندئذٍ اجعل الرقم القياسي مساويًا للنقاط).",
+"Zeit startet bei 10. In jeder Runde wird sie um 1 kleiner. Welche Schleife läuft, bis die Zeit um ist?": "يبدأ المتغير <em>Zeit</em> (الوقت) من 10. في كل دورة ينقص 1. أي حلقة تعمل حتى ينتهي الوقت؟",
+"Die Punkte stimmen. Nach dem Antippen soll Robo aber sofort wegspringen. Welcher Block fehlt?": "النقاط صحيحة. لكن بعد اللمس يجب أن يقفز روبو بعيدًا فورًا. أي لبنة ناقصة؟"
 }

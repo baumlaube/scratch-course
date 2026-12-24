@@ -166,5 +166,7 @@
 "Noch nicht. Robo soll sagen: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp!": "Not yet. Robo should say: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp! (Stopp = stop, Los = go)",
 "Weiter!": "Weiter! (go on!)",
 "Das Feld in nicht ist leer. Zieh wird Farbe blau berührt? hinein.": "The field in <em>nicht</em> is empty. Drag <em>wird Farbe blau berührt?</em> into it.",
-"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Still swapped. Drag the condition out, put <em>nicht</em> into the <em>falls</em> block and the condition into <em>nicht</em>."
+"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Still swapped. Drag the condition out, put <em>nicht</em> into the <em>falls</em> block and the condition into <em>nicht</em>.",
+"Am Stern! Prüf noch die beiden Wege: Leertaste gedrückt – Robo steigt. Sonst – er sinkt.": "At the star! Now check the two paths: space bar pressed – Robo goes up. Else – he goes down.",
+"Am Stern – aber Robo ist nur geradeaus geflogen. Bau falls … sonst mit der Leertaste in die Schleife: gedrückt steigt er, sonst sinkt er.": "At the star – but Robo only flew straight ahead. Build <em>falls … sonst</em> with the space bar into the loop: pressed, he goes up, else he goes down."
 }

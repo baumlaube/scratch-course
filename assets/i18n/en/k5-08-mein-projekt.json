@@ -108,5 +108,6 @@
 "‹1› Mehrere Blöcke stehen untereinander und laufen der Reihe nach (Sequenz).": "<label>‹1› Several blocks are under each other and run <strong>one after the other</strong> (sequence).</label>",
 "‹1› Es gibt mindestens eine Schleife wiederhole … mal.": "<label>‹1› There is at least one <strong>loop</strong> <em>wiederhole … mal</em>.</label>",
 "‹1› Wenn ich noch einmal auf ⚑ klicke, steht die Figur am Anfang wieder am selben Platz.": "<label>‹1› When I click ⚑ again, the sprite starts at the <strong>same place</strong>.</label>",
-"‹1› Ich kann erklären, was meine Schleife wiederholt – und wie oft.": "<label>‹1› I can explain what my loop repeats – and how often.</label>"
+"‹1› Ich kann erklären, was meine Schleife wiederholt – und wie oft.": "<label>‹1› I can explain what my loop repeats – and how often.</label>",
+"Unter Wenn ⚑ angeklickt wird: lösche alles, schalte Stift aus, gehe zu x: 0 y: 0, setze Richtung auf 90 Grad.": "Under <em>Wenn ⚑ angeklickt wird</em>: <em>lösche alles</em>, <em>schalte Stift aus</em>, <em>gehe zu x: 0 y: 0</em>, <em>setze Richtung auf 90 Grad</em>."
 }

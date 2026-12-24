@@ -173,5 +173,6 @@
 "Die äußere Schleife stimmt. Wie viele kurze Striche stehen zwischen zwei langen?": "The outer loop is right. How many short lines are between two long ones?",
 "Zähl die langen Striche: So viele gleiche Teile gibt es. Das ist die Zahl der äußeren Schleife.": "Count the long lines: That is how many equal parts there are. This is the number for the outer loop.",
 "Zwischen zwei langen Strichen stehen immer gleich viele kurze. Das ist die Zahl der inneren Schleife.": "Between two long lines there is always the same number of short ones. This is the number for the inner loop.",
-"Lösung: außen 4, innen 2, Drehung 360 : 12 = 30 Grad.": "Solution: outside <em>4</em>, inside <em>2</em>, turn 360 : 12 = <em>30</em> degrees."
+"Lösung: außen 4, innen 2, Drehung 360 : 12 = 30 Grad.": "Solution: outside <em>4</em>, inside <em>2</em>, turn 360 : 12 = <em>30</em> degrees.",
+"In Scratch malt eine Katze statt Robo. Die ersten vier Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt: lösche alles wischt alte Linien weg, schalte Stift aus sorgt dafür, dass sie unterwegs nicht malt, gehe zu x: 0 y: 0 schickt sie in die Mitte, setze Richtung auf 90 Grad heißt: nach rechts schauen.": "In Scratch, a cat draws, not Robo. The first four blocks under the flag make sure that it always starts in the same way: <em>lösche alles</em> removes old lines, <em>schalte Stift aus</em> makes sure that it does not draw on the way, <em>gehe zu x: 0 y: 0</em> sends it to the middle, <em>setze Richtung auf 90 Grad</em> means: look to the right."
 }

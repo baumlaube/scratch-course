@@ -88,5 +88,7 @@
 "Schau mit 👣 zu, wenn Robo in der Pfütze steht. Neben dem falls steht dann wahr.": "Use 👣 and watch when Robo is standing in the puddle. Next to the falls (if) you then see <span class=\"sb-val wahr\">wahr</span> (true).",
 "Robo sagt sofort „See!“. Die Bedingung ist schon am Anfang wahr: Er steht ja auf Rot!": "Robo says “See!” (lake!) right away. The condition is already true at the start: He is standing on red!",
 "Robo hat nur ganz am Anfang nach den Tasten gefragt. Die Fragen gehören in die Schleife.": "Robo asked about the keys only <strong>at the very start</strong>. The questions belong <strong>in</strong> the loop.",
-"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "When do the two falls (if) blocks run? And what happens in the loop after that?"
+"Wann laufen die beiden falls? Und was passiert danach in der Schleife?": "When do the two falls (if) blocks run? And what happens in the loop after that?",
+"Robo ist am Stern, aber mit einer anderen Taste. Es soll mit ▲ gehen.": "Robo is at the star, but with a different key. It should work with ▲.",
+"Robo ist am Stern. Aber ▶ soll ihn nach rechts bringen und ▲ nach oben.": "Robo is at the star. But ▶ should move him to the right and ▲ should move him up."
 }

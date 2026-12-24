@@ -158,5 +158,9 @@
 "Schau mit 👣 zu: An welcher Ecke biegt Robo anders ab als vorher?": "Watch with 👣: At which corner does Robo turn differently than before?",
 "Schau dir die Pfeile in den drehe-Blöcken an: ↻ und ↺. Einer passt nicht zu den anderen.": "Look at the arrows in the drehe (turn) blocks: ↻ and ↺. One is different from the others.",
 "Lösung: Zieh drehe dich ↺ um 90 Grad zu den Blöcken und setz an seine Stelle drehe dich ↻ um 90 Grad.": "Solution: Drag <em>drehe dich ↺ um 90 Grad</em> to the blocks and put <em>drehe dich ↻ um 90 Grad</em> in its place.",
-"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "There is not much to see yet. A letter needs at least 2 lines."
+"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "There is not much to see yet. A letter needs at least 2 lines.",
+"Schau dir das Quadrat-Skript noch einmal an. Mit der letzten Drehung hat es 10 Blöcke:": "Look at the square script again. With the last turn it has <strong>10 blocks</strong>:",
+"pendown,move,pendown,move,penup,move": "pendown,move,pendown,move,penup,move",
+"Die Lücke fehlt noch. Nach dem ersten Strich muss der Stift aus sein.": "The gap is still missing. After the first line, the pen must be <strong>off</strong>.",
+"Noch kein Buchstabe. Jeder dieser Buchstaben hat eine Linie nach unten und eine Linie quer dazu.": "Not a letter yet. Each of these letters has a line going down and a line going across."
 }

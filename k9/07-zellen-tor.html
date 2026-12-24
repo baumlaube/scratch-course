@@ -270,7 +270,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 1 · Die Zelle zählt */
   $("zelle1").innerHTML = sm(ZELLE);
   pick($("pred1"), { right: 2, fb: $("fb1"),
-    miss: ["Dann gehört die Variable nur der Zelle. Die Drohne sieht sie nicht und kann nicht nach ihr fragen – und jede der drei Zellen hätte ihre eigene.", "Scratch sucht nicht. Wenn die Drohne die Variable nicht sieht, kann sie nicht nach ihr fragen."],
+    miss: ["Dann hätte jede der drei Zellen ihre eigene Variable. Jede zählt nur bis 1 – die 3 wird nie erreicht.", "Es ist nicht egal: Nur bei „Für alle Figuren“ zählen alle drei Zellen in dieselbe Variable."],
     why: "Für alle Figuren gibt es <em>Zellen</em> genau einmal: Alle drei Zellen zählen hoch, die Drohne liest denselben Wert." });
   pick($("pred1b"), { right: 0, fb: $("fb1b"),
     miss: [null, "Schneller ist es nicht – es wartet ja.", "Probier es im Kopf: <em>falls</em> fragt einmal, ist die Antwort „nein“, geht es weiter – und das Skript ist zu Ende."],
@@ -295,7 +295,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (sagt(nein, "Geschafft!") || sagt(ja, "Erst alle Zellen einsammeln.")) return "Die Zweige sind vertauscht: Wenn <em>Zellen = 3</em> wahr ist, kommt „Geschafft!“.";
       if (nein.some((n) => n.op === "stop")) return "<em>stoppe alles</em> steht im Nein-Zweig – dann endet das Spiel auch ohne alle Zellen.";
       if (sagt(nein, "Erst alle Zellen einsammeln.") && !nein.some((n) => n.op === "changex")) return "Ohne <em>ändere x um -40</em> bleibt die Drohne im Tor – und der Hinweis kommt in jedem Bild neu.";
-      if (sagt(ja, "Geschafft!") && ja.some((n) => n.op === "stop") && tr.gestoppt && tr.vars.Zellen === 3) return true;
+      if (sagt(ja, "Geschafft!") && ja.some((n) => n.op === "stop") && tr.gestoppt && tr.vars.Zellen === 3) return sagt(nein, "Erst alle Zellen einsammeln.") ? true : "Gewinnen klappt. Was passiert mit weniger als 3 Zellen? Füll auch den <em>sonst</em>-Teil.";
       return null;
     }, ok: "✔ Gewonnen – aber nur mit allen drei Zellen. Höhlenflug ist ein vollständiges Spiel." }));
 
@@ -315,6 +315,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const st = defOf(tr.skripte, "hf_start");
       if (st.some((n) => n.op === "setvar" && n.args.v === "Zellen" && Number(n.args.n) === 0)) return tr.vars.Zellen < 3 ? true : null;
       const sonstwo = alles(tr.skripte).some((n) => n.op === "setvar" && n.args.v === "Zellen");
+      const ist = (n) => n.op === "setvar" && n.args.v === "Zellen";
+      if (sonstwo && tr.skripte[0].some(ist)) return "Das wirkt: einmal am Anfang. Damit alle Startwerte an einer Stelle stehen, zieh den Block noch in <em>starte Spiel</em>.";
+      if (sonstwo && alles([defOf(tr.skripte, "hf_ziel")]).some((n) => n.op === "ifelse" && (n.body || []).some(ist))) return "Nach einem Sieg stimmt es jetzt. Aber nach einem Game over mit 2 Zellen beginnt das neue Spiel mit 2. Setz den Startwert in <em>starte Spiel</em>.";
       if (sonstwo) return "Dort wird <em>Zellen</em> immer wieder auf 0 gesetzt – du könntest nie drei sammeln. Startwerte gehören in <em>starte Spiel</em>.";
       if (tr.vars.Zellen > 3) return "Jetzt zeigt die Anzeige mehr als 3 Zellen – und das Tor lässt dich nie mehr durch. <em>Zellen</em> fängt beim neuen Spiel nicht bei 0 an.";
       return tr.vars.Zellen >= 3 ? "Beim zweiten Start steht <em>Zellen</em> schon auf 3 – das Tor öffnet sofort. Der Startwert fehlt." : null;
@@ -330,7 +333,7 @@ document.addEventListener("DOMContentLoaded", () => {
     miss: ["Probier es im Kopf: Die Frage nach den Zellen würde in jedem Bild gestellt – auch fern vom Tor.", null, "Gewinnen ginge – nur viel zu leicht."],
     why: "Geschachtelt heißt: Die innere Frage kommt nur dran, wenn die äußere wahr ist. Erst Tor, dann Zellen." });
   pick($("r2"), { right: 2, fb: $("fbr2"),
-    miss: ["In Scratch kann man nicht neu laden, ohne das Projekt zu verlieren – und Spieler tun das nicht.", "Dann sähe die Drohne die Zellen nicht mehr."],
+    miss: ["In Scratch kann man nicht neu laden, ohne das Projekt zu verlieren – und Spieler tun das nicht.", "Dann hätte jede Zelle ihren eigenen Zähler, und das Tor ginge nie auf."],
     why: "Energie und Zellen ändern sich im Spiel – beide brauchen einen Startwert. Diese Regel prüfst du ab jetzt bei jeder neuen Variable." });
   $("nsd5").innerHTML = nsd("Struktogramm der Drohne: starte Spiel, dann wiederhole fortlaufend: steuere Drohne 4, prüfe Wände, prüfe Ziel.",
     titel("Drohne") + row("starte Spiel", 1) + loop("wiederhole fortlaufend", row("steuere Drohne (4)", 1) + row("prüfe Wände", 1) + row("prüfe Ziel", 1)))

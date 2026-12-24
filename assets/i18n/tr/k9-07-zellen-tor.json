@@ -199,5 +199,11 @@
 "In prüfe Wände steht noch ein eigenes gehe zu. Ersetze es durch den Aufruf zurück zum Start.": "<em>prüfe Wände</em> (duvarları kontrol et) içinde hâlâ ayrı bir <em>gehe zu</em> bloğu var. Onun yerine <em>zurück zum Start</em> (başlangıca dön) çağırmasını koy.",
 "starte Spiel setzt die Drohne nicht mehr an den Start. Dort fehlt der Aufruf.": "<em>starte Spiel</em> (oyunu başlat) artık dronu başlangıca götürmüyor. Orada çağırma eksik.",
 "Nach einer Berührung bleibt die Drohne in der Wand. In prüfe Wände fehlt der Aufruf.": "Dron duvara değdikten sonra duvarın içinde kalıyor. <em>prüfe Wände</em> (duvarları kontrol et) içinde çağırma eksik.",
-"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "Yerleştirildi. Şimdi test et: Bir duvara uç."
+"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "Yerleştirildi. Şimdi test et: Bir duvara uç.",
+"Dann hätte jede der drei Zellen ihre eigene Variable. Jede zählt nur bis 1 – die 3 wird nie erreicht.": "O zaman üç hücrenin her birinin kendi değişkeni olurdu. Her biri yalnızca 1’e kadar sayar – 3’e hiç ulaşılmaz.",
+"Es ist nicht egal: Nur bei „Für alle Figuren“ zählen alle drei Zellen in dieselbe Variable.": "Fark eder: Üç hücre de ancak “Für alle Figuren” (tüm kuklalar için) seçilirse aynı değişkeni artırır.",
+"Dann hätte jede Zelle ihren eigenen Zähler, und das Tor ginge nie auf.": "O zaman her hücrenin kendi sayacı olurdu ve kapı hiç açılmazdı.",
+"Gewinnen klappt. Was passiert mit weniger als 3 Zellen? Füll auch den sonst-Teil.": "Kazanmak çalışıyor. 3’ten az hücre olunca ne oluyor? <em>sonst</em> bölümünü de doldur.",
+"Das wirkt: einmal am Anfang. Damit alle Startwerte an einer Stelle stehen, zieh den Block noch in starte Spiel.": "Bu çalışır: en başta bir kez. Bütün başlangıç değerleri tek yerde olsun diye bloğu <em>starte Spiel</em> (oyunu başlat) içine sürükle.",
+"Nach einem Sieg stimmt es jetzt. Aber nach einem Game over mit 2 Zellen beginnt das neue Spiel mit 2. Setz den Startwert in starte Spiel.": "Kazandıktan sonra artık doğru. Ama 2 hücreyle oyunu kaybedersen yeni oyun 2 ile başlar. Başlangıç değerini <em>starte Spiel</em> (oyunu başlat) içine koy."
 }

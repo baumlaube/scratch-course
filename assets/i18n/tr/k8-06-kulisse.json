@@ -202,5 +202,7 @@
 "Prüf dein falls: Berührt der Bot Schwarz, soll er zum Start springen.": "<em>falls</em> bloğunu kontrol et: bot siyaha değerse başlangıca zıplamalı.",
 "Das Skript fragt nur wird Farbe Schwarz berührt?. Blau ist für den Bot keine Wand.": "Kod dizisi yalnızca <em>wird Farbe Schwarz berührt?</em> diye soruyor. Mavi, bot için duvar değildir.",
 "Bei Lava soll der Bot ein Leben verlieren: ändere Leben um -1.": "Lava değince bot bir can kaybetmeli: <em>ändere Leben um -1</em>.",
-"Nach der Lava soll der Bot zurück zum Start: gehe zu x: -220 y: 0.": "Lava değdikten sonra bot başlangıca dönmeli: <em>gehe zu x: -220 y: 0</em>."
+"Nach der Lava soll der Bot zurück zum Start: gehe zu x: -220 y: 0.": "Lava değdikten sonra bot başlangıca dönmeli: <em>gehe zu x: -220 y: 0</em>.",
+"Der Bot kommt noch nicht zum Ziel. Lass einen Gang frei.": "Bot henüz hedefe ulaşamıyor. Bir yolu açık bırak.",
+"Erst ein Leben abziehen, dann prüfen, ob noch eins da ist.": "Önce bir can eksilt, sonra hâlâ can kalıp kalmadığını kontrol et."
 }

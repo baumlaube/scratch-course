@@ -130,5 +130,7 @@
 "Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "Треугольник: повторить 3 раза – идти 60 шагов, повернуть на 120 градусов.",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "После каждого треугольника Робо поворачивается на 90 градусов. Потом он рисует следующий.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Решение: <em>wiederhole 4 mal</em> → внутри <em>wiederhole 3 mal</em> (с блоками <em>gehe 60</em> и <em>drehe dich ↻ um 120 Grad</em>), а под ним <em>drehe dich ↻ um 90 Grad</em>.",
-"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Лестница правильная! Но блоков у тебя: {}. Можно обойтись 7 блоками: что повторяется?"
+"Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Лестница правильная! Но блоков у тебя: {}. Можно обойтись 7 блоками: что повторяется?",
+"Robo soll alle drei Sterne besuchen und dabei genau die graue Treppe malen. Schaffst du es mit höchstens 7 Blöcken? Der Startblock zählt mit.": "Робо должен побывать у всех трёх звёзд и при этом нарисовать <strong>точно такую лестницу, как серая</strong>. Получится ли, если взять <strong>не больше 7 блоков</strong>? Начальный блок тоже считается.",
+"Die Richtungen stimmen. Nach rechts geht Robo aber zu kurz und nach oben zu weit. Welche Zahl kommt zuerst: 120 oder 160?": "Направления верные. Но вправо Робо проходит слишком мало, а вверх – слишком много. Какое число должно быть первым: 120 или 160?"
 }

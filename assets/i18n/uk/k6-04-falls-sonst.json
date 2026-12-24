@@ -166,5 +166,7 @@
 "Noch nicht. Robo soll sagen: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp!": "Ще ні. Робо має казати: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp! (Stopp – стоп, Los – вперед)",
 "Weiter!": "Weiter! (далі!)",
 "Das Feld in nicht ist leer. Zieh wird Farbe blau berührt? hinein.": "Поле в блоці <em>nicht</em> порожнє. Перетягни туди <em>wird Farbe blau berührt?</em>.",
-"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Ще переплутано. Витягни умову, постав <em>nicht</em> у блок <em>falls</em>, а умову – в <em>nicht</em>."
+"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Ще переплутано. Витягни умову, постав <em>nicht</em> у блок <em>falls</em>, а умову – в <em>nicht</em>.",
+"Am Stern! Prüf noch die beiden Wege: Leertaste gedrückt – Robo steigt. Sonst – er sinkt.": "Біля зірки! Перевір ще обидва шляхи: пробіл натиснуто – Робо піднімається. Інакше – опускається.",
+"Am Stern – aber Robo ist nur geradeaus geflogen. Bau falls … sonst mit der Leertaste in die Schleife: gedrückt steigt er, sonst sinkt er.": "Біля зірки – але Робо летів лише прямо. Встав у цикл <em>falls … sonst</em> із пробілом: клавішу натиснуто – він піднімається, інакше – опускається."
 }

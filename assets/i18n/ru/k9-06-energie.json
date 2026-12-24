@@ -183,5 +183,11 @@
 "Die Drohne ist unsichtbar geblieben. Nach verstecke dich muss wieder zeige dich kommen.": "Дрон остался невидимым. После <em>verstecke dich</em> снова должен идти <em>zeige dich</em>.",
 "Das Blinken steht außerhalb des falls – dann blinkt die Drohne immer, auch ohne Treffer.": "Мигание стоит вне блока <em>falls</em> – тогда дрон мигает всегда, даже без касания стены.",
 "In die Schleife gehören verstecke dich und zeige dich.": "Внутри цикла должны быть <em>verstecke dich</em> и <em>zeige dich</em>.",
-"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "Если <em>warte</em> только один, мигание почти не видно. Немного подожди и после скрытия, <strong>и</strong> после появления."
+"Mit nur einem warte sieht man das Blinken kaum. Nach dem Verstecken und nach dem Zeigen kurz warten.": "Если <em>warte</em> только один, мигание почти не видно. Немного подожди и после скрытия, <strong>и</strong> после появления.",
+"In Games blinkt die Figur kurz, wenn sie getroffen wurde – so merkt man es sofort. Nach dem Zurücksetzen soll die Drohne dreimal blinken. Nimm dafür wiederhole 3 mal: verstecken, kurz warten, zeigen, kurz warten. Bau es in prüfe Wände ein und flieg gegen eine Wand.": "В играх персонаж коротко мигает, когда в него попали, – так это сразу заметно. После возвращения на старт дрон должен мигнуть три раза. Возьми для этого <em>wiederhole 3 mal</em>: спрятаться, немного подождать, показаться, немного подождать. Встрой это в <em>prüfe Wände</em> (проверь стены) и влети в стену.",
+"Die Wände sind blau gemalt, prüfe Wände fragt aber nach Lila. Was passiert?": "Стены нарисованы синим, но <em>prüfe Wände</em> (проверь стены) спрашивает о фиолетовом. Что произойдёт?",
+"Kein Block im Programm reagiert auf Blau.": "Ни один блок в программе не реагирует на синий.",
+"Die Bedingung fragt nach Lila. Blau zählt nicht – sie ist nie wahr.": "Условие спрашивает о фиолетовом. Синий не считается – условие никогда не будет истинным.",
+"Pack das Blinken in wiederhole 3 mal.": "Поставь мигание в <em>wiederhole 3 mal</em>.",
+"Die Reihenfolge in der Schleife: verstecken, warten, zeigen, warten.": "Порядок в цикле: спрятаться, подождать, показаться, подождать."
 }

@@ -138,5 +138,6 @@
 "Am Rand soll der Arm unten sein. Was gehört unter die Schleife?": "Біля межі рука має бути внизу. Що треба поставити <strong>під</strong> циклом?",
 "Nimm wiederhole 3 mal außen herum.": "Візьми <em>wiederhole 3 mal</em> і постав його навколо всіх цих блоків.",
 "In der Schleife sollen vier Wechsel stehen: Robo-c, Robo-b, Robo-c, Robo-a – und nach jedem ein warte.": "У циклі мають бути чотири зміни: Robo-c, Robo-b, Robo-c, Robo-a – і після кожної блок warte (чекати).",
-"Nach jedem Kostüm kurz warten – sonst flackert es.": "Після кожного образу трохи зачекай – інакше все мерехтить."
+"Nach jedem Kostüm kurz warten – sonst flackert es.": "Після кожного образу трохи зачекай – інакше все мерехтить.",
+"Robo soll beim Gehen winken. In die Schleife gehören: gehe, wechsle zum nächsten Kostüm und warte.": "Робо має махати рукою, поки йде. У циклі мають бути: <em>gehe</em>, <em>wechsle zum nächsten Kostüm</em> і <em>warte</em>."
 }

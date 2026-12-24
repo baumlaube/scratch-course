@@ -131,5 +131,6 @@
 "Lange Linien: Der Kreis muss nach schalte Stift ein kommen, nicht vor dem Sprung.": "Длинные линии: круг должен стоять <strong>после</strong> <em>schalte Stift ein</em>, а не перед прыжком.",
 "Noch nicht alle Kreise sind rund. In den Kreis gehören gehe 8 und drehe dich um 20 Grad.": "Пока не все круги получились ровными. В круге должны стоять <em>gehe 8</em> и <em>drehe dich um 20 Grad</em>.",
 "Alle Sterne sind gleich groß. Die Stiftdicke soll zufällig sein – und in jeder Runde neu.": "Все звёзды одного размера. Толщина пера должна быть случайной – и новой при каждом повторе.",
-"Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "Пока линий: {}, цветов: {}. Задание выполнено, если есть хотя бы 100 линий и 10 цветов."
+"Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "Пока линий: {}, цветов: {}. Задание выполнено, если есть хотя бы 100 линий и 10 цветов.",
+"Das sind noch keine Kreise. In die Schleife mit 18 gehören beide Blöcke: gehe 8 und drehe dich um 20 Grad.": "Это ещё не круги. В цикл с числом 18 нужно поставить оба блока: <em>gehe 8</em> и <em>drehe dich um 20 Grad</em>."
 }

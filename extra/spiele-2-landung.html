@@ -101,7 +101,7 @@
     </div>
     <p class="fb" id="fb2"></p>
     <div id="teil2" hidden>
-      <p>Bau die Schleife: erst das Tempo ändern, dann die Höhe. Die Kapsel soll fallen, bis sie den grünen Boden berührt.</p>
+      <p>Zieh beide Blöcke in die Schleife: Tempo ändern und Höhe ändern. Die Kapsel soll fallen, bis sie den grünen Boden berührt.</p>
       <div id="b2"></div>
     </div>
   </section>
@@ -311,7 +311,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!b || b.op !== "keypressed") return "In das <em>falls</em> gehört noch die Frage nach der Taste.";
       if (!hatTempo(f.body, 0.3)) return "Die Taste wird gefragt, aber es passiert noch nichts. Was soll sich beim Bremsen ändern?";
       if (!finde(tr, "until").body.includes(f)) return "Das <em>falls</em> fragt nur einmal. Es gehört in die Schleife.";
-      return tr.vars.Tempo >= -4 ? true : `Die Bremse ist eingebaut. Gelandet mit Tempo ${rund(tr.vars.Tempo)}, das ist noch zu schnell. Fang früher an zu bremsen.`;
+      return Math.round(tr.vars.Tempo * 10) / 10 >= -4 ? true : `Die Bremse ist eingebaut. Gelandet mit Tempo ${rund(tr.vars.Tempo)}, das ist noch zu schnell. Fang früher an zu bremsen.`;
     }, ok: "✔ Gebremst! Halten bremst stark, kurzes Antippen nur ein bisschen." });
 
   /* 4 · Treibstoff */
@@ -327,13 +327,13 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!b) return "Die Bremse hat noch keine Bedingung. Fang mit dem Block <em>und</em> an.";
       if (b.op !== "and") return "Das ist nur eine von zwei Bedingungen. Zieh zuerst <em>und</em> in das Feld, dann die beiden anderen hinein.";
       if (!teile.includes("keypressed") || !teile.includes("gt")) return "Links und rechts von <em>und</em> gehört je ein Sechseck.";
-      if (!f.body.some((n) => n.op === "changevar" && n.args.v === "Treibstoff")) return "Bremsen kostet noch nichts: Der Treibstoff bleibt bei 60. Der Verbrauch gehört zum Bremsen.";
+      if (!f.body.some((n) => n.op === "changevar" && n.args.v === "Treibstoff")) return alles(tr.skripte).some((n) => n.op === "changevar" && n.args.v === "Treibstoff") ? "Der Treibstoff wird auch weniger, wenn du nicht bremst. Der Block gehört in das <em>falls</em>." : "Bremsen kostet noch nichts: Der Treibstoff bleibt bei 60. Der Verbrauch gehört zum Bremsen.";
       return true;
     }, ok: "✔ Jetzt musst du haushalten. Ist der Tank leer, hilft kein Drücken mehr." });
 
   /* 5 · Urteil */
   pick($("pred5"), { right: 1, fb: $("fb5"),
-    miss: ["Such −1.4 auf dem Zahlenstrahl: Liegt es links oder rechts von −2?", null, "Genau −2 trifft man fast nie."],
+    miss: ["Such −1.4 auf dem Zahlenstrahl: Liegt es links oder rechts von −2?", null, "Die Kapsel kommt mit −1.4 an. Das ist nicht gleich −2."],
     why: "−1.4 liegt auf dem Zahlenstrahl rechts von −2, ist also größer. Bei negativen Zahlen ist „größer“ hier langsamer.",
     onDone: () => { $("teil5").hidden = false; b5.el.dispatchEvent(new Event("resize")); } });
   const b5 = B.create($("b5"), { ...MOND, breit: true, mode: "frei", edit: false, variablen: V2, tasten: ["oben"],
@@ -421,6 +421,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const g = Number(finde(tr, "until").body[0].args.n), gut = tr.bubble === "Sanft gelandet!";
       if (g === -0.1) return "Das war noch die alte Schwerkraft. Ändere die Zahl im ersten Block der Schleife.";
       if (g >= 0) return "Mit dieser Zahl fällt nichts nach unten. Die Schwerkraft braucht ein Minus.";
+      if (![-0.03, -0.2, -0.3].includes(g)) return "Nimm −0.03 (Mond) oder −0.2 (Jupiter).";
       return gut ? true : `Bruchlandung mit Tempo ${rund(tr.vars.Tempo)}. Versuch es noch einmal.`;
     }, ok: "✔ Sanft gelandet! Probier auch die andere Schwerkraft. Bei −0.3 hält die Bremse das Tempo nur gleich, langsamer wird die Kapsel nicht mehr." });
 

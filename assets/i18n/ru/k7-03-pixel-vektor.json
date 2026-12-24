@@ -175,5 +175,7 @@
 "Welcher Block steht unter Wenn diese Figur angeklickt wird? Welches Kostüm wählt er – jedes Mal?": "Какой блок стоит под <em>Wenn diese Figur angeklickt wird</em>? Какой костюм он выбирает – каждый раз?",
 "Lösung: Zieh wechsle zu Kostüm gelb weg (zurück zu den Blöcken) und setz wechsle zum nächsten Kostüm ein.": "Решение: убери <em>wechsle zu Kostüm gelb</em> (обратно к блокам) и вставь <em>wechsle zum nächsten Kostüm</em>.",
 "Bau das Sechseck Kostüm Nummer = 1 in das falls … sonst.": "Вставь шестиугольник <em>Kostüm Nummer = 1</em> в блок <em>falls … sonst</em>.",
-"Tipp Robo noch einmal an.": "Нажми на Робо ещё раз."
+"Tipp Robo noch einmal an.": "Нажми на Робо ещё раз.",
+"wechsle zu Kostüm gelb steht noch im Skript. Robo wird bei jedem Antippen zuerst wieder gelb. Zieh den Block weg.": "<em>wechsle zu Kostüm gelb</em> ещё стоит в скрипте. При каждом нажатии Робо сначала снова становится жёлтым. Убери этот блок.",
+"Robo behält seine Farbe. Bei Kostüm-Nummer 1 ist er blau. Zu welcher Farbe soll er dann wechseln?": "Робо не меняет цвет. Когда номер костюма 1, он синий. На какой цвет он тогда должен смениться?"
 }

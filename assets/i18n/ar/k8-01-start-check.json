@@ -163,5 +163,6 @@
 "Der Bot zählt erst und sagt dann. Tausch sage und ändere in der Schleife.": "البوت يعدّ أولًا ثم يقول العدد. بدّل بين <em>sage</em> و <em>ändere</em> داخل الحلقة.",
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "البوت يقول: {}. المطلوب: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "البوت يقول {}. قارن مع المخطط البنيوي مستطيلًا بعد مستطيل.",
-"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "البوت يغيّر مظهره مبكرًا، وعدد النقاط الآن: {0}. يجب ألا يتغيّر المظهر إلا ابتداءً من 5 نقاط، وذلك باللبنة <em>falls</em>.{9}"
+"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "البوت يغيّر مظهره مبكرًا، وعدد النقاط الآن: {0}. يجب ألا يتغيّر المظهر إلا ابتداءً من 5 نقاط، وذلك باللبنة <em>falls</em>.{9}",
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "عند النقطة الخامسة يجب أن يتغير المظهر فورًا. أضف النقطة أولًا، ثم افحص."
 }

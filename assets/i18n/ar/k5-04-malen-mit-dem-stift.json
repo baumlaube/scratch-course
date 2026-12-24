@@ -158,5 +158,9 @@
 "Schau mit 👣 zu: An welcher Ecke biegt Robo anders ab als vorher?": "شاهد مع 👣: عند أي زاوية ينعطف روبو بشكل مختلف عمّا قبل؟",
 "Schau dir die Pfeile in den drehe-Blöcken an: ↻ und ↺. Einer passt nicht zu den anderen.": "انظر إلى الأسهم في لبنات drehe (استدر): ↻ و ↺. واحد منها لا يناسب الباقي.",
 "Lösung: Zieh drehe dich ↺ um 90 Grad zu den Blöcken und setz an seine Stelle drehe dich ↻ um 90 Grad.": "الحل: اسحب <em>drehe dich ↺ um 90 Grad</em> إلى صندوق اللبنات، وضع مكانها <em>drehe dich ↻ um 90 Grad</em>.",
-"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "لا يظهر الكثير بعد. الحرف يحتاج إلى خطين على الأقل."
+"Noch nicht viel zu sehen. Ein Buchstabe braucht mindestens 2 Linien.": "لا يظهر الكثير بعد. الحرف يحتاج إلى خطين على الأقل.",
+"Schau dir das Quadrat-Skript noch einmal an. Mit der letzten Drehung hat es 10 Blöcke:": "انظر مرة أخرى إلى مقطع المربع البرمجي. مع الاستدارة الأخيرة فيه <strong>10 لبنات</strong>:",
+"pendown,move,pendown,move,penup,move": "pendown,move,pendown,move,penup,move",
+"Die Lücke fehlt noch. Nach dem ersten Strich muss der Stift aus sein.": "ما زال الفراغ ناقصًا. بعد الخط الأول يجب أن يكون القلم <strong>مرفوعًا</strong>.",
+"Noch kein Buchstabe. Jeder dieser Buchstaben hat eine Linie nach unten und eine Linie quer dazu.": "هذا ليس حرفًا بعد. في كل حرف من هذه الحروف خط إلى الأسفل وخط بالعرض."
 }

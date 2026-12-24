@@ -203,5 +203,7 @@
 "Mit < hört der Bot auf, sobald deine Zahl kleiner ist. Er soll aber aufhören, wenn sie gleich ist.": "With &lt;, the bot stops as soon as your number is <strong>less</strong>. But he should stop when it is <strong>equal</strong>.",
 "Der Bot gibt noch keine Tipps. Bau ein falls mit Antwort > Zahl in die Schleife, unter die Frage.": "The bot does not give hints yet. Build a <em>falls</em> with <em>Antwort &gt; Zahl</em> into the loop, below the question.",
 "Beim Treffer sagt der Bot noch einen Tipp. Mit falls … sonst landet der Treffer im sonst – nimm zwei einzelne falls.": "The bot still gives a hint when the guess is correct. With <em>falls … sonst</em>, the correct guess lands in the else part – use two separate <em>falls</em> blocks.",
-"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "Check the hints: If the number is too big, the bot should say “Zu groß!” (too big!), if it is too small, “Zu klein!” (too small!)."
+"Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.": "Check the hints: If the number is too big, the bot should say “Zu groß!” (too big!), if it is too small, “Zu klein!” (too small!).",
+"So viele brauchst du ungefähr im Durchschnitt, wenn du der Reihe nach rätst. Mit der Mitte geht es viel schneller.": "That is about how many you need on average if you guess one number after the other. With the middle it is much faster.",
+"Vor dem Spiel muss der Zähler auf 0. Es fehlt setze Versuche auf 0.": "Before the game, the counter must be set to 0. <em>setze Versuche auf 0</em> is missing."
 }

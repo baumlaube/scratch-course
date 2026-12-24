@@ -158,5 +158,8 @@
 "Pixi sagt gar nichts. Auf welche Nachricht reagiert ihr Skript?": "Pixi взагалі нічого не каже. На яке повідомлення реагує її скрипт?",
 "Robo schickt „Robo dran“. Wer empfängt diese Nachricht?": "Робо надсилає «Robo dran» (черга Робо). Хто отримує це повідомлення?",
 "Lösung: Stell im Block sende … an alle die Nachricht „Pixi dran“ ein (auf ▾ tippen).": "Розв’язок: у блоці <em>sende … an alle</em> обери повідомлення «Pixi dran» (черга Pixi) (натисни на ▾).",
-"Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem sende … und warte?": "Двоє говорять одночасно. Чи стоїть «Finde ich auch!» (я теж так думаю!) під блоком <em>sende … und warte</em>?"
+"Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem sende … und warte?": "Двоє говорять одночасно. Чи стоїть «Finde ich auch!» (я теж так думаю!) під блоком <em>sende … und warte</em>?",
+"Robo gibt das Wort weiter, bevor er selbst geredet hat. sende gehört unter „Hallo Pixi!“.": "Робо передає слово, перш ніж сам щось сказав. Місце блока <em>sende</em> – під «Hallo Pixi!».",
+"Läuft. Stell jetzt die Sekunden bei „Hallo Pixi!“ auf 5 und starte noch einmal.": "Працює. Тепер постав для «Hallo Pixi!» 5 секунд і запусти ще раз.",
+"Beim zweiten Start redet Robo zuerst noch in der Nacht. Tag gehört an den Anfang, über „Hallo Pixi!“.": "Під час другого запуску Робо спочатку говорить іще вночі. Місце <em>Tag</em> (день) – на початку, над «Hallo Pixi!»."
 }

@@ -166,5 +166,7 @@
 "Noch nicht. Robo soll sagen: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp!": "Ещё нет. Робо должен сказать: Stopp!, Hmm., Hmm., Los!, Hmm., Stopp! (Stopp – стоп, Los – вперёд)",
 "Weiter!": "Weiter! (дальше!)",
 "Das Feld in nicht ist leer. Zieh wird Farbe blau berührt? hinein.": "Поле в блоке <em>nicht</em> пустое. Перетащи туда <em>wird Farbe blau berührt?</em>.",
-"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Всё ещё наоборот. Вытащи условие, поставь <em>nicht</em> в блок <em>falls</em>, а условие – в <em>nicht</em>."
+"Noch vertauscht. Zieh die Bedingung heraus, setz nicht ins falls und die Bedingung in nicht.": "Всё ещё наоборот. Вытащи условие, поставь <em>nicht</em> в блок <em>falls</em>, а условие – в <em>nicht</em>.",
+"Am Stern! Prüf noch die beiden Wege: Leertaste gedrückt – Robo steigt. Sonst – er sinkt.": "У звезды! Проверь ещё оба пути: пробел нажат – Робо поднимается. Иначе – опускается.",
+"Am Stern – aber Robo ist nur geradeaus geflogen. Bau falls … sonst mit der Leertaste in die Schleife: gedrückt steigt er, sonst sinkt er.": "У звезды – но Робо летел только прямо. Вставь в цикл <em>falls … sonst</em> с пробелом: клавиша нажата – он поднимается, иначе – опускается."
 }

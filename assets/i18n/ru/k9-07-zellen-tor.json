@@ -199,5 +199,11 @@
 "In prüfe Wände steht noch ein eigenes gehe zu. Ersetze es durch den Aufruf zurück zum Start.": "В <em>prüfe Wände</em> (проверь стены) ещё стоит отдельный блок <em>gehe zu</em>. Замени его на вызов <em>zurück zum Start</em> (назад на старт).",
 "starte Spiel setzt die Drohne nicht mehr an den Start. Dort fehlt der Aufruf.": "<em>starte Spiel</em> (начни игру) больше не ставит дрон на старт. Там не хватает вызова.",
 "Nach einer Berührung bleibt die Drohne in der Wand. In prüfe Wände fehlt der Aufruf.": "После касания дрон остаётся в стене. В <em>prüfe Wände</em> (проверь стены) не хватает вызова.",
-"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "Встроено. Теперь протестируй: влети в стену."
+"Eingebaut. Teste jetzt: Flieg gegen eine Wand.": "Встроено. Теперь протестируй: влети в стену.",
+"Dann hätte jede der drei Zellen ihre eigene Variable. Jede zählt nur bis 1 – die 3 wird nie erreicht.": "Тогда у каждой из трёх ячеек была бы своя переменная. Каждая считает только до 1 – до 3 никогда не дойдёт.",
+"Es ist nicht egal: Nur bei „Für alle Figuren“ zählen alle drei Zellen in dieselbe Variable.": "Это не всё равно: только с «Für alle Figuren» (для всех спрайтов) все три ячейки считают в одну и ту же переменную.",
+"Dann hätte jede Zelle ihren eigenen Zähler, und das Tor ginge nie auf.": "Тогда у каждой ячейки был бы свой счётчик, и ворота никогда бы не открылись.",
+"Gewinnen klappt. Was passiert mit weniger als 3 Zellen? Füll auch den sonst-Teil.": "Выиграть уже можно. Что происходит, когда ячеек меньше 3? Заполни и часть <em>sonst</em>.",
+"Das wirkt: einmal am Anfang. Damit alle Startwerte an einer Stelle stehen, zieh den Block noch in starte Spiel.": "Это работает: один раз в начале. Чтобы все начальные значения были в одном месте, перетащи этот блок в <em>starte Spiel</em> (начни игру).",
+"Nach einem Sieg stimmt es jetzt. Aber nach einem Game over mit 2 Zellen beginnt das neue Spiel mit 2. Setz den Startwert in starte Spiel.": "После победы теперь всё верно. Но после проигрыша с 2 ячейками новая игра начинается с 2. Поставь начальное значение в <em>starte Spiel</em> (начни игру)."
 }

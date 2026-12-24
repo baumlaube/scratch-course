@@ -201,5 +201,9 @@
 "Richtig gebaut! Aber: auf den Felsen gelandet. Tempo {}. Versuch es noch einmal.": "مركّب بشكل صحيح! لكن: هبطت على الصخور. السرعة: {}. حاول مرة أخرى.",
 "Das war noch die alte Schwerkraft. Ändere die Zahl im ersten Block der Schleife.": "كانت هذه الجاذبية القديمة. غيّر العدد في أول لبنة داخل الحلقة.",
 "Mit dieser Zahl fällt nichts nach unten. Die Schwerkraft braucht ein Minus.": "بهذا العدد لا يسقط شيء إلى الأسفل. تحتاج الجاذبية إلى علامة ناقص.",
-"Bruchlandung mit Tempo {}. Versuch es noch einmal.": "تحطمت الكبسولة. السرعة: {}. حاول مرة أخرى."
+"Bruchlandung mit Tempo {}. Versuch es noch einmal.": "تحطمت الكبسولة. السرعة: {}. حاول مرة أخرى.",
+"Zieh beide Blöcke in die Schleife: Tempo ändern und Höhe ändern. Die Kapsel soll fallen, bis sie den grünen Boden berührt.": "اسحب اللبنتين معًا إلى داخل الحلقة: تغيير السرعة وتغيير الارتفاع. يجب أن تسقط الكبسولة حتى تلامس الأرض الخضراء.",
+"Die Kapsel kommt mit −1.4 an. Das ist nicht gleich −2.": "تصل الكبسولة بسرعة −1.4. وهذا لا يساوي −2.",
+"Der Treibstoff wird auch weniger, wenn du nicht bremst. Der Block gehört in das falls.": "يقل الوقود أيضًا عندما لا تشغّل المكبح. مكان اللبنة داخل <em>falls</em>.",
+"Nimm −0.03 (Mond) oder −0.2 (Jupiter).": "استعمل −0.03 (القمر) أو −0.2 (المشتري)."
 }

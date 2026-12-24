@@ -200,5 +200,9 @@
 "Bruchlandung mit Tempo {}. Versuch es noch einmal.": "Crash landing with speed {}. Try again.",
 "@werte": {
 "Tempo": "speed"
-}
+},
+"Zieh beide Blöcke in die Schleife: Tempo ändern und Höhe ändern. Die Kapsel soll fallen, bis sie den grünen Boden berührt.": "Drag both blocks into the loop: change the speed and change the height. The capsule should fall until it touches the green ground.",
+"Die Kapsel kommt mit −1.4 an. Das ist nicht gleich −2.": "The capsule arrives with −1.4. That is not equal to −2.",
+"Der Treibstoff wird auch weniger, wenn du nicht bremst. Der Block gehört in das falls.": "The fuel also goes down when you do not brake. The block belongs inside the <em>falls</em>.",
+"Nimm −0.03 (Mond) oder −0.2 (Jupiter).": "Use −0.03 (Moon) or −0.2 (Jupiter)."
 }

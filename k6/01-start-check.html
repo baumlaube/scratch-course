@@ -153,7 +153,7 @@
 
     <section id="ueb-5" data-tab="Plus · Der Sternenweg" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Der Sternenweg <span class="chip">für Schnelle</span></h3>
-    <p>Robo soll alle drei Sterne besuchen und dabei eine Treppe malen. Schaffst du es mit <strong>höchstens 7 Blöcken</strong>? Der Startblock zählt mit.</p>
+    <p>Robo soll alle drei Sterne besuchen und dabei <strong>genau die graue Treppe</strong> malen. Schaffst du es mit <strong>höchstens 7 Blöcken</strong>? Der Startblock zählt mit.</p>
     <div id="bplus"></div>
   </section>
 
@@ -246,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { thema: "Reihenfolge", q: "Bring Robo zum Stern. Zieh die Blöcke in der richtigen Reihenfolge unter die Flagge.",
       buehne: { mode: "puzzle", script: ["!flag"], start: { x: -120, y: -40, dir: 90 }, sterne: [[40, 80]],
         palette: [["move", 120], ["left", 90], ["move", 160]],
-        check: (tr) => (at(tr, 40, 80) ? true : at(tr, 0, 120) ? "Robo ist zuerst zu weit nach oben gelaufen. Welche Strecke kommt zuerst: nach rechts oder nach oben?"
+        check: (tr) => (at(tr, 40, 80) ? true : at(tr, 0, 120) ? "Die Richtungen stimmen. Nach rechts geht Robo aber zu kurz und nach oben zu weit. Welche Zahl kommt zuerst: 120 oder 160?"
           : "Noch nicht. Schau mit 🐢 zu: Wohin läuft Robo zuerst?"),
         ok: "✔ Robo ist am Stern!" } },
     { thema: "Malstift", q: "Wie lang ist die Linie, die Robo malt?",

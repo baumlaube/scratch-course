@@ -172,7 +172,7 @@
 
     <section id="ueb-1" data-tab="Plus · Robo zählt seine Schritte" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Robo zählt seine Schritte <span class="chip">für Schnelle</span></h3>
-    <p>Robo geht in 20er-Schritten, bis er den Rand berührt. Dabei zählt er mit. Am Ende sagt er, wie viele Schritte es waren.
+    <p>Robo geht in 20er-Schritten, bis er den Rand berührt. Dabei zählt er mit. Am Ende sagt er, wie viele 20er-Schritte es waren.
       Zieh den runden Block <em>Schritte</em> in das Feld von <em>sage</em>.</p>
     <div id="bplus"></div>
   </section>
@@ -332,7 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!goto", -200, 0], ["!setvar", "Schritte", 0], ["!until", ["!touch", "rand"], [["!move", 20], ["!changevar", "Schritte", 1]]], ["!say", "?", 2]],
     palette: [["var", "Schritte"]],
     check(tr) { return tr.says.join() === "21" ? true : "Robo soll die Zahl sagen, die in <em>Schritte</em> steht."; },
-    ok: "✔ 21 Schritte! Robo hat mitgezählt – du musstest nicht rechnen." });
+    ok: "✔ 21-mal ein 20er-Schritt! Robo hat mitgezählt – du musstest nicht rechnen." });
 
   /* Kurz-Check */
   kurzCheck($("quiz"), [

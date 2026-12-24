@@ -88,7 +88,7 @@
     <p><em>Falls es regnet, dann nehme ich den Schirm. <strong>Sonst</strong> nehme ich die Sonnenbrille.</em><br>
       Es gibt zwei Wege. Du nimmst immer <strong>genau einen</strong> davon.</p>
     <div class="script-row">
-      <figure><div data-script='[["ifelse",["touch","rand"],[["say","Au, der Rand!",2]],[["say","Alles frei!",2]]]]' data-small></div></figure>
+      <figure><div data-script='["flag",["ifelse",["touch","rand"],[["say","Au, der Rand!",2]],[["say","Alles frei!",2]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
         <p>Robo steht <strong>in der Mitte</strong> der Bühne.</p>
         <p><strong>Überleg:</strong> Was sagt Robo?</p>
@@ -412,7 +412,7 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Robo prüft die Bedingung einmal. Wahr: oben. Falsch: unten. Nie beides.",
         "Die Bedingung ist immer wahr oder falsch – also läuft immer ein Weg."],
       why: "Bei falls … sonst läuft immer genau ein Weg." },
-    { q: "Robo steht am Rand. Was sagt er?", html: sm([["ifelse", ["touch", "rand"], [["say", "Stopp!", 2]], [["say", "Weiter!", 2]]]]),
+    { q: "Robo steht am Rand. Was sagt er?", html: sm(["flag", ["ifelse", ["touch", "rand"], [["say", "Stopp!", 2]], [["say", "Weiter!", 2]]]]),
       options: ["„Stopp!“", "„Weiter!“", "„Stopp!“ und „Weiter!“"], right: 0,
       miss: [null, "Am Rand ist die Bedingung <strong>wahr</strong>. Dann läuft der obere Weg.", "Robo nimmt nur einen Weg."],
       why: "Am Rand ist die Bedingung wahr: Der Weg bei <em>dann</em> läuft." },
@@ -430,7 +430,7 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "Robo steht auf Rot – das erste falls ist <strong>wahr</strong>. Er springt also nach Grün.",
         "Robo prüft jedes falls. Nach dem Sprung ist er auf Grün – das zweite falls ist wahr."],
       why: "Zwei falls sind zwei Fragen. Nach dem ersten Sprung ist auch die zweite Antwort ja. Mit <em>falls … sonst</em> wäre das nicht passiert." },
-    { q: "Robo steht <strong>nicht</strong> am Rand. Was sagt er?", html: sm([["ifelse", ["touch", "rand"], [["say", "Stopp!", 2]], [["say", "Weiter!", 2]]]]),
+    { q: "Robo steht <strong>nicht</strong> am Rand. Was sagt er?", html: sm(["flag", ["ifelse", ["touch", "rand"], [["say", "Stopp!", 2]], [["say", "Weiter!", 2]]]]),
       options: ["„Weiter!“", "„Stopp!“", "„Stopp!“ und „Weiter!“", "gar nichts"], right: 0,
       miss: [null, "Dieser Weg läuft nur, wenn die Bedingung wahr ist.", "Robo nimmt nur einen Weg.",
         "Bei <em>falls … sonst</em> läuft immer einer der beiden Wege."],
@@ -447,7 +447,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Robo nimmt nur einen Weg.", "Bei <em>falls … sonst</em> läuft immer einer der beiden Wege."],
       why: "Kein Blau → Bedingung falsch → der sonst-Weg läuft: „Trocken!“." },
     { q: "Elif hat bei falls … sonst die beiden Wege vertauscht. Was passiert?",
-      html: sm([["ifelse", ["color", "blau"], [["say", "Trocken!", 1]], [["say", "Platsch!", 1]]]]),
+      html: sm(["flag", ["ifelse", ["color", "blau"], [["say", "Trocken!", 1]], [["say", "Platsch!", 1]]]]),
       options: ["Robo sagt immer das Falsche: „Trocken!“ in der Pfütze.", "Robo merkt es und sagt es trotzdem richtig.", "Robo sagt gar nichts mehr.", "Robo sagt beides."], right: 0,
       miss: [null, "Robo denkt nicht mit. Er führt genau aus, was im Skript steht.",
         "Beide Wege haben einen sage-Block. Einer läuft immer.", "Robo nimmt nur einen Weg."],
@@ -459,7 +459,12 @@ document.addEventListener("DOMContentLoaded", () => {
     felder: [[0, 80, 40, 180, "rot"], [0, -180, 40, -60, "rot"]], objekte: [{ name: "Stern", x: 200, y: 0 }],
     script: ["!flag", ["!goto", -200, 0], ["!forever", [["!changex", 2], ["!if", ["!color", "rot"], [["!goto", -200, 0]]]]]],
     palette: [["ifelse"], ["keypressed", "leertaste"], ["changey", 4], ["changey", -3]],
-    check(tr) { return tr.beruehrt("Stern") ? true : null; },
+    check(tr) {
+      if (!tr.beruehrt("Stern")) return null;
+      const f = tr.script.find((n) => n.op === "forever"), w = f && f.body.find((n) => n.op === "ifelse" && n.args.b && n.args.b.op === "keypressed");
+      const y = (l) => (l || []).filter((n) => n.op === "changey").reduce((s, n) => s + Number(n.args.n), 0);
+      return w && y(w.body) > 0 && y(w.body2) < 0 ? true : w ? "Am Stern! Prüf noch die beiden Wege: Leertaste gedrückt – Robo steigt. Sonst – er sinkt." : "Am Stern – aber Robo ist nur geradeaus geflogen. Bau <em>falls … sonst</em> mit der Leertaste in die Schleife: gedrückt steigt er, sonst sinkt er.";
+    },
     ok: "✔ Durch die Lücke zum Stern! Taste gedrückt: steigen. Sonst: sinken." });
 
   /* Freiwillig · Expedition mit nicht */

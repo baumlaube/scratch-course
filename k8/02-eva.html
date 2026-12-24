@@ -343,8 +343,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<em>sage</em> steht vor <em>frage</em>.", "<em>verbinde</em> fehlt.", "<em>Antwort</em> gehört in die Frage."], right: 0,
       miss: [null, "<em>verbinde</em> ist da – im Feld von <em>sage</em>.", "Die Frage ist ein Text. <em>Antwort</em> gehört in die Ausgabe."],
       why: "Die Ausgabe steht vor der Eingabe. Erst fragen, dann antworten!" },
-    { q: "Welcher dieser Blöcke macht eine <strong>Ausgabe</strong>?", options: [sm([["say", "Hallo!", 2]]), sm([["ask", "Wie heißt du?"]]), sm([["setvar", "Name", ["answer"]]])], right: 0,
-      miss: [null, "<em>frage</em> holt etwas von dir – das ist eine Eingabe.", "Hier wird nur gespeichert. Zu sehen ist noch nichts."],
+    { q: "Welcher dieser Blöcke macht eine <strong>Ausgabe</strong>?", options: [sm([["say", "Hallo!", 2]]), sm([["setvar", "Preis", ["mul", ["answer"], 2]]]), sm([["setvar", "Name", ["answer"]]])], right: 0,
+      miss: [null, "Hier wird nur gerechnet und gespeichert. Zu sehen ist noch nichts.", "Hier wird nur gespeichert. Zu sehen ist noch nichts."],
       why: "<em>sage</em> zeigt etwas auf dem Bildschirm: Ausgabe." },
     { q: "Du tippst „Mia“ ein. Was sagt der Bot danach?", html: sm(["flag", ["ask", "Wie heißt du?"], ["say", ["join", "Hallo ", ["answer"]], 2]]),
       options: ["Hallo Mia", "Hallo Antwort", "Mia", "Hallo"], right: 0,
@@ -368,7 +368,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (pos(tr, "say") < pos(tr, "ask")) return "Erst fragen, dann sagen.";
       if (!isNum(tr.antwort)) return "Tipp eine <strong>Zahl</strong> ein.";
       const soll = 2 * Number(tr.antwort.replace(",", "."));
-      if (Number(tr.says[0]) === soll) return true;
+      if (Number(tr.says[0]) === soll) return ["5", "21"].every((z) => Number(B.simulateAll(tr.skripte, S0, { antworten: [z] }).says[0]) === 2 * z) ? true : `Bei ${tr.antwort} stimmt es. Teste jetzt mit ${Number(tr.antwort) === 5 ? 21 : 5}: Kommt ${Number(tr.antwort) === 5 ? 42 : 10} heraus?`;
       if (tr.says[0] === tr.antwort) return "Der Bot sagt nur deine Zahl. Wo wird gerechnet?";
       if (tr.says[0] === tr.antwort + tr.antwort) return "Der Bot hängt die Zahl an sich selbst an – <em>verbinde</em> rechnet nicht.";
       return `Der Bot sagt ${tr.says[0] || "nichts"}. Das Doppelte von ${tr.antwort} ist ${soll}.`;
@@ -379,8 +379,11 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["ask", "Wie heißt du?"], ["ask", "Was ist dein Lieblingssport?"], ["setvar", "Name", ["answer"]], ["say", "", 3], ["join", "", ""], ["join", " mag ", ""], ["var", "Name"], ["answer"]],
     check(tr) {
       if (tr.eingaben.length < 2) return tr.fragen.length < 2 ? "Der Bot soll zwei Fragen stellen." : null;
-      return tr.says.includes(`${tr.eingaben[0]} mag ${tr.eingaben[1]}`) ? true
-        : `Der Bot soll „${tr.eingaben[0]} mag ${tr.eingaben[1]}“ sagen. Tipp: <em>verbinde</em> in <em>verbinde</em>.`;
+      const [e1, e2] = tr.eingaben.map((e) => e.trim());
+      if (!e1 || !e2) return "Tipp bei beiden Fragen etwas ein.";
+      return tr.says.some((s) => s.includes(e1) && s.includes(e2) && s.length > e1.length + e2.length + 2) ? true
+        : tr.says.some((s) => s.includes(e1) && s.includes(e2)) ? "Beide Eingaben sind da. Es fehlt noch ein Wort dazwischen, zum Beispiel „ mag “."
+        : `In einem Satz sollen beide Eingaben vorkommen: „${e1}“ und „${e2}“. Tipp: <em>verbinde</em> in <em>verbinde</em>.`;
     }, ok: "✔ Profil fertig – mit zwei Eingaben und einer Variable." });
 
   /* Expedition · leere Eingabe */

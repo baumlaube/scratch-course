@@ -171,5 +171,6 @@
 "Der Winkel: 360 geteilt durch die Zahl der Ecken.": "Угол поворота: 360 разделить на количество углов.",
 "erste": "Первый",
 "zweite": "Второй",
-"dritte": "Третий"
+"dritte": "Третий",
+"Stünde vorn eine 80, wäre schon das erste Hochhaus falsch. Es liegt am übergebenen Wert.": "Если бы впереди стояло 80, неверным был бы уже первый небоскрёб. Дело в переданном значении."
 }

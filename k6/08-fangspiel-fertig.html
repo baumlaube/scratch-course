@@ -309,8 +309,10 @@ document.addEventListener("DOMContentLoaded", () => {
     palette: [["if"], ["touch", "Meteor"], ["saynow", "Autsch!"], ["stop", "alles"]],
     check(tr) {
       const fi = allOps(tr.script, "if").find(fragt("Meteor"));
-      const gut = fi && (where(tr.script, "if", (n) => n === fi) || []).includes("forever") && fi.body.some((n) => n.op === "stop" && n.args.w === "alles");
-      if (tr.gestoppt) return gut ? true : null;
+      const weg = where(tr.script, "if", (n) => n === fi) || [];
+      const gut = fi && weg[weg.length - 1] === "forever" && fi.body.some((n) => n.op === "stop" && n.args.w === "alles");
+      if (tr.gestoppt && !gut && fi && weg[weg.length - 1] === "forever") return "Das Spiel stoppt sofort, auch ohne Meteor. <em>stoppe alles</em> gehört <strong>in</strong> das falls mit dem Meteor.";
+      if (tr.gestoppt) return !gut ? "Das Spiel stoppt. Setz die Frage nach dem Meteor direkt in die Spielschleife – nicht in ein anderes falls." : fi.body[0].op === "saynow" ? true : "Das Spiel stoppt. Robo soll aber vorher noch <em>Autsch!</em> sagen.";
       if (tr.live && tr.beruehrt("Meteor")) {
         if (!fi) return "Robo fliegt durch den Meteor – nichts passiert. Bau die Frage <em>falls wird Meteor berührt?</em> in die Spielschleife.";
         if (!gut) return "Robo berührt den Meteor, aber das Spiel geht weiter. Steht die Frage <strong>in</strong> der Spielschleife? Und darin <em>stoppe alles</em>?";
@@ -448,6 +450,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const inner = fm && fm.body.find((n) => n.op === "if" && n.args.b && n.args.b.op === "not" && n.args.b.args.b && n.args.b.args.b.op === "keypressed");
       const gut = inner && inner.body.some((n) => n.op === "stop");
       if (!gewonnen(tr)) return null;
+      if (gut && fm.body.some((n) => n.op === "saynow")) return "Der Schutzschild wirkt. Aber Robo ruft trotzdem „Autsch!“. Zieh auch <em>sage Autsch!</em> in das neue falls.";
       return gut ? true : "Gewonnen – aber noch ohne Schutzschild. Ins falls für den Meteor gehört ein zweites falls: <em>nicht Taste Leertaste gedrückt?</em> – erst dann <em>stoppe alles</em>.";
     },
     ok: "✔ Schutzschild! falls im falls: Game over gibt es nur, wenn der Meteor trifft <strong>und</strong> die Leertaste nicht gedrückt ist." });

@@ -163,5 +163,6 @@
 "Der Bot zählt erst und sagt dann. Tausch sage und ändere in der Schleife.": "Бот сначала считает, а потом говорит. Поменяй местами <em>sage</em> и <em>ändere</em> в цикле.",
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "Бот говорит: {}. Нужно: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Бот говорит {}. Сравни рамку за рамкой со структурограммой.",
-"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Бот меняет костюм уже тогда, когда Punkte (очки) = {0}. Костюм должен меняться только начиная с 5 – с помощью <em>falls</em>.{9}"
+"Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Бот меняет костюм уже тогда, когда Punkte (очки) = {0}. Костюм должен меняться только начиная с 5 – с помощью <em>falls</em>.{9}",
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "На 5-м очке костюм должен смениться сразу. Сначала прибавь очко, потом проверяй."
 }

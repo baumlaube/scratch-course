@@ -131,5 +131,6 @@
 "Lange Linien: Der Kreis muss nach schalte Stift ein kommen, nicht vor dem Sprung.": "Long lines: The circle must come <strong>after</strong> <em>schalte Stift ein</em>, not before the jump.",
 "Noch nicht alle Kreise sind rund. In den Kreis gehören gehe 8 und drehe dich um 20 Grad.": "Not all circles are round yet. <em>gehe 8</em> and <em>drehe dich um 20 Grad</em> belong in the circle.",
 "Alle Sterne sind gleich groß. Die Stiftdicke soll zufällig sein – und in jeder Runde neu.": "All stars have the same size. The pen size should be random – and new in every round.",
-"Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "So far {} lines in {} colors. You have done it with at least 100 lines and 10 colors."
+"Bisher {} Linien in {} Farben. Geschafft ist es ab 100 Linien und 10 Farben.": "So far {} lines in {} colors. You have done it with at least 100 lines and 10 colors.",
+"Das sind noch keine Kreise. In die Schleife mit 18 gehören beide Blöcke: gehe 8 und drehe dich um 20 Grad.": "These are not circles yet. Both blocks belong inside the loop with 18: <em>gehe 8</em> and <em>drehe dich um 20 Grad</em>."
 }

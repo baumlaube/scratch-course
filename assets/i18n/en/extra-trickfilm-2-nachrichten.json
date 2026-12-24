@@ -158,5 +158,8 @@
 "Pixi sagt gar nichts. Auf welche Nachricht reagiert ihr Skript?": "Pixi says nothing at all. Which message does her script react to?",
 "Robo schickt „Robo dran“. Wer empfängt diese Nachricht?": "Robo sends “Robo dran” (Robo's turn). Who receives this message?",
 "Lösung: Stell im Block sende … an alle die Nachricht „Pixi dran“ ein (auf ▾ tippen).": "Solution: In the block <em>sende … an alle</em>, choose the message “Pixi dran” (Pixi's turn) (tap ▾).",
-"Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem sende … und warte?": "Two are talking at the same time. Is “Finde ich auch!” (I think so too!) below <em>sende … und warte</em>?"
+"Zwei reden gleichzeitig. Steht „Finde ich auch!“ unter dem sende … und warte?": "Two are talking at the same time. Is “Finde ich auch!” (I think so too!) below <em>sende … und warte</em>?",
+"Robo gibt das Wort weiter, bevor er selbst geredet hat. sende gehört unter „Hallo Pixi!“.": "Robo passes the turn on before he has talked himself. <em>sende</em> belongs below “Hallo Pixi!”.",
+"Läuft. Stell jetzt die Sekunden bei „Hallo Pixi!“ auf 5 und starte noch einmal.": "It works. Now set the seconds of “Hallo Pixi!” to 5 and start again.",
+"Beim zweiten Start redet Robo zuerst noch in der Nacht. Tag gehört an den Anfang, über „Hallo Pixi!“.": "At the second start, Robo first talks while it is still night. <em>Tag</em> (day) belongs at the beginning, above “Hallo Pixi!”."
 }

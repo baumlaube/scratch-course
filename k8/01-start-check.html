@@ -330,7 +330,10 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       if (tr.anlass !== "click") return null;
       if (tr.kostuem === "Bot-b" && tr.vars.Punkte < 5) return `Der Bot wechselt schon bei ${tr.vars.Punkte} Punkt${tr.vars.Punkte === 1 ? "" : "en"}. Das Kostüm soll erst ab 5 wechseln – mit <em>falls</em>.`;
-      return tr.vars.Punkte >= 5 && tr.kostuem === "Bot-b" ? true : null;
+      if (tr.vars.Punkte < 5) return null;
+      const t = B.simulateAll(tr.skripte, { x: 0, y: 0, dir: 90 }, { klick: true, flagge: false, variablen: { Punkte: 4 } });
+      if (tr.kostuem === "Bot-b") return t.kostuem === "Bot-b" ? true : "Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.";
+      return null;
     }, ok: "✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Bot-a) geht es immer wieder von vorn." });
 
   /* ---------- Ausblick ---------- */

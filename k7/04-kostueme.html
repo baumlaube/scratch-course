@@ -257,8 +257,8 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!costumeto", "Robo-a"], ["!repeat", 6, [["!costume"], ["!wait", "?"]]]],
     check(tr) {
       const w = Number(String(tr.script[2].body[1].args.s).replace(",", "."));
-      if (w <= 0.04) return "Viel zu schnell – der Arm flackert nur. Nimm eine größere Zahl.";
-      if (w > 0.6) return "Robo winkt in Zeitlupe. Das wirkt nicht flüssig. Nimm eine kleinere Zahl.";
+      if (w < 0.1) return "Viel zu schnell – der Arm flackert nur. Nimm eine größere Zahl.";
+      if (w > 0.5) return "Robo winkt in Zeitlupe. Das wirkt nicht flüssig. Nimm eine kleinere Zahl.";
       return true;
     },
     ok: "✔ Schönes Tempo! Zwischen 0.1 und 0.5 Sekunden wirkt eine Animation flüssig." });
@@ -283,6 +283,7 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ["!goto", -180, 0]], palette: [["until"], ["touch", "rand"], ["move", 10], ["costume"], ["wait", 0.1], ["costumeto", "Robo-a"]],
     check(tr) {
       if (!where(tr.script, "until")) return "Nimm <em>wiederhole bis</em> – Robo soll laufen, bis er den Rand berührt.";
+      for (const op of ["costume", "wait"]) if (!(where(tr.script, op) || []).includes("until")) return "Robo soll beim Gehen winken. In die Schleife gehören: <em>gehe</em>, <em>wechsle zum nächsten Kostüm</em> und <em>warte</em>.";
       if (!tr.beruehrt("rand")) return "Robo ist noch nicht am Rand.";
       if (tr.kostuem !== "Robo-a") return "Am Rand soll der Arm unten sein. Was gehört <strong>unter</strong> die Schleife?";
       return true;

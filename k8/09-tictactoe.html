@@ -189,7 +189,7 @@
 
     <section id="ueb-3" data-tab="★ Wer fängt an?" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Wer fängt an?</h3>
-    <p>Immer fängt X an – das ist unfair. Bei ⚑ soll der <strong>Zufall</strong> entscheiden: Ist die Zufallszahl von 1 bis 2 gleich 1, fängt X an, sonst O. Klick mehrmals auf ⚑.</p>
+    <p>Immer fängt X an – das ist unfair. Bei ⚑ soll der <strong>Zufall</strong> entscheiden: Mal fängt X an, mal O. Klick mehrmals auf ⚑.</p>
     <div id="bzufall"></div>
     </section>
   </section>
@@ -396,7 +396,7 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       const werte = new Set(Array.from({ length: 30 }, (_, i) => B.simulateAll(tr.skripte, S0, { kostueme: FELDK, variablen: { Spieler: "" }, seed: i * 7919 + 1 }).vars.Spieler));
       if (werte.size === 2 && werte.has("X") && werte.has("O")) return true;
-      return "Mal muss X, mal O anfangen: <em>setze Spieler auf X</em> in den <em>dann</em>-Teil, <em>setze Spieler auf O</em> in den <em>sonst</em>-Teil.";
+      return "Mal muss X, mal O anfangen: ein <em>setze Spieler</em> in den <em>dann</em>-Teil, das andere in den <em>sonst</em>-Teil.";
     }, ok: "✔ Der Zufall entscheidet – mal fängt X an, mal O." }, BUEHNE));
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */

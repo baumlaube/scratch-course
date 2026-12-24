@@ -173,5 +173,6 @@
 "Zähl die langen Striche: So viele gleiche Teile gibt es. Das ist die Zahl der äußeren Schleife.": "عُدّ الخطوط الطويلة: عددها هو عدد الأجزاء المتساوية. هذا هو عدد الحلقة الخارجية.",
 "Zwischen zwei langen Strichen stehen immer gleich viele kurze. Das ist die Zahl der inneren Schleife.": "بين كل خطين طويلين يوجد دائمًا العدد نفسه من الخطوط القصيرة. هذا هو عدد الحلقة الداخلية.",
 "Lösung: außen 4, innen 2, Drehung 360 : 12 = 30 Grad.": "الحل: في الخارج <em>4</em>، في الداخل <em>2</em>، الاستدارة 360 : 12 = <em>30</em> درجة.",
-"Für eine Blume brauchst du eine Schleife in der Schleife.": "لترسم زهرة تحتاج إلى حلقة داخل حلقة."
+"Für eine Blume brauchst du eine Schleife in der Schleife.": "لترسم زهرة تحتاج إلى حلقة داخل حلقة.",
+"In Scratch malt eine Katze statt Robo. Die ersten vier Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt: lösche alles wischt alte Linien weg, schalte Stift aus sorgt dafür, dass sie unterwegs nicht malt, gehe zu x: 0 y: 0 schickt sie in die Mitte, setze Richtung auf 90 Grad heißt: nach rechts schauen.": "في Scratch ترسم قطة بدلًا من روبو. اللبنات الأربع الأولى تحت العلم تجعلها تبدأ دائمًا بالطريقة نفسها: <em>lösche alles</em> تمسح الخطوط القديمة، و <em>schalte Stift aus</em> تمنعها من الرسم في الطريق، و <em>gehe zu x: 0 y: 0</em> ترسلها إلى الوسط، أما <em>setze Richtung auf 90 Grad</em> فمعناها: انظر إلى اليمين."
 }

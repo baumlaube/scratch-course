@@ -173,5 +173,6 @@
 "Zähl die langen Striche: So viele gleiche Teile gibt es. Das ist die Zahl der äußeren Schleife.": "Порахуй довгі риски: стільки є однакових частин. Це число для зовнішнього циклу.",
 "Zwischen zwei langen Strichen stehen immer gleich viele kurze. Das ist die Zahl der inneren Schleife.": "Між двома довгими рисками завжди однаково багато коротких. Це число для внутрішнього циклу.",
 "Lösung: außen 4, innen 2, Drehung 360 : 12 = 30 Grad.": "Розв’язок: зовні <em>4</em>, усередині <em>2</em>, поворот 360 : 12 = <em>30</em> градусів.",
-"Für eine Blume brauchst du eine Schleife in der Schleife.": "Для квітки тобі потрібен цикл у циклі."
+"Für eine Blume brauchst du eine Schleife in der Schleife.": "Для квітки тобі потрібен цикл у циклі.",
+"In Scratch malt eine Katze statt Robo. Die ersten vier Blöcke unter der Flagge sorgen dafür, dass sie immer gleich anfängt: lösche alles wischt alte Linien weg, schalte Stift aus sorgt dafür, dass sie unterwegs nicht malt, gehe zu x: 0 y: 0 schickt sie in die Mitte, setze Richtung auf 90 Grad heißt: nach rechts schauen.": "У Scratch замість Робо малює кіт. Перші чотири блоки під прапорцем потрібні, щоб він завжди починав однаково: <em>lösche alles</em> стирає старі лінії, <em>schalte Stift aus</em> дбає, щоб дорогою він не малював, <em>gehe zu x: 0 y: 0</em> відправляє його в середину, <em>setze Richtung auf 90 Grad</em> означає: дивитися праворуч."
 }

@@ -183,5 +183,6 @@
 "sage Geschafft! für 2 Sek.": "sage Geschafft! für 2 Sek. (قل «نجحت!» لمدة ثانيتين)",
 "sage Erst alle Zellen einsammeln.": "sage Erst alle Zellen einsammeln. (قل «اجمع كل الخلايا أولًا.»)",
 "Struktogramm: falls Zellen gleich 3: falls Farbe grün berührt, dann sage Geschafft und stoppe alles. Sonst nichts.": "مخطط بنيوي: إذا كانت الخلايا تساوي 3: إذا لُمس اللون الأخضر، عندئذٍ قل Geschafft (نجحت) وأوقف الكل. وإلا لا شيء.",
-"Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "مخطط بنيوي: إذا لُمس اللون الأخضر، عندئذٍ قل Geschafft (نجحت) وأوقف الكل، وإلا غيّر x بمقدار ناقص 40 وقل Erst alle Zellen einsammeln (اجمع كل الخلايا أولًا)."
+"Struktogramm: falls Farbe grün berührt, dann sage Geschafft und stoppe alles, sonst ändere x um minus 40 und sage Erst alle Zellen einsammeln.": "مخطط بنيوي: إذا لُمس اللون الأخضر، عندئذٍ قل Geschafft (نجحت) وأوقف الكل، وإلا غيّر x بمقدار ناقص 40 وقل Erst alle Zellen einsammeln (اجمع كل الخلايا أولًا).",
+"Die Energie stimmt. Stell das Tempo wieder auf 4: Es soll sich nur eine Sache ändern.": "الطاقة صحيحة. أعد السرعة إلى 4: يجب أن يتغير شيء واحد فقط."
 }

@@ -167,5 +167,6 @@
 "Du brauchst zwei Schleifen: erst bis zur Wand, dann bis zum Stern.": "Потрібні два цикли: спочатку до стіни, потім до зірки.",
 "Noch nicht. Schau mit 🐢 zu, wo Robo abbiegt.": "Ще ні. Подивися з 🐢, де Робо повертає.",
 "Robo bleibt stehen. Die Bedingung ist sofort wahr – er steht ja im Wasser. Er soll laufen, bis er nicht mehr im Wasser ist.": "Робо стоїть на місці. Умова істинна одразу – він же стоїть у воді. Він має йти, доки <strong>не</strong> вийде з води.",
-"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Цикл ніколи не зупиняється. Чи стоїть у блоці <em>nicht</em> запитання про синій колір?"
+"Die Schleife hört nie auf. Steht im nicht die Frage nach Blau?": "Цикл ніколи не зупиняється. Чи стоїть у блоці <em>nicht</em> запитання про синій колір?",
+"Robo wartet noch am alten Platz. Er soll zuerst an seinen Startplatz gehen und dort warten.": "Робо чекає ще на старому місці. Він має спочатку перейти на своє стартове місце і чекати <strong>там</strong>."
 }
