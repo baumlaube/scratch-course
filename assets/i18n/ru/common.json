@@ -649,5 +649,10 @@
 "3 Sekunden": "3 секунды",
 "Hallo Robo!": "Hallo Robo!",
 "Hallo Pixi!": "Hallo Pixi!",
-"2 · Eingabe, Verarbeitung, Ausgabe": "2 · Ввод, обработка, вывод"
+"2 · Eingabe, Verarbeitung, Ausgabe": "2 · Ввод, обработка, вывод",
+"„Weiter“ kommt, wenn die Aufgabe geschafft ist.": "«Дальше» появится, когда задание будет выполнено.",
+"Der Bot fragt nicht. Es fehlt die Eingabe.": "Бот не спрашивает. Не хватает ввода.",
+"Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.": "Посмотри внимательно: что бот делает не так, как задумано? Вопросы и подсказки под сценой помогут тебе искать.",
+"Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)": "Бот: остановка после очень большого числа блоков. Может быть, какой-то цикл никогда не заканчивается? (В Scratch он работал бы вечно.)",
+"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Твой скрипт запускается, когда ты <b>нажимаешь на бота</b> (пальцем или мышкой)."
 }

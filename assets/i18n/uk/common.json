@@ -649,5 +649,10 @@
 "Hallo Pixi!": "Hallo Pixi!",
 "Kais Skript:": "Скрипт Kai:",
 "Elifs Skript:": "Скрипт Elif:",
-"2 · Eingabe, Verarbeitung, Ausgabe": "2 · Введення, обробка, виведення"
+"2 · Eingabe, Verarbeitung, Ausgabe": "2 · Введення, обробка, виведення",
+"„Weiter“ kommt, wenn die Aufgabe geschafft ist.": "«Далі» з’явиться, коли завдання буде виконано.",
+"Der Bot fragt nicht. Es fehlt die Eingabe.": "Бот не запитує. Бракує введення.",
+"Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.": "Придивися: що бот робить не так, як задумано? Запитання й підказки під сценою допоможуть тобі шукати.",
+"Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)": "Бот: зупинка після дуже багатьох блоків. Може, якийсь цикл ніколи не закінчується? (У Scratch він працював би вічно.)",
+"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Твій скрипт запускається, коли ти <b>натискаєш на бота</b> (пальцем або мишкою)."
 }

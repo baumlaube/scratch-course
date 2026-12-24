@@ -3,7 +3,7 @@
    Zeitlupe, Schritt für Schritt, automatische Prüfung.
    Klasse 6: mehrere Skripte, Bedingungen (Sechseck-Blöcke), Tasten (mit Knöpfen zum Antippen),
    Farbfelder, Objekte zum Fangen.
-   Kein Scratch-Code, keine Scratch-Grafiken: alles selbst gebaut. Die Figur „Robo“ ist eigene Zeichnung.
+   Kein Scratch-Code, keine Scratch-Grafiken: alles selbst gebaut. Die Figuren „Robo“ (Kl. 5–7), Bot (Kl. 8) und Drohne (Kl. 9) sind eigene Zeichnungen.
    Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic.
 
    Skripte werden kurz geschrieben:
@@ -35,7 +35,7 @@
     say:      { cat: "looks",   parts: ["sage", { k: "t", d: "Hallo!", t: "text" }, "für", { k: "s", d: 2 }, "Sekunden"] },
     saynow:   { cat: "looks",   parts: ["sage", { k: "t", d: "Hallo!", t: "text" }] },
     costume:  { cat: "looks",   parts: ["wechsle zum nächsten Kostüm"] },
-    costumeto:{ cat: "looks",   parts: ["wechsle zu Kostüm", { k: "c", d: "Robo-a", t: "dd", opts: "kostueme" }] },
+    costumeto:{ cat: "looks",   parts: ["wechsle zu Kostüm", { k: "c", d: document.documentElement.dataset.figur === "bot" ? "Bot-a" : "Robo-a", t: "dd", opts: "kostueme" }] },
     setsize:  { cat: "looks",   parts: ["setze Größe auf", { k: "n", d: 100 }, "%"] },
     changesize: { cat: "looks", parts: ["ändere Größe um", { k: "n", d: 10 }] },
     show:     { cat: "looks",   parts: ["zeige dich"] },
@@ -124,7 +124,10 @@
     DEF["def:" + op] = { cat: "myblocks", hat: true, define: op, parts: ["Definiere", { proto: parts }] };
     return op;
   }
-  const KOSTUEME = [{ name: "Robo-a", pose: 0 }, { name: "Robo-b", pose: 1 }];
+  // Figur der Seite: Robo (Klasse 5–7) oder der schlichte Bot (Klasse 8, <html data-figur="bot">). Klasse 9 gibt die Drohne über cfg.kostueme mit.
+  const BOT = document.documentElement.dataset.figur === "bot";
+  const FIGUR = BOT ? "Bot" : "Robo";
+  const KOSTUEME = BOT ? [{ name: "Bot-a", art: "bot", pose: 0 }, { name: "Bot-b", art: "bot", pose: 1 }] : [{ name: "Robo-a", pose: 0 }, { name: "Robo-b", pose: 1 }];
 
   /* ---------------------------------------------------------------- Musik (Zusatzmodul): Instrumente, Schlaginstrumente, Klang */
   // Namen wie in Scratch (scratch-l10n de). Klang: im Browser erzeugt (Web Audio) – ähnlich, nicht gleich wie in Scratch, keine Tondateien.
@@ -1009,7 +1012,21 @@
       ? `<g transform="rotate(68 40 48) translate(4 6)">${rumpf}</g><path d="M12 68 L26 60 M58 66 L70 58 M22 44 L14 36 M62 34 L70 26" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/>`
       : `${rumpf}<path d="M27 51 L18 66 M53 51 L62 66 M12 67 H24 M56 67 H68" stroke="#2b3a55" stroke-width="4" stroke-linecap="round"/>`}</svg>`;
   }
-  const EIGENE_BILDER = { drohne: drohneSVG, ball: ballSVG, kapsel: kapselSVG };
+  const EIGENE_BILDER = { drohne: drohneSVG, ball: ballSVG, kapsel: kapselSVG, bot: botSVG };
+  /** Bot (Klasse 8): kantig, Visier statt Augen, gleiche Größe wie Robo. Pose 0 = Arme unten, 1 = Arm oben, Schrittstellung */
+  function botSVG(pose) {
+    const L = 'stroke="#2b3a55" stroke-linecap="round" stroke-linejoin="round" fill="none"';
+    const beine = pose ? "M33 56 L25 72 H18 M47 56 L53 72 H60" : "M33 56 V72 H27 M47 56 V72 H53";
+    const arme = pose ? "M57 40 L69 27 M23 40 L13 50" : "M57 40 L66 53 M23 40 L14 53";
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+      <path d="${beine}" ${L} stroke-width="6"/><path d="${arme}" ${L} stroke-width="6"/>
+      <path d="M25 34 H55 L59 39 L54 58 H26 L21 39 Z" fill="#3f7f93" stroke="#2b3a55" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M34 47 H46" stroke="#ffb547" stroke-width="4" stroke-linecap="round"/>
+      <path d="M26 8 H52 L60 15 V27 L54 32 H26 L21 27 V13 Z" fill="#dfe6ef" stroke="#2b3a55" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M32 16 H59 V24 H35 Z" fill="#22304a" stroke="#22304a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M41 20 H54" stroke="#5fe0ff" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>`;
+  }
   function drohneSVG(pose) {
     const rotor = (cx) => pose
       ? `<ellipse cx="${cx}" cy="18" rx="7" ry="3" fill="#7fe3ff"/><ellipse cx="${cx}" cy="18" rx="17" ry="3" fill="#7fe3ff" opacity=".35"/>`
@@ -1057,7 +1074,8 @@
     const sig = (sk) => JSON.stringify(sk, (k, v) => (k === "id" || k === "gaps" || k === "lit" || k === "lock" ? undefined : v));
     const startSig = cfg.detektiv ? sig(stacks) : null;
     const detektivText = () => (typeof cfg.detektiv === "string" ? cfg.detektiv
-      : `Schau genau hin: Was macht ${cfg.figurName || "Robo"} anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.`);
+      : BOT && !cfg.figurName ? "Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen."
+      : `Schau genau hin: Was macht ${cfg.figurName || FIGUR} anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.`);
     const neutral = (res) => (cfg.detektiv && typeof res === "string" && sig(stacks) === startSig ? detektivText() : res);
     // Puzzle: die Ablage enthält genau die Blöcke, die verbaut werden sollen (jeder nur einmal)
     let tray = cfg.mode === "puzzle" ? parseList(cfg.palette) : null;
@@ -1181,7 +1199,7 @@
       });
       if (figurEl) {
         const kn = kost.name;
-        figurEl.innerHTML = `<span><b>${T("Figur")}</b> ${esc(cfg.figurName || "Robo")}</span><span><b>x</b> ${Math.round(vis.x)}</span><span><b>y</b> ${Math.round(vis.y)}</span>`
+        figurEl.innerHTML = `<span><b>${T("Figur")}</b> ${esc(cfg.figurName || FIGUR)}</span><span><b>x</b> ${Math.round(vis.x)}</span><span><b>y</b> ${Math.round(vis.y)}</span>`
           + `<span><b>${T("Richtung")}</b> ${Math.round(vis.dir)}</span><span><b>${T("Größe")}</b> ${Math.round(S.size)} %</span>`
           + `<span><b>${T("Kostüm")}</b> ${esc(kn)} (${vis.costume + 1})</span><span><b>${T("sichtbar")}</b> ${T(S.visible ? "ja" : "nein")}</span>`;
       }
@@ -1386,7 +1404,7 @@
         return e;
       });
     }
-    function sprecher(th) { return th.s && th.s !== S ? th.s.name : cfg.figurName || "Robo"; }
+    function sprecher(th) { return th.s && th.s !== S ? th.s.name : cfg.figurName || FIGUR; }
     function dialogEintrag(wer, text, t0) {
       if (!run) return;
       S.dialog.push({ wer, text, von: (t0 - run.t0) / 1000, bis: (performance.now() - run.t0) / 1000 });
@@ -2016,7 +2034,8 @@
         const keyHat = stacks.find((st) => hatOf(st) && ["key", "click"].includes(hatOf(st).op));
         finish(tok, keyHat
           ? (hatOf(keyHat).op === "key" ? "Dein Skript startet nicht mit der Flagge, sondern mit einer <b>Taste</b>. Drück die Taste – oder tipp unter der Bühne auf den Knopf."
-            : `Dein Skript startet, wenn du <b>${cfg.figurName || "Robo"} antippst</b> (oder anklickst).`)
+            : BOT && !cfg.figurName ? "Dein Skript startet, wenn du <b>den Bot antippst</b> (oder anklickst)."
+            : `Dein Skript startet, wenn du <b>${cfg.figurName || FIGUR} antippst</b> (oder anklickst).`)
           : stacks.some((st) => st.length) ? "Es passiert nichts. Dein Skript braucht ganz oben den Block <b>Wenn ⚑ angeklickt wird</b> – sonst weiß Scratch nicht, wann es losgehen soll."
             : "Das Skript ist noch leer.", "hint");
         return;
@@ -2055,7 +2074,8 @@
       api.last = tr;
       let res = S.errors.length ? "In einem Feld steht keine Zahl." : cfg.check ? neutral(cfg.check(tr, api)) : null;
       if ((res === null || res === undefined) && S.halt === "limit") {
-        res = `${cfg.figurName || "Robo"} hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)`;
+        res = BOT && !cfg.figurName ? "Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)"
+          : `${cfg.figurName || FIGUR} hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)`;
       }
       if ((res === null || res === undefined) && target && run.anlass === "flag" && cfg.musik) {
         const was = target.noten.every((x) => x.drum) ? "Schläge" : target.noten.some((x) => x.drum) ? "Töne und Schläge" : "Töne";
@@ -2171,5 +2191,5 @@
     });
   });
 
-  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, sameMelody, tonName, wavDatei, midiDatei, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, eigenerBlock };
+  window.Buehne = { create, render, simulate, simulateAll, sameDrawing, sameMelody, tonName, wavDatei, midiDatei, parse, count, DEF, FARBEN, robo: roboSVG, feld: feldSVG, drohne: drohneSVG, bot: botSVG, eigenerBlock };
 })();

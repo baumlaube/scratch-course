@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-figur="bot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
+<link rel="stylesheet" href="../assets/kurs.css?v=bedc4bd4ed">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <script src="../assets/i18n.js?v=0b659363ab" data-page="k8-09-tictactoe" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
-<script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=3118fe482a"></script>
+<script src="../assets/register.js?v=97065f9845"></script>
+<script src="../assets/buehne.js?v=18e41ddcb8"></script>
 </head>
 <body>
 
@@ -180,7 +180,7 @@
 
     <section id="ueb-2" data-tab="Plus · Wer hat gewonnen?" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Wer hat gewonnen? <span class="chip">für Schnelle</span></h3>
-    <p>Robo ist Schiedsrichter. Bau die Bedingung für die <strong>obere Reihe</strong>: Haben Feld1, Feld2 und Feld3 alle den Kostümnamen X, sagt Robo „X gewinnt!“. Für drei Vergleiche brauchst du zwei <em>und</em>: Steck das eine in das andere.
+    <p>Der Bot ist Schiedsrichter. Bau die Bedingung für die <strong>obere Reihe</strong>: Haben Feld1, Feld2 und Feld3 alle den Kostümnamen X, sagt der Bot „X gewinnt!“. Für drei Vergleiche brauchst du zwei <em>und</em>: Steck das eine in das andere.
       Beim Start gilt das Brett hier. Danach prüft die Seite dein Skript von selbst noch mit anderen Brettern.</p>
     <div class="brett klein" id="plusbrett" aria-label="Brett: obere Reihe X X X"></div>
     <div id="bplus"></div>
@@ -385,9 +385,9 @@ document.addEventListener("DOMContentLoaded", () => {
     check(tr) {
       const sagt = (s) => B.simulateAll(tr.skripte, S0, { figuren: FIG(s) }).says.includes("X gewinnt!");
       if (sagt("XXXOO    ") && sagt("XXXOOO   ") && !sagt("XXOOO    ") && !sagt("X XOO    ") && !sagt(" XXOO  O ")) return true;
-      if (!sagt("XXXOO    ")) return "Bei X X X oben soll Robo „X gewinnt!“ sagen. Steckt die Bedingung ganz im <em>falls</em>?";
+      if (!sagt("XXXOO    ")) return "Bei X X X oben soll der Bot „X gewinnt!“ sagen. Steckt die Bedingung ganz im <em>falls</em>?";
       return "Zu früh gewonnen: <strong>alle drei</strong> Felder müssen X sein. Verbinde die drei Vergleiche mit zwei <em>und</em>.";
-    }, ok: "✔ Robo erkennt die obere Reihe! Sieben Reihen fehlen noch – in Scratch kannst du sie nach demselben Muster bauen." });
+    }, ok: "✔ Der Bot erkennt die obere Reihe! Sieben Reihen fehlen noch – in Scratch kannst du sie nach demselben Muster bauen." });
 
   /* Freiwillig · Wer fängt an? */
   B.create($("bzufall"), Object.assign({ mode: "puzzle", variablen: { Spieler: "" },

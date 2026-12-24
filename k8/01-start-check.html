@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-figur="bot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
+<link rel="stylesheet" href="../assets/kurs.css?v=bedc4bd4ed">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <script src="../assets/i18n.js?v=0b659363ab" data-page="k8-01-start-check" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
-<script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=3118fe482a"></script>
+<script src="../assets/register.js?v=97065f9845"></script>
+<script src="../assets/buehne.js?v=18e41ddcb8"></script>
 </head>
 <body>
 
@@ -62,15 +62,19 @@
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
     <p class="erklaerung">Willkommen in Klasse 8! In diesem Jahr lernen deine Programme, Fragen zu stellen und mit den Antworten zu rechnen. Dafür brauchst du vor allem eines aus Klasse 7: Variablen. Der Start-Check zeigt dir, was sitzt und wo es noch wackelt. Danach übst du genau das.</p>
+    <div class="uebergabe">
+      <div class="figuren" aria-hidden="true"><span id="figRobo"></span><span class="pfeil">→</span><span id="figBot"></span></div>
+      <p><strong>Übergabe:</strong> Robo kennst du aus Klasse 5 bis 7. Er kann laufen, zählen und entscheiden. Aber eine Antwort von dir kann er nicht verstehen, dafür wurde er nie gebaut. Er bleibt bei den Jüngeren. Ab jetzt übernimmt ein neues Modell: der <strong>Bot</strong>. Er fragt dich und arbeitet mit dem, was du antwortest.</p>
+    </div>
   </section>
 
 <details class="card woerter">
     <summary>📖 Scratch-Wörter aus Klasse 7</summary>
     <p class="note">Die Wörter links bleiben deutsch – so heißen sie in Scratch.</p>
     <div class="tbl-scroll"><table class="plain">
-      <tr><th class="wort">das Attribut <small>die Attribute</small></th><td>Eine Eigenschaft von Robo, z. B. x, Größe, Kostüm. Jedes Attribut hat einen Wert.</td></tr>
-      <tr><th class="wort">die Methode <small>die Methoden</small></th><td>Etwas, das Robo tun kann – ein Block wie <em>gehe</em> oder <em>verstecke dich</em>.</td></tr>
-      <tr><th class="wort">das Kostüm <small>die Kostüme</small></th><td>Ein Aussehen von Robo. Schneller Wechsel sieht aus wie Bewegung.</td></tr>
+      <tr><th class="wort">das Attribut <small>die Attribute</small></th><td>Eine Eigenschaft der Figur, z. B. x, Größe, Kostüm. Jedes Attribut hat einen Wert.</td></tr>
+      <tr><th class="wort">die Methode <small>die Methoden</small></th><td>Etwas, das die Figur tun kann – ein Block wie <em>gehe</em> oder <em>verstecke dich</em>.</td></tr>
+      <tr><th class="wort">das Kostüm <small>die Kostüme</small></th><td>Ein Aussehen der Figur. Schneller Wechsel sieht aus wie Bewegung.</td></tr>
       <tr><th class="wort">die Variable <small>die Variablen</small></th><td>Ein Speicher mit Namen (Bezeichner) und Wert, z. B. Punkte = 3.</td></tr>
       <tr><th class="wort">der Datentyp <small>die Datentypen</small></th><td>Zahl, Text oder Wahrheitswert (true/false).</td></tr>
       <tr><th class="wort">das Struktogramm <small>die Struktogramme</small></th><td>Ein Plan aus Kästen, der zeigt, wie ein Programm abläuft.</td></tr>
@@ -95,11 +99,11 @@
     <div id="diag"></div>
   </section>
 
-  <section class="card" id="lern-2" data-tab="Ausblick: Robo fragt dich">
-    <h2><span class="step-no">👀</span> Ausblick: Robo fragt dich <span class="chip">3 Minuten</span></h2>
-    <p>Bisher hat Robo nur geredet. Ab jetzt kann er auch <strong>fragen</strong> – und mit deiner Antwort weiterarbeiten.</p>
+  <section class="card" id="lern-2" data-tab="Ausblick: Der Bot fragt dich">
+    <h2><span class="step-no">👀</span> Ausblick: Der Bot fragt dich <span class="chip">3 Minuten</span></h2>
+    <p>Bisher haben deine Figuren nur geredet. Ab jetzt können sie auch <strong>fragen</strong> – und mit deiner Antwort weiterarbeiten.</p>
     <div data-script='["flag",["ask","Wie heißt du?"],["say",["join","Hallo ",["answer"]],2]]' data-small></div>
-    <p><strong>Überleg:</strong> Du tippst deinen Namen ein. Was sagt Robo dann?</p>
+    <p><strong>Überleg:</strong> Du tippst deinen Namen ein. Was sagt der Bot dann?</p>
     <div class="choices" id="predAus">
       <button type="button" class="choice">„Hallo Antwort“</button>
       <button type="button" class="choice">„Hallo“ und deinen Namen</button>
@@ -118,14 +122,14 @@
 
     <section class="station" id="st-attr" data-tab="A · Attribute" data-stufe="pflicht">
     <h3>Startwerte setzen <span class="chip">3 Minuten</span></h3>
-    <p>Robo soll in der <strong>Mitte</strong> stehen, <strong>150 %</strong> groß sein und das Kostüm <strong>Robo-b</strong> tragen. Bau das Skript. Unter der Bühne siehst du Robos Werte.</p>
+    <p>Der Bot soll in der <strong>Mitte</strong> stehen, <strong>150 %</strong> groß sein und das Kostüm <strong>Bot-b</strong> tragen. Bau das Skript. Unter der Bühne siehst du die Werte des Bots.</p>
     <div id="bA"></div>
     <p class="note">Nachlesen: <a href="../k7/02-objekte.html">Klasse 7 · Lektion 2: Robo ist ein Objekt</a></p>
   </section>
 
     <section class="station" id="st-kost" data-tab="B · Kostüme" data-stufe="pflicht">
-    <h3>Fehlerdetektiv: Robo läuft nicht <span class="chip">4 Minuten</span></h3>
-    <p>Robo soll mit Kostümwechsel über die Bühne laufen. Klick auf ⚑ Start: Er rutscht nur, man sieht kein Laufen. Ein Block fehlt.</p>
+    <h3>Fehlerdetektiv: Der Bot läuft nicht <span class="chip">4 Minuten</span></h3>
+    <p>Der Bot soll mit Kostümwechsel über die Bühne laufen. Klick auf ⚑ Start: Er rutscht nur, man sieht kein Laufen. Ein Block fehlt.</p>
     <div id="bB"></div>
     <div id="hintsB"></div>
     <p class="note">Nachlesen: <a href="../k7/04-kostueme.html">Klasse 7 · Lektion 4: Bewegung durch Kostüme</a></p>
@@ -133,7 +137,7 @@
 
     <section class="station" id="st-var" data-tab="C · Variablen" data-stufe="pflicht">
     <h3>Countdown: 5, 4, 3, 2, 1 <span class="chip">4 Minuten</span></h3>
-    <p>Robo soll mit der Variable <em>Zeit</em> rückwärts zählen und jede Zahl sagen. Bring die Blöcke in die richtige Reihenfolge. Die Werte-Tabelle hilft dir.</p>
+    <p>Der Bot soll mit der Variable <em>Zeit</em> rückwärts zählen und jede Zahl sagen. Bring die Blöcke in die richtige Reihenfolge. Die Werte-Tabelle hilft dir.</p>
     <div id="bC"></div>
     <p class="note">Nachlesen: <a href="../k7/05-variable.html">Klasse 7 · Lektion 5: Die Variable</a> und <a href="../k7/06-variablen-verfolgen.html">Lektion 6: Variablen verfolgen</a></p>
   </section>
@@ -148,7 +152,7 @@
 
     <section id="ueb-5" data-tab="Plus · Ab 5 Punkten" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Ab 5 Punkten: neues Kostüm <span class="chip">für Schnelle</span></h3>
-    <p>Bei jedem Antippen bekommt Robo einen Punkt. Erst <strong>ab 5 Punkten</strong> wechselt er zum Kostüm <strong>Robo-b</strong> (Arm oben). Bau ein Skript, das beim Antippen startet. Wenn du willst, bau noch ein zweites mit ⚑: Es setzt alles auf Anfang.</p>
+    <p>Bei jedem Antippen bekommt der Bot einen Punkt. Erst <strong>ab 5 Punkten</strong> wechselt er zum Kostüm <strong>Bot-b</strong> (Arm oben). Bau ein Skript, das beim Antippen startet. Wenn du willst, bau noch ein zweites mit ⚑: Es setzt alles auf Anfang.</p>
     <div id="bplus"></div>
   </section>
 
@@ -166,7 +170,7 @@
   <section class="card merke">
     <h2>Merke aus Klasse 7</h2>
     <ul>
-      <li>Robo ist ein <strong>Objekt</strong>: Er hat Attribute (x, y, Größe, Kostüm …) und Methoden (Blöcke).</li>
+      <li>Der Bot ist ein <strong>Objekt</strong>: Er hat Attribute (x, y, Größe, Kostüm …) und Methoden (Blöcke).</li>
       <li>Bewegung durch Kostüme braucht ein <em>warte</em> – sonst ist der Wechsel zu schnell zum Sehen.</li>
       <li><em>setze</em> überschreibt, <em>ändere</em> rechnet weiter. Startwerte gehören <strong>vor</strong> die Schleife.</li>
       <li>Datentypen: Zahl (rechnen), Text (verbinden), Wahrheitswert (true/false).</li>
@@ -192,6 +196,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const { pick, hints, diagnose } = window.Kurs;
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
+  $("figRobo").innerHTML = B.robo(0); $("figBot").innerHTML = B.bot(1);
   const sm = (s) => B.render(s, { small: true });
   const at = (tr, x, y) => Math.hypot(tr.x - x, tr.y - y) < 1;
   function where(list, op, pred, path = []) {
@@ -215,21 +220,21 @@ document.addEventListener("DOMContentLoaded", () => {
     "Struktogramm": { href: "../k7/07-struktogramm.html", titel: "Klasse 7 · Lektion 7", station: "st-struk", stationTitel: "Station D" },
   };
   diagnose($("diag"), [
-    { thema: "Attribute", q: "Was ist ein <strong>Attribut</strong> von Robo?",
+    { thema: "Attribute", q: "Was ist ein <strong>Attribut</strong> des Bots?",
       options: ["seine Größe", "der Block <em>gehe 10 er Schritt</em>", "die grüne Flagge"], right: 0,
-      miss: [null, "Ein Block ist eine <strong>Methode</strong>: Robo kann damit etwas tun.", "Die Flagge startet Skripte. Sie ist keine Eigenschaft von Robo."],
-      why: "Die Größe ist eine Eigenschaft von Robo und hat einen Wert, z. B. 100 %." },
-    { thema: "Attribute", q: "Robo soll <strong>doppelt so groß</strong> werden und dann <strong>verschwinden</strong>. Bau das Skript.",
+      miss: [null, "Ein Block ist eine <strong>Methode</strong>: Der Bot kann damit etwas tun.", "Die Flagge startet Skripte. Sie ist keine Eigenschaft des Bots."],
+      why: "Die Größe ist eine Eigenschaft des Bots und hat einen Wert, z. B. 100 %." },
+    { thema: "Attribute", q: "Der Bot soll <strong>doppelt so groß</strong> werden und dann <strong>verschwinden</strong>. Bau das Skript.",
       buehne: { mode: "frei", figur: true, start: { x: 0, y: 0, dir: 90 }, script: ["!flag"],
         palette: [["setsize", 200], ["setsize", 50], ["hide"], ["show"]],
         check: (tr) => (tr.size === 200 && tr.visible === false ? true : tr.size === 50 ? "50 % ist halb so groß. Doppelt so groß sind 200 %."
-          : tr.visible !== false ? "Robo ist noch zu sehen. Welcher Block lässt ihn verschwinden?" : null),
+          : tr.visible !== false ? "Der Bot ist noch zu sehen. Welcher Block lässt ihn verschwinden?" : null),
         ok: "✔ Größe 200 %, sichtbar: nein." } },
-    { thema: "Kostüme", q: "Robo hat 2 Kostüme und trägt gerade Kostüm 2. Was passiert bei <em>wechsle zum nächsten Kostüm</em>?",
+    { thema: "Kostüme", q: "Der Bot hat 2 Kostüme und trägt gerade Kostüm 2. Was passiert bei <em>wechsle zum nächsten Kostüm</em>?",
       options: ["Er trägt wieder Kostüm 1.", "Nichts – es gibt kein Kostüm 3.", "Er trägt Kostüm 3."], right: 0,
-      miss: [null, "Nach dem letzten Kostüm fängt Scratch wieder vorn an.", "Robo hat nur 2 Kostüme."],
+      miss: [null, "Nach dem letzten Kostüm fängt Scratch wieder vorn an.", "Der Bot hat nur 2 Kostüme."],
       why: "Nach dem letzten Kostüm kommt wieder das erste – wie bei einem Kreis." },
-    { thema: "Kostüme", q: "Robo hat zwei Lauf-Kostüme. Er kommt vorwärts, aber man sieht die Beinbewegung <strong>nicht</strong>. Warum?", html: sm(["flag", ["repeat", 10, [["move", 10], ["costume"]]]]),
+    { thema: "Kostüme", q: "Der Bot hat zwei Lauf-Kostüme. Er kommt vorwärts, aber man sieht die Beinbewegung <strong>nicht</strong>. Warum?", html: sm(["flag", ["repeat", 10, [["move", 10], ["costume"]]]]),
       options: ["Ohne <em>warte</em> wechseln die Kostüme viel zu schnell.", "<em>gehe</em> verhindert den Kostümwechsel.", "<em>gehe</em> muss unter dem Kostüm-Block stehen."], right: 0,
       miss: [null, "Gehen und Kostümwechsel stören sich nicht. Beide Blöcke laufen in jeder Runde.", "Die Reihenfolge ist egal. Es fehlt eine Pause."],
       why: "Scratch ist sehr schnell. Erst ein <em>warte</em> in der Schleife macht den Kostümwechsel sichtbar." },
@@ -237,7 +242,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["1", "8", "7"], right: 0,
       miss: [null, "Der letzte Block ist <em>setze</em>: Er rechnet nicht dazu, er überschreibt.", "Nach 7 kommt noch ein Block: <em>setze Punkte auf 1</em>."],
       why: "2, dann 2 + 5 = 7, dann überschreibt <em>setze</em>: 1." },
-    { thema: "Variablen", q: "Bei jedem Antippen soll Robo einen Punkt zählen. Bau das Skript und tipp Robo 3-mal an.",
+    { thema: "Variablen", q: "Bei jedem Antippen soll der Bot einen Punkt zählen. Bau das Skript und tipp den Bot 3-mal an.",
       buehne: { mode: "frei", variablen: { Punkte: 0 }, start: { x: 0, y: 0, dir: 90 }, script: [],
         palette: [["click"], ["changevar", "Punkte", 1], ["setvar", "Punkte", 1]],
         check(tr) {
@@ -245,14 +250,14 @@ document.addEventListener("DOMContentLoaded", () => {
           if (where(tr.script, "setvar")) return "Mit <em>setze</em> fängt jedes Antippen wieder bei 1 an. Zum Zählen brauchst du <em>ändere</em>.";
           return tr.vars.Punkte >= 3 ? true : null;
         }, ok: "✔ Drei Punkte – <em>ändere</em> rechnet mit dem alten Wert weiter." } },
-    { thema: "Datentypen", q: "Was sagt Robo?", html: sm([["say", ["join", 2, 5], 2]]),
+    { thema: "Datentypen", q: "Was sagt der Bot?", html: sm([["say", ["join", 2, 5], 2]]),
       options: ["25", "7", "2 und 5"], right: 0,
       miss: [null, "<em>verbinde</em> rechnet nicht. Es hängt die Zeichen aneinander.", "Das „und“ gehört zum Block, nicht zum Ergebnis."],
       why: "<em>verbinde</em> hängt an: 2 und 5 ergibt 25." },
     { thema: "Datentypen", q: "Welchen Datentyp liefert der grüne Block?", html: sm([["say", ["gt", 8, 3], 2]]),
       options: ["Wahrheitswert", "Zahl", "Text"], right: 0,
-      miss: [null, "Das Sechseck rechnet nicht. Es prüft, ob etwas stimmt.", "Robo sagt zwar etwas – aber das Sechseck liefert true oder false."],
-      why: "Ein Sechseck liefert einen Wahrheitswert: Hier sagt Robo <strong>true</strong>." },
+      miss: [null, "Das Sechseck rechnet nicht. Es prüft, ob etwas stimmt.", "Der Bot sagt zwar etwas – aber das Sechseck liefert true oder false."],
+      why: "Ein Sechseck liefert einen Wahrheitswert: Hier sagt der Bot <strong>true</strong>." },
     { thema: "Struktogramm", q: "Welches Skript passt zu diesem Struktogramm?",
       html: nsd("Struktogramm: setze Zeit auf 3. Wiederhole bis Zeit = 0: sage Zeit, ändere Zeit um minus 1.",
         row("setze Zeit auf 3") + loop("wiederhole bis Zeit = 0", row("sage Zeit") + row("ändere Zeit um −1"))),
@@ -262,7 +267,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ], right: 0,
       miss: [null, "Im Struktogramm steht <em>setze</em> <strong>über</strong> der Schleife. Hier steht es drin – dann fängt jede Runde wieder bei 3 an."],
       why: "Der Startwert steht vor der Schleife, im Struktogramm ganz oben." },
-    { thema: "Struktogramm", q: "Wie oft sagt Robo etwas?",
+    { thema: "Struktogramm", q: "Wie oft sagt der Bot etwas?",
       html: nsd("Struktogramm: wiederhole 3-mal: sage Hallo. Danach: sage Tschüss.", loop("wiederhole 3-mal", row("sage Hallo")) + row("sage Tschüss")),
       options: ["4-mal", "3-mal", "6-mal"], right: 0,
       miss: [null, "„sage Tschüss“ steht <strong>unter</strong> der Schleife – es kommt einmal dazu.", "Nur „sage Hallo“ ist eingerückt. „Tschüss“ läuft einmal."],
@@ -278,21 +283,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- Stationen ---------- */
   B.create($("bA"), { mode: "frei", figur: true, start: { x: -120, y: -80, dir: 90 }, sterne: [[0, 0]], script: ["!flag"],
-    palette: [["goto", 0, 0], ["setsize", 150], ["setsize", 50], ["costumeto", "Robo-b"], ["hide"]],
+    palette: [["goto", 0, 0], ["setsize", 150], ["setsize", 50], ["costumeto", "Bot-b"], ["hide"]],
     check(tr) {
-      if (!tr.visible) return "Robo ist verschwunden. Er soll zu sehen sein.";
-      if (!at(tr, 0, 0)) return "Robo steht noch nicht in der Mitte (x: 0, y: 0).";
-      if (tr.size !== 150) return `Robo ist ${tr.size} % groß. Gesucht sind 150 %.`;
-      return tr.kostuem === "Robo-b" ? true : "Fast! Jetzt fehlt noch das Kostüm Robo-b.";
-    }, ok: "✔ Drei Attribute, drei Werte: x/y = 0, Größe 150 %, Kostüm Robo-b." });
+      if (!tr.visible) return "Der Bot ist verschwunden. Er soll zu sehen sein.";
+      if (!at(tr, 0, 0)) return "Der Bot steht noch nicht in der Mitte (x: 0, y: 0).";
+      if (tr.size !== 150) return `Der Bot ist ${tr.size} % groß. Gesucht sind 150 %.`;
+      return tr.kostuem === "Bot-b" ? true : "Fast! Jetzt fehlt noch das Kostüm Bot-b.";
+    }, ok: "✔ Drei Attribute, drei Werte: x/y = 0, Größe 150 %, Kostüm Bot-b." });
 
   B.create($("bB"), { detektiv: true, mode: "frei", echtzeit: true, start: { x: -200, y: 0, dir: 90 },
     script: ["!flag", ["!repeat", 20, [["!move", 10], ["!costume"]]]], palette: [["wait", 0.2]],
     check(tr) {
       const w = where(tr.script, "wait");
-      if (!w) return "Robo rutscht immer noch. Welcher Block macht eine Pause?";
+      if (!w) return "Der Bot rutscht immer noch. Welcher Block macht eine Pause?";
       return w.includes("repeat") ? true : "Das <em>warte</em> gehört <strong>in</strong> die Schleife – nach jedem Kostümwechsel eine Pause.";
-    }, ok: "✔ Jetzt sieht man jedes Kostüm kurz – Robo läuft!" });
+    }, ok: "✔ Jetzt sieht man jedes Kostüm kurz – der Bot läuft!" });
   hints($("hintsB"), [
     "Wie lange sieht man jedes Kostüm? Scratch schafft sehr viele Blöcke pro Sekunde.",
     "Lösung: Zieh <em>warte 0.2 Sekunden</em> in die Schleife, unter <em>wechsle zum nächsten Kostüm</em>.",
@@ -304,8 +309,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (tr.says.join() === "5,4,3,2,1") return true;
       const w = where(tr.script, "setvar");
       if (w && w.includes("repeat")) return "<em>setze</em> steht in der Schleife – jede Runde fängt wieder bei 5 an.";
-      if (tr.says.join() === "4,3,2,1,0") return "Robo zählt erst und sagt dann. Tausch <em>sage</em> und <em>ändere</em> in der Schleife.";
-      return `Robo sagt: ${tr.says.join(", ") || "nichts"}. Gesucht: 5, 4, 3, 2, 1.`;
+      if (tr.says.join() === "4,3,2,1,0") return "Der Bot zählt erst und sagt dann. Tausch <em>sage</em> und <em>ändere</em> in der Schleife.";
+      return `Der Bot sagt: ${tr.says.join(", ") || "nichts"}. Gesucht: 5, 4, 3, 2, 1.`;
     }, ok: "✔ 5, 4, 3, 2, 1 – Startwert vor der Schleife, in der Schleife erst sagen, dann zählen." });
 
   $("nsdD").innerHTML = nsd("Struktogramm: setze Punkte auf 0. Wiederhole 4-mal: ändere Punkte um 5. Danach: sage Punkte.",
@@ -317,21 +322,21 @@ document.addEventListener("DOMContentLoaded", () => {
       if (ws && ws.includes("repeat")) return "Im Struktogramm steht <em>sage</em> unter der Schleife, nicht eingerückt.";
       const wv = where(tr.script, "setvar");
       if (wv && wv.includes("repeat")) return "<em>setze</em> steht im Struktogramm ganz oben, vor der Schleife.";
-      return tr.says.join() === "20" ? true : `Robo sagt ${tr.says.join(", ") || "nichts"}. Vergleich Kasten für Kasten mit dem Struktogramm.`;
-    }, ok: "✔ Genau nach Plan: Robo sagt 20." });
+      return tr.says.join() === "20" ? true : `Der Bot sagt ${tr.says.join(", ") || "nichts"}. Vergleich Kasten für Kasten mit dem Struktogramm.`;
+    }, ok: "✔ Genau nach Plan: Der Bot sagt 20." });
 
   B.create($("bplus"), { mode: "frei", variablen: { Punkte: 0 }, start: { x: 0, y: 0, dir: 90 }, script: [],
-    palette: [["click"], ["flag"], ["setvar", "Punkte", 0], ["costumeto", "Robo-a"], ["changevar", "Punkte", 1], ["if"], ["gt", ["var", "Punkte"], 4], ["costumeto", "Robo-b"]],
+    palette: [["click"], ["flag"], ["setvar", "Punkte", 0], ["costumeto", "Bot-a"], ["changevar", "Punkte", 1], ["if"], ["gt", ["var", "Punkte"], 4], ["costumeto", "Bot-b"]],
     check(tr) {
       if (tr.anlass !== "click") return null;
-      if (tr.kostuem === "Robo-b" && tr.vars.Punkte < 5) return `Robo wechselt schon bei ${tr.vars.Punkte} Punkt${tr.vars.Punkte === 1 ? "" : "en"}. Das Kostüm soll erst ab 5 wechseln – mit <em>falls</em>.`;
-      return tr.vars.Punkte >= 5 && tr.kostuem === "Robo-b" ? true : null;
-    }, ok: "✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Robo-a) geht es immer wieder von vorn." });
+      if (tr.kostuem === "Bot-b" && tr.vars.Punkte < 5) return `Der Bot wechselt schon bei ${tr.vars.Punkte} Punkt${tr.vars.Punkte === 1 ? "" : "en"}. Das Kostüm soll erst ab 5 wechseln – mit <em>falls</em>.`;
+      return tr.vars.Punkte >= 5 && tr.kostuem === "Bot-b" ? true : null;
+    }, ok: "✔ Ab 5 Punkten wechselt das Kostüm. Tipp: Mit einem ⚑-Skript (setze Punkte auf 0, Kostüm Bot-a) geht es immer wieder von vorn." });
 
   /* ---------- Ausblick ---------- */
   pick($("predAus"), { right: 1, fb: $("fbAus"),
-    miss: ["Der runde Block <em>Antwort</em> ist kein Text. Er liefert, was du eingetippt hast.", null, "Das ist die Frage. Danach kommt Robos Antwort auf dich."],
-    why: "<em>Antwort</em> liefert, was du eingetippt hast. Robo verbindet es mit „Hallo “. Darum geht es nächste Stunde." });
+    miss: ["Der runde Block <em>Antwort</em> ist kein Text. Er liefert, was du eingetippt hast.", null, "Das ist die Frage. Danach kommt die Antwort des Bots auf dich."],
+    why: "<em>Antwort</em> liefert, was du eingetippt hast. Der Bot verbindet es mit „Hallo “. Darum geht es nächste Stunde." });
   B.create($("bAus"), { mode: "lesen", start: { x: 0, y: 0, dir: 90 },
     script: ["flag", ["ask", "Wie heißt du?"], ["say", ["join", "Hallo ", ["answer"]], 2]] });
 

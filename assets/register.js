@@ -107,7 +107,7 @@
       warte.textContent = T(p.dataset.wait ? p.dataset.wait : p.querySelector(".diag") ? "„Weiter“ kommt, wenn du den Start-Check fertig hast."
         : p.querySelector(".kurz-check") ? "„Weiter“ kommt, wenn du den Kurz-Check geschafft hast."
         : p.hasAttribute("data-richtig") ? "„Weiter“ kommt, wenn alle Antworten richtig sind."
-        : pruefbar(p).length ? "„Weiter“ kommt, wenn Robo die Aufgabe geschafft hat."
+        : pruefbar(p).length ? "„Weiter“ kommt, wenn die Aufgabe geschafft ist."
         : p.querySelector(".schrittweise") ? (p.querySelector(".choices") ? "„Weiter“ kommt, wenn du alles beantwortet und gelöst hast." : "„Weiter“ kommt, wenn du die Aufgabe gelöst hast.")
         : "„Weiter“ kommt, wenn du alle Fragen beantwortet hast.");
       nav.append(warte, nb);

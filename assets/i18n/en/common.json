@@ -649,5 +649,10 @@
 "ab Klasse 8": "Grade 8 and up",
 "Kais Skript:": "Kai’s script:",
 "Elifs Skript:": "Elif’s script:",
-"2 · Eingabe, Verarbeitung, Ausgabe": "2 · Input, processing, output"
+"2 · Eingabe, Verarbeitung, Ausgabe": "2 · Input, processing, output",
+"„Weiter“ kommt, wenn die Aufgabe geschafft ist.": "“Next” appears when the task is done.",
+"Der Bot fragt nicht. Es fehlt die Eingabe.": "The bot does not ask. The input is missing.",
+"Schau genau hin: Was macht der Bot anders als geplant? Die Fragen und Tipps unter der Bühne helfen dir beim Suchen.": "Look carefully: What does the bot do differently from the plan? The questions and hints below the stage help you search.",
+"Der Bot hat nach sehr vielen Blöcken aufgehört. Hört eine Schleife nie auf? (In Scratch würde sie ewig laufen.)": "The bot stopped after very many blocks. Is there a loop that never ends? (In Scratch it would run forever.)",
+"Dein Skript startet, wenn du den Bot antippst (oder anklickst).": "Your script starts when you <b>tap the bot</b> (or click it)."
 }

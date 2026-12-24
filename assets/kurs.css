@@ -104,6 +104,13 @@ kbd {
 .step-no { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--navy); color: var(--surface); font-size: 18px; flex: none; }
 .lead { color: var(--muted); margin-top: 0; }
 /* Worum es geht und warum – in Sätzen, statt einer Liste mit Lernzielen (wie im Calc-Kurs) */
+.uebergabe { display: flex; align-items: center; gap: 18px; margin-top: 16px; padding: 12px 16px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); max-width: 68ch; }
+.uebergabe p { margin: 0; }
+.uebergabe .figuren { display: flex; align-items: center; gap: 6px; flex: none; }
+.uebergabe .figuren span:not(.pfeil) { width: 62px; } .uebergabe .figuren #figRobo { opacity: .55; }
+.uebergabe .figuren svg { display: block; width: 100%; height: auto; } .uebergabe .pfeil { font-size: 1.4em; color: var(--muted); }
+[dir="rtl"] .uebergabe .pfeil { transform: scaleX(-1); }
+@media (max-width: 560px) { .uebergabe { flex-direction: column; align-items: flex-start; } }
 .erklaerung { margin: 0; max-width: 68ch; font-size: 1.08em; line-height: 1.6; }
 .card.expedition { border: 2px solid var(--expedition); }
 .card.expedition > h2 { color: var(--expedition); }

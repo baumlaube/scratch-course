@@ -155,5 +155,20 @@
 "Runde 1: setze Zahl auf (Zahl * 3)": "الدورة 1: setze Zahl auf (Zahl * 3) (اجعل العدد مساويًا العدد * 3)",
 "In jeder Runde: alter Wert mal 3.": "في كل دورة: القيمة القديمة ضرب 3.",
 "Jetzt haben beide 8 – die 3 von Kai ist verloren gegangen. Merk sie dir vorher in Merker.": "الآن لدى كل منهما 8، وضاع العدد 3 الذي كان لدى Kai. احفظه قبل ذلك في <em>Merker</em> (للتذكّر).",
-"Wertzuweisung: Rechnen mit Antworten": "إسناد قيمة: الحساب بالإجابات"
+"Wertzuweisung: Rechnen mit Antworten": "إسناد قيمة: الحساب بالإجابات",
+"An der Kasse tippt die Verkäuferin ein, wie viele Karten du willst, und die Kasse rechnet den Preis aus. Genau das macht heute der Bot: Er rechnet mit deiner Antwort und speichert das Ergebnis in einer Variable. Das heißt Wertzuweisung. Wichtig ist dabei die Reihenfolge: Erst wird gerechnet, dann gespeichert. Wer das verstanden hat, findet viele Rechenfehler in Programmen sofort.": "عند صندوق السينما تُدخل البائعة عدد التذاكر التي تريدها، فيحسب الصندوق السعر. هذا بالضبط ما يفعله البوت اليوم: يحسب بإجابتك ويحفظ الناتج في متغير. هذا يُسمّى <strong>Wertzuweisung</strong> (إسناد قيمة). والمهم هنا هو الترتيب: الحساب أولًا، ثم الحفظ. من يفهم ذلك يجد كثيرًا من أخطاء الحساب في البرامج بسرعة.",
+"Eine Kinokarte kostet 8 Euro. Der Bot fragt, wie viele Karten du willst:": "سعر تذكرة السينما 8 يورو. يسأل البوت كم تذكرة تريد:",
+"Elif kauft drei Dinge. Der Bot fragt dreimal nach dem Preis und soll alles zusammenzählen. Klick auf ⚑ Start und tipp z. B. 2, 5 und 3 an.": "تشتري Elif ثلاثة أشياء. يسأل البوت ثلاث مرات عن السعر، ويجب أن يجمع كل الأسعار. انقر على ⚑ ابدأ والمس مثلًا 2 و 5 و 3.",
+"Was soll der Bot bei 2, 5 und 3 sagen?": "ماذا <strong>يجب</strong> أن يقول البوت عند 2 و 5 و 3؟",
+"Eine große Pizza hat 12 Stücke. Der Bot fragt, wie viele Personen ihr seid. Er rechnet aus, wie viele Stücke jede Person bekommt, speichert das in Stücke und sagt es. Geteilt heißt in Scratch /. Bau das Skript ohne Hilfe.": "في البيتزا الكبيرة 12 قطعة. يسأل البوت كم شخصًا أنتم. ثم يحسب كم قطعة يأخذ <strong>كل شخص</strong>، ويحفظ ذلك في <em>Stücke</em> (القطع) ويقوله. علامة القسمة في Scratch هي <em>/</em>. ركّب المقطع البرمجي من دون مساعدة.",
+"Der Bot sagt das Einmaleins auf. Du tippst 7 ein, er sagt: 7, 14, 21 … bis 70. Es klappt mit jeder Zahl.": "يقول البوت جدول الضرب. تكتب 7 فيقول: 7, 14, 21 … حتى 70. وينجح ذلك مع كل عدد.",
+"Zum Knobeln: Mia speichert zuerst setze Reihe auf Antwort. In ihrer Schleife sagt der Bot die Reihe und ändert sie dann. Bei 7 sagt er: 7, 14, 28, 56. Um was hat sie Reihe wohl geändert?": "<strong>لغز للتفكير:</strong> تحفظ Mia أولًا <em>setze Reihe auf Antwort</em>. في حلقتها يقول البوت قيمة Reihe (السلسلة) ثم يغيّرها. عند 7 يقول: 7, 14, 28, 56. بأي مقدار غيّرت Mia قيمة <em>Reihe</em> يا ترى؟",
+"Fertig, wenn der Bot bei 7 genau 10 Zahlen sagt und die letzte 70 ist.": "<strong>تنتهي عندما</strong> يقول البوت عند 7 بالضبط 10 أعداد ويكون آخرها 70.",
+"Zuerst fragt der Bot: frage Welche Zahl? und warte. Leg die Variable Reihe an und setz sie vor der Schleife auf 0.": "أولًا يسأل البوت: <em>frage Welche Zahl? und warte</em>. أنشئ المتغير <strong>Reihe</strong> (السلسلة) واجعل قيمته 0 قبل الحلقة.",
+"Der Bot kann jetzt rechnen. Nächste Stunde vergleicht er Zahlen – und du lernst, wie man ein Programm richtig testet: Lektion 4: Größer, kleiner, gleich.": "الآن يستطيع البوت أن يحسب. في الدرس القادم يقارن الأعداد، وتتعلّم أنت كيف تختبر برنامجًا اختبارًا صحيحًا: <a href=\"04-vergleich.html\">الدرس 4: أكبر، أصغر، يساوي</a>.",
+"Der Bot fragt zweimal. Du tippst 5, dann 8. Was liefert Antwort danach?": "يسأل البوت مرتين. تكتب 5 ثم 8. ماذا تعطي اللبنة <em>Antwort</em> بعد ذلك؟",
+"Elif will zwei Eingaben zusammenzählen. Sie tippt 1 und 2. Der Bot sagt aber nur 2. Warum?": "تريد Elif أن تجمع إدخالين. تكتب 1 و 2. لكن البوت يقول 2 فقط. لماذا؟",
+"Der Bot sagt den Preis, bevor er ihn ausgerechnet hat. Erst rechnen, dann sagen.": "يقول البوت السعر قبل أن يحسبه. الحساب أولًا، ثم القول.",
+"Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "يقول البوت السعر الأخير فقط. في كل دورة تضع <em>setze Summe auf (Antwort)</em> قيمة جديدة مكان القديمة.",
+"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "يقول البوت «{}». المطلوب: Zusammen: {} (المجموع)."
 }

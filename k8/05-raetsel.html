@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-figur="bot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=ff285d8bc9">
+<link rel="stylesheet" href="../assets/kurs.css?v=bedc4bd4ed">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
 <script src="../assets/i18n.js?v=0b659363ab" data-page="k8-05-raetsel" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
-<script src="../assets/register.js?v=cbfcd56447"></script>
-<script src="../assets/buehne.js?v=3118fe482a"></script>
+<script src="../assets/register.js?v=97065f9845"></script>
+<script src="../assets/buehne.js?v=18e41ddcb8"></script>
 </head>
 <body>
 
@@ -85,11 +85,11 @@
 
   <section class="card" id="lern-2" data-tab="Die Zufallszahl">
     <h2><span class="step-no">1</span> Die Zufallszahl <span class="chip">5 Minuten</span></h2>
-    <p>Bisher hat Robo sich die Zahl 50 gedacht – nach einem Spiel kennt jeder sie. Mit diesem Block sucht Robo die Zahl zufällig aus:</p>
+    <p>Bisher war die geheime Zahl immer 50 – nach einem Spiel kennt jeder sie. Mit diesem Block sucht der Bot die Zahl zufällig aus:</p>
     <div data-script='[["random",1,10]]' data-small></div>
-    <p>Im Skript speichert Robo die Zahl in der Variable <em>Zahl</em> und sagt sie:</p>
+    <p>Im Skript speichert der Bot die Zahl in der Variable <em>Zahl</em> und sagt sie:</p>
     <div data-script='["flag",["setvar","Zahl",["random",1,10]],["say",["var","Zahl"],2]]' data-small></div>
-    <p><strong>Überleg:</strong> Du klickst dreimal auf ⚑. Was sagt Robo?</p>
+    <p><strong>Überleg:</strong> Du klickst dreimal auf ⚑. Was sagt der Bot?</p>
     <div class="choices" id="pred1">
       <button type="button" class="choice">1, dann 2, dann 3</button>
       <button type="button" class="choice">Jedes Mal eine Zahl von 1 bis 10 – oft eine andere</button>
@@ -104,14 +104,14 @@
 
   <section class="card" id="lern-3" data-tab="Ein Rateversuch">
     <h2><span class="step-no">2</span> Ein Rateversuch <span class="chip">6 Minuten</span></h2>
-    <p>Jetzt sagt Robo die Zahl nicht mehr – sie bleibt geheim. Bau das Rätsel: Robo <strong>fragt</strong>, dann prüft er: <em>Ist die Antwort gleich der Zahl?</em></p>
+    <p>Jetzt sagt der Bot die Zahl nicht mehr – sie bleibt geheim. Bau das Rätsel: Der Bot <strong>fragt</strong>, dann prüft er: <em>Ist die Antwort gleich der Zahl?</em></p>
     <p class="note">💡 Nach dem Start erscheinen unter der Bühne Zahlen. Die kannst du antippen. Die Variable <em>Zahl</em> ist versteckt – sonst wäre es ja zu leicht.</p>
     <div id="b2"></div>
   </section>
 
   <section class="card" id="lern-4" data-tab="So lange, bis es stimmt">
     <h2><span class="step-no">3</span> So lange, bis es stimmt <span class="chip">6 Minuten</span></h2>
-    <p>Ein Versuch ist kein gutes Spiel. Robo soll so lange fragen, bis du die Zahl triffst.</p>
+    <p>Ein Versuch ist kein gutes Spiel. Der Bot soll so lange fragen, bis du die Zahl triffst.</p>
     <p><strong>Überleg:</strong> Welche Schleife passt?</p>
     <div class="choices" id="pred3">
       <button type="button" class="choice"><span data-script='[["repeat",3]]' data-small></span></button>
@@ -122,13 +122,13 @@
     <div id="teil3" hidden>
       <p>Zieh die passende Bedingung in das gelbe Feld. Dann spiel eine Runde!</p>
       <div id="b3"></div>
-      <p class="note">💡 <em>Antwort</em> ist hier am Anfang leer. Darum ist die Bedingung vor der ersten Runde falsch – und Robo fragt mindestens einmal.</p>
+      <p class="note">💡 <em>Antwort</em> ist hier am Anfang leer. Darum ist die Bedingung vor der ersten Runde falsch – und der Bot fragt mindestens einmal.</p>
     </div>
   </section>
 
   <section class="card" id="lern-5" data-tab="Versuche zählen">
     <h2><span class="step-no">4</span> Versuche zählen <span class="chip">6 Minuten</span></h2>
-    <p>Wie gut warst du? Robo soll am Ende sagen, wie viele <strong>Versuche</strong> du gebraucht hast. Dafür brauchst du einen Zähler:</p>
+    <p>Wie gut warst du? Der Bot soll am Ende sagen, wie viele <strong>Versuche</strong> du gebraucht hast. Dafür brauchst du einen Zähler:</p>
     <ul>
       <li>Vor dem Spiel: <em>Versuche</em> auf 0 setzen.</li>
       <li>Bei jedem Rateversuch: <em>Versuche</em> um 1 ändern.</li>
@@ -139,7 +139,7 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍: Immer nur ein Versuch? <span class="chip">5 Minuten</span></h2>
-    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Robo sagt immer „Versuche: 1“. Spiel einmal und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle zeigt auch die geheime Zahl. Zum Testen ist das praktisch.)</p>
+    <p>Jonas hat auch gezählt. Aber egal, wie oft er rät: Der Bot sagt immer „Versuche: 1“. Spiel einmal und rate absichtlich zwei-, dreimal falsch. (Die Werte-Tabelle zeigt auch die geheime Zahl. Zum Testen ist das praktisch.)</p>
     <div id="b5"></div>
     <ol class="howto">
       <li>Schau in die Werte-Tabelle: Was passiert mit <em>Versuche</em> bei jedem Raten?</li>
@@ -168,9 +168,9 @@
   <section class="card ueben-block" id="ueben">
     <h2><span class="step-no">🏋</span> Üben <span class="chip">frei wählbar</span></h2>
 
-    <section id="ueb-1" data-tab="Plus · Robo gibt Tipps" data-stufe="plus">
-    <h3><span class="badge plus">Plus</span> Robo gibt Tipps <span class="chip">für Schnelle</span></h3>
-    <p>Jetzt ist die Zahl zwischen 1 und <strong>100</strong>. Ohne Tipps dauert das ewig! Robo soll nach jedem falschen Versuch „Zu groß!“ oder „Zu klein!“ sagen. Beim Treffer gibt er keinen Tipp.
+    <section id="ueb-1" data-tab="Plus · Der Bot gibt Tipps" data-stufe="plus">
+    <h3><span class="badge plus">Plus</span> Der Bot gibt Tipps <span class="chip">für Schnelle</span></h3>
+    <p>Jetzt ist die Zahl zwischen 1 und <strong>100</strong>. Ohne Tipps dauert das ewig! Der Bot soll nach jedem falschen Versuch „Zu groß!“ oder „Zu klein!“ sagen. Beim Treffer gibt er keinen Tipp.
       Bau die Tipps in die Schleife, unter die Frage. Du brauchst nicht alle Blöcke.</p>
     <div id="bplus"></div>
   </section>
@@ -181,13 +181,13 @@
     <p><strong>Überleg:</strong> Wie viele Versuche brauchst du mit dieser Strategie <strong>höchstens</strong>?</p>
     <div class="choices" id="predS"><button type="button" class="choice">50</button><button type="button" class="choice">7</button><button type="button" class="choice">100</button></div>
     <p class="fb" id="fbS"></p>
-    <p>Probier die Strategie aus, sobald dein Spiel mit Tipps läuft: <a href="#ueb-1">Plus · Robo gibt Tipps</a>.</p>
+    <p>Probier die Strategie aus, sobald dein Spiel mit Tipps läuft: <a href="#ueb-1">Plus · Der Bot gibt Tipps</a>.</p>
     </section>
 
     <section id="ueb-3" data-tab="★ Nur 5 Versuche" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Nur 5 Versuche</h3>
     <p>Spannender wird es mit einem Limit: Nach 5 Versuchen ist Schluss. Die Schleife endet, wenn du triffst <strong>oder</strong> wenn du 5 Versuche hattest.
-      Zieh die richtige Bedingung in das gelbe Feld hinter <em>oder</em>. (Siehst du es nicht? Schieb das Skript nach links.) Rate absichtlich falsch: Hört Robo nach genau 5 Versuchen auf?</p>
+      Zieh die richtige Bedingung in das gelbe Feld hinter <em>oder</em>. (Siehst du es nicht? Schieb das Skript nach links.) Rate absichtlich falsch: Hört der Bot nach genau 5 Versuchen auf?</p>
     <div id="blimit"></div>
     </section>
 
@@ -257,7 +257,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wann hört <em>wiederhole bis</em> auf?", html: sm([["until", ["touch", "rand"], [["move", 10]]]]), options: ["wenn die Bedingung wahr ist", "wenn die Bedingung falsch ist", "nach 10 Runden"], right: 0,
       miss: [null, "Solange die Bedingung falsch ist, läuft die Schleife weiter.", "Die 10 gehört zu <em>gehe</em>, nicht zur Schleife."],
       why: "<em>wiederhole bis</em> läuft, <strong>bis</strong> die Bedingung wahr ist." },
-    { q: "Robo fragt zweimal. Du antwortest „Mia“, dann „12“. Was steckt danach in <em>Antwort</em>?", options: ["12", "Mia", "Mia12"], right: 0,
+    { q: "Der Bot fragt zweimal. Du antwortest „Mia“, dann „12“. Was steckt danach in <em>Antwort</em>?", options: ["12", "Mia", "Mia12"], right: 0,
       miss: [null, "„Mia“ war die erste Antwort – sie wurde überschrieben.", "<em>Antwort</em> sammelt nicht, sie merkt sich nur eine."],
       why: "<em>Antwort</em> merkt sich nur die <strong>letzte</strong> Eingabe." },
   ]);
@@ -265,8 +265,8 @@ document.addEventListener("DOMContentLoaded", () => {
   /* 1 · Zufallszahl */
   const b1 = B.create($("b1"), { mode: "lesen", variablen: { Zahl: 0 }, start: S0, script: ["flag", ["setvar", "Zahl", ["random", 1, 10]], ["say", ["var", "Zahl"], 2]] });
   pick($("pred1"), { right: 1, fb: $("fb1"),
-    miss: ["Zufall zählt nicht der Reihe nach – Robo wählt jedes Mal irgendeine Zahl von 1 bis 10.", null, "Dann wäre es keine Zufallszahl. Bei jedem Start wählt Robo neu."],
-    why: "Bei jedem Start wählt Robo eine neue Zahl von 1 bis 10. Manchmal kommt dieselbe zweimal – das ist eben Zufall.",
+    miss: ["Zufall zählt nicht der Reihe nach – der Bot wählt jedes Mal irgendeine Zahl von 1 bis 10.", null, "Dann wäre es keine Zufallszahl. Bei jedem Start wählt der Bot neu."],
+    why: "Bei jedem Start wählt der Bot eine neue Zahl von 1 bis 10. Manchmal kommt dieselbe zweimal – das ist eben Zufall.",
     onDone: () => { $("teil1").hidden = false; b1.el.dispatchEvent(new Event("resize")); } });
 
   /* 2 · Ein Rateversuch */
@@ -277,7 +277,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const ok = AUF.every((a) => { const t = sim(tr.skripte, [a], 3); return t.says.join(" ") === (String(t.vars.Zahl) === a ? "Richtig!" : "Leider falsch."); });
       if (ok) return true;
       const ops = tr.script.map((n) => n.op), wenn = tr.script.find((n) => n.op === "ifelse");
-      if (!ops.includes("ask")) return "Robo muss zuerst <strong>fragen</strong>.";
+      if (!ops.includes("ask")) return "Der Bot muss zuerst <strong>fragen</strong>.";
       if (!wenn) return "Zieh <em>falls … dann … sonst</em> unter die Frage.";
       if (ops.indexOf("ask") > ops.indexOf("ifelse")) return "Erst fragen, dann prüfen – sonst ist die Antwort noch leer.";
       if (!wenn.args.b) return "Im <em>falls</em> fehlt die Bedingung <em>Antwort = Zahl</em>.";
@@ -292,13 +292,13 @@ document.addEventListener("DOMContentLoaded", () => {
       const a = sim(tr.skripte, AUF, 3), b = sim(tr.skripte, AB, 3), z = a.vars.Zahl;
       if (a.eingaben.length === z && b.eingaben.length === 11 - z && a.says.join() === "Richtig!") return true;
       const c = tr.script[2] && tr.script[2].args.b;
-      if (c && c.op === "gt") return "Mit &gt; hört Robo erst auf, wenn deine Zahl <strong>größer</strong> ist – auch wenn du schon getroffen hast.";
-      if (c && c.op === "lt") return "Mit &lt; hört Robo auf, sobald deine Zahl <strong>kleiner</strong> ist. Er soll aber aufhören, wenn sie <strong>gleich</strong> ist.";
+      if (c && c.op === "gt") return "Mit &gt; hört der Bot erst auf, wenn deine Zahl <strong>größer</strong> ist – auch wenn du schon getroffen hast.";
+      if (c && c.op === "lt") return "Mit &lt; hört der Bot auf, sobald deine Zahl <strong>kleiner</strong> ist. Er soll aber aufhören, wenn sie <strong>gleich</strong> ist.";
       return "Die Schleife soll enden, wenn <em>Antwort = Zahl</em> ist.";
-    }, ok: "✔ Robo fragt so lange, bis du triffst!" });
+    }, ok: "✔ Der Bot fragt so lange, bis du triffst!" });
   pick($("pred3"), { right: 1, fb: $("fb3"),
     miss: ["Nach drei Versuchen wäre Schluss – auch wenn du die Zahl noch nicht hast.", null, "Fortlaufend heißt: nie aufhören – auch nicht, wenn du getroffen hast."],
-    why: "<em>wiederhole bis Antwort = Zahl</em>: Robo fragt, bis du triffst – egal, ob beim 1. oder beim 9. Versuch.",
+    why: "<em>wiederhole bis Antwort = Zahl</em>: Der Bot fragt, bis du triffst – egal, ob beim 1. oder beim 9. Versuch.",
     onDone: () => { $("teil3").hidden = false; b3.el.dispatchEvent(new Event("resize")); } });
 
   /* 4 · Versuche zählen – und 5 · Detektiv (gleiche Prüfung) */
@@ -316,7 +316,7 @@ document.addEventListener("DOMContentLoaded", () => {
   B.create($("b4"), { mode: "puzzle", variablen: V(), anzeige: ["Versuche"], antwortKnoepfe: AUF, start: S0,
     script: ["!flag", ZUFALL, ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["!ask", "Rate meine Zahl!"]]], ENDE],
     palette: [["changevar", "Versuche", 1], ["setvar", "Versuche", 0]],
-    check: zaehlerCheck, ok: "✔ Robo zählt mit! Wie wenige Versuche schaffst du?" });
+    check: zaehlerCheck, ok: "✔ Der Bot zählt mit! Wie wenige Versuche schaffst du?" });
 
   B.create($("b5"), { detektiv: true, mode: "frei", edit: false, variablen: V(), anzeige: ["Versuche"], wertetabelle: true, antwortKnoepfe: AUF, start: S0,
     script: ["!flag", ZUFALL, ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["setvar", "Versuche", 0], ["!ask", "Rate meine Zahl!"], ["!changevar", "Versuche", 1]]], ENDE],
@@ -341,18 +341,18 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Was liefert dieser Block?", html: sm([["random", 1, 6]]), options: ["eine Zahl von 1 bis 6, bei jedem Mal neu ausgewählt", "immer die 1", "immer 3,5 – die Mitte"], right: 0,
       miss: [null, "Die 1 ist nur die kleinste mögliche Zahl.", "Bei ganzen Zahlen wie 1 und 6 kommt auch eine ganze Zahl heraus."],
       why: "Wie ein Würfel: jedes Mal eine ganze Zahl von 1 bis 6." },
-    { q: "Du tippst 3, dann 9, dann 7. Wie oft fragt Robo?", html: sm([["until", ["eq", ["answer"], 7], [["ask", "Rate!"]]]]), options: ["3-mal", "1-mal", "immer weiter"], right: 0,
-      miss: [null, "Nach der 3 ist <em>Antwort = 7</em> falsch – Robo fragt weiter.", "Bei 7 ist die Bedingung wahr. Dann ist Schluss."],
+    { q: "Du tippst 3, dann 9, dann 7. Wie oft fragt der Bot?", html: sm([["until", ["eq", ["answer"], 7], [["ask", "Rate!"]]]]), options: ["3-mal", "1-mal", "immer weiter"], right: 0,
+      miss: [null, "Nach der 3 ist <em>Antwort = 7</em> falsch – der Bot fragt weiter.", "Bei 7 ist die Bedingung wahr. Dann ist Schluss."],
       why: "3 → falsch, 9 → falsch, 7 → wahr: Nach drei Fragen ist die Schleife fertig." },
-    { q: "Am Ende sagt Robo immer „Versuche: 0“. Was fehlt?", options: ["<em>ändere Versuche um 1</em> in der Schleife", "eine größere Zufallszahl", "ein zweites <em>frage … und warte</em>"], right: 0,
+    { q: "Am Ende sagt der Bot immer „Versuche: 0“. Was fehlt?", options: ["<em>ändere Versuche um 1</em> in der Schleife", "eine größere Zufallszahl", "ein zweites <em>frage … und warte</em>"], right: 0,
       miss: [null, "Die Zufallszahl hat mit dem Zählen nichts zu tun.", "Gefragt wird schon – aber nicht gezählt."],
       why: "Ohne <em>ändere … um 1</em> bleibt der Zähler auf 0." },
-    { q: "Robo soll so lange fragen, bis du die Zahl triffst. Welche Schleife passt?",
+    { q: "Der Bot soll so lange fragen, bis du die Zahl triffst. Welche Schleife passt?",
       options: ["wiederhole bis Antwort = Zahl", "wiederhole 10 mal", "wiederhole fortlaufend", "gar keine Schleife"], right: 0,
       miss: [null, "Vielleicht rät man schon nach 3 Versuchen richtig – oder braucht mehr als 10.", "Dann hört das Spiel auch nach dem Treffer nicht auf.", "Dann darf man nur einmal raten."],
       why: "Man weiß nicht, wie oft – aber wann Schluss ist: beim Treffer." },
     { q: "Warum speichert man die Zufallszahl am Anfang in einer Variable?",
-      options: ["Damit sie das ganze Spiel über gleich bleibt.", "Damit sie größer wird.", "Weil Variablen schneller sind.", "Damit Robo sie gleich verrät."], right: 0,
+      options: ["Damit sie das ganze Spiel über gleich bleibt.", "Damit sie größer wird.", "Weil Variablen schneller sind.", "Damit der Bot sie gleich verrät."], right: 0,
       miss: [null, "Speichern verändert die Zahl nicht.", "Es geht nicht um Tempo.", "Dann wäre das Spiel langweilig."],
       why: "Der Zufallsblock liefert jedes Mal eine neue Zahl. In der Variable bleibt die eine Zahl, die man erraten soll." },
     { q: "Die geheime Zahl ist 40. Du rätst 25. Welcher Hinweis hilft dir weiter?",
@@ -376,9 +376,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const a = sim(tr.skripte, V100, 9), b = sim(tr.skripte, V100AB, 9), z = a.vars.Zahl;
       const n = (t, w) => t.says.filter((x) => x === w).length;
       if (n(a, "Zu klein!") === z - 1 && !n(a, "Zu groß!") && n(b, "Zu groß!") === 100 - z && !n(b, "Zu klein!")) return true;
-      if (!a.says.some((x) => /Zu/.test(x))) return "Robo gibt noch keine Tipps. Bau ein <em>falls</em> mit <em>Antwort &gt; Zahl</em> in die Schleife, unter die Frage.";
-      if (n(a, "Zu klein!") === z || n(b, "Zu groß!") === 101 - z) return "Beim Treffer sagt Robo noch einen Tipp. Mit <em>falls … sonst</em> landet der Treffer im sonst – nimm zwei einzelne <em>falls</em>.";
-      return "Prüf die Tipps: Bei einer zu großen Zahl soll Robo „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.";
+      if (!a.says.some((x) => /Zu/.test(x))) return "Der Bot gibt noch keine Tipps. Bau ein <em>falls</em> mit <em>Antwort &gt; Zahl</em> in die Schleife, unter die Frage.";
+      if (n(a, "Zu klein!") === z || n(b, "Zu groß!") === 101 - z) return "Beim Treffer sagt der Bot noch einen Tipp. Mit <em>falls … sonst</em> landet der Treffer im sonst – nimm zwei einzelne <em>falls</em>.";
+      return "Prüf die Tipps: Bei einer zu großen Zahl soll der Bot „Zu groß!“ sagen, bei einer zu kleinen „Zu klein!“.";
     }, ok: "✔ Mit Tipps ist es fair – jetzt kannst du schlau raten!" });
 
   /* Freiwillig */
