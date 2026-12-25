@@ -164,5 +164,15 @@
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "البوت يقول: {}. المطلوب: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "البوت يقول {}. قارن مع المخطط البنيوي مستطيلًا بعد مستطيل.",
 "Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "البوت يغيّر مظهره مبكرًا، وعدد النقاط الآن: {0}. يجب ألا يتغيّر المظهر إلا ابتداءً من 5 نقاط، وذلك باللبنة <em>falls</em>.{9}",
-"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "عند النقطة الخامسة يجب أن يتغير المظهر فورًا. أضف النقطة أولًا، ثم افحص."
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "عند النقطة الخامسة يجب أن يتغير المظهر فورًا. أضف النقطة أولًا، ثم افحص.",
+"Übergabe": "التسليم",
+"Film: Ein Pinguin will durch ein Fernrohr den Saturn sehen. Robo dreht seinen Hocker immer 3-mal: erst zu tief, dann zu hoch. Der Bot kommt und Robo gibt ihm den Schraubenschlüssel. Der Schlüssel fällt dem Bot kurz herunter. Dann fragt der Bot den Pinguin, wie oft er drehen soll, und dreht 2-mal zurück. Es passt. Robo winkt und fährt weg. Der Bot streckt uns die Faust zum Gruß hin.": "فيلم: يريد بطريق أن يرى زحل بالتلسكوب. يدير روبو كرسيه دائمًا 3 مرات: أولًا منخفض جدًا، ثم مرتفع جدًا. يأتي البوت ويعطيه روبو مفتاح الربط. يسقط المفتاح من البوت للحظة. ثم يسأل البوت البطريق كم مرة يدير، ويدير مرتين إلى الخلف. الآن الارتفاع مناسب. يلوّح روبو ويبتعد. يمد البوت قبضته نحونا للتحية.",
+"Der Pinguin will den Saturn sehen.": "يريد البطريق أن يرى زحل.",
+"Robo dreht immer 3-mal. Das passt nicht.": "يدير روبو دائمًا 3 مرات. هذا لا يناسب.",
+"Robo gibt seine Arbeit an den Bot ab.": "يسلّم روبو عمله إلى البوت.",
+"Der Bot fragt zuerst: Wie oft?": "يسأل البوت أولًا: كم مرة؟",
+"Er nutzt die Antwort. Jetzt passt es.": "يستخدم الإجابة. الآن مناسب.",
+"Danke, Robo!": "شكرًا يا روبو!",
+"Ab jetzt machen wir zusammen weiter.": "من الآن نكمل معًا.",
+"▶ Übergabe: Von Robo zum Bot 1 Minute": "<span class=\"step-no\">▶</span> التسليم: من روبو إلى البوت <span class=\"chip\">1 دقيقة</span>"
 }

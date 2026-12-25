@@ -164,5 +164,15 @@
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "Бот каже: {}. Потрібно: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Бот каже {}. Порівняй зі структурограмою прямокутник за прямокутником.",
 "Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Бот змінює образ уже тоді, коли Punkte (очки) = {0}. Образ має змінитися лише від 5 – за допомогою <em>falls</em>.{9}",
-"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "На 5-му очку образ має змінитися одразу. Спочатку додай очко, потім перевіряй."
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "На 5-му очку образ має змінитися одразу. Спочатку додай очко, потім перевіряй.",
+"Übergabe": "Зміна",
+"Film: Ein Pinguin will durch ein Fernrohr den Saturn sehen. Robo dreht seinen Hocker immer 3-mal: erst zu tief, dann zu hoch. Der Bot kommt und Robo gibt ihm den Schraubenschlüssel. Der Schlüssel fällt dem Bot kurz herunter. Dann fragt der Bot den Pinguin, wie oft er drehen soll, und dreht 2-mal zurück. Es passt. Robo winkt und fährt weg. Der Bot streckt uns die Faust zum Gruß hin.": "Фільм: Пінгвін хоче побачити Сатурн у телескоп. Робо завжди крутить його стілець 3 рази: спершу занизько, потім зависоко. Приходить бот, і Робо дає йому гайковий ключ. Ключ на мить випадає в бота. Потім бот запитує пінгвіна, скільки разів крутити, і крутить 2 рази назад. Тепер підходить. Робо махає рукою і їде. Бот простягає нам кулак для вітання.",
+"Der Pinguin will den Saturn sehen.": "Пінгвін хоче побачити Сатурн.",
+"Robo dreht immer 3-mal. Das passt nicht.": "Робо завжди крутить 3 рази. Не підходить.",
+"Robo gibt seine Arbeit an den Bot ab.": "Робо передає свою роботу боту.",
+"Der Bot fragt zuerst: Wie oft?": "Бот спершу запитує: скільки разів?",
+"Er nutzt die Antwort. Jetzt passt es.": "Він використовує відповідь. Підходить!",
+"Danke, Robo!": "Дякуємо, Робо!",
+"Ab jetzt machen wir zusammen weiter.": "Відтепер продовжуємо разом.",
+"▶ Übergabe: Von Robo zum Bot 1 Minute": "<span class=\"step-no\">▶</span> Зміна: від Робо до бота <span class=\"chip\">1 хвилина</span>"
 }

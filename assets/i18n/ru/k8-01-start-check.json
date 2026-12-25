@@ -164,5 +164,15 @@
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "Бот говорит: {}. Нужно: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Бот говорит {}. Сравни рамку за рамкой со структурограммой.",
 "Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Бот меняет костюм уже тогда, когда Punkte (очки) = {0}. Костюм должен меняться только начиная с 5 – с помощью <em>falls</em>.{9}",
-"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "На 5-м очке костюм должен смениться сразу. Сначала прибавь очко, потом проверяй."
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "На 5-м очке костюм должен смениться сразу. Сначала прибавь очко, потом проверяй.",
+"Übergabe": "Смена",
+"Film: Ein Pinguin will durch ein Fernrohr den Saturn sehen. Robo dreht seinen Hocker immer 3-mal: erst zu tief, dann zu hoch. Der Bot kommt und Robo gibt ihm den Schraubenschlüssel. Der Schlüssel fällt dem Bot kurz herunter. Dann fragt der Bot den Pinguin, wie oft er drehen soll, und dreht 2-mal zurück. Es passt. Robo winkt und fährt weg. Der Bot streckt uns die Faust zum Gruß hin.": "Фильм: Пингвин хочет увидеть Сатурн в телескоп. Робо всегда крутит его табурет 3 раза: сначала слишком низко, потом слишком высоко. Приходит бот, и Робо даёт ему гаечный ключ. Ключ на миг выпадает у бота. Потом бот спрашивает пингвина, сколько раз крутить, и крутит 2 раза назад. Теперь подходит. Робо машет рукой и уезжает. Бот протягивает нам кулак для приветствия.",
+"Der Pinguin will den Saturn sehen.": "Пингвин хочет увидеть Сатурн.",
+"Robo dreht immer 3-mal. Das passt nicht.": "Робо всегда крутит 3 раза. Не подходит.",
+"Robo gibt seine Arbeit an den Bot ab.": "Робо передаёт свою работу боту.",
+"Der Bot fragt zuerst: Wie oft?": "Бот сначала спрашивает: сколько раз?",
+"Er nutzt die Antwort. Jetzt passt es.": "Он использует ответ. Теперь подходит.",
+"Danke, Robo!": "Спасибо, Робо!",
+"Ab jetzt machen wir zusammen weiter.": "Теперь продолжаем вместе.",
+"▶ Übergabe: Von Robo zum Bot 1 Minute": "<span class=\"step-no\">▶</span> Смена: от Робо к боту <span class=\"chip\">1 минута</span>"
 }

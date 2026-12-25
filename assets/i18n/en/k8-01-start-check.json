@@ -164,5 +164,15 @@
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "The bot says: {}. He should say: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "The bot says {}. Compare with the structogram, box by box.",
 "Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "The bot already changes when Punkte (points) is {0}. The costume should only change from 5 – with <em>falls</em>.{9}",
-"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "At the 5th point, the costume should change at once. First count the point, then check."
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "At the 5th point, the costume should change at once. First count the point, then check.",
+"Übergabe": "Handover",
+"Film: Ein Pinguin will durch ein Fernrohr den Saturn sehen. Robo dreht seinen Hocker immer 3-mal: erst zu tief, dann zu hoch. Der Bot kommt und Robo gibt ihm den Schraubenschlüssel. Der Schlüssel fällt dem Bot kurz herunter. Dann fragt der Bot den Pinguin, wie oft er drehen soll, und dreht 2-mal zurück. Es passt. Robo winkt und fährt weg. Der Bot streckt uns die Faust zum Gruß hin.": "Film: A penguin wants to see Saturn through a telescope. Robo always turns its stool 3 times: first too low, then too high. The bot arrives and Robo gives it the wrench. The bot drops the wrench for a moment. Then the bot asks the penguin how many times it should turn, and turns back 2 times. It fits. Robo waves and drives away. The bot holds out its fist to us as a greeting.",
+"Der Pinguin will den Saturn sehen.": "The penguin wants to see Saturn.",
+"Robo dreht immer 3-mal. Das passt nicht.": "Robo always turns 3 times. It doesn’t fit.",
+"Robo gibt seine Arbeit an den Bot ab.": "Robo hands his job over to the bot.",
+"Der Bot fragt zuerst: Wie oft?": "The bot asks first: How many times?",
+"Er nutzt die Antwort. Jetzt passt es.": "It uses the answer. Now it fits.",
+"Danke, Robo!": "Thank you, Robo!",
+"Ab jetzt machen wir zusammen weiter.": "From now on, we go on together.",
+"▶ Übergabe: Von Robo zum Bot 1 Minute": "<span class=\"step-no\">▶</span> Handover: From Robo to the bot <span class=\"chip\">1 minute</span>"
 }

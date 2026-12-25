@@ -1,4 +1,4 @@
-/* Kurzfilm mit Untertiteln (22 Sekunden, ohne Ton). Läuft nie von selbst: Start ist immer ein Klick.
+/* Kurzfilm mit Untertiteln (höchstens 30 Sekunden und 3 MB je Datei, ohne Ton). Läuft nie von selbst: Start ist immer ein Klick.
 
    Film(el, { datei: "../assets/filme/ballon-2", alt, saetze: [[0, …], [15, ""], …], danach })
      alt     Beschreibung für Vorlesegeräte

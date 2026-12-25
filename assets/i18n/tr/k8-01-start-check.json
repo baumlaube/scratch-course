@@ -164,5 +164,15 @@
 "Der Bot sagt: {}. Gesucht: 5, 4, 3, 2, 1.": "Bot şunu diyor: {}. Olması gereken: 5, 4, 3, 2, 1.",
 "Der Bot sagt {}. Vergleich Kasten für Kasten mit dem Struktogramm.": "Bot şunu diyor: {}. Yapı diyagramıyla kutu kutu karşılaştır.",
 "Der Bot wechselt schon bei {} Punkt{}. Das Kostüm soll erst ab 5 wechseln – mit falls.": "Bot kostümü erken değiştiriyor. Puan: {0}. Kostüm ancak 5 puandan itibaren değişmeli, <em>falls</em> bloğuyla.{9}",
-"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "5. puanda kostüm hemen değişmeli. Önce puanı ekle, sonra kontrol et."
+"Beim 5. Punkt soll das Kostüm sofort wechseln. Zähl erst den Punkt, prüf dann.": "5. puanda kostüm hemen değişmeli. Önce puanı ekle, sonra kontrol et.",
+"Übergabe": "Görev değişimi",
+"Film: Ein Pinguin will durch ein Fernrohr den Saturn sehen. Robo dreht seinen Hocker immer 3-mal: erst zu tief, dann zu hoch. Der Bot kommt und Robo gibt ihm den Schraubenschlüssel. Der Schlüssel fällt dem Bot kurz herunter. Dann fragt der Bot den Pinguin, wie oft er drehen soll, und dreht 2-mal zurück. Es passt. Robo winkt und fährt weg. Der Bot streckt uns die Faust zum Gruß hin.": "Film: Bir penguen teleskopla Satürn’ü görmek istiyor. Robo onun taburesini hep 3 kez çeviriyor: önce çok alçak, sonra çok yüksek. Bot geliyor ve Robo ona anahtarı veriyor. Anahtar bir an botun elinden düşüyor. Sonra bot penguene kaç kez çevireceğini soruyor ve 2 kez geri çeviriyor. Şimdi uyuyor. Robo el sallayıp gidiyor. Bot selam için bize yumruğunu uzatıyor.",
+"Der Pinguin will den Saturn sehen.": "Penguen Satürn’ü görmek istiyor.",
+"Robo dreht immer 3-mal. Das passt nicht.": "Robo hep 3 kez çeviriyor. Bu uymuyor.",
+"Robo gibt seine Arbeit an den Bot ab.": "Robo işini bota devrediyor.",
+"Der Bot fragt zuerst: Wie oft?": "Bot önce soruyor: Kaç kez?",
+"Er nutzt die Antwort. Jetzt passt es.": "Cevabı kullanıyor. Şimdi uyuyor.",
+"Danke, Robo!": "Teşekkürler, Robo!",
+"Ab jetzt machen wir zusammen weiter.": "Artık birlikte devam ediyoruz.",
+"▶ Übergabe: Von Robo zum Bot 1 Minute": "<span class=\"step-no\">▶</span> Görev değişimi: Robo’dan bota <span class=\"chip\">1 dakika</span>"
 }

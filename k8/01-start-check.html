@@ -27,6 +27,7 @@
 <script src="../assets/i18n.js?v=0b659363ab" data-page="k8-01-start-check" data-langs="de,en,uk,ru,ar,tr"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=97065f9845"></script>
+<script src="../assets/film.js?v=d29ea2e42c"></script>
 <script src="../assets/buehne.js?v=1560e6c82e"></script>
 </head>
 <body>
@@ -62,10 +63,6 @@
       <span class="chip">⏱ ca. 35 Minuten</span>
     </div>
     <p class="erklaerung">Willkommen in Klasse 8! In diesem Jahr lernen deine Programme, Fragen zu stellen und mit den Antworten zu rechnen. Dafür brauchst du vor allem eines aus Klasse 7: Variablen. Der Start-Check zeigt dir, was sitzt und wo es noch wackelt. Danach übst du genau das.</p>
-    <div class="uebergabe">
-      <div class="figuren" aria-hidden="true"><span id="figRobo"></span><span class="pfeil">→</span><span id="figBot"></span></div>
-      <p><strong>Übergabe:</strong> Robo kennst du aus Klasse 5 bis 7. Er kann laufen, zählen und entscheiden. Aber eine Antwort von dir kann er nicht verstehen, dafür wurde er nie gebaut. Er bleibt bei den Jüngeren. Ab jetzt übernimmt ein neues Modell: der <strong>Bot</strong>. Er fragt dich und arbeitet mit dem, was du antwortest.</p>
-    </div>
   </section>
 
 <details class="card woerter">
@@ -83,6 +80,15 @@
 
   <!-- Lernblock: Reiter, immer nur ein Schritt offen (register.js) -->
   <div id="lernen">
+  <section class="card" id="lern-film" data-tab="Übergabe">
+    <h2><span class="step-no">▶</span> Übergabe: Von Robo zum Bot <span class="chip">1 Minute</span></h2>
+    <div id="film1"></div>
+    <div class="uebergabe">
+      <div class="figuren" aria-hidden="true"><span id="figRobo"></span><span class="pfeil">→</span><span id="figBot"></span></div>
+      <p><strong>Übergabe:</strong> Robo kennst du aus Klasse 5 bis 7. Er kann laufen, zählen und entscheiden. Aber eine Antwort von dir kann er nicht verstehen, dafür wurde er nie gebaut. Er bleibt bei den Jüngeren. Ab jetzt übernimmt ein neues Modell: der <strong>Bot</strong>. Er fragt dich und arbeitet mit dem, was du antwortest.</p>
+    </div>
+  </section>
+
   <section class="card" id="lern-info" data-tab="So geht's">
     <h2><span class="step-no">ℹ</span> So geht's</h2>
     <ul class="tasks">
@@ -197,6 +203,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const B = window.Buehne;
   const $ = (id) => document.getElementById(id);
   $("figRobo").innerHTML = B.robo(0); $("figBot").innerHTML = B.bot(1);
+  window.Film($("film1"), { datei: "../assets/filme/uebergabe-1",
+    alt: "Film: Ein Pinguin will durch ein Fernrohr den Saturn sehen. Robo dreht seinen Hocker immer 3-mal: erst zu tief, dann zu hoch. Der Bot kommt und Robo gibt ihm den Schraubenschlüssel. Der Schlüssel fällt dem Bot kurz herunter. Dann fragt der Bot den Pinguin, wie oft er drehen soll, und dreht 2-mal zurück. Es passt. Robo winkt und fährt weg. Der Bot streckt uns die Faust zum Gruß hin.",
+    saetze: [[0, "Der Pinguin will den Saturn sehen."], [2.5, "Robo dreht immer 3-mal. Das passt nicht."], [8.2, "Robo gibt seine Arbeit an den Bot ab."], [11, ""], [16.5, "Der Bot fragt zuerst: Wie oft?"], [20.5, "Er nutzt die Antwort. Jetzt passt es."], [23.4, "Danke, Robo!"], [26, "Ab jetzt machen wir zusammen weiter."]] });
   const sm = (s) => B.render(s, { small: true });
   const at = (tr, x, y) => Math.hypot(tr.x - x, tr.y - y) < 1;
   function where(list, op, pred, path = []) {
