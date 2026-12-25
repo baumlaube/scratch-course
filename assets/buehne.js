@@ -124,7 +124,7 @@
     DEF["def:" + op] = { cat: "myblocks", hat: true, define: op, parts: ["Definiere", { proto: parts }] };
     return op;
   }
-  // Figur der Seite: Robo (Klasse 5–7) oder der schlichte Bot (Klasse 8, <html data-figur="bot">). Klasse 9 gibt die Drohne über cfg.kostueme mit.
+  // Figur der Seite: Robo (Klasse 5–7) oder der Bot (Klasse 8, <html data-figur="bot">). Klasse 9 gibt die Drohne über cfg.kostueme mit.
   const BOT = document.documentElement.dataset.figur === "bot";
   const FIGUR = BOT ? "Bot" : "Robo";
   const KOSTUEME = BOT ? [{ name: "Bot-a", art: "bot", pose: 0 }, { name: "Bot-b", art: "bot", pose: 1 }] : [{ name: "Robo-a", pose: 0 }, { name: "Robo-b", pose: 1 }];
@@ -1013,18 +1013,23 @@
       : `${rumpf}<path d="M27 51 L18 66 M53 51 L62 66 M12 67 H24 M56 67 H68" stroke="#2b3a55" stroke-width="4" stroke-linecap="round"/>`}</svg>`;
   }
   const EIGENE_BILDER = { drohne: drohneSVG, ball: ballSVG, kapsel: kapselSVG, bot: botSVG };
-  /** Bot (Klasse 8): kantig, Visier statt Augen, gleiche Größe wie Robo. Pose 0 = Arme unten, 1 = Arm oben, Schrittstellung */
+  /** Bot (Klasse 8): rund, Bildschirm-Gesicht, Antenne wie Robo, Turnschuhe; gleiche Größe wie Robo. Pose 0 = Arme unten, 1 = Arm oben, Schrittstellung.
+   *  Vorlage: docs/bot/figurenblatt.md. Bewusst nichts Kantiges, kein Visier (wirkte militärisch). */
   function botSVG(pose) {
-    const L = 'stroke="#2b3a55" stroke-linecap="round" stroke-linejoin="round" fill="none"';
-    const beine = pose ? "M33 56 L25 72 H18 M47 56 L53 72 H60" : "M33 56 V72 H27 M47 56 V72 H53";
-    const arme = pose ? "M57 40 L69 27 M23 40 L13 50" : "M57 40 L66 53 M23 40 L14 53";
+    const glied = (d) => `<path d="${d}" stroke="#2b3a55" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="${d}" stroke="#a9bbc8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+    const hand = (x, y) => `<circle cx="${x}" cy="${y}" r="4" fill="#ff8c42" stroke="#2b3a55" stroke-width="2"/>`;
+    const schuh = (x) => `<path d="M${x - 4} 75 V70 Q${x - 4} 67 ${x} 67 Q${x + 3} 67 ${x + 5} 69.5 Q${x + 9} 70.5 ${x + 9} 75 Z" fill="#ff8c42" stroke="#2b3a55" stroke-width="2" stroke-linejoin="round"/>`;
+    const [l, r] = pose ? [26, 50] : [31, 47];
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
-      <path d="${beine}" ${L} stroke-width="6"/><path d="${arme}" ${L} stroke-width="6"/>
-      <path d="M25 34 H55 L59 39 L54 58 H26 L21 39 Z" fill="#3f7f93" stroke="#2b3a55" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M34 47 H46" stroke="#ffb547" stroke-width="4" stroke-linecap="round"/>
-      <path d="M26 8 H52 L60 15 V27 L54 32 H26 L21 27 V13 Z" fill="#dfe6ef" stroke="#2b3a55" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M32 16 H59 V24 H35 Z" fill="#22304a" stroke="#22304a" stroke-width="2" stroke-linejoin="round"/>
-      <path d="M41 20 H54" stroke="#5fe0ff" stroke-width="3.5" stroke-linecap="round"/>
+      ${glied(`M35 57 L${l} 67`)}${glied(`M46 57 L${r} 67`)}${schuh(l)}${schuh(r)}
+      ${glied(pose ? "M28 43 L19 51" : "M28 43 L21 53")}${pose ? hand(17, 53) : hand(20, 56)}
+      ${glied(pose ? "M53 43 L64 36" : "M53 43 L60 53")}${pose ? hand(66, 33) : hand(61, 56)}
+      <path d="M32 37 H49 Q56 37 55 44 L53 55 Q52 60 47 60 H34 Q29 60 28 55 L26 44 Q25 37 32 37 Z" fill="#4b93a3" stroke="#2b3a55" stroke-width="3"/>
+      <path d="M41 10 V5" stroke="#2b3a55" stroke-width="3"/><circle cx="41" cy="5" r="3.5" fill="#ffcf3f" stroke="#2b3a55" stroke-width="2"/>
+      <rect x="21" y="10" width="40" height="27" rx="12" fill="#dfe6ef" stroke="#2b3a55" stroke-width="3"/>
+      <rect x="31" y="15" width="27" height="17" rx="7" fill="#fff4d6" stroke="#2b3a55" stroke-width="2"/>
+      <ellipse cx="41" cy="23.5" rx="2.3" ry="3.7" fill="#2b3a55"/><ellipse cx="51" cy="23.5" rx="2.3" ry="3.7" fill="#2b3a55"/>
+      <circle cx="22" cy="24" r="4.5" fill="#a9bbc8" stroke="#2b3a55" stroke-width="2"/>
     </svg>`;
   }
   function drohneSVG(pose) {
