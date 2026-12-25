@@ -36,6 +36,33 @@
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .jg-tabs { --band: #17586a; } }
   .jg-tabs::-webkit-scrollbar { display: none; }
   html:not(.js-tabs) .jg-tabs { display: none; }
+  /* Laufsteg für Robo und Bot auf der Reiterleiste (assets/laufsteg.js) */
+  .laufsteg { position: relative; height: 84px; margin-top: 4px; z-index: 21; } /* über der Leiste: deren Schatten in Hintergrundfarbe würde die Füße verdecken */
+  .laufsteg + .jg-tabs { margin-top: 0; }
+  html:not(.js-tabs) .laufsteg { display: none; }
+  .ls-weg { position: absolute; inset: 0; overflow: hidden; overflow-x: clip; overflow-y: visible; clip-path: inset(-70px 0 0 0); pointer-events: none; }
+  .ls-figur { position: absolute; left: 0; bottom: 0; will-change: transform; }
+  .ls-figur > div { width: 100%; height: 100%; transform-origin: 50% 60%; }
+  .ls-figur svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .ls-robo, .ls-bot, .ls-pinguin { pointer-events: auto; cursor: pointer; }
+  .ls-figur .froh, .ls-figur.ist-froh .auf { display: none; }
+  .ls-figur.ist-froh .froh { display: inline; }
+  .ls-huepft svg { animation: ls-huepf .55s ease-out; }
+  @keyframes ls-huepf { 40% { transform: translateY(-32%) rotate(-7deg); } }
+  .ls-strich { position: absolute; left: 0; bottom: 0; height: 7px; border-radius: 0 4px 4px 0; background: linear-gradient(#e5484d 0 25%, #ffcf3f 0 50%, #35a853 0 75%, #3d7cf5 0); }
+  .ls-knopf { position: absolute; right: 0; top: -22px; width: 30px; height: 30px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--muted); font-size: 13px; line-height: 1; cursor: pointer; opacity: .75; }
+  html[dir="rtl"] .ls-knopf { right: auto; left: 0; }
+  :root[data-theme="dark"] .ls-figur svg { filter: drop-shadow(0 0 1px #b9c9dc) drop-shadow(0 0 1px #b9c9dc); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ls-figur svg { filter: drop-shadow(0 0 1px #b9c9dc) drop-shadow(0 0 1px #b9c9dc); } }
+  .ls-knopf::after { content: ""; position: absolute; inset: -7px; }
+  .ls-knopf:hover, .ls-knopf:focus-visible { opacity: 1; }
+  .ls-wetter { position: absolute; inset: -30px 0 0; overflow: hidden; }
+  .ls-wetter i { position: absolute; top: -10px; width: 6px; height: 6px; border-radius: 50%; background: #b9d3ea; animation: ls-faellt 7s linear infinite; }
+  .ls-konfetti i { border-radius: 1px; height: 9px; background: var(--c); }
+  .ls-blatt i { width: 11px; height: 8px; border-radius: 0 90% 0 90%; background: #d9822b; }
+  .ls-blatt i:nth-child(2n) { background: #b5492f; } .ls-blatt i:nth-child(n+7) { display: none; }
+  .ls-steht .ls-wetter i { animation-play-state: paused; }
+  @keyframes ls-faellt { to { transform: translate(var(--w), 126px) rotate(300deg); } }
   .jg-label { flex: none; align-self: center; padding: 0 8px 8px 6px; color: #fff; font-weight: 800; font-size: 15px; white-space: nowrap; }
   .jg-tab { flex: none; font: inherit; font-weight: 800; font-size: 16px; padding: 10px 16px 11px; border: 0; border-radius: 10px 10px 0 0;
     cursor: pointer; background: rgba(255, 255, 255, .14); color: #fff; white-space: nowrap; }
@@ -263,5 +290,6 @@
   if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
 })();
 </script>
+<script src="assets/laufsteg.js?v=ed5896cc65"></script>
 </body>
 </html>
