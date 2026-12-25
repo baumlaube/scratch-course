@@ -1,6 +1,7 @@
 /* Laufsteg auf der Startseite: Robo und der Bot laufen oben auf der Reiterleiste hin und her (Idee der Lehrkraft, 25.12.2026).
    Alles gezeichnet, keine Bilddateien. Nach jedem Auftritt eine Pause; ab und zu eine Überraschung; Kleidung und Wetter nach Datum.
    Rücksicht: Knopf zum Anhalten (gemerkt im Browser), bei „weniger Bewegung“ stehen beide still, läuft nur, wenn sichtbar.
+   Klasse 8 und 9 bekommen eine eigene Mischung (docs/laufsteg-befragung.md): keine Hüte, Bot ohne Winken, mehr Pannen, späterer Start.
    Zum Prüfen: ?datum=2027-07-15 stellt den Tag, ?auftritt=ball spielt nur diesen, ?eilig kürzt die Pausen. */
 (function () {
   const leiste = document.querySelector(".jg-tabs");
@@ -9,6 +10,7 @@
   const S = window.Kurs && window.Kurs.store, frage = new URLSearchParams(location.search);
   const ruhig = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   const zufall = (a, b) => a + Math.random() * (b - a), eins = (l) => l[Math.floor(Math.random() * l.length)];
+  const reiter = [...leiste.querySelectorAll('[data-jg="k8"], [data-jg="k9"]')], gross = () => reiter.some((t) => t.getAttribute("aria-selected") === "true");
   const D = "#2b3a55", O = "#ff8c42", G = "#ffcf3f";
 
   /* ---- Jahreszeit: von oben nach unten, die erste passende gilt. Tage als „Monat-Tag“ (auch über Neujahr) oder Abstand zum Ostersonntag */
@@ -44,7 +46,7 @@
     stroh: `<path d="M-13 0 Q-13 -15 0 -15 Q13 -15 13 0 Z" fill="#f2cf72" stroke="${D}" stroke-width="2.5"/><path d="M-13 -5 H13 V0 H-13 Z" fill="#e5484d"/><rect x="-26" y="-2" width="52" height="6.5" rx="3.2" fill="#f2cf72" stroke="${D}" stroke-width="2.5"/>`,
     hase: `<path d="M-6 2 Q-16 -26 -7 -27 Q1 -26 -1 2 Z M5 2 Q3 -26 12 -26 Q20 -24 11 2 Z" fill="#fff" stroke="${D}" stroke-width="2.5"/><path d="M-5 -3 Q-11 -20 -7 -21 M8 -3 Q8 -20 12 -20" fill="none" stroke="#ff9fb2" stroke-width="3" stroke-linecap="round"/>`,
   };
-  const hut = (x, y) => HUT[zeit.hut] ? `<g transform="translate(${x} ${y})">${HUT[zeit.hut]}</g>` : "";
+  const hut = (x, y) => HUT[zeit.hut] && !gross() ? `<g transform="translate(${x} ${y})">${HUT[zeit.hut]}</g>` : "";
   const schal = (x, y, b) => zeit.hut === "schal" ? `<rect x="${x - b / 2}" y="${y - 4}" width="${b}" height="8" rx="4" fill="#d93a3f" stroke="${D}" stroke-width="2"/><path d="M${x - b / 2 + 6} ${y + 2} l-5 14 l8 1 l3 -14 Z" fill="#d93a3f" stroke="${D}" stroke-width="2" stroke-linejoin="round"/>` : "";
   const bogen = (x, y) => `M${x - 2.9} ${y + 2} Q${x} ${y - 5} ${x + 2.9} ${y + 2}`;
   const svg = (inhalt, b = 80, h = 80, extra = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${b} ${h}" ${extra}>${inhalt}</svg>`;
@@ -106,19 +108,19 @@
       this.el.style.width = b + "px"; this.el.style.height = h + "px";
       this.el.style.transform = `translate(${(this.x - b / 2).toFixed(1)}px, ${(-this.y + fuss).toFixed(1)}px)`;
       this.innen.style.transform = `rotate(${this.dreh.toFixed(1)}deg) scaleX(${this.dir * this.sx})`;
-      const s = Math.sin(this.phase) * this.gang;
+      const s = Math.sin(this.phase) * this.gang, a = this.haelt ? 0 : s * 26;
       for (const [e, k, m] of this.teile) {
-        const w = k === "rad" ? this.rad : k === "bein" ? -s * 30 : k === "bein2" ? s * 30 : k === "arm" ? this.arm + (this.art === "bot" ? s * 26 : 0) : k === "arm2" ? this.arm2 - s * 26 : this.kopf;
+        const w = k === "rad" ? this.rad : k === "bein" ? -s * 30 : k === "bein2" ? s * 30 : k === "arm" ? this.arm + (this.art === "bot" ? a : 0) : k === "arm2" ? this.arm2 - a : this.kopf;
         e.setAttribute("transform", `rotate(${w.toFixed(1)} ${m})`);
       }
       return this;
     }
-    froh(an = true) { this.el.classList.toggle("ist-froh", an); return this; }
+    froh(an = true) { if (this.still) return this; this.el.classList.toggle("ist-froh", an); return this; }
     weg() { this.el.remove(); }
   }
   const neu = (art) => {
     const f = art === "robo" ? new Figur("robo", robo(), .8) : art === "bot" ? new Figur("bot", bot(), 1) : new Figur("pinguin", pinguin(), .55);
-    f.lebt = true; return f;
+    f.lebt = true; f.still = art === "bot" && gross(); return f;
   };
   const ding = (n) => new Figur("ding", DING[n][0], DING[n][1], DING[n][2] || 1);
 
@@ -150,7 +152,10 @@
   }
   const huepf = (f, h = .35, ms = 460) => { const y = f.y; return verlauf(ms, (t) => { f.y = y + Math.sin(Math.PI * t) * h * H; f.setz(); }); };
   const dreh = (f, was, ziel, ms = 260) => { const a = f[was]; return verlauf(ms, (t) => { f[was] = a + (ziel - a) * sanft(t); f.setz(); }); };
+  async function kinn(f) { await dreh(f, "kopf", -13, 180); await warte(420); await dreh(f, "kopf", 0, 220); }     // cooler Gruß
   async function wink(f, mal = 3) {
+    if (f.still) return kinn(f);
+    if (gross()) mal = 1;
     const o = f.art === "robo" ? -62 : f.art === "bot" ? -135 : 70, w = 22;
     f.froh(); await dreh(f, "arm", o); for (let i = 0; i < mal; i++) { await dreh(f, "arm", o - w, 150); await dreh(f, "arm", o + w, 150); }
     await dreh(f, "arm", 0); f.froh(false);
@@ -164,7 +169,9 @@
   const raus = (f, rechts, tempo, mit) => geh(f, rechts ? B + aussen(f) : -aussen(f), tempo, mit);
   const mitte = () => B * zufall(.35, .6);
 
-  const TRAG = HUT[zeit.hut] ? 1.08 : .88;                 // Last auf dem Kopf: über Hut oder Mütze
+  const TRAG = () => HUT[zeit.hut] && !gross() ? 1.08 : .88;                 // Last auf dem Kopf: über Hut oder Mütze
+  const LIEGT = -.09;                                      // Höhe (mal H), wenn der Bot auf dem Rücken liegt
+  const auf = (f) => { const w = f.dreh, y = f.y, ziel = Math.round(w / 360) * 360; return verlauf(520, (t) => { f.dreh = w + (ziel - w) * sanft(t); f.y = y * (1 - sanft(t)); f.setz(); }).then(() => { f.dreh = 0; f.setz(); }); };
   /* ---- Auftritte */
   const AUFTRITTE = {
     async robo() { const l = seite(), r = start(neu("robo"), l); await geh(r, mitte()); await wink(r); await raus(r, l); },
@@ -192,7 +199,7 @@
     },
     async klammer() {                                     // der Bot trägt einen Schleifen-Block über dem Kopf
       const l = seite(), b = start(neu("bot"), l), k = ding("klammer"); b.arm = -128; b.arm2 = -232;
-      const trag = () => { k.x = b.x; k.y = b.b * TRAG + Math.sin(b.phase * 2) * 1.2; k.dreh = Math.sin(b.phase) * 2.5; k.setz(); };
+      const trag = () => { k.x = b.x; k.y = b.b * TRAG() + Math.sin(b.phase * 2) * 1.2; k.dreh = Math.sin(b.phase) * 2.5; k.setz(); };
       await geh(b, mitte(), .7, trag); b.froh(); await blaseStill(b, k); b.froh(false); await raus(b, l, .7, trag);
     },
     async dreimal() {                                     // Robo macht genau dreimal, der Bot fragt nach
@@ -225,7 +232,38 @@
       const flug = verlauf(2200, (t) => { s.x = b.x + H * .27 + t * (B * .55 + H); s.y = H * (.34 + t * .5); s.dreh = 14 + t * 380; s.setz(); }); await dreh(b, "arm", -60, 300); await blase(b, "!", 700); await raus(b, true, 2.2); await flug;
     },
   };
-  async function blaseStill(b, k) { await warte(300); for (let i = 0; i < 2; i++) await verlauf(300, (t) => { b.y = Math.sin(Math.PI * t) * H * .1; k.y = b.b * TRAG + b.y * 1.6; b.setz(); k.setz(); }); await warte(300); }
+  /* ---- nur Klasse 8 und 9: Pannen, und keiner verliert ein Wort darüber */
+  const PANNEN = {
+    async brettpanne() {                                  // der Bot fällt vom Rollbrett, Robo kommt darauf zurück
+      const k = ding("brett"), b = start(neu("bot"), true), oben = k.b * k.hoch * .8; b.y = oben; b.arm2 = 30; b.arm = -30;
+      await job((dt) => { const d = V() * 2.2 * dt / 1000; k.x = b.x += d; k.rad += d * 6; b.setz(); k.setz(); return b.x > B * .46; });
+      const fort = geh(k, B + k.b, 3, (f) => { f.rad += 12; }, false), x = b.x;
+      await verlauf(560, (t) => { b.x = x + t * H * .3; b.dreh = -90 * sanft(Math.min(1, t * 1.15)); b.y = oben + (LIEGT * H - oben) * t + Math.sin(Math.PI * t) * H * .3; b.setz(); });
+      b.arm = b.arm2 = 0; b.setz(); await Promise.all([fort, warte(1300)]); await auf(b); await warte(500);
+      const r = start(neu("robo"), false); r.y = oben; r.froh(); r.arm = -40;
+      const fahrt = job((dt) => { const d = V() * 1.7 * dt / 1000; k.x = r.x -= d; k.rad -= d * 6; r.setz(); k.setz(); return r.x < -r.b; });
+      await job(() => r.x < b.x); b.dir = -1; b.setz(); await blase(b, "…", 1300); await fahrt; b.dir = 1; b.setz(); await raus(b, true);
+    },
+    async klammerpanne() {                                // der Block rutscht hinten herunter, der Bot merkt nichts – bis Robo ihn damit abholt
+      const b = start(neu("bot"), true), k = ding("klammer"); b.arm = -128; b.arm2 = -232; b.haelt = true;
+      await geh(b, B * .36, .8, () => { k.x = b.x; k.y = b.b * TRAG() + Math.sin(b.phase * 2) * 1.2; k.dreh = -Math.max(0, b.x / B - .2) * 60; k.setz(); });
+      const lauf = geh(b, B * .74, .8), x = k.x, y = k.y, schief = k.dreh;
+      await verlauf(620, (t) => { k.x = x - t * H * .5; k.y = y * (1 - t * t); k.dreh = schief * (1 - t); k.setz(); }); await verlauf(220, (t) => { k.y = Math.sin(Math.PI * t) * H * .08; k.setz(); });
+      await lauf; await warte(500); await dreh(b, "kopf", -16, 250); await blase(b, "?", 1000);
+      const r = start(neu("robo"), true); await Promise.all([geh(r, k.x - H * .78, 1.5), dreh(b, "kopf", 0), dreh(b, "arm", 0), dreh(b, "arm2", 0)]); r.froh();
+      const schieb = () => { k.x = r.x + H * .78; k.setz(); }; await geh(r, b.x - H * 1.36, 1.7, schieb);
+      const bx = b.x, rx = r.x; let t = 0;                  // der Block nimmt ihn mit
+      await raus(r, true, 1.5, () => { schieb(); t = Math.min(1, t + .045); b.dreh = -90 * sanft(t); b.y = (.52 + LIEGT) * H * t + Math.sin(Math.PI * t) * H * .15; b.x = bx + (r.x - rx) + (k.x - (r.x - rx) - bx + H * .02) * t; b.setz(); });
+    },
+    async schlittenpanne() {                              // Winter: der Pinguin fällt herunter, Robo zieht weiter
+      const r = start(neu("robo"), true), s = ding("schlitten"), p = neu("pinguin"); let drauf = true;
+      const zieh = () => { s.x = r.x - H * 1.05; s.setz(); if (drauf) { p.x = s.x + H * .12; p.y = s.b * s.hoch * .45; p.dreh = Math.sin(r.phase * .5) * 3; p.setz(); } };
+      const lauf = geh(r, B + H * 2, .85, zieh); await job(() => p.x > B * .4); drauf = false; const x = p.x, y = p.y;
+      await verlauf(520, (t) => { p.x = x - t * H * .2; p.dreh = -90 * t; p.y = y * (1 - t) + Math.sin(Math.PI * t) * H * .25 - t * H * .05; p.setz(); });
+      await warte(1500); await auf(p); await blase(p, "…", 1300); await lauf; await raus(p, true, .8);
+    },
+  };
+  async function blaseStill(b, k) { await warte(300); for (let i = 0; i < 2; i++) await verlauf(300, (t) => { b.y = Math.sin(Math.PI * t) * H * .1; k.y = b.b * TRAG() + b.y * 1.6; b.setz(); k.setz(); }); await warte(300); }
   /* ---- Überraschungen: selten */
   const SELTEN = {
     async ufo() {                                         // ein Ufo holt den Pinguin ab und bringt ihn zurück
@@ -243,8 +281,8 @@
       const hoch = (a, z, ms) => verlauf(ms, (t) => { b.y = (a + (z - a) * sanft(t)) * b.b; b.setz(); }); await hoch(-1.05, -.52, 900); await warte(500); r.dir = 1; await huepf(r, .4, 420); await blase(r, "!", 700); b.froh(); await warte(700); await hoch(-.52, -1.05, 600); await raus(r, false, 2);
     },
     async salto() {                                       // der Bot schlägt einen Salto über Robo
-      const r = start(neu("robo"), true), b = start(neu("bot"), false); await geh(r, B * .45); await geh(b, r.x + H * 1.1, 1.8); const a = b.x, z = r.x - H * 1.1; b.froh();
-      await verlauf(1000, (t) => { b.x = a + (z - a) * t; b.y = Math.sin(Math.PI * t) * H * 1.0; b.dreh = -360 * sanft(t); b.setz(); }); b.dreh = 0; b.dir = 1; b.setz(); r.dir = -1; r.froh(); r.setz(); await Promise.all([huepf(r, .25), wink(b, 2)]); await Promise.all([raus(r, true), raus(b, false)]);
+      const r = start(neu("robo"), true), b = start(neu("bot"), false); await geh(r, B * .45); await geh(b, r.x + H * 1.1, 1.8); const a = b.x, z = r.x - H * 1.1, ende = gross() ? -270 : -360; b.froh();     // bei den Großen geht die Landung schief
+      await verlauf(1000, (t) => { b.x = a + (z - a) * t; b.y = Math.sin(Math.PI * t) * H + (ende > -360 ? t * LIEGT * H : 0); b.dreh = ende * sanft(t); b.setz(); }); if (ende > -360) { r.dir = -1; r.setz(); await warte(1200); await auf(b); await warte(300); } b.dreh = 0; b.dir = 1; b.setz(); r.dir = -1; r.froh(); r.setz(); await Promise.all([huepf(r, .25), wink(b, 2)]); await Promise.all([raus(r, true), raus(b, false)]);
     },
     async zurueck() {                                     // Robo hat etwas vergessen: rückwärts hinaus, mit Hut-Stapel wieder herein
       const r = start(neu("robo"), true); await geh(r, B * .5, 1.3); await blase(r, "?", 900); await geh(r, -aussen(r), 1.6, null, false); await warte(700);
@@ -262,20 +300,27 @@
 
   /* ---- Ablauf */
   const NORMAL = Object.keys(AUFTRITTE).filter((n) => !["schlitten", "eier", "schirm"].includes(n)).concat(zeit.dabei || [], zeit.dabei || []);
+  const GROSS = ["brett", "ball", "dreimal", "ballon", "stift", "brettpanne", "klammerpanne"].concat((zeit.dabei || []).map((n) => n === "schlitten" ? "schlittenpanne" : n));
+  const ALLE = { ...AUFTRITTE, ...PANNEN, ...SELTEN };
   let nr = 0, stapel = [], letzteSelten = "";
   function naechster() {
-    const nur = frage.get("auftritt"); if (nur && (AUFTRITTE[nur] || SELTEN[nur])) return AUFTRITTE[nur] || SELTEN[nur];
+    const nur = frage.get("auftritt"); if (nur && ALLE[nur]) return ALLE[nur];
     nr++;
     if (Math.random() < (nr === 1 ? .08 : nr < 4 ? .12 : .3)) { letzteSelten = eins(Object.keys(SELTEN).filter((n) => n !== letzteSelten)); return SELTEN[letzteSelten]; }
-    if (!stapel.length) stapel = [...new Set(NORMAL)].sort(() => Math.random() - .5);
-    return AUFTRITTE[stapel.pop()];
+    if (!stapel.length) stapel = [...new Set(gross() ? GROSS : NORMAL)].sort(() => Math.random() - .5);
+    return ALLE[stapel.pop()];
+  }
+  const leeren = () => weg.querySelectorAll(".ls-figur, .ls-strich").forEach((e) => e.remove());
+  function beiWechsel(f) {                                // ruft f, wenn zwischen 5–7 und 8/9 gewechselt wird
+    let war = gross(); const m = new MutationObserver(() => { if (gross() !== war) { war = !war; f(); } });
+    reiter.forEach((t) => m.observe(t, { attributes: true, attributeFilter: ["aria-selected"] }));
   }
   async function programm() {
-    await warte(900);
+    await warte(gross() && !frage.has("eilig") ? 6000 : 900);                                   // Klasse 8 und 9: erst in Ruhe die Lektion suchen
     for (;;) {
       messen(); if (B > 200) await naechster()();
-      weg.querySelectorAll(".ls-figur, .ls-strich").forEach((e) => e.remove());
-      await warte(frage.has("eilig") ? 300 : nr < 8 ? zufall(2500, 6000) : zufall(9000, 22000));   // nach acht Auftritten wird es ruhiger
+      leeren();
+      await warte(frage.has("eilig") ? 300 : nr < 8 ? (gross() ? zufall(4000, 9000) : zufall(2500, 6000)) : zufall(9000, 22000));   // nach acht Auftritten wird es ruhiger
     }
   }
   weg.addEventListener("click", (e) => { const f = e.target.closest(".ls-robo, .ls-bot, .ls-pinguin"); if (f && !f.classList.contains("ls-huepft")) { f.classList.add("ls-huepft"); setTimeout(() => f.classList.remove("ls-huepft"), 600); } });
@@ -288,11 +333,12 @@
     knopf.textContent = aus ? "▶" : "⏸"; const t = bereit ? (aus ? T("Figuren laufen lassen") : T("Figuren anhalten")) : aus ? "Figuren laufen lassen" : "Figuren anhalten"; knopf.setAttribute("aria-label", t); knopf.title = t;
   }
   if (ruhig) {                                            // „weniger Bewegung“: ein Standbild
-    knopf.hidden = true; const r = neu("robo"), b = neu("bot"); const steh = () => { messen(); r.x = B * .5 - H * .45; b.x = B * .5 + H * .45; b.dir = -1; r.froh().setz(); b.froh().setz(); }; steh(); window.addEventListener("resize", steh);
+    knopf.hidden = true; const steh = () => { leeren(); messen(); const r = neu("robo"), b = neu("bot"); r.x = B * .5 - H * .45; b.x = B * .5 + H * .45; b.dir = -1; r.froh().setz(); b.froh().setz(); }; steh(); window.addEventListener("resize", steh); beiWechsel(steh);
     return;
   }
   knopf.addEventListener("click", () => { bereit = true; aus = !aus; if (S) S.set("scratch-laufsteg", aus ? "aus" : "an"); stell(); });
   document.addEventListener("i18n-ready", () => { bereit = true; stell(); });
   if (window.IntersectionObserver) new IntersectionObserver((e) => { sichtbar = e[e.length - 1].isIntersecting; stell(); }).observe(steg);
+  beiWechsel(() => { jobs.clear(); leeren(); stapel = []; programm(); });       // laufender Auftritt bricht ab, der neue beginnt
   stell(); programm();
 })();
