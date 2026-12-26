@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "Büyük veya küçük olmasının önemi yok.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Aktarılan değer tesadüfen sabit sayıyla aynıysa hata fark edilmez. Bu yüzden bir blok <strong>birden fazla</strong> farklı değerle test edilir.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "Tam da bundan kurtulmak istiyorduk: birbirinin neredeyse aynısı olan 10 alt metot.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "İki tane bile bir fazla olurdu, çünkü yükseklik ayarlanabiliyor.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "İki tane bile bir fazla olurdu, çünkü yükseklik ayarlanabiliyor.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "<em>zeichne Hochhaus (Höhe)</em> (gökdelen çiz: yükseklik) için tek bir yapı diyagramı. 10 yükseklik, ana kod dizisindeki çağırmalarda yazar.",
 "Wie hoch wird dieses Hochhaus?": "Bu gökdelenin yüksekliği ne olur?",
 "40 ist die Breite – sie steht fest in der Definition.": "40, gökdelenin enidir. Tanımda sabit olarak yazar.",

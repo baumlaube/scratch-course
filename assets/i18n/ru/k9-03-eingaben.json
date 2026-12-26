@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "Больше или меньше – не важно.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Если переданное значение случайно равно постоянному числу, ошибка незаметна. Поэтому блок тестируют с <strong>несколькими</strong> разными значениями.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "Именно от этого мы и хотели избавиться: 10 почти одинаковых подметодов.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Даже две – уже на одну больше, чем нужно: высоту ведь можно задать.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Даже две – уже на одну больше, чем нужно: высоту ведь можно задать.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "Одна структурограмма для <em>zeichne Hochhaus (Höhe)</em> (нарисуй небоскрёб (высота)). 10 высот стоят в вызовах в главном скрипте.",
 "Wie hoch wird dieses Hochhaus?": "Какой высоты будет этот небоскрёб?",
 "40 ist die Breite – sie steht fest in der Definition.": "40 – это ширина, она постоянная в определении.",

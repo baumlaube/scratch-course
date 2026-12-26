@@ -77,7 +77,7 @@
 "Schau auf die Zahl im wiederhole-Block: 4 Runden. Die Flagge zählt nicht mit.": "Подивися на число в блоці <em>wiederhole</em>: 4 кола. Прапорець не рахуємо.",
 "Die Schleife läuft 4 Runden. In jeder Runde läuft jeder Block in ihr einmal.": "Цикл проходить 4 кола. У кожному колі кожен блок усередині виконується один раз.",
 "✔ Geschafft! 5 Blöcke statt 10 – und Robo malt dasselbe Quadrat.": "✔ Готово! 5 блоків замість 10 – а Робо малює такий самий квадрат.",
-"✔ Super! Wiederhole 3 mal, drehe dich 120 Grad: ein Dreieck.": "✔ Супер! Повторити 3 рази, повернути на 120 градусів: трикутник.",
+"✔ Super! Wiederhole 3 mal, drehe dich um 120 Grad: ein Dreieck.": "✔ Супер! Повторити 3 рази, повернути на 120 градусів: трикутник.",
 "✔ Fall gelöst! Der drehe-Block stand unter der Schleife und lief nur einmal am Ende. Jetzt läuft er in jeder Runde.": "✔ Справу розкрито! Блок <em>drehe dich</em> стояв під циклом і виконувався лише один раз наприкінці. Тепер він виконується в кожному колі.",
 "✔ Stark! 7 Blöcke statt 14 – halb so viele.": "✔ Чудово! 7 блоків замість 14 – удвічі менше.",
 "Der sage-Block steht nur einmal da – aber in der Schleife. Schau, wie viele Runden sie läuft.": "Блок <em>sage</em> стоїть лише один раз, але в циклі. Подивися, скільки кіл проходить цикл.",

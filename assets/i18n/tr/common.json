@@ -409,7 +409,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo kenarda <strong>değil</strong>. Ne diyor?",
 "Platsch!": "Platsch! (şap!)",
 "Los!": "Los! (haydi!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Çözüm: “Platsch!” (şap!) bloğunu yukarı (<em>dann</em> kısmının altına), “Trocken.” (kuru) bloğunu aşağı (<em>sonst</em> kısmının altına) sürükle.",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Çözüm: “Platsch!” (şap!) bloğunu yukarı (<em>dann</em> kısmının altına), “Trocken!” (kuru!) bloğunu aşağı (<em>sonst</em> kısmının altına) sürükle.",
 "Stopp!": "Stopp! (dur!)",
 "Trocken!": "Trocken! (kuru!)",
 "immer weiter": "hiç durmadan",
@@ -435,7 +435,7 @@
 "drehe dich um 180°": "drehe dich um 180° (180° dön)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Çözüm: İki falls (eğer) bloğunu da <em>wiederhole fortlaufend</em> bloğunun <strong>içine</strong> sürükle.",
 "Das falls … sonst gehört in die Schleife.": "falls … sonst (eğer … değilse) bloğu döngünün <strong>içinde</strong> olmalı.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Henüz olmadı. Suda “Platsch!” (şap!), yoksa “Trocken.” (kuru) – kenara kadar.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Henüz olmadı. Suda “Platsch!” (şap!), yoksa “Trocken!” (kuru!) – kenara kadar.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Bu projenin Scratch kelimeleri",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Test et:</strong> Her adımdan sonra ⚑ Başlat ile oyna. Ancak çalışınca devam et.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Hata dedektifi 🔍 <span class=\"chip\">5 dakika</span>",
@@ -661,5 +661,6 @@
 "▶ Weiter ansehen": "▶ İzlemeye devam et",
 "↻ Noch einmal ansehen": "↻ Bir daha izle",
 "Figuren anhalten": "Figürleri durdur",
-"Figuren laufen lassen": "Figürleri yürüt"
+"Figuren laufen lassen": "Figürleri yürüt",
+"„Trocken!“": "“Trocken!” (kuru!)"
 }

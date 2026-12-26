@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "seulement à la deuxième partie",
 "sofort beim ersten Start": "tout de suite, au premier démarrage",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "Au premier démarrage, la variable <em>Zellen</em> (cellules) est encore à 0 – c'est pourquoi on ne le remarque pas.",
-"Spätestens dein Partner beim Testen findet es.": "Au plus tard, la personne qui teste ton jeu trouvera l'erreur.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Au plus tard, on remarquera l'erreur quand une autre personne testera ton jeu.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "C'est pourquoi « encore ⚑ après la fin du jeu » doit être dans chaque fiche de test.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Que fait <em>warte bis wird Drohne berührt?</em> dans le script de la cellule ?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "La cellule attend que le drone la touche – puis le script continue.",

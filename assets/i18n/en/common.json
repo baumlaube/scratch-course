@@ -394,7 +394,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo is <strong>not</strong> at the edge. What does he say?",
 "Platsch!": "Platsch! (splash!)",
 "Los!": "Los! (go!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Solution: Drag “Platsch!” (splash!) to the top (under <em>dann</em>) and “Trocken.” (dry) to the bottom (under <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Solution: Drag “Platsch!” (splash!) to the top (under <em>dann</em>) and “Trocken!” (dry!) to the bottom (under <em>sonst</em>).",
 "Stopp!": "Stopp! (stop!)",
 "Trocken!": "Trocken! (dry!)",
 "immer weiter": "on and on, without end",
@@ -420,7 +420,7 @@
 "drehe dich um 180°": "drehe dich um 180° (turn 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Solution: Drag both falls (if) blocks <strong>into</strong> <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "The falls … sonst (if … else) block belongs <strong>inside</strong> the loop.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Not yet. In the water “Platsch!” (splash!), otherwise “Trocken.” (dry) – until the edge.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Not yet. In the water “Platsch!” (splash!), otherwise “Trocken!” (dry!) – until the edge.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Scratch words for this project",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Test:</strong> After every step: ⚑ Start and play. Go on only when it works.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Bug detective 🔍 <span class=\"chip\">5 minutes</span>",
@@ -661,5 +661,6 @@
 "▶ Weiter ansehen": "▶ Keep watching",
 "↻ Noch einmal ansehen": "↻ Watch again",
 "Figuren anhalten": "Stop the figures",
-"Figuren laufen lassen": "Let the figures walk"
+"Figuren laufen lassen": "Let the figures walk",
+"„Trocken!“": "“Trocken!” (dry!)"
 }

@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "vetëm në lojën e dytë",
 "sofort beim ersten Start": "menjëherë në nisjen e parë",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "Në nisjen e parë <em>Zellen</em> (qelizat) është ende 0 – prandaj nuk bie në sy.",
-"Spätestens dein Partner beim Testen findet es.": "Personi që e teston lojën tënde do ta gjejë me siguri.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Më së voni kur dikush tjetër ta testojë lojën tënde, do të vihet re.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "Prandaj „pas fundit të lojës përsëri ⚑” duhet të jetë në çdo regjistër testimi.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Çfarë bën <em>warte bis wird Drohne berührt?</em> në skriptin e qelizës?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Qeliza pret derisa ta prekë droni – pastaj skripti vazhdon.",

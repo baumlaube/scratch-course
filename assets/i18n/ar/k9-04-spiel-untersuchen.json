@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (افحص الهدف) تسأل عن اللون الأخضر وعن الخلايا.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (تحكّم بالطائرة) تسأل عن المفاتيح، لا عن الألوان.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "لمس الجدار البنفسجي ← تنقص الطاقة، عودة إلى البداية، وعند 0 «Game over» (انتهت اللعبة): هذه هي <em>prüfe Wände</em> (افحص الجدران).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "المحاولات اسمها هنا الطاقة، وهي تُضبط في <em>starte Spiel</em> (ابدأ اللعبة).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "المحاولات اسمها هنا الطاقة، وهي تُضبط في <em>starte Spiel</em> (ابدأ اللعبة).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "يمكنك التحكم بالطائرة بلا حدود. انظر إلى اسم الإدخال: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "يُمرَّر العدد 4 إلى الإدخال <em>Tempo</em>: في التعريف توجد اللبنة <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ تغيّر عدد واحد في <em>starte Spiel</em> (ابدأ اللعبة)، وطاقة الطائرة في البداية الآن 5.",

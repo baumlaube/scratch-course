@@ -143,7 +143,7 @@
 "Was kostet das?": "Was kostet das? (قیمت این چند است؟)",
 "Tipp drei Zahlen ein.": "سه عدد وارد کن.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "بات فقط آخرین قیمت را می‌گوید. در هر دور، قطعه‌ی <em>setze Summe auf (Antwort)</em> مقدار تازه را جای مقدار قبلی می‌گذارد.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "بات می‌گوید «{}». باید این باشد: Zusammen: {} (مجموع).",
+"Der Bot sagt „{}“. Er soll sagen: „Zusammen: {}“.": "بات می‌گوید «{}». باید بگوید: «Zusammen: {}» (مجموع).",
 "Die Werte-Tabelle zeigt: Summe ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.": "جدول مقدارها نشان می‌دهد: بعد از هر دور، مقدار <em>Summe</em> (مجموع) فقط قیمت تازه است. مقدار قبلی از دست می‌رود.",
 "Die neue Summe ist die alte Summe plus der neue Preis. Dafür gibt es den Block (Summe) + (Antwort).": "مجموع تازه یعنی <strong>مجموع قبلی به‌علاوه‌ی</strong> قیمت تازه. برای این کار این قطعه هست: <em>(Summe) + (Antwort)</em>.",
 "Lösung: Zieh Antwort aus setze Summe auf heraus (zurück zu den Blöcken). Dann zieh (Summe) + (Antwort) in das leere Feld.": "جواب: قطعه‌ی <em>Antwort</em> را از داخل <em>setze Summe auf</em> بیرون بکش (برگردان پیش قطعه‌ها). بعد <em>(Summe) + (Antwort)</em> را داخل خانه‌ی خالی بکش.",

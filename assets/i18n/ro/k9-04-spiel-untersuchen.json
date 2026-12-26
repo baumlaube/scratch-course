@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (verifică ținta) întreabă de culoarea verde și de celule.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (controlează drona) verifică taste, nu culori.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Perete mov atins → energia scade, înapoi la start, la 0 Game over: <em>prüfe Wände</em> (verifică pereții).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Viețile se numesc aici energie și se setează în <em>starte Spiel</em> (pornește jocul).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Viețile se numesc aici energie și se setează în <em>starte Spiel</em> (pornește jocul).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Poți controla drona de câte ori vrei. Uită-te cum se numește intrarea: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Numărul 4 este transmis intrării <em>Tempo</em>: în definiție scrie <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ Ai schimbat un număr în <em>starte Spiel</em> (pornește jocul) – drona pornește cu energia 5.",

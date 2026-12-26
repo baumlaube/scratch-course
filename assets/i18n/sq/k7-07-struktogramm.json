@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Çdo kolonë vlen vetëm për përgjigjen e saj.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "Viza do të thotë: në këtë rast nuk ka asgjë për të bërë – si te <em>falls … dann</em> pa sonst (përndryshe).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "<em>drehe dich um 120°</em> është i futur djathtas vetëm një herë në strukturogram – është në ciklin e jashtëm.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "Numrat kanë ndërruar vendet: jashtë 3, brenda 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "Numrat kanë ndërruar vendet: e saktë është jashtë 3, brenda 4.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "Jashtë 3 herë, brenda 4 herë. Rrotullimi me 120° është nën ciklin e brendshëm.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Strukturogram: ec 50 hapa, rrotullohu me 90 gradë, ec 50 hapa",
 "drehe dich um 90°": "drehe dich um 90° (rrotullohu me 90°)",

@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Каждый столбец работает только для своего ответа.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "Чёрточка значит: в этом случае делать ничего не нужно – как в <em>falls … dann</em> без sonst (иначе).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "<em>drehe dich um 120°</em> в структурограмме сдвинуто вправо только один раз – значит, стоит во внешнем цикле.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "Числа перепутаны: снаружи 3, внутри 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "Числа перепутаны: правильно – снаружи 3, внутри 4.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "Снаружи 3 раза, внутри 4 раза. Поворот на 120° стоит под внутренним циклом.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Структурограмма: идти 50 шагов, повернуть на 90 градусов, идти 50 шагов",
 "drehe dich um 90°": "drehe dich um 90° (повернуть на 90°)",

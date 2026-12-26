@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (проверь цель) проверяет зелёный цвет и ячейки.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (управляй дроном) проверяет клавиши, а не цвета.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Касание фиолетовой стены → минус энергия, назад на старт, при 0 – Game over: <em>prüfe Wände</em> (проверь стены).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Жизни здесь называются энергией – и её задаёт <em>starte Spiel</em> (начни игру).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Жизни здесь называются энергией – и её задаёт <em>starte Spiel</em> (начни игру).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Управлять можно сколько угодно. Посмотри, как называется поле ввода: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Число 4 передаётся в поле ввода <em>Tempo</em>: в определении стоит <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ Изменено одно число в <em>starte Spiel</em> (начни игру) – дрон начинает с энергией 5.",

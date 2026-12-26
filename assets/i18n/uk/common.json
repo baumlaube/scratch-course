@@ -407,7 +407,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Робо стоїть <strong>не</strong> біля межі. Що він каже?",
 "Platsch!": "Platsch! (хлюп!)",
 "Los!": "Los! (уперед!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Розв’язок: перетягни «Platsch!» (хлюп!) угору (під <em>dann</em>), а «Trocken.» (сухо) униз (під <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Розв’язок: перетягни «Platsch!» (хлюп!) угору (під <em>dann</em>), а «Trocken!» (сухо!) униз (під <em>sonst</em>).",
 "Stopp!": "Stopp! (стоп!)",
 "Trocken!": "Trocken! (сухо!)",
 "immer weiter": "без кінця",
@@ -433,7 +433,7 @@
 "drehe dich um 180°": "drehe dich um 180° (поворот на 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Розв’язок: перетягни обидва блоки falls (якщо) <strong>усередину</strong> блока <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Блок falls … sonst (якщо … інакше) має бути <strong>всередині</strong> циклу.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Ще ні. У воді «Platsch!» (хлюп!), інакше «Trocken.» (сухо) – аж до межі.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Ще ні. У воді «Platsch!» (хлюп!), інакше «Trocken!» (сухо!) – аж до межі.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Слова зі Scratch до цього проєкту",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Тестуй:</strong> після кожного кроку натискай ⚑ Старт і грай. Іди далі, тільки коли все працює.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Детектив помилок 🔍 <span class=\"chip\">5 хвилин</span>",
@@ -661,5 +661,6 @@
 "▶ Weiter ansehen": "▶ Дивитися далі",
 "↻ Noch einmal ansehen": "↻ Подивитися ще раз",
 "Figuren anhalten": "Зупинити фігурки",
-"Figuren laufen lassen": "Запустити фігурки"
+"Figuren laufen lassen": "Запустити фігурки",
+"„Trocken!“": "«Trocken!» (сухо!)"
 }

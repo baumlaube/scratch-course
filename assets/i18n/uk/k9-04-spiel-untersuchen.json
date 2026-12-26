@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (перевірити ціль) перевіряє зелений колір і комірки.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (керувати дроном) перевіряє клавіші, а не кольори.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Дотик до фіолетової стіни → мінус енергія, назад на старт, на 0 – Game over: <em>prüfe Wände</em> (перевірити стіни).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Життя тут називаються енергією – і їх задає <em>starte Spiel</em> (почати гру).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Життя тут називаються енергією – і їх задає <em>starte Spiel</em> (почати гру).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Керувати можна скільки завгодно. Подивися, як називається поле введення: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Число 4 передається в поле введення <em>Tempo</em>: у визначенні стоїть <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ Змінено одне число в блоці <em>starte Spiel</em> (почати гру) – дрон починає з 5 одиницями енергії.",

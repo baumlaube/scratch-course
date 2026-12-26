@@ -91,7 +91,7 @@
 "Dafür müsste die Antwort „links“ sein.": "Pour cela, la réponse devrait être « links » (à gauche).",
 "Dafür müsste irgendwo wieder am Waldrand stehen.": "Pour cela, il faudrait quelque part un nouvel appel du bloc <em>am Waldrand</em> (au bord de la forêt).",
 "„rechts“ ist nicht „links“, also läuft der sonst-Teil. Dort steht der Aufruf von in der Höhle.": "« rechts » (à droite) n'est pas « links » (à gauche), donc la partie <em>sonst</em> s'exécute. C'est là que se trouve l'appel du bloc <em>in der Höhle</em> (dans la grotte).",
-"Das wäre viel Arbeit. Und wenn er noch einmal links geht, bräuchtest du alles ein drittes Mal.": "Ce serait beaucoup de travail. Et si Robo va encore une fois à gauche, il te faudrait tout une troisième fois.",
+"Das wäre viel Arbeit. Und wenn Robo noch einmal links geht, bräuchtest du alles ein drittes Mal.": "Ce serait beaucoup de travail. Et si Robo va encore une fois à gauche, il te faudrait tout une troisième fois.",
 "Ein Aufruf darf überall stehen, auch in einem anderen eigenen Block.": "On peut mettre un appel partout, même dans un autre bloc personnel.",
 "am Waldrand gibt es schon. Ein Aufruf genügt, und die Frage kommt noch einmal.": "Le bloc <em>am Waldrand</em> (au bord de la forêt) existe déjà. Un appel suffit, et la question revient.",
 "✔ Robo kehrt um und darf neu wählen, so oft er will.": "✔ Robo fait demi-tour et peut choisir de nouveau, aussi souvent qu'il veut.",

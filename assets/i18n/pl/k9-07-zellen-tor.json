@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "dopiero w drugiej grze",
 "sofort beim ersten Start": "od razu przy pierwszym starcie",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "Przy pierwszym starcie zmienna <em>Zellen</em> (ogniwa) ma jeszcze wartość 0 – dlatego nic nie widać.",
-"Spätestens dein Partner beim Testen findet es.": "Najpóźniej podczas testów znajdzie to druga osoba.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Najpóźniej wyjdzie to na jaw, gdy ktoś inny przetestuje twoją grę.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "Dlatego „po końcu gry znowu ⚑” powinno być w każdym protokole testów.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Co robi <em>warte bis wird Drohne berührt?</em> w skrypcie ogniwa?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Ogniwo czeka, aż dotknie go dron – potem skrypt idzie dalej.",

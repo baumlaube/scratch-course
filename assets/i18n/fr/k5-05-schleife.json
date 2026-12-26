@@ -77,7 +77,7 @@
 "Schau auf die Zahl im wiederhole-Block: 4 Runden. Die Flagge zählt nicht mit.": "Regarde le nombre du bloc wiederhole (répéter) : 4 tours. Le drapeau ne compte pas.",
 "Die Schleife läuft 4 Runden. In jeder Runde läuft jeder Block in ihr einmal.": "La boucle fait 4 tours. À chaque tour, chaque bloc de la boucle s'exécute une fois.",
 "✔ Geschafft! 5 Blöcke statt 10 – und Robo malt dasselbe Quadrat.": "✔ C'est réussi ! 5 blocs au lieu de 10, et Robo dessine le même carré.",
-"✔ Super! Wiederhole 3 mal, drehe dich 120 Grad: ein Dreieck.": "✔ Super ! Répéter 3 fois, tourner de 120 degrés : un triangle.",
+"✔ Super! Wiederhole 3 mal, drehe dich um 120 Grad: ein Dreieck.": "✔ Super ! Répéter 3 fois, tourner de 120 degrés : un triangle.",
 "✔ Fall gelöst! Der drehe-Block stand unter der Schleife und lief nur einmal am Ende. Jetzt läuft er in jeder Runde.": "✔ Affaire résolue ! Le bloc drehe (tourner) était sous la boucle et s'exécutait une seule fois, à la fin. Maintenant, il s'exécute à chaque tour.",
 "✔ Stark! 7 Blöcke statt 14 – halb so viele.": "✔ Bravo ! 7 blocs au lieu de 14 : deux fois moins.",
 "Der sage-Block steht nur einmal da – aber in der Schleife. Schau, wie viele Runden sie läuft.": "Le bloc sage (dire) n'est là qu'une fois, mais il est dans la boucle. Regarde combien de tours elle fait.",

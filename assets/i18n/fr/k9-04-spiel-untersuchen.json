@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (vérifier l'arrivée) vérifie la couleur verte et les cellules.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (diriger le drone) vérifie les touches du clavier, pas les couleurs.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Le drone touche un mur violet → il perd de l'énergie, retourne au départ, et à 0 c'est « Game over » : <em>prüfe Wände</em> (vérifier les murs).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Ici, les vies s'appellent « Energie » (énergie), et c'est <em>starte Spiel</em> (démarrer le jeu) qui les règle.",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Ici, les vies s'appellent « Energie » (énergie), et c'est <em>starte Spiel</em> (démarrer le jeu) qui les règle.",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Tu peux diriger le drone autant de fois que tu veux. Regarde le nom de l'entrée : <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Le 4 est transmis à l'entrée <em>Tempo</em> : dans la définition, il y a <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ Un seul nombre changé dans <em>starte Spiel</em> (démarrer le jeu), et le drone commence avec 5 points d'énergie.",

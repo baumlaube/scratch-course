@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (hedefi kontrol et) yeşil renge ve hücrelere bakıyor.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (dronu yönet) tuşlara bakıyor, renklere değil.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Mor duvara değildi → enerji azalır, dron başlangıca döner, 0 olunca oyun biter: <em>prüfe Wände</em> (duvarları kontrol et).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Can yerine burada enerji var. Enerji de <em>starte Spiel</em> (oyunu başlat) içinde ayarlanıyor.",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Can yerine burada enerji var. Enerji de <em>starte Spiel</em> (oyunu başlat) içinde ayarlanıyor.",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Dronu istediğin kadar yönetebilirsin. Girdinin adına bak: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "4 sayısı <em>Tempo</em> girdisine aktarılır: Tanımda <em>ändere x um (Tempo)</em> yazar.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ <em>starte Spiel</em> (oyunu başlat) içinde tek bir sayı değişti: Dron 5 enerjiyle başlıyor.",

@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "To, czy liczba jest duża, czy mała, nie ma znaczenia.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Gdy przekazana wartość jest przypadkiem równa stałej liczbie, błędu nie widać. Dlatego blok testuje się z <strong>kilkoma</strong> różnymi wartościami.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "Właśnie tego chcieliśmy się pozbyć: 10 prawie takich samych podmetod.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Nawet dwa to o jeden za dużo – wysokość można przecież ustawić.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Nawet dwa to o jeden za dużo – wysokość można przecież ustawić.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "Jeden struktogram dla <em>zeichne Hochhaus (Höhe)</em> (narysuj wieżowiec (wysokość)). 10 wysokości jest w wywołaniach w skrypcie głównym.",
 "Wie hoch wird dieses Hochhaus?": "Jaką wysokość będzie miał ten wieżowiec?",
 "40 ist die Breite – sie steht fest in der Definition.": "40 to szerokość – jest zapisana na stałe w definicji.",

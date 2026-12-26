@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "بزرگ یا کوچک بودن عدد مهم نیست.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "وقتی مقدار داده‌شده اتفاقی با عدد ثابت برابر است، خطا به چشم نمی‌آید. برای همین یک قطعه را با <strong>چند</strong> مقدار مختلف آزمایش می‌کنند.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "درست همین را نمی‌خواستیم: 10 متد فرعی تقریباً یکسان.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "دو تا هم یکی زیاد است، چون ارتفاع را می‌شود تنظیم کرد.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "دو تا هم یکی زیاد است، چون ارتفاع را می‌شود تنظیم کرد.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "یک نمودار ساختاری برای <em>zeichne Hochhaus (Höhe)</em> (آسمان‌خراش بکش (ارتفاع)). آن 10 ارتفاع در فراخوانی‌های اسکریپت اصلی نوشته شده‌اند.",
 "Wie hoch wird dieses Hochhaus?": "ارتفاع این آسمان‌خراش چقدر می‌شود؟",
 "40 ist die Breite – sie steht fest in der Definition.": "40 عرض است و در تعریف ثابت نوشته شده است.",

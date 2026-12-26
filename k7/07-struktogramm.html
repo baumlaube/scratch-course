@@ -382,7 +382,7 @@ document.addEventListener("DOMContentLoaded", () => {
         sm([["repeat", 3, [["repeat", 4, [["move", 30], ["right", 90], ["right", 120]]]]]]),
         sm([["repeat", 4, [["repeat", 3, [["move", 30], ["right", 90]]], ["right", 120]]]]),
       ], right: 0,
-      miss: [null, "<em>drehe dich um 120°</em> ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.", "Die Zahlen sind vertauscht: außen 3, innen 4."],
+      miss: [null, "<em>drehe dich um 120°</em> ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.", "Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4."],
       why: "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife." },
   ]);
   B.create($("bexp"), { mode: "frei", variablen: { Zahl: 0 }, start: { x: 0, y: 0, dir: 90 }, script: ["!flag"],

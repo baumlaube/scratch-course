@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (kiểm tra đích) hỏi về màu xanh lá và số viên pin.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (điều khiển drone) xem phím nào được bấm, không hỏi màu.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Chạm tường tím → mất năng lượng, quay về điểm xuất phát, còn 0 thì Game over: <em>prüfe Wände</em> (kiểm tra tường).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Ở đây, số mạng chính là năng lượng – và năng lượng được đặt trong <em>starte Spiel</em> (bắt đầu trò chơi).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Ở đây, số mạng chính là năng lượng – và năng lượng được đặt trong <em>starte Spiel</em> (bắt đầu trò chơi).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Bạn có thể điều khiển bao nhiêu lần tùy ý. Hãy xem dữ liệu đầu vào tên là gì: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Số 4 được truyền cho dữ liệu đầu vào <em>Tempo</em>: Trong định nghĩa có khối <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ Chỉ đổi một con số trong <em>starte Spiel</em> (bắt đầu trò chơi) – drone bắt đầu với 5 điểm năng lượng.",

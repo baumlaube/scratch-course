@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "كل عمود خاص بإجابته فقط.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "الخط القصير يعني: لا شيء نفعله في هذه الحالة، كما في اللبنة <em>falls … dann</em> من دون sonst (وإلا).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "اللبنة <em>drehe dich um 120°</em> مُزاحة في المخطط البنيوي مرة واحدة فقط، أي أنها في الحلقة الخارجية.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "العددان معكوسان: في الخارج 3، وفي الداخل 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "العددان معكوسان: الصحيح هو 3 في الخارج و 4 في الداخل.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "في الخارج 3 مرات، وفي الداخل 4 مرات. الاستدارة 120° موجودة تحت الحلقة الداخلية.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "مخطط بنيوي: تحرك 50 خطوة، استدر 90 درجة، تحرك 50 خطوة",
 "drehe dich um 90°": "drehe dich um 90° (استدر 90°)",

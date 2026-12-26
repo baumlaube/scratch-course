@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "Більше чи менше – не має значення.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Якщо передане значення випадково дорівнює сталому числу, помилка непомітна. Тому блок тестують із <strong>кількома</strong> різними значеннями.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "Саме цього ми хотіли позбутися: 10 майже однакових підметодів.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Навіть дві – це вже на одну забагато: висоту ж можна задавати.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Навіть дві – це вже на одну забагато: висоту ж можна задавати.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "Одна структурограма для <em>zeichne Hochhaus (Höhe)</em> (намалювати хмарочос (висота)). Усі 10 висот записано у викликах у головному скрипті.",
 "Wie hoch wird dieses Hochhaus?": "Яким заввишки буде цей хмарочос?",
 "40 ist die Breite – sie steht fest in der Definition.": "40 – це ширина, вона у визначенні не змінюється.",

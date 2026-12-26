@@ -86,7 +86,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (check goal) asks about green and about the cells.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (control drone) asks about keys, not colors.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Purple wall touched → energy gone, back to the start, Game over at 0: <em>prüfe Wände</em> (check walls).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Lives are called energy here – and they are set in <em>starte Spiel</em> (start game).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Lives are called energy here – and it is set in <em>starte Spiel</em> (start game).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "You can control the drone as often as you like. Look at the name of the input: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "The 4 is passed to the input <em>Tempo</em>: In the definition there is <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ One number changed in <em>starte Spiel</em> (start game) – the drone starts with 5 energy.",

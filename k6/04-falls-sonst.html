@@ -107,12 +107,12 @@
     <h2><span class="step-no">2</span> Robo und die Pfützen <span class="chip">5 Minuten</span></h2>
     <p>Robo läuft über die Bühne. Nach jedem <em>gehe 50 er Schritt</em> fragt er: <em>Stehe ich im Wasser?</em></p>
     <div class="script-row">
-      <figure><div data-script='["flag",["repeat",8,[["move",50],["ifelse",["color","blau"],[["say","Platsch!",0.5]],[["say","Trocken.",0.5]]]]]]' data-small></div></figure>
+      <figure><div data-script='["flag",["repeat",8,[["move",50],["ifelse",["color","blau"],[["say","Platsch!",0.5]],[["say","Trocken!",0.5]]]]]]' data-small></div></figure>
       <div style="flex:1;min-width:220px">
         <p><strong>Überleg:</strong> Die Schleife läuft 8-mal. Zweimal landet Robo in einer Pfütze. Was sagt er?</p>
         <div class="choices" id="pred2">
-          <button type="button" class="choice">2-mal „Platsch!“ und 6-mal „Trocken.“</button>
-          <button type="button" class="choice">2-mal „Platsch!“ und 8-mal „Trocken.“</button>
+          <button type="button" class="choice">2-mal „Platsch!“ und 6-mal „Trocken!“</button>
+          <button type="button" class="choice">2-mal „Platsch!“ und 8-mal „Trocken!“</button>
           <button type="button" class="choice">2-mal „Platsch!“ – sonst nichts</button>
         </div>
         <p class="fb" id="fb2"></p>
@@ -145,7 +145,7 @@
 
   <section class="card" id="lern-6" data-tab="Detektiv">
     <h2><span class="step-no">5</span> Fehlerdetektiv 🔍 <span class="chip">5 Minuten</span></h2>
-    <p>Elif hat das Pfützen-Skript nachgebaut. Klick auf ⚑ Start: Robo sagt „Platsch!“ auf dem Trockenen – und „Trocken.“ im Wasser.</p>
+    <p>Elif hat das Pfützen-Skript nachgebaut. Klick auf ⚑ Start: Robo sagt „Platsch!“ auf dem Trockenen – und „Trocken!“ im Wasser.</p>
     <div id="b5"></div>
     <p><strong>Die Detektiv-Fragen</strong> – überleg leise oder besprecht sie zu zweit:</p>
     <ol class="howto">
@@ -321,12 +321,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const PFUETZEN = [[-130, -40, -90, 40, "blau"], [70, -40, 110, 40, "blau"]];
   const P_START = { x: -210, y: 0, dir: 90 };
   const pfuetzen = (dann, sonst) => ["flag", ["repeat", 8, [["move", 50], ["ifelse", ["color", "blau"], dann, sonst]]]];
-  const P_RICHTIG = B.simulate(pfuetzen([["say", "Platsch!", 0.5]], [["say", "Trocken.", 0.5]]), P_START, { felder: PFUETZEN }).says.join();
-  const b2 = B.create($("b2"), { mode: "lesen", start: P_START, felder: PFUETZEN, script: pfuetzen([["say", "Platsch!", 0.5]], [["say", "Trocken.", 0.5]]) });
+  const P_RICHTIG = B.simulate(pfuetzen([["say", "Platsch!", 0.5]], [["say", "Trocken!", 0.5]]), P_START, { felder: PFUETZEN }).says.join();
+  const b2 = B.create($("b2"), { mode: "lesen", start: P_START, felder: PFUETZEN, script: pfuetzen([["say", "Platsch!", 0.5]], [["say", "Trocken!", 0.5]]) });
   pick($("pred2"), { right: 0, fb: $("fb2"),
     miss: [null, "Zusammen wären das 10 Antworten – aber die Schleife läuft nur 8-mal. In jeder Runde nimmt Robo <strong>einen</strong> Weg.",
-      "Das wäre <em>falls … , dann</em> ohne <em>sonst</em>. Hier gibt es einen zweiten Weg: „Trocken.“"],
-    why: "8 Runden, 8 Antworten: 2-mal ist die Bedingung wahr („Platsch!“), 6-mal falsch („Trocken.“).",
+      "Das wäre <em>falls … , dann</em> ohne <em>sonst</em>. Hier gibt es einen zweiten Weg: „Trocken!“"],
+    why: "8 Runden, 8 Antworten: 2-mal ist die Bedingung wahr („Platsch!“), 6-mal falsch („Trocken!“).",
     onDone() { $("probe2").hidden = false; b2.el.dispatchEvent(new Event("resize")); } });
 
   /* 3 · Puzzle: hüpfen */
@@ -364,7 +364,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 5 · Fehlerdetektiv: Wege vertauscht */
   B.create($("b5"), { mode: "frei", edit: false, start: P_START, felder: PFUETZEN,
-    script: ["!flag", ["!repeat", 8, [["!move", 50], ["!ifelse", ["!color", "blau"], [["say", "Trocken.", 0.5]], [["say", "Platsch!", 0.5]]]]]],
+    script: ["!flag", ["!repeat", 8, [["!move", 50], ["!ifelse", ["!color", "blau"], [["say", "Trocken!", 0.5]], [["say", "Platsch!", 0.5]]]]]],
     check(tr) {
       if (tr.says.join() === P_RICHTIG) return true;
       if (tr.says.length !== 8) return "Robo soll bei <strong>jedem</strong> Schritt genau einmal etwas sagen. In jede Lücke gehört ein <em>sage</em>-Block.";
@@ -374,7 +374,7 @@ document.addEventListener("DOMContentLoaded", () => {
   hints($("hints5"), [
     "Schau mit 👣 zu, wenn Robo in der Pfütze steht. Neben dem falls steht dann <span class=\"sb-val wahr\">wahr</span>. Welcher Block läuft jetzt?",
     "Bei <strong>wahr</strong> läuft die obere Lücke (dann). Bei <strong>falsch</strong> die untere (sonst).",
-    "Lösung: Zieh „Platsch!“ nach oben (unter <em>dann</em>) und „Trocken.“ nach unten (unter <em>sonst</em>).",
+    "Lösung: Zieh „Platsch!“ nach oben (unter <em>dann</em>) und „Trocken!“ nach unten (unter <em>sonst</em>).",
   ]);
 
   /* 6 · Zwei falls */
@@ -469,14 +469,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Freiwillig · Expedition mit nicht */
   B.create($("bexp"), { mode: "frei", edit: false, start: P_START, felder: PFUETZEN, palette: [["not"], ["color", "blau"]],
-    script: ["!flag", ["!repeat", 8, [["!move", 50], ["!ifelse", ["color", "blau"], [["!say", "Trocken.", 0.5]], [["!say", "Platsch!", 0.5]]]]]],
+    script: ["!flag", ["!repeat", 8, [["!move", 50], ["!ifelse", ["color", "blau"], [["!say", "Trocken!", 0.5]], [["!say", "Platsch!", 0.5]]]]]],
     check(tr) {
       if (tr.says.join() === P_RICHTIG) return true;
       const fe = findOp(tr.script, "ifelse");
       if (fe.args.b && fe.args.b.op === "not" && !fe.args.b.args.b) return "Das Feld in <em>nicht</em> ist leer. Zieh <em>wird Farbe blau berührt?</em> hinein.";
       return "Noch vertauscht. Zieh die Bedingung heraus, setz <em>nicht</em> ins falls und die Bedingung in <em>nicht</em>.";
     },
-    ok: "✔ Mit <em>nicht</em> ist die Frage umgedreht: „Stehe ich <strong>nicht</strong> im Wasser?“ – dann „Trocken.“" });
+    ok: "✔ Mit <em>nicht</em> ist die Frage umgedreht: „Stehe ich <strong>nicht</strong> im Wasser?“ – dann „Trocken!“" });
 
   /* Lernblock als Reiter (gesperrt), Übungsblock frei – erst jetzt, wenn alle Bühnen und Fragen stehen */
   window.Register(document.getElementById("lernen"), { key: "k6-04", after: "ueben", nr: "6.4" });

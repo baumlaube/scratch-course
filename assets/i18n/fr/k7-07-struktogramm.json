@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Chaque colonne est valable seulement pour sa réponse.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "Le tiret veut dire : dans ce cas, il n'y a rien à faire, comme avec le bloc <em>falls … dann</em> sans sonst (sinon).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "Dans le structogramme, <em>drehe dich um 120°</em> est décalé une seule fois vers la droite : il est dans la boucle extérieure.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "Les nombres sont inversés : il faut 3 à l'extérieur et 4 à l'intérieur.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "Les nombres sont inversés : il faut 3 à l'extérieur et 4 à l'intérieur.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "À l'extérieur 3 fois, à l'intérieur 4 fois. La rotation de 120° est sous la boucle intérieure.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Structogramme : avancer de 50 pas, tourner de 90 degrés, avancer de 50 pas",
 "drehe dich um 90°": "drehe dich um 90° (tourner de 90°)",

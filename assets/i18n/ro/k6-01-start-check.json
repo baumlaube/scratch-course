@@ -127,7 +127,7 @@
 "Es fehlen noch die Schleifen.": "Mai lipsesc buclele.",
 "Die zweite Schleife muss in die erste.": "A doua buclă trebuie să fie <strong>în</strong> prima.",
 "Die Drehung um 90 Grad gehört nach dem Dreieck – also unter die innere Schleife, aber noch in die äußere.": "Rotația de 90 de grade vine <strong>după</strong> triunghi – deci sub bucla interioară, dar tot în cea exterioară.",
-"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "Un triunghi: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (repetă de 3 ori – mergi 60, rotește-te cu 120 de grade).",
+"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich um 120 Grad.": "Un triunghi: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (repetă de 3 ori – mergi 60, rotește-te cu 120 de grade).",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "După fiecare triunghi, Robo se rotește cu 90 de grade. Apoi desenează triunghiul următor.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Soluție: <em>wiederhole 4 mal</em> → în ea <em>wiederhole 3 mal</em> (cu <em>gehe 60</em> și <em>drehe dich ↻ um 120 Grad</em>) și dedesubt <em>drehe dich ↻ um 90 Grad</em>.",
 "Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Scara este corectă! Blocuri folosite: {}. Se poate cu 7: Ce se repetă?"

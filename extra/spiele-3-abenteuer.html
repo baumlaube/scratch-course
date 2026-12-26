@@ -266,7 +266,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 3 · Rückweg */
   pick($("pred3"), { right: 2, fb: $("fb3"),
-    miss: ["Das wäre viel Arbeit. Und wenn er noch einmal links geht, bräuchtest du alles ein drittes Mal.", "Ein Aufruf darf überall stehen, auch in einem anderen eigenen Block.", null],
+    miss: ["Das wäre viel Arbeit. Und wenn Robo noch einmal links geht, bräuchtest du alles ein drittes Mal.", "Ein Aufruf darf überall stehen, auch in einem anderen eigenen Block.", null],
     why: "<em>am Waldrand</em> gibt es schon. Ein Aufruf genügt, und die Frage kommt noch einmal.",
     onDone: () => { $("teil3").hidden = false; b3.el.dispatchEvent(new Event("resize")); } });
   const b3 = B.create($("b3"), { ...WELT, mode: "puzzle", antwortKnoepfe: KN, scripts: [["!flag", ["!call", "am Waldrand"]], fest(WALD), [["!define", "am Fluss"]], fest(HOEHLE_FRAGE)],

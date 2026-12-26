@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (kontrollo objektivin) pyet për ngjyrën e gjelbër dhe për qelizat.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (drejto dronin) pyet për tastet, jo për ngjyrat.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Preket muri vjollcë → energjia ulet, kthim te vendi i nisjes, me 0 Game over (loja mbaroi): <em>prüfe Wände</em> (kontrollo muret).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Jetët këtu quhen energji – dhe vendosen në <em>starte Spiel</em> (nis lojën).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Jetët këtu quhen energji – dhe vendosen në <em>starte Spiel</em> (nis lojën).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Mund ta drejtosh sa herë të duash. Shiko si quhet hyrja: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Numri 4 i kalohet hyrjes <em>Tempo</em>: Në përkufizim shkruhet <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ U ndryshua një numër në <em>starte Spiel</em> (nis lojën) – droni nis me 5 njësi energjie.",

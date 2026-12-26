@@ -143,7 +143,7 @@
 "Was kostet das?": "Was kostet das? (ile to kosztuje?)",
 "Tipp drei Zahlen ein.": "Wpisz trzy liczby.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "Bot mówi tylko ostatnią cenę. Przy każdym powtórzeniu blok <em>setze Summe auf (Antwort)</em> zastępuje starą wartość.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "Bot mówi: „{}”. Ma być: Zusammen: {} (razem).",
+"Der Bot sagt „{}“. Er soll sagen: „Zusammen: {}“.": "Bot mówi: „{}”. Ma mówić: „Zusammen: {}” (razem).",
 "Die Werte-Tabelle zeigt: Summe ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.": "Tabela wartości pokazuje: po każdym powtórzeniu <em>Summe</em> (suma) to po prostu nowa cena. Stara wartość przepada.",
 "Die neue Summe ist die alte Summe plus der neue Preis. Dafür gibt es den Block (Summe) + (Antwort).": "Nowa suma to <strong>stara suma plus</strong> nowa cena. Jest do tego blok <em>(Summe) + (Antwort)</em>.",
 "Lösung: Zieh Antwort aus setze Summe auf heraus (zurück zu den Blöcken). Dann zieh (Summe) + (Antwort) in das leere Feld.": "Rozwiązanie: Wyciągnij <em>Antwort</em> z bloku <em>setze Summe auf</em> (z powrotem do bloków). Potem przeciągnij <em>(Summe) + (Antwort)</em> do pustego pola.",

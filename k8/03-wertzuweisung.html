@@ -335,7 +335,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const soll = tr.eingaben.reduce((s, v) => s + N(v), 0);
       if (tr.says[0] === `Zusammen: ${soll}`) return true;
       if (N(tr.vars.Summe) === N(tr.eingaben[2])) return `Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt <em>setze Summe auf (Antwort)</em> den alten Wert.`;
-      return `Der Bot sagt „${tr.says[0]}“. Gesucht: Zusammen: ${soll}.`;
+      return `Der Bot sagt „${tr.says[0]}“. Er soll sagen: „Zusammen: ${soll}“.`;
     }, ok: "✔ Fall gelöst! Summe ← Summe + Antwort: Jeder Preis kommt dazu." });
   hints($("hints5"), [
     "Die Werte-Tabelle zeigt: <em>Summe</em> ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.",

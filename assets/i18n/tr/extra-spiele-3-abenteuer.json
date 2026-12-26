@@ -91,7 +91,7 @@
 "Dafür müsste die Antwort „links“ sein.": "Bunun için cevabın “links” (sol) olması gerekirdi.",
 "Dafür müsste irgendwo wieder am Waldrand stehen.": "Bunun için bir yerde yine <em>am Waldrand</em> (ormanın kenarında) yazması gerekirdi.",
 "„rechts“ ist nicht „links“, also läuft der sonst-Teil. Dort steht der Aufruf von in der Höhle.": "“rechts” (sağ), “links” (sol) değildir, bu yüzden <em>sonst</em> bölümü çalışır. Orada <em>in der Höhle</em> (mağarada) bloğu çağrılır.",
-"Das wäre viel Arbeit. Und wenn er noch einmal links geht, bräuchtest du alles ein drittes Mal.": "Bu çok iş olurdu. Üstelik Robo bir daha sola giderse her şeye üçüncü kez ihtiyacın olurdu.",
+"Das wäre viel Arbeit. Und wenn Robo noch einmal links geht, bräuchtest du alles ein drittes Mal.": "Bu çok iş olurdu. Üstelik Robo bir daha sola giderse her şeye üçüncü kez ihtiyacın olurdu.",
 "Ein Aufruf darf überall stehen, auch in einem anderen eigenen Block.": "Bir blok her noktadan çağrılabilir, kendi yaptığın başka bir bloğun içinden bile.",
 "am Waldrand gibt es schon. Ein Aufruf genügt, und die Frage kommt noch einmal.": "<em>am Waldrand</em> (ormanın kenarında) bloğu zaten var. Onu bir kez çağırmak yeter, soru bir daha gelir.",
 "✔ Robo kehrt um und darf neu wählen, so oft er will.": "✔ Robo geri dönüyor ve istediği kadar yeniden seçebiliyor.",

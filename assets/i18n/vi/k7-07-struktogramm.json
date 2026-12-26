@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Mỗi cột chỉ dùng cho câu trả lời của nó.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "Dấu gạch ngang nghĩa là: trong trường hợp này không cần làm gì – giống như khối <em>falls … dann</em> không có sonst (nếu không thì).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "Trong sơ đồ cấu trúc, <em>drehe dich um 120°</em> chỉ thụt vào một lần – nó nằm trong vòng lặp bên ngoài.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "Hai con số bị đổi chỗ: bên ngoài là 3, bên trong là 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "Hai con số bị đổi chỗ: đúng ra bên ngoài là 3, bên trong là 4.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "Bên ngoài 3 lần, bên trong 4 lần. Lệnh xoay 120° nằm bên dưới vòng lặp bên trong.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Sơ đồ cấu trúc: di chuyển 50 bước, xoay 90 độ, di chuyển 50 bước",
 "drehe dich um 90°": "drehe dich um 90° (xoay 90°)",

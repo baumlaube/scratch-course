@@ -187,7 +187,7 @@
 
     <section id="ueb-4" data-tab="★ Der Pfützen-Melder" data-stufe="frei">
     <h3><span class="badge expedition">★ Expedition</span> Der Pfützen-Melder</h3>
-    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. In jeder Runde geht er zuerst 50 Schritte. Dann meldet er: „Platsch!“ im Wasser, sonst „Trocken.“
+    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. In jeder Runde geht er zuerst 50 Schritte. Dann meldet er: „Platsch!“ im Wasser, sonst „Trocken!“
       Du brauchst: Schleife außen, falls … sonst innen. Diesmal ohne Hilfe.</p>
     <div id="bexp"></div>
     </section>
@@ -443,16 +443,16 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     ok: "✔ Am Stern! Vier Fragen in der Schleife – vier Richtungen. Genau so steuerst du im Fangspiel." });
   B.create($("bexp"), { mode: "frei", limit: 300, start: { x: -210, y: 0, dir: 90 }, felder: PFUETZEN, script: ["!flag"],
-    palette: [["until"], ["touch", "rand"], ["move", 50], ["ifelse"], ["color", "blau"], ["say", "Platsch!", 0.5], ["say", "Trocken.", 0.5]],
+    palette: [["until"], ["touch", "rand"], ["move", 50], ["ifelse"], ["color", "blau"], ["say", "Platsch!", 0.5], ["say", "Trocken!", 0.5]],
     check(tr) {
       const s = tr.script, u = findOp(s, "until"), wi = where(s, "ifelse");
       if (!u) return "Außen fehlt die Schleife <em>wiederhole bis</em>.";
       if (!wi || !wi.includes("until")) return "Das falls … sonst gehört <strong>in</strong> die Schleife.";
       if (u.body.findIndex((n) => n.op === "ifelse") < u.body.findIndex((n) => n.op === "move")) return "In jeder Runde soll Robo <strong>zuerst</strong> gehen und dann melden, wo er steht.";
-      const p = tr.says.filter((t) => t === "Platsch!").length, t = tr.says.filter((x) => x === "Trocken.").length;
+      const p = tr.says.filter((t) => t === "Platsch!").length, t = tr.says.filter((x) => x === "Trocken!").length;
       if (tr.endlos) return "Die Schleife hört nicht auf. Fragt sie nach dem Rand?";
       if (p === 2 && t >= 5 && tr.beruehrt("rand")) return true;
-      return "Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.";
+      return "Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.";
     },
     ok: "✔ Pfützen-Melder fertig: Schleife außen, falls … sonst innen. Alles, was du in Klasse 6 gelernt hast, in einem Skript!" });
 

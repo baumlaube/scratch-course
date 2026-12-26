@@ -77,7 +77,7 @@
 "Schau auf die Zahl im wiederhole-Block: 4 Runden. Die Flagge zählt nicht mit.": "Look at the number in the wiederhole (repeat) block: 4 rounds. The flag does not count.",
 "Die Schleife läuft 4 Runden. In jeder Runde läuft jeder Block in ihr einmal.": "The loop runs 4 rounds. In each round, every block inside it runs once.",
 "✔ Geschafft! 5 Blöcke statt 10 – und Robo malt dasselbe Quadrat.": "✔ Done! 5 blocks and not 10 – and Robo draws the same square.",
-"✔ Super! Wiederhole 3 mal, drehe dich 120 Grad: ein Dreieck.": "✔ Super! Repeat 3 times, turn 120 degrees: a triangle.",
+"✔ Super! Wiederhole 3 mal, drehe dich um 120 Grad: ein Dreieck.": "✔ Super! Repeat 3 times, turn 120 degrees: a triangle.",
 "✔ Fall gelöst! Der drehe-Block stand unter der Schleife und lief nur einmal am Ende. Jetzt läuft er in jeder Runde.": "✔ Case solved! The drehe (turn) block was below the loop and ran only once at the end. Now it runs in every round.",
 "✔ Stark! 7 Blöcke statt 14 – halb so viele.": "✔ Great! 7 blocks and not 14 – half as many.",
 "Der sage-Block steht nur einmal da – aber in der Schleife. Schau, wie viele Runden sie läuft.": "The sage (say) block is there only once – but it is in the loop. Look how many rounds the loop runs.",

@@ -135,7 +135,7 @@
 "erst beim zweiten Spiel": "only in the second game",
 "sofort beim ersten Start": "at once, at the first start",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "At the first start <em>Zellen</em> (cells) is still 0 – that is why you do not notice it.",
-"Spätestens dein Partner beim Testen findet es.": "At the latest, your partner finds it when testing.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "At the latest, it shows when someone else tests your game.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "That is why “⚑ again after the end of the game” belongs in every test log.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "What does <em>warte bis wird Drohne berührt?</em> do in the script of the cell?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "The cell waits until the drone touches it – then the script goes on.",

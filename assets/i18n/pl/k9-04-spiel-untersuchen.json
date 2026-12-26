@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "<em>prüfe Ziel</em> (sprawdź cel) pyta o kolor zielony i o ogniwa.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "<em>steuere Drohne</em> (steruj dronem) pyta o klawisze, nie o kolory.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "Dron dotyka fioletowej ściany → mniej energii, powrót na start, przy 0 Game over: <em>prüfe Wände</em> (sprawdź ściany).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "Życia to tutaj energia – a ustawia ją <em>starte Spiel</em> (rozpocznij grę).",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "Życia to tutaj energia – a ustawia ją <em>starte Spiel</em> (rozpocznij grę).",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "Sterować możesz dowolnie wiele razy. Zobacz, jak nazywa się dana wejściowa: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "Liczba 4 jest przekazywana jako dana wejściowa <em>Tempo</em>: W definicji jest <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ Jedna liczba zmieniona w <em>starte Spiel</em> (rozpocznij grę) – dron zaczyna z 5 punktami energii.",

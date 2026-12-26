@@ -143,7 +143,7 @@
 "Was kostet das?": "Was kostet das? (Cât costă?)",
 "Tipp drei Zahlen ein.": "Scrie trei numere.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "Botul spune doar ultimul preț. La fiecare repetare, blocul <em>setze Summe auf (Antwort)</em> suprascrie valoarea veche.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "Botul spune „{}”. Ar trebui să spună: Zusammen: {} (în total).",
+"Der Bot sagt „{}“. Er soll sagen: „Zusammen: {}“.": "Botul spune „{}”. Ar trebui să spună: „Zusammen: {}” (în total).",
 "Die Werte-Tabelle zeigt: Summe ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.": "Tabelul de valori arată: după fiecare repetare, <em>Summe</em> (sumă) este pur și simplu prețul nou. Valoarea veche se pierde.",
 "Die neue Summe ist die alte Summe plus der neue Preis. Dafür gibt es den Block (Summe) + (Antwort).": "Suma nouă este <strong>suma veche plus</strong> prețul nou. Pentru asta există blocul <em>(Summe) + (Antwort)</em>.",
 "Lösung: Zieh Antwort aus setze Summe auf heraus (zurück zu den Blöcken). Dann zieh (Summe) + (Antwort) in das leere Feld.": "Soluție: Scoate blocul <em>Antwort</em> din <em>setze Summe auf</em> (înapoi la blocuri). Apoi trage blocul <em>(Summe) + (Antwort)</em> în câmpul gol.",

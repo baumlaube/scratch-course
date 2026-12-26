@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "лише у другій грі",
 "sofort beim ersten Start": "одразу під час першого запуску",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "Під час першого запуску <em>Zellen</em> (комірки) ще дорівнює 0 – тому це непомітно.",
-"Spätestens dein Partner beim Testen findet es.": "Це виявить щонайпізніше той, хто тестуватиме твою гру.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Це помітять щонайпізніше тоді, коли твою гру тестуватиме хтось інший.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "Тому рядок «після кінця гри знову ⚑» має бути в кожному протоколі тестування.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Що робить <em>warte bis wird Drohne berührt?</em> у скрипті комірки?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Комірка чекає, доки її торкнеться дрон, – потім скрипт іде далі.",

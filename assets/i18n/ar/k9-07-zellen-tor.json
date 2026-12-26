@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "في اللعبة الثانية فقط",
 "sofort beim ersten Start": "فورًا عند أول بداية",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "عند أول بداية تكون قيمة <em>Zellen</em> (الخلايا) ما زالت 0، لذلك لا يظهر الخطأ.",
-"Spätestens dein Partner beim Testen findet es.": "سيكتشفه زميلك عند الاختبار على أبعد تقدير.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "سيظهر الخطأ على أبعد تقدير عندما يختبر شخص آخر لعبتك.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "لذلك يجب أن تكون الحالة «بعد نهاية اللعبة ⚑ من جديد» في كل سجل اختبار.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "ما وظيفة <em>warte bis wird Drohne berührt?</em> في المقطع البرمجي للخلية؟",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "تنتظر الخلية حتى تلامسها الطائرة، ثم يتابع المقطع.",

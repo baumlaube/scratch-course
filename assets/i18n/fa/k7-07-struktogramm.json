@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "هر ستون فقط برای جواب خودش است.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "این خط یعنی: در این صورت کاری برای انجام دادن نیست، مثل <em>falls … dann</em> بدون sonst (وگرنه).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "<em>drehe dich um 120°</em> در نمودار ساختاری فقط یک پله تورفته است، پس در حلقه‌ی بیرونی است.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "عددها جابه‌جا شده‌اند: حلقه‌ی بیرونی 3 بار، حلقه‌ی داخلی 4 بار.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "عددها جابه‌جا شده‌اند. درست این است: حلقه‌ی بیرونی 3 بار، حلقه‌ی داخلی 4 بار.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "حلقه‌ی بیرونی 3 بار، حلقه‌ی داخلی 4 بار. چرخش 120° زیر حلقه‌ی داخلی است.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "نمودار ساختاری: 50 گام حرکت کن، 90 درجه بچرخ، 50 گام حرکت کن",
 "drehe dich um 90°": "drehe dich um 90° (90° بچرخ)",

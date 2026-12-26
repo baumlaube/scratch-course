@@ -419,7 +419,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo <strong>nie</strong> stoi przy krawędzi. Co powie?",
 "Platsch!": "Platsch! (plusk!)",
 "Los!": "Los! (start!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Rozwiązanie: Przeciągnij „Platsch!” (plusk!) na górę (pod <em>dann</em>), a „Trocken.” (sucho.) na dół (pod <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Rozwiązanie: Przeciągnij „Platsch!” (plusk!) na górę (pod <em>dann</em>), a „Trocken!” (sucho!) na dół (pod <em>sonst</em>).",
 "Stopp!": "Stopp! (stop!)",
 "Trocken!": "Trocken! (sucho!)",
 "immer weiter": "ciągle dalej",
@@ -444,7 +444,7 @@
 "drehe dich um 180°": "drehe dich um 180° (obróć się o 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Rozwiązanie: Przeciągnij oba bloki falls (jeżeli) <strong>do środka</strong> bloku <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Blok falls … sonst (jeżeli … w przeciwnym razie) musi być <strong>w</strong> pętli.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Jeszcze nie. W wodzie „Platsch!” (plusk!), poza wodą „Trocken.” (sucho.) – aż do krawędzi.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Jeszcze nie. W wodzie „Platsch!” (plusk!), poza wodą „Trocken!” (sucho!) – aż do krawędzi.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Słówka ze Scratcha do tego projektu",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Testuj:</strong> Po każdym kroku: ⚑ Start i graj. Idź dalej dopiero wtedy, gdy wszystko działa.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Detektyw błędów 🔍 <span class=\"chip\">5 minut</span>",
@@ -651,5 +651,6 @@
 "Zusatzmodul Trickfilm": "Moduł dodatkowy: Film animowany",
 "3 Sekunden": "3 sekundy",
 "Hallo Robo!": "Hallo Robo!",
-"Hallo Pixi!": "Hallo Pixi!"
+"Hallo Pixi!": "Hallo Pixi!",
+"„Trocken!“": "„Trocken!” (sucho!)"
 }

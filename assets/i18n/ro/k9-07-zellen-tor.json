@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "abia la al doilea joc",
 "sofort beim ersten Start": "imediat, la prima pornire",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "La prima pornire, <em>Zellen</em> (celule) este încă 0 – de aceea nu se observă.",
-"Spätestens dein Partner beim Testen findet es.": "Cel mai târziu la testare, perechea ta găsește greșeala.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Cel mai târziu când altcineva îți testează jocul, greșeala iese la iveală.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "De aceea, „după sfârșitul jocului din nou ⚑” trebuie să apară în orice jurnal de testare.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Ce face <em>warte bis wird Drohne berührt?</em> în scriptul celulei?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Celula așteaptă până când o atinge drona – apoi scriptul merge mai departe.",

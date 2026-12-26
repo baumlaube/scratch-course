@@ -143,7 +143,7 @@
 "Was kostet das?": "Was kostet das? (Sa kushton kjo?)",
 "Tipp drei Zahlen ein.": "Shkruaj tre numra.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "Boti thotë vetëm çmimin e fundit. Në çdo përsëritje blloku <em>setze Summe auf (Antwort)</em> e zëvendëson vlerën e vjetër.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "Boti thotë: „{}”. Duhet të thotë: Zusammen: {} (gjithsej).",
+"Der Bot sagt „{}“. Er soll sagen: „Zusammen: {}“.": "Boti thotë: „{}”. Duhet të thotë: „Zusammen: {}” (gjithsej).",
 "Die Werte-Tabelle zeigt: Summe ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.": "Tabela e vlerave tregon: Pas çdo përsëritjeje <em>Summe</em> (shuma) është thjesht çmimi i ri. Vlera e vjetër humbet.",
 "Die neue Summe ist die alte Summe plus der neue Preis. Dafür gibt es den Block (Summe) + (Antwort).": "Shuma e re është <strong>shuma e vjetër plus</strong> çmimi i ri. Për këtë ka një bllok: <em>(Summe) + (Antwort)</em>.",
 "Lösung: Zieh Antwort aus setze Summe auf heraus (zurück zu den Blöcken). Dann zieh (Summe) + (Antwort) in das leere Feld.": "Zgjidhja: Nxirre bllokun <em>Antwort</em> nga blloku <em>setze Summe auf</em> (ktheje te blloqet). Pastaj zvarrit bllokun <em>(Summe) + (Antwort)</em> në fushën bosh.",

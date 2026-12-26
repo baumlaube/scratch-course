@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "كبير أو صغير: هذا غير مهم.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "إذا كانت القيمة التي تُمرَّر تساوي العدد الثابت بالصدفة، لا يظهر الخطأ. لذلك نختبر اللبنة <strong>بعدة</strong> قيم مختلفة.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "هذا بالضبط ما أردنا التخلّص منه: 10 طرق فرعية متشابهة تقريبًا.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "حتى مخططان أكثر من اللازم، فالارتفاع يمكن ضبطه.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "حتى مخططان أكثر من اللازم، فالارتفاع يمكن ضبطه.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "مخطط بنيوي واحد للطريقة الفرعية <em>zeichne Hochhaus (Höhe)</em> (ارسم ناطحة سحاب (الارتفاع)). أما الارتفاعات الـ 10 فمكتوبة في الاستدعاءات في المقطع البرمجي الرئيسي.",
 "Wie hoch wird dieses Hochhaus?": "كم يكون ارتفاع ناطحة السحاب هذه؟",
 "40 ist die Breite – sie steht fest in der Definition.": "40 هو العرض، وهو ثابت في التعريف.",

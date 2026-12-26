@@ -419,7 +419,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "روبو کنار لبه <strong>نیست</strong>. چه می‌گوید؟",
 "Platsch!": "Platsch! (شالاپ!)",
 "Los!": "Los! (برو!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "جواب: «Platsch!» (شالاپ!) را به بالا بکش (زیر <em>dann</em>) و «Trocken.» (خشک.) را به پایین (زیر <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "جواب: «Platsch!» (شالاپ!) را به بالا بکش (زیر <em>dann</em>) و «Trocken!» (خشک!) را به پایین (زیر <em>sonst</em>).",
 "Stopp!": "Stopp! (ایست!)",
 "Trocken!": "Trocken! (خشک!)",
 "immer weiter": "همین‌طور ادامه دارد، بدون پایان",
@@ -444,7 +444,7 @@
 "drehe dich um 180°": "drehe dich um 180° (180° بچرخ)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "جواب: هر دو قطعه‌ی falls (اگر) را به <strong>داخل</strong> قطعه‌ی <em>wiederhole fortlaufend</em> بکش.",
 "Das falls … sonst gehört in die Schleife.": "جای قطعه‌ی falls … sonst (اگر … وگرنه) <strong>داخل</strong> حلقه است.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "هنوز نه. در آب «Platsch!» (شالاپ!)، وگرنه «Trocken.» (خشک.) – تا لبه.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "هنوز نه. در آب «Platsch!» (شالاپ!)، وگرنه «Trocken!» (خشک!) – تا لبه.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 کلمه‌های Scratch برای این پروژه",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>آزمایش:</strong> بعد از هر گام: ⚑ شروع را بزن و بازی کن. فقط وقتی درست کار کرد، ادامه بده.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> کارآگاه خطا 🔍 <span class=\"chip\">5 دقیقه</span>",
@@ -651,5 +651,6 @@
 "Zusatzmodul Trickfilm": "ماژول اضافی: کارتون",
 "3 Sekunden": "3 ثانیه",
 "Hallo Robo!": "Hallo Robo!",
-"Hallo Pixi!": "Hallo Pixi!"
+"Hallo Pixi!": "Hallo Pixi!",
+"„Trocken!“": "«Trocken!» (خشک!)"
 }

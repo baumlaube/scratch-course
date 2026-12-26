@@ -372,7 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (t.vars.Punkte === 8 && t.says.filter((x) => x === "Super!").length === 4) return true;
       if (t.vars.Punkte !== 8) return "Für jede richtige Antwort 2 Punkte: Ändere in der Definition die Zahl bei <em>ändere Punkte um</em>.";
       return "Der Bot soll „Super!“ sagen – genau so geschrieben, mit Ausrufezeichen.";
-    }, ok: "✔ Zwei kleine Änderungen – und alle vier Fragen sind neu. Das ist der Vorteil eines eigenen Blocks." });
+    }, ok: "✔ Zwei kleine Änderungen – und sie gelten für alle vier Fragen. Das ist der Vorteil eines eigenen Blocks." });
   pick($("predE"), { right: 2, fb: $("fbE"),
     miss: ["Gefragt werden muss trotzdem – sonst gibt es keine Antwort.", "Die Punkte müssen trotzdem am Anfang auf 0."],
     why: "Die Lösung käme direkt in den Block: <em>prüfe Antwort (8)</em>. Solche Blöcke mit Eingabe baust du in Klasse 9." });

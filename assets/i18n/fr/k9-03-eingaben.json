@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "Un grand ou un petit nombre, cela ne change rien.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Si la valeur transmise est par hasard égale au nombre fixe, on ne remarque pas l'erreur. C'est pourquoi on teste un bloc avec <strong>plusieurs</strong> valeurs différentes.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "C'est justement ce qu'on voulait éviter : 10 sous-méthodes presque identiques.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Même deux, c'est déjà un de trop : on peut régler la hauteur.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Même deux, c'est déjà un de trop : on peut régler la hauteur.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "Un seul structogramme pour <em>zeichne Hochhaus (Höhe)</em> – dessiner une tour (hauteur). Les 10 hauteurs sont dans les appels du script principal.",
 "Wie hoch wird dieses Hochhaus?": "Quelle sera la hauteur de cette tour ?",
 "40 ist die Breite – sie steht fest in der Definition.": "40, c'est la largeur : elle est fixe dans la définition.",

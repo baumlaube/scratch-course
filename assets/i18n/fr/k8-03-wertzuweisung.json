@@ -143,7 +143,7 @@
 "Was kostet das?": "Was kostet das? (Combien ça coûte ?)",
 "Tipp drei Zahlen ein.": "Tape trois nombres.",
 "Der Bot sagt nur den letzten Preis. In jeder Runde überschreibt setze Summe auf (Antwort) den alten Wert.": "Le bot dit seulement le dernier prix. À chaque tour, le bloc <em>setze Summe auf (Antwort)</em> écrase l'ancienne valeur.",
-"Der Bot sagt „{}“. Gesucht: Zusammen: {}.": "Le bot dit « {} ». Il doit dire : Zusammen: {} (en tout).",
+"Der Bot sagt „{}“. Er soll sagen: „Zusammen: {}“.": "Le bot dit « {} ». Il doit dire : « Zusammen: {} » (en tout).",
 "Die Werte-Tabelle zeigt: Summe ist nach jeder Runde einfach der neue Preis. Der alte Wert geht verloren.": "Le tableau des valeurs le montre : après chaque tour, <em>Summe</em> (somme) contient seulement le nouveau prix. L'ancienne valeur est perdue.",
 "Die neue Summe ist die alte Summe plus der neue Preis. Dafür gibt es den Block (Summe) + (Antwort).": "La nouvelle somme, c'est <strong>l'ancienne somme plus</strong> le nouveau prix. Pour ça, il y a le bloc <em>(Summe) + (Antwort)</em>.",
 "Lösung: Zieh Antwort aus setze Summe auf heraus (zurück zu den Blöcken). Dann zieh (Summe) + (Antwort) in das leere Feld.": "Solution : retire le bloc <em>Antwort</em> du bloc <em>setze Summe auf</em> (remets-le avec les autres blocs). Ensuite, glisse le bloc <em>(Summe) + (Antwort)</em> dans le champ vide.",

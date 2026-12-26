@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "только во второй игре",
 "sofort beim ersten Start": "сразу при первом запуске",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "При первом запуске <em>Zellen</em> (ячейки) ещё равно 0 – поэтому это незаметно.",
-"Spätestens dein Partner beim Testen findet es.": "Самое позднее при тестировании это заметит твой партнёр.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Самое позднее это заметят, когда твою игру будет тестировать кто-то другой.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "Поэтому «после конца игры снова ⚑» должно быть в каждом протоколе тестирования.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Что делает <em>warte bis wird Drohne berührt?</em> в скрипте ячейки?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Ячейка ждёт, пока её не коснётся дрон, – потом скрипт идёт дальше.",

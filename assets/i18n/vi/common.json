@@ -419,7 +419,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo <strong>không</strong> chạm cạnh sân khấu. Robo nói gì?",
 "Platsch!": "Platsch! (tõm!)",
 "Los!": "Los! (bắt đầu!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Lời giải: Kéo “Platsch!” (tõm!) lên trên (dưới chữ <em>dann</em>) và “Trocken.” (khô.) xuống dưới (dưới chữ <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Lời giải: Kéo “Platsch!” (tõm!) lên trên (dưới chữ <em>dann</em>) và “Trocken!” (khô!) xuống dưới (dưới chữ <em>sonst</em>).",
 "Stopp!": "Stopp! (dừng lại!)",
 "Trocken!": "Trocken! (khô!)",
 "immer weiter": "mãi không dừng",
@@ -444,7 +444,7 @@
 "drehe dich um 180°": "drehe dich um 180° (xoay 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Lời giải: Kéo cả hai khối falls (nếu) <strong>vào trong</strong> khối <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Khối falls … sonst (nếu … nếu không thì) phải nằm <strong>trong</strong> vòng lặp.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Chưa đúng. Dưới nước thì “Platsch!” (tõm!), nếu không thì “Trocken.” (khô.) – cho đến cạnh sân khấu.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Chưa đúng. Dưới nước thì “Platsch!” (tõm!), nếu không thì “Trocken!” (khô!) – cho đến cạnh sân khấu.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Từ vựng Scratch cho dự án này",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Thử nghiệm:</strong> Sau mỗi bước: bấm ⚑ Bắt đầu và chơi thử. Khi nào chạy tốt thì mới làm tiếp.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Thám tử tìm lỗi 🔍 <span class=\"chip\">5 phút</span>",
@@ -651,5 +651,6 @@
 "Zusatzmodul Trickfilm": "Phần bổ sung: Phim hoạt hình",
 "3 Sekunden": "3 giây",
 "Hallo Robo!": "Hallo Robo!",
-"Hallo Pixi!": "Hallo Pixi!"
+"Hallo Pixi!": "Hallo Pixi!",
+"„Trocken!“": "“Trocken!” (khô!)"
 }

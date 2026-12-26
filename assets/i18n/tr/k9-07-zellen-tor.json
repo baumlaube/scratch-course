@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "ancak ikinci oyunda",
 "sofort beim ersten Start": "ilk başlatmada hemen",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "İlk başlatmada <em>Zellen</em> (hücreler) hâlâ 0 – bu yüzden fark edilmez.",
-"Spätestens dein Partner beim Testen findet es.": "En geç, arkadaşın test ederken bunu bulur.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "En geç, oyununu başka biri test ederken bu fark edilir.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "Bu yüzden “oyun bitince yeniden ⚑” her test kaydında bulunmalı.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Hücrenin kod dizisinde <em>warte bis wird Drohne berührt?</em> ne yapar?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Hücre, dron ona değene kadar bekler – sonra devam eder.",

@@ -409,7 +409,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "روبو <strong>ليس</strong> عند الحافة. ماذا يقول؟",
 "Platsch!": "Platsch! (طرطشة!)",
 "Los!": "Los! (انطلق!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "الحل: اسحب «Platsch!» (طرطشة!) إلى الأعلى (تحت <em>dann</em>) و «Trocken.» (جاف.) إلى الأسفل (تحت <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "الحل: اسحب «Platsch!» (طرطشة!) إلى الأعلى (تحت <em>dann</em>) و «Trocken!» (جاف!) إلى الأسفل (تحت <em>sonst</em>).",
 "Stopp!": "Stopp! (قف!)",
 "Trocken!": "Trocken! (جاف!)",
 "immer weiter": "يستمر بلا توقف",
@@ -435,7 +435,7 @@
 "drehe dich um 180°": "drehe dich um 180° (استدر 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "الحل: اسحب لبنتي falls (إذا) إلى <strong>داخل</strong> اللبنة <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "مكان اللبنة falls … sonst (إذا … وإلا) هو <strong>داخل</strong> الحلقة.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "ليس بعد. في الماء «Platsch!» (طرطشة!)، وإلا «Trocken.» (جاف.) – حتى الحافة.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "ليس بعد. في الماء «Platsch!» (طرطشة!)، وإلا «Trocken!» (جاف!) – حتى الحافة.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 كلمات Scratch في هذا المشروع",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>الاختبار:</strong> بعد كل خطوة: انقر على ⚑ ابدأ والعب. لا تتابع إلا عندما ينجح الأمر.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> محقق الأخطاء 🔍 <span class=\"chip\">5 دقائق</span>",
@@ -661,5 +661,6 @@
 "▶ Weiter ansehen": "▶ تابع المشاهدة",
 "↻ Noch einmal ansehen": "↻ شاهد مرة أخرى",
 "Figuren anhalten": "إيقاف الشخصيات",
-"Figuren laufen lassen": "تشغيل الشخصيات"
+"Figuren laufen lassen": "تشغيل الشخصيات",
+"„Trocken!“": "«Trocken!» (جاف!)"
 }

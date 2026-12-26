@@ -419,7 +419,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo <strong>n'est pas</strong> au bord. Que dit-il ?",
 "Platsch!": "Platsch! (plouf !)",
 "Los!": "Los! (c'est parti !)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Solution : fais glisser « Platsch! » (plouf !) en haut (sous <em>dann</em>) et « Trocken. » (c'est sec) en bas (sous <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Solution : fais glisser « Platsch! » (plouf !) en haut (sous <em>dann</em>) et « Trocken! » (c'est sec !) en bas (sous <em>sonst</em>).",
 "Stopp!": "Stopp! (stop !)",
 "Trocken!": "Trocken! (c'est sec !)",
 "immer weiter": "encore et encore, sans fin",
@@ -444,7 +444,7 @@
 "drehe dich um 180°": "drehe dich um 180° (tourner de 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Solution : fais glisser les deux blocs falls (si) <strong>dans</strong> la boucle <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Le bloc falls … sonst (si … sinon) doit être <strong>dans</strong> la boucle.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Pas encore. Dans l'eau « Platsch! » (plouf !), sinon « Trocken. » (c'est sec) – jusqu'au bord.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Pas encore. Dans l'eau « Platsch! » (plouf !), sinon « Trocken! » (c'est sec !) – jusqu'au bord.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Les mots de Scratch pour ce projet",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Teste :</strong> Après chaque étape : ⚑ Démarrer et jouer. Continue seulement quand ça marche.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Détective des erreurs 🔍 <span class=\"chip\">5 minutes</span>",
@@ -651,5 +651,6 @@
 "Zusatzmodul Trickfilm": "Module en plus : Film d'animation",
 "3 Sekunden": "3 secondes",
 "Hallo Robo!": "Hallo Robo!",
-"Hallo Pixi!": "Hallo Pixi!"
+"Hallo Pixi!": "Hallo Pixi!",
+"„Trocken!“": "« Trocken! » (c'est sec !)"
 }

@@ -419,7 +419,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo <strong>nuk</strong> është te skaji. Çfarë thotë ai?",
 "Platsch!": "Platsch! (shpllaq!)",
 "Los!": "Los! (nisemi!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Zgjidhja: Zvarrit „Platsch!” (shpllaq!) lart (nën <em>dann</em>) dhe „Trocken.” (thatë) poshtë (nën <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Zgjidhja: Zvarrit „Platsch!” (shpllaq!) lart (nën <em>dann</em>) dhe „Trocken!” (thatë!) poshtë (nën <em>sonst</em>).",
 "Stopp!": "Stopp! (ndal!)",
 "Trocken!": "Trocken! (thatë!)",
 "immer weiter": "vazhdimisht, pa fund",
@@ -444,7 +444,7 @@
 "drehe dich um 180°": "drehe dich um 180° (rrotullohu me 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Zgjidhja: Zvarriti të dyja blloqet falls (nëse) <strong>brenda</strong> bllokut <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Blloku falls … sonst (nëse … përndryshe) duhet të jetë <strong>brenda</strong> ciklit.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Ende jo. Në ujë „Platsch!” (shpllaq!), përndryshe „Trocken.” (thatë) – deri te skaji.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Ende jo. Në ujë „Platsch!” (shpllaq!), përndryshe „Trocken!” (thatë!) – deri te skaji.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Fjalë të Scratch për këtë projekt",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Testo:</strong> Pas çdo hapi: ⚑ Start dhe luaj. Vazhdo më tej vetëm kur funksionon.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Detektivi i gabimeve 🔍 <span class=\"chip\">5 minuta</span>",
@@ -651,5 +651,6 @@
 "Zusatzmodul Trickfilm": "Moduli shtesë: Film vizatimor",
 "3 Sekunden": "3 sekonda",
 "Hallo Robo!": "Hallo Robo!",
-"Hallo Pixi!": "Hallo Pixi!"
+"Hallo Pixi!": "Hallo Pixi!",
+"„Trocken!“": "„Trocken!” (thatë!)"
 }

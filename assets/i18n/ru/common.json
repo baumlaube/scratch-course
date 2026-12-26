@@ -409,7 +409,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Робо стоит <strong>не</strong> у края. Что он говорит?",
 "Platsch!": "Platsch! (плюх!)",
 "Los!": "Los! (вперёд!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Решение: перетащи «Platsch!» (плюх!) вверх (под <em>dann</em>), а «Trocken.» (сухо) вниз (под <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Решение: перетащи «Platsch!» (плюх!) вверх (под <em>dann</em>), а «Trocken!» (сухо!) вниз (под <em>sonst</em>).",
 "Stopp!": "Stopp! (стоп!)",
 "Trocken!": "Trocken! (сухо!)",
 "immer weiter": "без конца",
@@ -435,7 +435,7 @@
 "drehe dich um 180°": "drehe dich um 180° (повернуть на 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Решение: перетащи оба блока falls (если) <strong>внутрь</strong> блока <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Блок falls … sonst (если … иначе) должен быть <strong>внутри</strong> цикла.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Ещё нет. В воде «Platsch!» (плюх!), иначе «Trocken.» (сухо) – и так до края.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Ещё нет. В воде «Platsch!» (плюх!), иначе «Trocken!» (сухо!) – и так до края.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Слова из Scratch к этому проекту",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Проверяй:</strong> после каждого шага нажимай ⚑ Старт и играй. Иди дальше, только когда всё работает.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Детектив ошибок 🔍 <span class=\"chip\">5 минут</span>",
@@ -661,5 +661,6 @@
 "▶ Weiter ansehen": "▶ Смотреть дальше",
 "↻ Noch einmal ansehen": "↻ Посмотреть ещё раз",
 "Figuren anhalten": "Остановить фигурки",
-"Figuren laufen lassen": "Запустить фигурки"
+"Figuren laufen lassen": "Запустить фигурки",
+"„Trocken!“": "«Trocken!» (сухо!)"
 }

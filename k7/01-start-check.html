@@ -122,7 +122,7 @@
 
     <section class="station" id="st-falls" data-tab="B · Fehlerdetektiv" data-stufe="pflicht">
     <h3>Fehlerdetektiv: Pfützen <span class="chip">4 Minuten</span></h3>
-    <p>Robo soll im Wasser „Platsch!“ sagen und sonst „Trocken.“. Klick auf ⚑ Start: Es ist genau verkehrt herum. Repariere das Skript – du musst nur zwei Blöcke tauschen.</p>
+    <p>Robo soll im Wasser „Platsch!“ sagen und sonst „Trocken!“. Klick auf ⚑ Start: Es ist genau verkehrt herum. Repariere das Skript – du musst nur zwei Blöcke tauschen.</p>
     <div id="bB"></div>
     <div id="hintsB"></div>
     <p class="note">Nachlesen: <a href="../k6/03-falls-dann.html">Klasse 6 · Lektion 3: falls … dann</a> und <a href="../k6/04-falls-sonst.html">Lektion 4: falls … sonst</a></p>
@@ -145,7 +145,7 @@
 
     <section id="ueb-5" data-tab="Plus · Der Pfützen-Melder" data-stufe="plus">
     <h3><span class="badge plus">Plus</span> Der Pfützen-Melder <span class="chip">für Schnelle</span></h3>
-    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. Bei jedem Schritt meldet er „Platsch!“ im Wasser, sonst „Trocken.“. Bau das Skript ohne Hilfe.</p>
+    <p>Robo läuft, <strong>bis</strong> er den Rand berührt. Bei jedem Schritt meldet er „Platsch!“ im Wasser, sonst „Trocken!“. Bau das Skript ohne Hilfe.</p>
     <div id="bplus"></div>
   </section>
 
@@ -241,8 +241,8 @@ document.addEventListener("DOMContentLoaded", () => {
           return tr.x < 120 && tr.dir === -90 ? true : "Noch nicht. Schau mit 🐢 zu.";
         }, ok: "✔ Robo kehrt an der Wand um!" } },
     { thema: "falls … sonst", q: "Robo steht auf Blau. Was sagt er?",
-      html: sm([["ifelse", ["color", "blau"], [["say", "Wasser!", 2]], [["say", "Trocken.", 2]]]]),
-      options: ["„Wasser!“", "„Trocken.“", "beides"], right: 0,
+      html: sm([["ifelse", ["color", "blau"], [["say", "Wasser!", 2]], [["say", "Trocken!", 2]]]]),
+      options: ["„Wasser!“", "„Trocken!“", "beides"], right: 0,
       miss: [null, "Auf Blau ist die Bedingung wahr – dann läuft der obere Weg.", "Bei falls … sonst läuft immer genau ein Weg."],
       why: "Die Bedingung ist wahr: Der Weg bei <em>dann</em> läuft." },
     { thema: "falls … sonst", q: "Du drückst <strong>keine</strong> Taste. Was macht Robo?",
@@ -298,14 +298,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const PF = [[-130, -40, -90, 40, "blau"], [70, -40, 110, 40, "blau"]], PS = { x: -210, y: 0, dir: 90 };
   const pf = (d, s) => ["flag", ["repeat", 8, [["move", 50], ["ifelse", ["color", "blau"], d, s]]]];
-  const RICHTIG = B.simulate(pf([["say", "Platsch!", 0.5]], [["say", "Trocken.", 0.5]]), PS, { felder: PF }).says.join();
+  const RICHTIG = B.simulate(pf([["say", "Platsch!", 0.5]], [["say", "Trocken!", 0.5]]), PS, { felder: PF }).says.join();
   B.create($("bB"), { mode: "frei", edit: false, start: PS, felder: PF,
-    script: ["!flag", ["!repeat", 8, [["!move", 50], ["!ifelse", ["!color", "blau"], [["say", "Trocken.", 0.5]], [["say", "Platsch!", 0.5]]]]]],
+    script: ["!flag", ["!repeat", 8, [["!move", 50], ["!ifelse", ["!color", "blau"], [["say", "Trocken!", 0.5]], [["say", "Platsch!", 0.5]]]]]],
     check: (tr) => (tr.says.join() === RICHTIG ? true : tr.says.length !== 8 ? "In jede Lücke gehört genau ein <em>sage</em>-Block." : "Noch verkehrt. Im Wasser ist die Bedingung wahr – welcher Weg läuft dann?"),
     ok: "✔ Bei wahr läuft der obere Weg – dort gehört „Platsch!“ hin." });
   hints($("hintsB"), [
     "Schau mit 👣 zu, wenn Robo in der Pfütze steht. Neben dem falls steht dann <span class=\"sb-val wahr\">wahr</span>.",
-    "Lösung: Zieh „Platsch!“ nach oben (unter <em>dann</em>) und „Trocken.“ nach unten (unter <em>sonst</em>).",
+    "Lösung: Zieh „Platsch!“ nach oben (unter <em>dann</em>) und „Trocken!“ nach unten (unter <em>sonst</em>).",
   ]);
 
   B.create($("bC"), { mode: "frei", echtzeit: true, limit: 300, start: { x: -180, y: 0, dir: 90 },
@@ -332,13 +332,13 @@ document.addEventListener("DOMContentLoaded", () => {
   ]);
 
   B.create($("bplus"), { mode: "frei", limit: 300, start: PS, felder: PF, script: ["!flag"],
-    palette: [["until"], ["touch", "rand"], ["move", 50], ["ifelse"], ["color", "blau"], ["say", "Platsch!", 0.5], ["say", "Trocken.", 0.5]],
+    palette: [["until"], ["touch", "rand"], ["move", 50], ["ifelse"], ["color", "blau"], ["say", "Platsch!", 0.5], ["say", "Trocken!", 0.5]],
     check(tr) {
       const w = where(tr.script, "ifelse");
       if (!findOp(tr.script, "until")) return "Außen fehlt die Schleife <em>wiederhole bis</em>.";
       if (!w || !w.includes("until")) return "Das falls … sonst gehört <strong>in</strong> die Schleife.";
-      const p = tr.says.filter((t) => t === "Platsch!").length, t = tr.says.filter((x) => x === "Trocken.").length;
-      return p === 2 && t >= 5 && tr.beruehrt("rand") ? true : "Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.";
+      const p = tr.says.filter((t) => t === "Platsch!").length, t = tr.says.filter((x) => x === "Trocken!").length;
+      return p === 2 && t >= 5 && tr.beruehrt("rand") ? true : "Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.";
     }, ok: "✔ Schleife außen, falls … sonst innen – Klasse 6 sitzt!" });
 
   /* ---------- Ausblick ---------- */

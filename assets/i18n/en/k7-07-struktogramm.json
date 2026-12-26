@@ -142,7 +142,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Each column is only for its own answer.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "The dash means: In this case there is nothing to do – like <em>falls … dann</em> without sonst (else).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "In the structogram <em>drehe dich um 120°</em> is indented only once – it is in the outer loop.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "The numbers are swapped: outside 3, inside 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "The numbers are swapped: 3 outside and 4 inside is right.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "Outside 3 times, inside 4 times. The turn of 120° is below the inner loop.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Structogram: move 50 steps, turn 90 degrees, move 50 steps",
 "drehe dich um 90°": "drehe dich um 90° (turn 90°)",

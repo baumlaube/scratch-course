@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Każda kolumna działa tylko przy swojej odpowiedzi.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "Kreska znaczy: w tym przypadku nie ma nic do zrobienia – tak jak w bloku <em>falls … dann</em> bez sonst (w przeciwnym razie).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "W struktogramie <em>drehe dich um 120°</em> jest wcięte tylko raz – czyli jest w pętli zewnętrznej.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "Liczby są zamienione: na zewnątrz 3, w środku 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "Liczby są zamienione: poprawnie jest na zewnątrz 3, w środku 4.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "Na zewnątrz 3 razy, w środku 4 razy. Obrót o 120° jest pod pętlą wewnętrzną.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Struktogram: przesuń się o 50 kroków, obróć się o 90 stopni, przesuń się o 50 kroków",
 "drehe dich um 90°": "drehe dich um 90° (obróć się o 90°)",

@@ -149,7 +149,7 @@
 "Jede Spalte gilt nur für ihre Antwort.": "Кожен стовпець діє лише для своєї відповіді.",
 "Der Strich heißt: In diesem Fall gibt es nichts zu tun – wie bei falls … dann ohne sonst.": "Риска означає: у цьому випадку робити нічого не треба – як у <em>falls … dann</em> без sonst (інакше).",
 "drehe dich um 120° ist im Struktogramm nur einmal eingerückt – es steht in der äußeren Schleife.": "<em>drehe dich um 120°</em> у структурограмі зсунуто лише один раз – воно стоїть у зовнішньому циклі.",
-"Die Zahlen sind vertauscht: außen 3, innen 4.": "Числа переплутано: зовні 3, усередині 4.",
+"Die Zahlen sind vertauscht: Richtig ist außen 3, innen 4.": "Числа переплутано: правильно – зовні 3, усередині 4.",
 "Außen 3-mal, innen 4-mal. Die Drehung um 120° steht unter der inneren Schleife.": "Зовні 3 рази, усередині 4 рази. Поворот на 120° стоїть під внутрішнім циклом.",
 "Struktogramm: gehe 50 Schritte, drehe dich um 90 Grad, gehe 50 Schritte": "Структурограма: перемістити на 50 кроків, поворот на 90 градусів, перемістити на 50 кроків",
 "drehe dich um 90°": "drehe dich um 90° (поворот на 90°)",

@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "Lớn hay nhỏ không quan trọng.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Nếu giá trị được truyền tình cờ bằng đúng con số cố định thì ta không nhận ra lỗi. Vì vậy, phải thử một khối với <strong>nhiều</strong> giá trị khác nhau.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "Đó chính là điều chúng ta muốn tránh: 10 phương thức con gần như giống hệt nhau.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Hai sơ đồ cũng đã thừa một – vì chiều cao có thể thay đổi được mà.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Hai sơ đồ cũng đã thừa một – vì chiều cao có thể thay đổi được mà.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "Một sơ đồ cấu trúc cho <em>zeichne Hochhaus (Höhe)</em> (vẽ nhà cao tầng (chiều cao)). 10 chiều cao nằm ở các lời gọi trong đoạn lệnh chính.",
 "Wie hoch wird dieses Hochhaus?": "Nhà cao tầng này sẽ cao bao nhiêu?",
 "40 ist die Breite – sie steht fest in der Definition.": "40 là chiều rộng – nó cố định trong định nghĩa.",

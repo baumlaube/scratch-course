@@ -77,7 +77,7 @@
 "Schau auf die Zahl im wiederhole-Block: 4 Runden. Die Flagge zählt nicht mit.": "Spójrz na liczbę w bloku „wiederhole” (powtórz): 4 powtórzenia. Flagi nie liczymy.",
 "Die Schleife läuft 4 Runden. In jeder Runde läuft jeder Block in ihr einmal.": "Pętla ma 4 powtórzenia. Przy każdym powtórzeniu każdy blok w pętli wykonuje się raz.",
 "✔ Geschafft! 5 Blöcke statt 10 – und Robo malt dasselbe Quadrat.": "✔ Udało się! 5 bloków zamiast 10 – a Robo rysuje taki sam kwadrat.",
-"✔ Super! Wiederhole 3 mal, drehe dich 120 Grad: ein Dreieck.": "✔ Super! Powtórz 3 razy, obróć się o 120 stopni: trójkąt.",
+"✔ Super! Wiederhole 3 mal, drehe dich um 120 Grad: ein Dreieck.": "✔ Super! Powtórz 3 razy, obróć się o 120 stopni: trójkąt.",
 "✔ Fall gelöst! Der drehe-Block stand unter der Schleife und lief nur einmal am Ende. Jetzt läuft er in jeder Runde.": "✔ Sprawa rozwiązana! Blok „drehe” (obróć się) był pod pętlą i wykonywał się tylko raz, na końcu. Teraz wykonuje się przy każdym powtórzeniu.",
 "✔ Stark! 7 Blöcke statt 14 – halb so viele.": "✔ Super! 7 bloków zamiast 14 – o połowę mniej.",
 "Der sage-Block steht nur einmal da – aber in der Schleife. Schau, wie viele Runden sie läuft.": "Blok „sage” (powiedz) jest w skrypcie tylko raz – ale w pętli. Sprawdź, ile powtórzeń ma pętla.",

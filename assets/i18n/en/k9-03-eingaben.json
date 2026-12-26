@@ -90,7 +90,7 @@
 "Groß oder klein spielt keine Rolle.": "Big or small does not matter.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "If the value you pass is by chance the same as the fixed number, you do not notice the bug. That is why you test a block with <strong>several</strong> different values.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "That is exactly what we wanted to avoid: 10 sub-methods that are almost the same.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Even two would be one too many – you can set the height.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Even two would be one too many – you can set the height.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "One structogram for <em>zeichne Hochhaus (Höhe)</em> (draw skyscraper (height)). The 10 heights are in the calls in the main script.",
 "Wie hoch wird dieses Hochhaus?": "How high will this skyscraper be?",
 "40 ist die Breite – sie steht fest in der Definition.": "40 is the width – it is fixed in the definition.",

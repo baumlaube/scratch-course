@@ -127,7 +127,7 @@
 "Es fehlen noch die Schleifen.": "Brakuje jeszcze pętli.",
 "Die zweite Schleife muss in die erste.": "Druga pętla musi być <strong>w środku</strong> pierwszej.",
 "Die Drehung um 90 Grad gehört nach dem Dreieck – also unter die innere Schleife, aber noch in die äußere.": "Obrót o 90 stopni ma być <strong>po</strong> trójkącie – czyli pod pętlą wewnętrzną, ale jeszcze w środku pętli zewnętrznej.",
-"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "Jeden trójkąt: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (powtórz 3 razy – przesuń się o 60, obróć się o 120 stopni).",
+"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich um 120 Grad.": "Jeden trójkąt: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (powtórz 3 razy – przesuń się o 60, obróć się o 120 stopni).",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "Po każdym trójkącie Robo obraca się o 90 stopni. Potem rysuje następny.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Rozwiązanie: <em>wiederhole 4 mal</em> → w środku <em>wiederhole 3 mal</em> (z blokami <em>gehe 60</em> i <em>drehe dich ↻ um 120 Grad</em>), a pod nim <em>drehe dich ↻ um 90 Grad</em>.",
 "Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Schody się zgadzają! Liczba twoich bloków: {}. Wystarczy 7: Co się powtarza?"

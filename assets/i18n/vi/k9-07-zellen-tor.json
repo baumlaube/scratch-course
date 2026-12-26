@@ -138,7 +138,7 @@
 "erst beim zweiten Spiel": "đến lượt chơi thứ hai mới nhận ra",
 "sofort beim ersten Start": "ngay ở lượt chơi đầu tiên",
 "Beim ersten Start ist Zellen noch 0 – darum fällt es nicht auf.": "Khi bắt đầu lượt chơi đầu tiên, <em>Zellen</em> (số pin) vẫn là 0 – vì vậy không ai nhận ra.",
-"Spätestens dein Partner beim Testen findet es.": "Muộn nhất là khi thử trò chơi, bạn bên cạnh sẽ phát hiện ra.",
+"Spätestens wenn jemand anders dein Spiel testet, fällt es auf.": "Muộn nhất là khi người khác thử trò chơi của bạn, lỗi sẽ lộ ra.",
 "Darum gehört „nach Spielende wieder ⚑“ in jedes Testprotokoll.": "Vì vậy, bảng ghi kết quả thử nào cũng cần dòng “sau khi trò chơi kết thúc, bấm lại ⚑”.",
 "Was macht warte bis wird Drohne berührt? im Skript der Zelle?": "Khối <em>warte bis wird Drohne berührt?</em> làm gì trong đoạn lệnh của viên pin?",
 "Die Zelle wartet, bis die Drohne sie berührt – dann geht es weiter.": "Viên pin đợi cho đến khi drone chạm vào – rồi chạy tiếp.",

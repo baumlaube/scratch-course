@@ -93,7 +93,7 @@
 "Groß oder klein spielt keine Rolle.": "Nu contează dacă numărul e mare sau mic.",
 "Wenn der übergebene Wert zufällig gleich der festen Zahl ist, fällt der Fehler nicht auf. Darum testet man einen Block mit mehreren verschiedenen Werten.": "Dacă valoarea transmisă este din întâmplare egală cu numărul fix, greșeala nu se observă. De aceea, un bloc se testează cu <strong>mai multe</strong> valori diferite.",
 "Genau das wollten wir loswerden: 10 fast gleiche Teilmethoden.": "Exact de asta voiam să scăpăm: 10 submetode aproape la fel.",
-"Auch zwei wären schon eine zu viel – die Höhe ist ja einstellbar.": "Chiar și două ar fi cu una prea mult – înălțimea se poate alege la apel.",
+"Auch zwei wären schon eins zu viel – die Höhe ist ja einstellbar.": "Chiar și două ar fi cu una prea mult – înălțimea se poate alege la apel.",
 "Ein Struktogramm für zeichne Hochhaus (Höhe). Die 10 Höhen stehen in den Aufrufen im Hauptskript.": "O singură structogramă pentru <em>zeichne Hochhaus (Höhe)</em> (desenează o clădire înaltă (înălțime)). Cele 10 înălțimi sunt în apelurile din scriptul principal.",
 "Wie hoch wird dieses Hochhaus?": "Ce înălțime va avea această clădire?",
 "40 ist die Breite – sie steht fest in der Definition.": "40 este lățimea – ea este fixă în definiție.",

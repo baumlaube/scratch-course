@@ -89,7 +89,7 @@
 "prüfe Ziel fragt nach Grün und nach den Zellen.": "متد <em>prüfe Ziel</em> (هدف را بررسی کن) رنگ سبز و سلول‌ها را بررسی می‌کند.",
 "steuere Drohne fragt Tasten ab, keine Farben.": "متد <em>steuere Drohne</em> (کوادکوپتر را هدایت کن) کلیدها را بررسی می‌کند، نه رنگ‌ها را.",
 "Lila Wand berührt → Energie weg, zurück zum Start, bei 0 Game over: prüfe Wände.": "برخورد با دیوار بنفش ← کم شدن انرژی، برگشت به جای شروع، و با رسیدن به 0 پایان بازی: متد <em>prüfe Wände</em> (دیوارها را بررسی کن).",
-"Leben heißen hier Energie – und die werden in starte Spiel gesetzt.": "جان‌ها اینجا انرژی نام دارند، و مقدارشان در متد <em>starte Spiel</em> (بازی را شروع کن) تعیین می‌شود.",
+"Leben heißen hier Energie – und die wird in starte Spiel gesetzt.": "جان‌ها اینجا انرژی نام دارند، و مقدارشان در متد <em>starte Spiel</em> (بازی را شروع کن) تعیین می‌شود.",
 "Steuern kannst du beliebig oft. Schau, wie die Eingabe heißt: Tempo.": "هر چند بار که بخواهی می‌توانی هدایت کنی. ببین نام ورودی چیست: <em>Tempo</em>.",
 "Die 4 wird an die Eingabe Tempo übergeben: In der Definition steht ändere x um (Tempo).": "عدد 4 به ورودی <em>Tempo</em> داده می‌شود. در تعریف نوشته شده است: <em>ändere x um (Tempo)</em>.",
 "✔ Eine Zahl in starte Spiel geändert – die Drohne startet mit 5 Energie.": "✔ یک عدد در متد <em>starte Spiel</em> (بازی را شروع کن) تغییر کرد، و کوادکوپتر با 5 واحد انرژی شروع می‌کند.",

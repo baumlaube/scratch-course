@@ -419,7 +419,7 @@
 "Robo steht nicht am Rand. Was sagt er?": "Robo <strong>nu</strong> este la margine. Ce spune?",
 "Platsch!": "Platsch! (pleosc!)",
 "Los!": "Los! (pornesc!)",
-"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken.“ nach unten (unter sonst).": "Soluție: Trage „Platsch!” (pleosc!) sus (sub <em>dann</em>) și „Trocken.” (uscat) jos (sub <em>sonst</em>).",
+"Lösung: Zieh „Platsch!“ nach oben (unter dann) und „Trocken!“ nach unten (unter sonst).": "Soluție: Trage „Platsch!” (pleosc!) sus (sub <em>dann</em>) și „Trocken!” (uscat!) jos (sub <em>sonst</em>).",
 "Stopp!": "Stopp! (stop!)",
 "Trocken!": "Trocken! (uscat!)",
 "immer weiter": "la nesfârșit",
@@ -444,7 +444,7 @@
 "drehe dich um 180°": "drehe dich um 180° (rotește-te 180°)",
 "Lösung: Zieh beide falls-Blöcke in wiederhole fortlaufend.": "Soluție: Trage ambele blocuri falls (dacă) <strong>în</strong> <em>wiederhole fortlaufend</em>.",
 "Das falls … sonst gehört in die Schleife.": "Blocul falls … sonst (dacă … altfel) trebuie să fie <strong>în</strong> buclă.",
-"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken.“ – bis zum Rand.": "Încă nu. În apă „Platsch!” (pleosc!), altfel „Trocken.” (uscat) – până la margine.",
+"Noch nicht. Im Wasser „Platsch!“, sonst „Trocken!“ – bis zum Rand.": "Încă nu. În apă „Platsch!” (pleosc!), altfel „Trocken!” (uscat!) – până la margine.",
 "📖 Scratch-Wörter für dieses Projekt": "📖 Cuvinte din Scratch pentru acest proiect",
 "💡 Testen: Nach jedem Schritt: ⚑ Start und spielen. Erst wenn es klappt, geht es weiter.": "💡 <strong>Testează:</strong> După fiecare pas: ⚑ Start și joacă. Mergi mai departe doar când funcționează.",
 "4 Fehlerdetektiv 🔍 5 Minuten": "<span class=\"step-no\">4</span> Detectivul de greșeli 🔍 <span class=\"chip\">5 minute</span>",
@@ -651,5 +651,6 @@
 "Zusatzmodul Trickfilm": "Modul suplimentar Desen animat",
 "3 Sekunden": "3 secunde",
 "Hallo Robo!": "Hallo Robo!",
-"Hallo Pixi!": "Hallo Pixi!"
+"Hallo Pixi!": "Hallo Pixi!",
+"„Trocken!“": "„Trocken!” (uscat!)"
 }

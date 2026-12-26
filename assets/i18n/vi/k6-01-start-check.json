@@ -127,7 +127,7 @@
 "Es fehlen noch die Schleifen.": "Còn thiếu các vòng lặp.",
 "Die zweite Schleife muss in die erste.": "Vòng lặp thứ hai phải nằm <strong>trong</strong> vòng lặp thứ nhất.",
 "Die Drehung um 90 Grad gehört nach dem Dreieck – also unter die innere Schleife, aber noch in die äußere.": "Khối xoay 90 độ phải nằm <strong>sau</strong> hình tam giác – tức là dưới vòng lặp bên trong, nhưng vẫn ở trong vòng lặp bên ngoài.",
-"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich 120 Grad.": "Một hình tam giác: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (lặp lại 3 lần – di chuyển 60, xoay 120 độ).",
+"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich um 120 Grad.": "Một hình tam giác: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (lặp lại 3 lần – di chuyển 60, xoay 120 độ).",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "Sau mỗi hình tam giác, Robo xoay 90 độ. Sau đó Robo vẽ hình tiếp theo.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Lời giải: <em>wiederhole 4 mal</em> → bên trong có <em>wiederhole 3 mal</em> (với <em>gehe 60</em> và <em>drehe dich ↻ um 120 Grad</em>), và dưới đó là <em>drehe dich ↻ um 90 Grad</em>.",
 "Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Hình bậc thang đúng rồi! Nhưng bạn dùng {} khối. Chỉ cần 7 khối là đủ: Phần nào lặp lại?"
