@@ -1,0 +1,1524 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Fichier → Sauvegarder sur votre ordinateur"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Fichier → Importer depuis votre ordinateur"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"quand ce sprite est cliqué"
+],
+[
+"stoppe andere Skripte der Figur",
+"stop les autres scripts de ce sprite"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"arrière-plan suivant"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"quand la scène est cliquée"
+],
+[
+"nicht wird der Rand berührt?",
+"ne touche pas le bord ?"
+],
+[
+"wird Farbe schwarz berührt?",
+"couleur noire touchée ?"
+],
+[
+"wird Farbe Schwarz berührt?",
+"couleur noire touchée ?"
+],
+[
+"erzeuge Klon von mir selbst",
+"créer un clone de moi-même"
+],
+[
+"wechsle zum nächsten Kostüm",
+"costume suivant"
+],
+[
+"wird Farbe orange berührt?",
+"couleur orange touchée ?"
+],
+[
+"wird Farbe (lila) berührt?",
+"couleur (violette) touchée ?"
+],
+[
+"Wenn ich als Klon entstehe",
+"quand je commence comme un clone"
+],
+[
+"schalte Grafikeffekte aus",
+"annuler les effets graphiques"
+],
+[
+"wird Farbe grün berührt?",
+"couleur verte touchée ?"
+],
+[
+"wird Farbe blau berührt?",
+"couleur bleue touchée ?"
+],
+[
+"wird Farbe gelb berührt?",
+"couleur jaune touchée ?"
+],
+[
+"wird Farbe lila berührt?",
+"couleur violette touchée ?"
+],
+[
+"wird Farbe weiß berührt?",
+"couleur blanche touchée ?"
+],
+[
+"wird Farbe Grün berührt?",
+"couleur verte touchée ?"
+],
+[
+"drehe dich zu Mauszeiger",
+"s'orienter vers le pointeur de souris"
+],
+[
+"wird Mauszeiger berührt?",
+"touche le pointeur de souris ?"
+],
+[
+"nicht wird Rand berührt?",
+"ne touche pas le bord ?"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Modifier → Activer le mode Turbo"
+],
+[
+"schalte Klangeffekte aus",
+"annuler tous les effets sonores"
+],
+[
+"wird Farbe rot berührt?",
+"couleur rouge touchée ?"
+],
+[
+"wird Farbe Rot berührt?",
+"couleur rouge touchée ?"
+],
+[
+"spiele Schlaginstrument",
+"jouer du tambour"
+],
+[
+"Beschriftung hinzufügen",
+"Ajouter une étiquette"
+],
+[
+"falls … , dann … sonst",
+"si … alors … sinon"
+],
+[
+"wird der Rand berührt?",
+"touche le bord ?"
+],
+[
+"Wird der Rand berührt?",
+"touche le bord ?"
+],
+[
+"Eingabefeld hinzufügen",
+"Ajouter une entrée"
+],
+[
+"Erweiterung hinzufügen",
+"Ajouter une extension"
+],
+[
+"wiederhole fortlaufend",
+"répéter indéfiniment"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"quand ⚑ est cliqué"
+],
+[
+"Alle Figuren verbergen",
+"cacher tous les sprites"
+],
+[
+"Wenn das Bühnenbild zu",
+"quand l'arrière-plan bascule sur"
+],
+[
+"wird Farbe … berührt?",
+"couleur … touchée ?"
+],
+[
+"vorheriges Bühnenbild",
+"arrière-plan précédent"
+],
+[
+"zufälliges Bühnenbild",
+"arrière-plan aléatoire"
+],
+[
+"setze Stoppuhr zurück",
+"réinitialiser le chronomètre"
+],
+[
+"wechsle zu Bühnenbild",
+"basculer sur l'arrière-plan"
+],
+[
+"setze Ziehbarkeit auf",
+"mettre mode de glissement à"
+],
+[
+"falls … dann … sonst",
+"si … alors … sinon"
+],
+[
+"stoppe dieses Skript",
+"stop ce script"
+],
+[
+"ändere Lautstärke um",
+"ajouter"
+],
+[
+"setze Lautstärke auf",
+"mettre le volume à"
+],
+[
+"setze Instrument auf",
+"choisir l'instrument"
+],
+[
+"ändere Stiftfarbe um",
+"ajouter"
+],
+[
+"ändere Farbstärke um",
+"ajouter"
+],
+[
+"ändere Stiftdicke um",
+"ajouter"
+],
+[
+"setze Stiftfarbe auf",
+"mettre la couleur du stylo à"
+],
+[
+"setze Farbstärke auf",
+"mettre l'intensité du stylo à"
+],
+[
+"setze Stiftdicke auf",
+"mettre la taille du stylo à"
+],
+[
+"nächstes Bühnenbild",
+"arrière-plan suivant"
+],
+[
+"Maustaste gedrückt?",
+"souris pressée ?"
+],
+[
+"hinterlasse Abdruck",
+"estampiller"
+],
+[
+"ändere Stift Farbe",
+"ajouter à la couleur du stylo"
+],
+[
+"wird Rand berührt?",
+"touche le bord ?"
+],
+[
+"Klänge → Aufnehmen",
+"Sons → Enregistrer"
+],
+[
+"lösche diesen Klon",
+"supprimer ce clone"
+],
+[
+"pralle vom Rand ab",
+"rebondir si le bord est atteint"
+],
+[
+"stoppe alle Klänge",
+"arrêter tous les sons"
+],
+[
+"setze Richtung auf",
+"s'orienter à"
+],
+[
+"drehe dich rechts",
+"tourner à droite ↻"
+],
+[
+"Bühnenbild Nummer",
+"numéro de l'arrière-plan"
+],
+[
+"gehe 10er Schritt",
+"avancer de 10 pas"
+],
+[
+"sende … und warte",
+"envoyer à tous … et attendre"
+],
+[
+"Sekunde im Moment",
+"seconde actuelle"
+],
+[
+"Bühnenbild wählen",
+"Choisir un arrière-plan"
+],
+[
+"schalte Stift ein",
+"stylo en position d'écriture"
+],
+[
+"schalte Stift aus",
+"relever le stylo"
+],
+[
+"ändere Dehnung um",
+"ajouter"
+],
+[
+"setze Dehnung auf",
+"mettre l'étirement à"
+],
+[
+"wechsle zu Kostüm",
+"basculer sur le costume"
+],
+[
+"setze Drehtyp auf",
+"fixer le sens de rotation"
+],
+[
+"drehe dich links",
+"tourner à gauche ↺"
+],
+[
+"Stunde im Moment",
+"heure actuelle"
+],
+[
+"Minute im Moment",
+"minute actuelle"
+],
+[
+"Für alle Figuren",
+"Pour tous les sprites"
+],
+[
+"für alle Figuren",
+"pour tous les sprites"
+],
+[
+"erzeuge Klon von",
+"créer un clone de"
+],
+[
+"Wenn diese Figur",
+"quand ce sprite touche"
+],
+[
+"Zufallszahl von",
+"nombre aléatoire entre"
+],
+[
+"warte 1 Sekunde",
+"attendre 1 seconde"
+],
+[
+"Bühnenbild Name",
+"nom de l'arrière-plan"
+],
+[
+"Zufallsposition",
+"position aléatoire"
+],
+[
+"nächstes Kostüm",
+"costume suivant"
+],
+[
+"Maus x-Position",
+"souris x"
+],
+[
+"Maus y-Position",
+"souris y"
+],
+[
+"ändere Größe um",
+"ajouter"
+],
+[
+"setze Größe auf",
+"mettre la taille à"
+],
+[
+"drehe dich ↺ um",
+"tourner ↺ de"
+],
+[
+"drehe dich ↻ um",
+"tourner ↻ de"
+],
+[
+"ändere Tempo um",
+"ajouter"
+],
+[
+"setze Tempo auf",
+"mettre le tempo à"
+],
+[
+"setze Richtung",
+"s'orienter"
+],
+[
+"Neue Nachricht",
+"Nouveau message"
+],
+[
+"Jahr im Moment",
+"année actuelle"
+],
+[
+"verstecke dich",
+"cacher"
+],
+[
+"Tage seit 2000",
+"jours depuis 2000"
+],
+[
+"wiederhole bis",
+"répéter jusqu'à ce que"
+],
+[
+"Entfernung von",
+"distance de"
+],
+[
+"falls … sonst",
+"si … sinon"
+],
+[
+"Kostüm wählen",
+"Choisir un costume"
+],
+[
+"Kostüm Nummer",
+"numéro du costume"
+],
+[
+"Neue Variable",
+"Créer une variable"
+],
+[
+"Vollbildmodus",
+"Mode plein écran"
+],
+[
+"ändere Effekt",
+"ajouter {1} à l'effet"
+],
+[
+"drehe dich zu",
+"s'orienter vers"
+],
+[
+"falls … dann",
+"si … alors"
+],
+[
+"stoppe alles",
+"stop tout"
+],
+[
+"drehe dich ↻",
+"tourner ↻"
+],
+[
+"drehe dich ↺",
+"tourner ↺"
+],
+[
+"ändere Stift",
+"ajouter au stylo"
+],
+[
+"Meine Blöcke",
+"Mes Blocs"
+],
+[
+"Figur wählen",
+"Choisir un sprite"
+],
+[
+"Klang wählen",
+"Choisir un son"
+],
+[
+"Bühnenbilder",
+"Arrière-plans"
+],
+[
+"Benutzername",
+"nom d'utilisateur"
+],
+[
+"lösche alles",
+"effacer tout"
+],
+[
+"setze Effekt",
+"mettre l'effet"
+],
+[
+"spiele Klang",
+"jouer le son"
+],
+[
+"Zufallszahl",
+"nombre aléatoire"
+],
+[
+"setze … auf",
+"mettre … à"
+],
+[
+"ändere … um",
+"ajouter à …"
+],
+[
+"Kostüm Name",
+"nom du costume"
+],
+[
+"Duplizieren",
+"Dupliquer"
+],
+[
+"duplizieren",
+"dupliquer"
+],
+[
+"setze Stift",
+"régler le stylo"
+],
+[
+"setze Größe",
+"mettre la taille"
+],
+[
+"Datei → Neu",
+"Fichier → Nouveau"
+],
+[
+"Neuer Block",
+"Créer un bloc"
+],
+[
+"Großanzeige",
+"grande lecture"
+],
+[
+"ist online?",
+"En ligne ?"
+],
+[
+"Benutzer-ID",
+"id de l'utilisateur"
+],
+[
+"ändere x um",
+"ajouter"
+],
+[
+"setze x auf",
+"mettre x à"
+],
+[
+"ändere y um",
+"ajouter"
+],
+[
+"setze y auf",
+"mettre y à"
+],
+[
+"drehe dich",
+"tourner"
+],
+[
+"Stiftdicke",
+"taille du stylo"
+],
+[
+"wiederhole",
+"répéter"
+],
+[
+"spiele Ton",
+"jouer la note"
+],
+[
+"Operatoren",
+"Opérateurs"
+],
+[
+"Ereignisse",
+"Événements"
+],
+[
+"Mauszeiger",
+"pointeur de souris"
+],
+[
+"Lautstärke",
+"volume"
+],
+[
+"zeige dich",
+"montrer"
+],
+[
+"x-Position",
+"abscisse x"
+],
+[
+"y-Position",
+"ordonnée y"
+],
+[
+"Lautstärke",
+"volume sonore"
+],
+[
+"Lautstärke",
+"volume"
+],
+[
+"Wenn Taste",
+"quand la touche"
+],
+[
+"wird Farbe",
+"couleur"
+],
+[
+"Definiere",
+"définir"
+],
+[
+"Variablen",
+"Variables"
+],
+[
+"Steuerung",
+"Contrôle"
+],
+[
+"Aufnehmen",
+"Enregistrer"
+],
+[
+"Füllfarbe",
+"Remplissage"
+],
+[
+"Steuerung",
+"Contrôle"
+],
+[
+"warte bis",
+"attendre jusqu'à ce que"
+],
+[
+"gleite in",
+"glisser en"
+],
+[
+"Länge von",
+"longueur de"
+],
+[
+"Kopieren",
+"Copier"
+],
+[
+"Einfügen",
+"Coller"
+],
+[
+"ändere x",
+"ajouter à x"
+],
+[
+"ändere y",
+"ajouter à y"
+],
+[
+"hebe auf",
+"ramasser"
+],
+[
+"pausiere",
+"faire une pause"
+],
+[
+"Aussehen",
+"Apparence"
+],
+[
+"Bewegung",
+"Mouvement"
+],
+[
+"Malstift",
+"Stylo"
+],
+[
+"Rechteck",
+"Rectangle"
+],
+[
+"Richtung",
+"direction"
+],
+[
+"Stoppuhr",
+"chronomètre"
+],
+[
+"Malstift",
+"Stylo"
+],
+[
+"Wenn ich",
+"quand je reçois"
+],
+[
+"verbinde",
+"regrouper"
+],
+[
+"Löschen",
+"Supprimer"
+],
+[
+"löschen",
+"supprimer"
+],
+[
+"setze x",
+"mettre x"
+],
+[
+"Kostüme",
+"Costumes"
+],
+[
+"Antwort",
+"réponse"
+],
+[
+"gehe zu",
+"aller à"
+],
+[
+"Zeichen",
+"lettre"
+],
+[
+"stoppe",
+"stop"
+],
+[
+"gleite",
+"glisser"
+],
+[
+"Fühlen",
+"Capteurs"
+],
+[
+"Klänge",
+"Sons"
+],
+[
+"stoppe",
+"stop"
+],
+[
+"ändere",
+"ajouter"
+],
+[
+"falls",
+"si"
+],
+[
+"nicht",
+"non"
+],
+[
+"Klang",
+"Son"
+],
+[
+"Malen",
+"Peindre"
+],
+[
+"Bühne",
+"Scène"
+],
+[
+"Kreis",
+"Cercle"
+],
+[
+"Linie",
+"Ligne"
+],
+[
+"sonst",
+"sinon"
+],
+[
+"Größe",
+"taille"
+],
+[
+"laut?",
+"fort ?"
+],
+[
+"Musik",
+"Musique"
+],
+[
+"Tempo",
+"tempo"
+],
+[
+"warte",
+"attendre"
+],
+[
+"sende",
+"envoyer à tous"
+],
+[
+"denke",
+"penser à"
+],
+[
+"Farbe",
+"couleur"
+],
+[
+"frage",
+"demander"
+],
+[
+"Taste",
+"touche"
+],
+[
+"setze",
+"mettre"
+],
+[
+"dann",
+"alors"
+],
+[
+"oder",
+"ou"
+],
+[
+"sage",
+"dire"
+],
+[
+"gehe",
+"avancer de"
+],
+[
+"wird",
+"touche"
+],
+[
+"und",
+"et"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"jouer du tambour {0} pendant {1} temps"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"quand l'arrière-plan bascule sur {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"basculer sur l'arrière-plan {0} et attendre"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"remplacer l'élément {0} de la liste {1} par {2}"
+],
+[
+"nicht wird Farbe {0} berührt?",
+"couleur {0} non touchée ?"
+],
+[
+"Wenn diese Figur {0} berührt",
+"quand ce sprite touche {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"quand la touche {0} est pressée"
+],
+[
+"setze Richtung auf {0} Grad",
+"s'orienter à {0} degrés"
+],
+[
+"sende {0} an alle und warte",
+"envoyer à tous {0} et attendre"
+],
+[
+"setze Richtung auf {0} Grad",
+"s'orienter à {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"glisser en {0} secondes à x : {1} y : {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"jouer la note {0} pendant {1} temps"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"quand l'arrière-plan bascule sur {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"si {0} alors … sinon …"
+],
+[
+"nicht Taste {0} gedrückt?",
+"touche {0} non pressée ?"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"basculer sur l'arrière-plan {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"mettre mode de glissement à {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"mettre le volume à {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"tourner ↺ de {0} degrés"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"tourner ↻ de {0} degrés"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"nombre aléatoire entre {0} et {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"ajouter {0} au volume"
+],
+[
+"setze Instrument auf {0}",
+"choisir l'instrument {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"ajouter {0} à la couleur du stylo"
+],
+[
+"ändere Farbstärke um {0}",
+"ajouter {0} à l'intensité du stylo"
+],
+[
+"ändere Stiftdicke um {0}",
+"ajouter {0} à la taille du stylo"
+],
+[
+"setze Stiftfarbe auf {0}",
+"mettre la couleur du stylo à {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"mettre l'intensité du stylo à {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"mettre la taille du stylo à {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"mettre le volume à {0}"
+],
+[
+"nicht wird {0} berührt?",
+"ne touche pas {0} ?"
+],
+[
+"denke {0} für {1} Sekunden",
+"penser à {0} pendant {1} secondes"
+],
+[
+"setze Dehnung auf {0} %",
+"mettre l'étirement à {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"couleur {0} touchée ?"
+],
+[
+"drehe dich um {0} Grad",
+"tourner de {0} degrés"
+],
+[
+"setze Richtung auf {0}",
+"s'orienter à {0}"
+],
+[
+"verstecke Variable {0!}",
+"cacher la variable {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"dire {0} pendant {1} secondes"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"glisser en {0} secondes à {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"insérer {0} en position {1} de {2}"
+],
+[
+"Wenn ich {0} empfange",
+"quand je reçois {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"ajouter {1} à l'effet {0}"
+],
+[
+"setze Effekt {0} auf {1}",
+"mettre l'effet {0} à {1}"
+],
+[
+"ändere Dehnung um {0}",
+"ajouter {0} à l'étirement"
+],
+[
+"wechsle zu Kostüm {0}",
+"basculer sur le costume {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"fixer le sens de rotation {0}"
+],
+[
+"spiele Klang {0} ganz",
+"jouer le son {0} jusqu'au bout"
+],
+[
+"setze Dehnung auf {0}",
+"mettre l'étirement à {0}"
+],
+[
+"erzeuge Klon von {0}",
+"créer un clone de {0}"
+],
+[
+"lösche alles aus {0!}",
+"supprimer tous les éléments de la liste {0}"
+],
+[
+"pausiere {0} Schläge",
+"faire une pause pendant {0} temps"
+],
+[
+"ändere Stift {0} um {1}",
+"ajouter {1} à la {0} du stylo"
+],
+[
+"setze Stift {0} auf {1}",
+"mettre la {0} du stylo à {1}"
+],
+[
+"Wenn diese Figur {0}",
+"quand ce sprite touche {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"numéro du costume = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"touche {0} pressée ?"
+],
+[
+"verstecke Liste {0!}",
+"cacher la liste {0}"
+],
+[
+"ändere Größe um {0}",
+"ajouter {0} à la taille"
+],
+[
+"setze Größe auf {0}",
+"mettre la taille à {0}"
+],
+[
+"gehe {0} er Schritt",
+"avancer de {0} pas"
+],
+[
+"Farbe {0} berührt {1}?",
+"couleur {0} touche {1} ?"
+],
+[
+"frage {0} und warte",
+"demander {0} et attendre"
+],
+[
+"Taste {0} gedrückt?",
+"touche {0} pressée ?"
+],
+[
+"ändere Tempo um {0}",
+"ajouter {0} au tempo"
+],
+[
+"setze Tempo auf {0}",
+"mettre le tempo à {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"tourner ↺ de {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"tourner ↻ de {0}"
+],
+[
+"wiederhole {0}-mal",
+"répéter {0} fois"
+],
+[
+"wiederhole {0} mal",
+"répéter {0} fois"
+],
+[
+"warte {0} Sekunden",
+"attendre {0} secondes"
+],
+[
+"wiederhole bis {0}",
+"répéter jusqu'à ce que {0}"
+],
+[
+"zeige Variable {0!}",
+"montrer la variable {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"ajouter {0} à {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"position de {0} dans {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"aller à x : {0} y : {1}"
+],
+[
+"Entfernung von {0}",
+"distance de {0}"
+],
+[
+"drehe dich um {0}",
+"tourner de {0}"
+],
+[
+"gehe {0} Schritte",
+"avancer de {0} pas"
+],
+[
+"sende {0} an alle",
+"envoyer à tous {0}"
+],
+[
+"drehe dich zu {0}",
+"s'orienter vers {0}"
+],
+[
+"verbinde {0} und {1}",
+"regrouper {0} et {1}"
+],
+[
+"wird {0} berührt?",
+"touche {0} ?"
+],
+[
+"falls {0} , dann",
+"si {0} alors"
+],
+[
+"falls {0}, dann {1}",
+"si {0} alors {1}"
+],
+[
+"Element {0!} von {1}",
+"élément {0} de {1}"
+],
+[
+"Zeichen {0} von {1}",
+"lettre {0} de {1}"
+],
+[
+"spiele Klang {0}",
+"jouer le son {0}"
+],
+[
+"falls {0}, dann",
+"si {0} alors"
+],
+[
+"lösche {0!} aus {1}",
+"supprimer l'élément {0} de {1}"
+],
+[
+"zeige Liste {0!}",
+"montrer la liste {0}"
+],
+[
+"ändere x um {0}",
+"ajouter {0} à x"
+],
+[
+"setze x auf {0}",
+"mettre x à {0}"
+],
+[
+"ändere y um {0}",
+"ajouter {0} à y"
+],
+[
+"setze y auf {0}",
+"mettre y à {0}"
+],
+[
+"drehe dich {0}",
+"tourner {0}"
+],
+[
+"wiederhole {0}",
+"répéter {0} fois"
+],
+[
+"spiele Ton {0}",
+"jouer la note {0}"
+],
+[
+"setze {0!} auf {1}",
+"mettre {0} à {1}"
+],
+[
+"ändere {0!} um {1}",
+"ajouter {1} à {0}"
+],
+[
+"Bühnenbild {0}",
+"{0} de l'arrière-plan"
+],
+[
+"Wenn Taste {0}",
+"quand la touche {0}"
+],
+[
+"wird Farbe {0}",
+"couleur {0}"
+],
+[
+"Definiere {0}",
+"définir {0}"
+],
+[
+"setze {0!} auf",
+"mettre {0} à"
+],
+[
+"ändere {0!} um",
+"ajouter … à {0}"
+],
+[
+"ändere um {0}",
+"ajouter {0}"
+],
+[
+"setze auf {0}",
+"mettre à {0}"
+],
+[
+"{0} im Moment",
+"{0} (maintenant)"
+],
+[
+"warte bis {0}",
+"attendre jusqu'à ce que {0}"
+],
+[
+"Länge von {0!}",
+"longueur de {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} contient {1} ?"
+],
+[
+"Länge von {0}",
+"longueur de {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} contient {1} ?"
+],
+[
+"{0} im Moment",
+"{0} (maintenant)"
+],
+[
+"pausiere {0}",
+"faire une pause {0}"
+],
+[
+"{0} gerundet",
+"arrondi de {0}"
+],
+[
+"Wenn ich {0}",
+"quand je reçois {0}"
+],
+[
+"drehe ↻ {0}",
+"tourner ↻ de {0}"
+],
+[
+"drehe ↺ {0}",
+"tourner ↺ de {0}"
+],
+[
+"Wenn {0} > {1}",
+"quand {0} > {1}"
+],
+[
+"gehe zu {0}",
+"aller à {0}"
+],
+[
+"Kostüm {0}",
+"{0} du costume"
+],
+[
+"falls {0}",
+"si {0}"
+],
+[
+"drehe {0}",
+"tourner de {0}"
+],
+[
+"denke {0}",
+"penser à {0}"
+],
+[
+"{0} oder {1}",
+"{0} ou {1}"
+],
+[
+"nicht {0}",
+"non {0}"
+],
+[
+"warte {0}",
+"attendre {0}"
+],
+[
+"sende {0}",
+"envoyer à tous {0}"
+],
+[
+"frage {0}",
+"demander {0}"
+],
+[
+"Taste {0}",
+"touche {0}"
+],
+[
+"sage {0}",
+"dire {0}"
+],
+[
+"{0} und {1}",
+"{0} et {1}"
+],
+[
+"{0} mod {1}",
+"{0} modulo {1}"
+],
+[
+"{0} von {1}",
+"{0} de {1}"
+],
+[
+"gehe {0}",
+"avancer de {0}"
+],
+[
+"wird {0}",
+"touche {0}"
+]
+],
+"w": {
+"alles": "tout",
+"dieses Skript": "ce script",
+"andere Skripte der Figur": "les autres scripts de ce sprite",
+"mir selbst": "moi-même",
+"Stoppuhr": "chronomètre",
+"Lautstärke": "volume",
+"Leertaste": "espace",
+"Pfeil nach links": "flèche gauche",
+"Pfeil nach rechts": "flèche droite",
+"Pfeil nach unten": "flèche bas",
+"Pfeil nach oben": "flèche haut",
+"beliebiges": "n'importe laquelle",
+"Farbe": "couleur",
+"Fischauge": "fisheye",
+"Wirbel": "tourbillon",
+"Pixel": "pixeliser",
+"Mosaik": "mosaïque",
+"Helligkeit": "luminosité",
+"Durchsichtigkeit": "fantôme (transparence)",
+"Nummer": "numéro",
+"Name": "nom",
+"links": "gauche",
+"rechts": "droite",
+"Mauszeiger": "pointeur de souris",
+"Zufallsrichtung": "direction aléatoire",
+"Zufallsposition": "position aléatoire",
+"links-rechts": "gauche-droite",
+"nicht drehen": "ne tourne pas",
+"rundherum": "à 360°",
+"Rand": "bord",
+"ziehbar": "glissable",
+"nicht ziehbar": "non glissable",
+"Jahr": "année",
+"Monat": "mois",
+"Datum": "date",
+"Wochentag": "jour de la semaine",
+"Stunde": "heure",
+"Minute": "minute",
+"Sekunde": "seconde",
+"Basstrommel": "Grosse caisse",
+"Bongo": "Bongo",
+"Cabasa": "Cabasa",
+"Klangstäbe": "Claves",
+"Geschlossene Hi-Hat": "Charleston fermé",
+"Konga": "Conga",
+"Kuhglocke": "Sonnaille",
+"Crash-Becken": "Cymbale crash",
+"Cuíca": "Cuíca",
+"Güiro": "Guiro",
+"Klatschen": "Claquement de main",
+"Offene Hi-Hat": "Charleston ouvert",
+"Side-Stick": "Side Stick",
+"Snare-Drum": "Caisse claire",
+"Tamburin": "Tambourin",
+"Triangel": "Triangle",
+"Vibraslap": "Vibraslap",
+"Holzblock": "Wood-block",
+"Bass-Gitarre": "Basse",
+"Fagott": "Basson",
+"Cello": "Violoncelle",
+"Chor": "Chorale",
+"Klarinette": "Clarinette",
+"E-Gitarre": "Guitare électrique",
+"E-Piano": "Piano électrique",
+"Querflöte": "Flûte",
+"Gitarre": "Guitare",
+"Marimba": "Marimba",
+"Musikbox": "Boîte à musique",
+"Orgel": "Orgue",
+"Klavier": "Piano",
+"Pizzicato": "Pizzicato",
+"Saxophon": "Saxophone",
+"Steel-Drum": "Steel Drum",
+"Lead-Synthesizer": "Lead synthétisé",
+"Pad-Synthesizer": "Pad synthétisé",
+"Posaune": "Trombone",
+"Vibraphon": "Vibraphone",
+"Blockflöte": "Flûte en bois",
+"Sättigung": "saturation",
+"Transparenz": "transparence",
+"Höhe": "hauteur",
+"Pfeil …": "flèche …",
+"rot": "rouge",
+"grün": "vert",
+"blau": "bleu",
+"gelb": "jaune",
+"lila": "violet",
+"orange": "orange",
+"schwarz": "noir",
+"weiß": "blanc",
+"Schwarz": "noir",
+"Rot": "rouge",
+"Grün": "vert",
+"Antwort": "réponse"
+}
+}
