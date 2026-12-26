@@ -1,0 +1,1463 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Tập tin → Lưu về máy tính"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Tập tin → Mở từ máy tính"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"khi bấm vào nhân vật này"
+],
+[
+"stoppe andere Skripte der Figur",
+"dừng các đoạn lệnh khác của nhân vật"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"chuyển sang phông nền tiếp theo"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"khi bấm vào sân khấu"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"khi bấm vào phông nền"
+],
+[
+"wechsle zum nächsten Kostüm",
+"chuyển sang trang phục tiếp theo"
+],
+[
+"Wenn ich als Klon entstehe",
+"khi tôi bắt đầu là một bản sao"
+],
+[
+"schalte Grafikeffekte aus",
+"bỏ các hiệu ứng đồ họa"
+],
+[
+"wird Mauszeiger berührt?",
+"đang chạm con trỏ chuột?"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Chỉnh sửa → Chế độ Turbo"
+],
+[
+"schalte Klangeffekte aus",
+"xóa hiệu ứng âm thanh"
+],
+[
+"spiele Schlaginstrument",
+"chơi nhạc cụ gõ"
+],
+[
+"Beschriftung hinzufügen",
+"Thêm nhãn"
+],
+[
+"falls … , dann … sonst",
+"nếu … thì … nếu không thì"
+],
+[
+"wird der Rand berührt?",
+"đang chạm cạnh?"
+],
+[
+"Wird der Rand berührt?",
+"đang chạm cạnh?"
+],
+[
+"Eingabefeld hinzufügen",
+"Thêm dữ liệu đầu vào"
+],
+[
+"Erweiterung hinzufügen",
+"Thêm phần mở rộng"
+],
+[
+"wiederhole fortlaufend",
+"lặp lại liên tục"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"khi bấm vào ⚑"
+],
+[
+"Alle Figuren verbergen",
+"ẩn tất cả nhân vật"
+],
+[
+"Wenn das Bühnenbild zu",
+"khi phông nền chuyển thành"
+],
+[
+"wird Farbe … berührt?",
+"đang chạm màu …?"
+],
+[
+"vorheriges Bühnenbild",
+"phông nền trước"
+],
+[
+"zufälliges Bühnenbild",
+"phông nền ngẫu nhiên"
+],
+[
+"setze Stoppuhr zurück",
+"đặt lại đồng hồ bấm giờ"
+],
+[
+"wechsle zu Bühnenbild",
+"đổi phông nền thành"
+],
+[
+"setze Ziehbarkeit auf",
+"đặt chế độ kéo thành"
+],
+[
+"falls … dann … sonst",
+"nếu … thì … nếu không thì"
+],
+[
+"stoppe dieses Skript",
+"dừng đoạn lệnh này"
+],
+[
+"ändere Lautstärke um",
+"thay đổi âm lượng một lượng"
+],
+[
+"setze Lautstärke auf",
+"đặt âm lượng thành"
+],
+[
+"setze Instrument auf",
+"đặt nhạc cụ thành"
+],
+[
+"ändere Stiftfarbe um",
+"thay đổi màu bút một lượng"
+],
+[
+"ändere Farbstärke um",
+"thay đổi độ đậm của bút một lượng"
+],
+[
+"ändere Stiftdicke um",
+"thay đổi độ dày nét bút một lượng"
+],
+[
+"setze Stiftfarbe auf",
+"đặt màu bút thành"
+],
+[
+"setze Farbstärke auf",
+"đặt độ đậm của bút thành"
+],
+[
+"setze Stiftdicke auf",
+"đặt độ dày nét bút thành"
+],
+[
+"nächstes Bühnenbild",
+"phông nền tiếp theo"
+],
+[
+"nächstes Bühnenbild",
+"chuyển sang phông nền tiếp theo"
+],
+[
+"Maustaste gedrückt?",
+"đang bấm chuột?"
+],
+[
+"hinterlasse Abdruck",
+"in hình"
+],
+[
+"ändere Stift Farbe",
+"thay đổi màu của bút"
+],
+[
+"wird Rand berührt?",
+"đang chạm cạnh?"
+],
+[
+"Klänge → Aufnehmen",
+"Âm thanh → Ghi âm"
+],
+[
+"lösche diesen Klon",
+"xóa bản sao này"
+],
+[
+"pralle vom Rand ab",
+"bật lại nếu chạm cạnh"
+],
+[
+"stoppe alle Klänge",
+"dừng mọi âm thanh"
+],
+[
+"setze Richtung auf",
+"đặt hướng thành"
+],
+[
+"drehe dich rechts",
+"xoay phải ↻"
+],
+[
+"Bühnenbild Nummer",
+"số thứ tự phông nền"
+],
+[
+"gehe 10er Schritt",
+"di chuyển 10 bước"
+],
+[
+"sende … und warte",
+"phát tin … và đợi"
+],
+[
+"Bühnenbild wählen",
+"Chọn một phông nền"
+],
+[
+"schalte Stift ein",
+"đặt bút xuống"
+],
+[
+"schalte Stift aus",
+"nhấc bút lên"
+],
+[
+"ändere Dehnung um",
+"thay đổi độ kéo giãn một lượng"
+],
+[
+"setze Dehnung auf",
+"đặt độ kéo giãn thành"
+],
+[
+"wechsle zu Kostüm",
+"chuyển sang trang phục"
+],
+[
+"setze Drehtyp auf",
+"đặt kiểu xoay thành"
+],
+[
+"drehe dich links",
+"xoay trái ↺"
+],
+[
+"Stunde im Moment",
+"giờ hiện tại"
+],
+[
+"Für alle Figuren",
+"Cho tất cả nhân vật"
+],
+[
+"für alle Figuren",
+"cho tất cả nhân vật"
+],
+[
+"erzeuge Klon von",
+"tạo bản sao của"
+],
+[
+"Wenn diese Figur",
+"khi nhân vật này chạm vào"
+],
+[
+"Zufallszahl von",
+"số ngẫu nhiên từ"
+],
+[
+"warte 1 Sekunde",
+"đợi 1 giây"
+],
+[
+"Bühnenbild Name",
+"tên phông nền"
+],
+[
+"Zufallsposition",
+"vị trí ngẫu nhiên"
+],
+[
+"nächstes Kostüm",
+"trang phục tiếp theo"
+],
+[
+"Maus x-Position",
+"tọa độ x con trỏ chuột"
+],
+[
+"Maus y-Position",
+"tọa độ y con trỏ chuột"
+],
+[
+"ändere Größe um",
+"thay đổi kích thước một lượng"
+],
+[
+"setze Größe auf",
+"đặt kích thước thành"
+],
+[
+"drehe dich ↺ um",
+"xoay ↺"
+],
+[
+"drehe dich ↻ um",
+"xoay ↻"
+],
+[
+"ändere Tempo um",
+"thay đổi nhịp độ một lượng"
+],
+[
+"setze Tempo auf",
+"đặt nhịp độ thành"
+],
+[
+"setze Richtung",
+"đặt hướng"
+],
+[
+"Neue Nachricht",
+"Tin nhắn mới"
+],
+[
+"Jahr im Moment",
+"năm hiện tại"
+],
+[
+"verstecke dich",
+"ẩn"
+],
+[
+"Tage seit 2000",
+"số ngày từ năm 2000"
+],
+[
+"wiederhole bis",
+"lặp lại cho đến khi"
+],
+[
+"Entfernung von",
+"khoảng cách đến"
+],
+[
+"falls … sonst",
+"nếu … nếu không thì"
+],
+[
+"Kostüm wählen",
+"Chọn một trang phục"
+],
+[
+"Kostüm Nummer",
+"số thứ tự trang phục"
+],
+[
+"Neue Variable",
+"Tạo một biến"
+],
+[
+"Vollbildmodus",
+"Toàn màn hình"
+],
+[
+"ändere Effekt",
+"thay đổi hiệu ứng"
+],
+[
+"drehe dich zu",
+"hướng về phía"
+],
+[
+"falls … dann",
+"nếu … thì"
+],
+[
+"stoppe alles",
+"dừng tất cả"
+],
+[
+"drehe dich ↻",
+"xoay ↻"
+],
+[
+"drehe dich ↺",
+"xoay ↺"
+],
+[
+"ändere Stift",
+"thay đổi bút"
+],
+[
+"Meine Blöcke",
+"Khối của tôi"
+],
+[
+"Figur wählen",
+"Chọn một nhân vật"
+],
+[
+"Klang wählen",
+"Chọn một âm thanh"
+],
+[
+"Bühnenbilder",
+"Phông nền"
+],
+[
+"Benutzername",
+"tên đăng nhập"
+],
+[
+"lösche alles",
+"xóa tất cả"
+],
+[
+"setze Effekt",
+"đặt hiệu ứng"
+],
+[
+"spiele Klang",
+"bắt đầu âm thanh"
+],
+[
+"Zufallszahl",
+"số ngẫu nhiên"
+],
+[
+"setze … auf",
+"đặt … thành"
+],
+[
+"ändere … um",
+"thay đổi … một lượng"
+],
+[
+"Kostüm Name",
+"tên trang phục"
+],
+[
+"Duplizieren",
+"Nhân bản"
+],
+[
+"duplizieren",
+"nhân bản"
+],
+[
+"setze Stift",
+"đặt bút"
+],
+[
+"setze Größe",
+"đặt kích thước"
+],
+[
+"Datei → Neu",
+"Tập tin → Mới"
+],
+[
+"Neuer Block",
+"Tạo một khối"
+],
+[
+"Großanzeige",
+"hiển thị cỡ lớn"
+],
+[
+"ist online?",
+"đang trực tuyến?"
+],
+[
+"Benutzer-ID",
+"id người dùng"
+],
+[
+"ändere x um",
+"thay đổi x một lượng"
+],
+[
+"setze x auf",
+"đặt x thành"
+],
+[
+"ändere y um",
+"thay đổi y một lượng"
+],
+[
+"setze y auf",
+"đặt y thành"
+],
+[
+"drehe dich",
+"xoay"
+],
+[
+"Stiftdicke",
+"độ dày nét bút"
+],
+[
+"wiederhole",
+"lặp lại"
+],
+[
+"spiele Ton",
+"chơi nốt nhạc"
+],
+[
+"Operatoren",
+"Các phép toán"
+],
+[
+"Ereignisse",
+"Sự kiện"
+],
+[
+"Mauszeiger",
+"con trỏ chuột"
+],
+[
+"Lautstärke",
+"âm lượng"
+],
+[
+"zeige dich",
+"hiện"
+],
+[
+"x-Position",
+"tọa độ x"
+],
+[
+"y-Position",
+"tọa độ y"
+],
+[
+"Lautstärke",
+"độ ồn"
+],
+[
+"Lautstärke",
+"âm lượng"
+],
+[
+"Wenn Taste",
+"khi bấm phím"
+],
+[
+"wird Farbe",
+"đang chạm màu"
+],
+[
+"Definiere",
+"định nghĩa"
+],
+[
+"Variablen",
+"Các biến"
+],
+[
+"Steuerung",
+"Điều khiển"
+],
+[
+"Aufnehmen",
+"Ghi âm"
+],
+[
+"Füllfarbe",
+"Màu tô"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"warte bis",
+"đợi đến khi"
+],
+[
+"gleite in",
+"lướt trong"
+],
+[
+"Länge von",
+"độ dài của"
+],
+[
+"Kopieren",
+"Sao chép"
+],
+[
+"Einfügen",
+"Dán"
+],
+[
+"ändere x",
+"thay đổi x"
+],
+[
+"ändere y",
+"thay đổi y"
+],
+[
+"hebe auf",
+"nhặt lên"
+],
+[
+"pausiere",
+"nghỉ"
+],
+[
+"Aussehen",
+"Hiển thị"
+],
+[
+"Bewegung",
+"Chuyển động"
+],
+[
+"Malstift",
+"Bút vẽ"
+],
+[
+"Rechteck",
+"Hình chữ nhật"
+],
+[
+"Richtung",
+"hướng"
+],
+[
+"Stoppuhr",
+"đồng hồ bấm giờ"
+],
+[
+"Malstift",
+"Bút vẽ"
+],
+[
+"Wenn ich",
+"khi nhận tin"
+],
+[
+"verbinde",
+"kết hợp"
+],
+[
+"Löschen",
+"Xóa"
+],
+[
+"löschen",
+"xóa"
+],
+[
+"setze x",
+"đặt x"
+],
+[
+"Kostüme",
+"Trang phục"
+],
+[
+"Antwort",
+"câu trả lời"
+],
+[
+"gehe zu",
+"đi tới"
+],
+[
+"Zeichen",
+"ký tự thứ"
+],
+[
+"stoppe",
+"dừng lại"
+],
+[
+"gleite",
+"lướt"
+],
+[
+"Fühlen",
+"Cảm biến"
+],
+[
+"Klänge",
+"Âm thanh"
+],
+[
+"stoppe",
+"dừng lại"
+],
+[
+"ändere",
+"thay đổi"
+],
+[
+"falls",
+"nếu"
+],
+[
+"nicht",
+"không phải"
+],
+[
+"Klang",
+"Âm thanh"
+],
+[
+"Malen",
+"Vẽ"
+],
+[
+"Bühne",
+"Sân khấu"
+],
+[
+"Kreis",
+"Hình tròn"
+],
+[
+"Linie",
+"Đường thẳng"
+],
+[
+"sonst",
+"nếu không thì"
+],
+[
+"Größe",
+"kích thước"
+],
+[
+"laut?",
+"tiếng to?"
+],
+[
+"Musik",
+"Âm nhạc"
+],
+[
+"Tempo",
+"nhịp độ"
+],
+[
+"warte",
+"đợi"
+],
+[
+"sende",
+"phát tin"
+],
+[
+"denke",
+"nghĩ"
+],
+[
+"Farbe",
+"màu"
+],
+[
+"frage",
+"hỏi"
+],
+[
+"Taste",
+"phím"
+],
+[
+"setze",
+"đặt"
+],
+[
+"dann",
+"thì"
+],
+[
+"oder",
+"hoặc"
+],
+[
+"sage",
+"nói"
+],
+[
+"gehe",
+"di chuyển"
+],
+[
+"wird",
+"đang chạm"
+],
+[
+"und",
+"và"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"chơi nhạc cụ gõ {0} trong {1} phách"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"khi phông nền chuyển thành {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"đổi phông nền thành {0} và đợi"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"thay thế phần tử thứ {0} của danh sách {1} bằng {2}"
+],
+[
+"nicht wird Farbe {0} berührt?",
+"không chạm màu {0}?"
+],
+[
+"Wenn diese Figur {0} berührt",
+"khi nhân vật này chạm vào {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"khi bấm phím {0}"
+],
+[
+"setze Richtung auf {0} Grad",
+"đặt hướng thành {0} độ"
+],
+[
+"sende {0} an alle und warte",
+"phát tin {0} và đợi"
+],
+[
+"setze Richtung auf {0} Grad",
+"đặt hướng thành {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"lướt trong {0} giây tới x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"chơi nốt nhạc {0} trong {1} phách"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"khi phông nền chuyển thành {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"nếu {0} thì … nếu không thì …"
+],
+[
+"nicht Taste {0} gedrückt?",
+"không bấm phím {0}?"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"đổi phông nền thành {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"đặt chế độ kéo thành {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"đặt âm lượng thành {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"xoay ↺ {0} độ"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"xoay ↻ {0} độ"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"số ngẫu nhiên từ {0} đến {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"thay đổi âm lượng một lượng {0}"
+],
+[
+"setze Instrument auf {0}",
+"đặt nhạc cụ thành {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"thay đổi màu bút một lượng {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"thay đổi độ đậm của bút một lượng {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"thay đổi độ dày nét bút một lượng {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"đặt màu bút thành {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"đặt độ đậm của bút thành {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"đặt độ dày nét bút thành {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"đặt âm lượng thành {0}"
+],
+[
+"nicht wird {0} berührt?",
+"không chạm {0}?"
+],
+[
+"denke {0} für {1} Sekunden",
+"nghĩ {0} trong {1} giây"
+],
+[
+"setze Dehnung auf {0} %",
+"đặt độ kéo giãn thành {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"đang chạm màu {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"xoay {0} độ"
+],
+[
+"setze Richtung auf {0}",
+"đặt hướng thành {0}"
+],
+[
+"verstecke Variable {0!}",
+"ẩn biến {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"nói {0} trong {1} giây"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"lướt trong {0} giây tới {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"thêm phần tử {0} tại vị trí {1} của {2}"
+],
+[
+"Wenn ich {0} empfange",
+"khi nhận tin {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"thay đổi hiệu ứng {0} một lượng {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"đặt hiệu ứng {0} thành {1}"
+],
+[
+"ändere Dehnung um {0}",
+"thay đổi độ kéo giãn một lượng {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"chuyển sang trang phục {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"đặt kiểu xoay thành {0}"
+],
+[
+"spiele Klang {0} ganz",
+"phát âm thanh {0} đến hết"
+],
+[
+"setze Dehnung auf {0}",
+"đặt độ kéo giãn thành {0}"
+],
+[
+"erzeuge Klon von {0}",
+"tạo bản sao của {0}"
+],
+[
+"lösche alles aus {0!}",
+"xóa tất cả khỏi danh sách {0}"
+],
+[
+"pausiere {0} Schläge",
+"nghỉ trong {0} phách"
+],
+[
+"ändere Stift {0} um {1}",
+"thay đổi {0} của bút một lượng {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"đặt {0} của bút thành {1}"
+],
+[
+"Wenn diese Figur {0}",
+"khi nhân vật này chạm vào {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"số thứ tự trang phục = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"phím {0} đang được bấm?"
+],
+[
+"verstecke Liste {0!}",
+"ẩn danh sách {0}"
+],
+[
+"ändere Größe um {0}",
+"thay đổi kích thước một lượng {0}"
+],
+[
+"setze Größe auf {0}",
+"đặt kích thước thành {0}"
+],
+[
+"gehe {0} er Schritt",
+"di chuyển {0} bước"
+],
+[
+"Farbe {0} berührt {1}?",
+"màu {0} đang chạm {1}?"
+],
+[
+"frage {0} und warte",
+"hỏi {0} và đợi"
+],
+[
+"Taste {0} gedrückt?",
+"phím {0} đang được bấm?"
+],
+[
+"ändere Tempo um {0}",
+"thay đổi nhịp độ một lượng {0}"
+],
+[
+"setze Tempo auf {0}",
+"đặt nhịp độ thành {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"xoay ↺ {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"xoay ↻ {0}"
+],
+[
+"wiederhole {0}-mal",
+"lặp lại {0} lần"
+],
+[
+"wiederhole {0} mal",
+"lặp lại {0} lần"
+],
+[
+"warte {0} Sekunden",
+"đợi {0} giây"
+],
+[
+"wiederhole bis {0}",
+"lặp lại cho đến khi {0}"
+],
+[
+"zeige Variable {0!}",
+"hiện biến {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"thêm phần tử {0} vào trong {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"số thứ tự của {0} trong {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"đi tới x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"khoảng cách đến {0}"
+],
+[
+"drehe dich um {0}",
+"xoay {0}"
+],
+[
+"gehe {0} Schritte",
+"di chuyển {0} bước"
+],
+[
+"sende {0} an alle",
+"phát tin {0}"
+],
+[
+"drehe dich zu {0}",
+"hướng về phía {0}"
+],
+[
+"verbinde {0} und {1}",
+"kết hợp {0} và {1}"
+],
+[
+"wird {0} berührt?",
+"đang chạm {0}?"
+],
+[
+"falls {0} , dann",
+"nếu {0} thì"
+],
+[
+"falls {0}, dann {1}",
+"nếu {0} thì {1}"
+],
+[
+"Element {0!} von {1}",
+"phần tử thứ {0} của {1}"
+],
+[
+"Zeichen {0} von {1}",
+"ký tự thứ {0} của {1}"
+],
+[
+"spiele Klang {0}",
+"bắt đầu âm thanh {0}"
+],
+[
+"falls {0}, dann",
+"nếu {0} thì"
+],
+[
+"lösche {0!} aus {1}",
+"xóa phần tử thứ {0} của {1}"
+],
+[
+"zeige Liste {0!}",
+"hiện danh sách {0}"
+],
+[
+"ändere x um {0}",
+"thay đổi x một lượng {0}"
+],
+[
+"setze x auf {0}",
+"đặt x thành {0}"
+],
+[
+"ändere y um {0}",
+"thay đổi y một lượng {0}"
+],
+[
+"setze y auf {0}",
+"đặt y thành {0}"
+],
+[
+"drehe dich {0}",
+"xoay {0}"
+],
+[
+"wiederhole {0}",
+"lặp lại {0} lần"
+],
+[
+"spiele Ton {0}",
+"chơi nốt nhạc {0}"
+],
+[
+"setze {0!} auf {1}",
+"đặt {0} thành {1}"
+],
+[
+"ändere {0!} um {1}",
+"thay đổi {0} một lượng {1}"
+],
+[
+"Bühnenbild {0}",
+"phông nền {0}"
+],
+[
+"Wenn Taste {0}",
+"khi bấm phím {0}"
+],
+[
+"wird Farbe {0}",
+"đang chạm màu {0}"
+],
+[
+"Definiere {0}",
+"định nghĩa {0}"
+],
+[
+"setze {0!} auf",
+"đặt {0} thành"
+],
+[
+"ändere {0!} um",
+"thay đổi {0} một lượng"
+],
+[
+"ändere um {0}",
+"thay đổi một lượng {0}"
+],
+[
+"setze auf {0}",
+"đặt thành {0}"
+],
+[
+"{0} im Moment",
+"{0} hiện tại"
+],
+[
+"Länge von {0!}",
+"độ dài của {0}"
+],
+[
+"warte bis {0}",
+"đợi đến khi {0}"
+],
+[
+"Länge von {0!}",
+"kích thước của {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} chứa phần tử {1}?"
+],
+[
+"Länge von {0}",
+"độ dài của {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} chứa {1}?"
+],
+[
+"{0} im Moment",
+"{0} hiện tại"
+],
+[
+"pausiere {0}",
+"nghỉ {0}"
+],
+[
+"{0} gerundet",
+"làm tròn {0}"
+],
+[
+"Wenn ich {0}",
+"khi nhận tin {0}"
+],
+[
+"drehe ↻ {0}",
+"xoay ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"xoay ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"khi {0} > {1}"
+],
+[
+"gehe zu {0}",
+"đi tới {0}"
+],
+[
+"Kostüm {0}",
+"trang phục {0}"
+],
+[
+"falls {0}",
+"nếu {0}"
+],
+[
+"drehe {0}",
+"xoay {0}"
+],
+[
+"denke {0}",
+"nghĩ {0}"
+],
+[
+"{0} oder {1}",
+"{0} hoặc {1}"
+],
+[
+"nicht {0}",
+"không phải {0}"
+],
+[
+"warte {0}",
+"đợi {0}"
+],
+[
+"sende {0}",
+"phát tin {0}"
+],
+[
+"frage {0}",
+"hỏi {0}"
+],
+[
+"Taste {0}",
+"phím {0}"
+],
+[
+"sage {0}",
+"nói {0}"
+],
+[
+"{0} und {1}",
+"{0} và {1}"
+],
+[
+"{0} mod {1}",
+"{0} chia lấy dư cho {1}"
+],
+[
+"{0} von {1}",
+"{0} của {1}"
+],
+[
+"gehe {0}",
+"di chuyển {0}"
+],
+[
+"wird {0}",
+"đang chạm {0}"
+]
+],
+"w": {
+"alles": "tất cả",
+"dieses Skript": "đoạn lệnh này",
+"andere Skripte der Figur": "các đoạn lệnh khác của nhân vật",
+"mir selbst": "bản thân tôi",
+"Stoppuhr": "đồng hồ bấm giờ",
+"Lautstärke": "âm lượng",
+"Leertaste": "dấu cách",
+"Pfeil nach links": "mũi tên trái",
+"Pfeil nach rechts": "mũi tên phải",
+"Pfeil nach unten": "mũi tên xuống",
+"Pfeil nach oben": "mũi tên lên",
+"beliebiges": "bất kỳ",
+"Farbe": "màu",
+"Fischauge": "mắt cá",
+"Wirbel": "xoáy",
+"Pixel": "điểm ảnh",
+"Mosaik": "khảm (nhiều hình nhỏ)",
+"Helligkeit": "độ sáng",
+"Durchsichtigkeit": "bóng ma (độ trong suốt)",
+"Nummer": "số thứ tự",
+"links": "trái",
+"rechts": "phải",
+"Mauszeiger": "con trỏ chuột",
+"Zufallsrichtung": "hướng ngẫu nhiên",
+"Zufallsposition": "vị trí ngẫu nhiên",
+"links-rechts": "trái-phải",
+"nicht drehen": "không xoay",
+"rundherum": "mọi hướng",
+"Rand": "cạnh",
+"ziehbar": "kéo thả được",
+"nicht ziehbar": "không kéo thả được",
+"Jahr": "năm",
+"Monat": "tháng",
+"Datum": "ngày",
+"Wochentag": "thứ trong tuần",
+"Stunde": "giờ",
+"Minute": "phút",
+"Sekunde": "giây",
+"Basstrommel": "trống bass",
+"Bongo": "trống bongo",
+"Cabasa": "cabasa",
+"Klangstäbe": "thanh gõ claves",
+"Geschlossene Hi-Hat": "hi-hat đóng",
+"Konga": "trống conga",
+"Kuhglocke": "chuông bò",
+"Crash-Becken": "chũm chọe crash",
+"Cuíca": "cuíca",
+"Güiro": "güiro",
+"Klatschen": "vỗ tay",
+"Offene Hi-Hat": "hi-hat mở",
+"Side-Stick": "gõ vành trống",
+"Snare-Drum": "trống lẫy (snare)",
+"Tamburin": "trống lục lạc",
+"Triangel": "kẻng tam giác",
+"Vibraslap": "vibraslap",
+"Holzblock": "mõ gỗ",
+"Bass-Gitarre": "đàn guitar bass",
+"Fagott": "kèn fagot",
+"Cello": "đàn cello",
+"Chor": "dàn hợp xướng",
+"Klarinette": "kèn clarinet",
+"E-Gitarre": "đàn guitar điện",
+"E-Piano": "đàn piano điện",
+"Querflöte": "sáo ngang",
+"Gitarre": "đàn guitar",
+"Marimba": "đàn marimba",
+"Musikbox": "hộp nhạc",
+"Orgel": "đàn organ",
+"Klavier": "đàn piano",
+"Pizzicato": "pizzicato (gảy dây)",
+"Saxophon": "kèn saxophone",
+"Steel-Drum": "trống thép",
+"Lead-Synthesizer": "synthesizer Lead",
+"Pad-Synthesizer": "synthesizer Pad",
+"Posaune": "kèn trombone",
+"Vibraphon": "đàn vibraphone",
+"Blockflöte": "sáo dọc",
+"Sättigung": "độ bão hòa",
+"Transparenz": "độ trong suốt",
+"Höhe": "cao độ",
+"Pfeil …": "mũi tên …",
+"rot": "đỏ",
+"grün": "xanh lá",
+"blau": "xanh dương",
+"gelb": "vàng",
+"lila": "tím",
+"orange": "cam",
+"schwarz": "đen",
+"weiß": "trắng",
+"Schwarz": "đen",
+"Rot": "đỏ",
+"Grün": "xanh lá",
+"Antwort": "câu trả lời"
+}
+}
