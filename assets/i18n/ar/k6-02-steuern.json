@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">إضافي</span> روبو يقفز بمفتاح المسافة <span class=\"chip\">لمن ينتهي بسرعة</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "ركّب مقطعًا برمجيًا: عند الضغط على <strong>مفتاح المسافة</strong> يقفز روبو إلى الأعلى ثم ينزل إلى مكانه. يجب أن نرى القفزة!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">تمارين</span> اللمس بدلًا من المفتاح",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "ركّب مقطعًا برمجيًا: عندما <strong>تلمس روبو</strong> (أو تنقر عليه)، يستدير 90 درجة ويقول «Hui!» (يا سلام!). ثم المس روبو.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "ركّب مقطعًا برمجيًا: عندما <strong>تلمس روبو</strong> (أو تنقر عليه)، يستدير 90 درجة ويقول «Juhu!» (يا سلام!). ثم المس روبو.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ رحلة استكشاف</span> اللوح السحري",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen.": "روبو يمسك القلم. ابنِ جهاز تحكم ترسم به: عند ⚑ يُنزَل القلم، وبالأسهم يتحرك روبو. ارسم به حرفًا لاتينيًا من خطوط مستقيمة، مثل L أو E أو H. هل تريد فراغًا؟ بواسطة <strong>مفتاح المسافة</strong> واللبنة <em>schalte Stift aus</em> يتحرك روبو دون أن يرسم.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "خذ من الفئة <strong>Ereignisse</strong> (الأحداث) اللبنة <em>Wenn Taste Leertaste gedrückt wird</em>. واختر في الحقل <strong>Pfeil nach rechts</strong> (السهم الأيمن).",
@@ -169,10 +169,10 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "روبو لا يقفز إلى الأعلى. أيّ لبنة ترفعه؟",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "روبو لا ينزل من جديد. ما الذي يعيده إلى الأسفل؟",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "يقفز روبو بسرعة كبيرة فلا نرى القفزة أبدًا. ما الذي مكانه <strong>بين</strong> الصعود والنزول؟",
-"Hui!": "Hui! (يا سلام!)",
+"Juhu!": "Juhu! (يا سلام!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "الآن المس روبو (أو انقر عليه).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "روبو يستدير. هل يقول أيضًا «Hui!» (يا سلام!)؟",
+"Robo dreht sich. Sagt er auch „Juhu!“?": "روبو يستدير. هل يقول أيضًا «Juhu!» (يا سلام!)؟",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "روبو يمسك القلم. ابنِ جهاز تحكم ترسم به: عند ⚑ يُنزَل القلم، وبالأسهم يتحرك روبو. ارسم به حرفًا لاتينيًا من خطوط مستقيمة، مثل L أو E أو H. هل تريد فراغًا؟ بواسطة <strong>مفتاح المسافة</strong> واللبنة <em>schalte Stift aus</em> يتحرك روبو دون أن يرسم. لمتابعة الرسم تحتاج إلى مفتاح آخر مع <em>schalte Stift ein</em>، مثلًا <strong>a</strong>. لاختياره المس حقل المفتاح في لبنة البداية.",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "ما زال شيء ناقصًا: يجب أن يستدير روبو ويقول «Hui!» (يا سلام!).",
-"Robo sagt „Hui!“. Dreht er sich auch?": "يقول روبو «Hui!» (يا سلام!). هل يستدير أيضًا؟"
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "ما زال شيء ناقصًا: يجب أن يستدير روبو ويقول «Juhu!» (يا سلام!).",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "يقول روبو «Juhu!» (يا سلام!). هل يستدير أيضًا؟"
 }

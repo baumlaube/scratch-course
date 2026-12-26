@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">Artı</span> Robo boşluk tuşuyla zıplıyor <span class=\"chip\">çabuk bitirirsen</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "Bir kod dizisi yap: <strong>Boşluk tuşuna</strong> basınca Robo yukarı zıplasın ve yine kendi yerine insin. Zıpladığı görünsün!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">Alıştırma</span> Tuş yerine dokunma",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "Bir kod dizisi yap: <strong>Robo’ya dokununca</strong> (ya da tıklayınca) Robo 90 derece dönsün ve “Hui!” (vay!) desin. Sonra Robo’ya dokun.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "Bir kod dizisi yap: <strong>Robo’ya dokununca</strong> (ya da tıklayınca) Robo 90 derece dönsün ve “Juhu!” (vay!) desin. Sonra Robo’ya dokun.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ Keşif gezisi</span> Sihirli yazı tahtası",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen.": "Robo’nun elinde kalem var. Çizim yapabileceğin bir uzaktan kumanda yap: ⚑ ile kalem iner, oklarla Robo dolaşır. Bununla düz çizgilerden oluşan bir harf çiz, örneğin L, E ya da H. Boşluk mu bırakmak istiyorsun? <strong>Boşluk tuşu</strong> ve <em>schalte Stift aus</em> bloğuyla Robo çizmeden ilerler.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "<strong>Ereignisse</strong> (Olaylar) bölümünden <em>Wenn Taste Leertaste gedrückt wird</em> bloğunu al. Bloktaki alanda <strong>Pfeil nach rechts</strong> (sağ ok) seçeneğini seç.",
@@ -169,10 +169,10 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "Robo yukarı zıplamıyor. Hangi blok onu yukarıya götürür?",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "Robo yere inmiyor. Onu yeniden aşağıya ne getirir?",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Robo o kadar hızlı zıplıyor ki hiç göremiyorsun. Yukarı ile aşağının <strong>arasına</strong> ne gelir?",
-"Hui!": "Hui! (vay!)",
+"Juhu!": "Juhu! (vay!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Şimdi Robo’ya dokun (ya da tıkla).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Robo dönüyor. “Hui!” (vay!) da diyor mu?",
+"Robo dreht sich. Sagt er auch „Juhu!“?": "Robo dönüyor. “Juhu!” (vay!) da diyor mu?",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Robo’nun elinde kalem var. Çizim yapabileceğin bir uzaktan kumanda yap: ⚑ ile kalem iner, oklarla Robo dolaşır. Bununla düz çizgilerden oluşan bir harf çiz, örneğin L, E ya da H. Boşluk mu bırakmak istiyorsun? <strong>Boşluk tuşu</strong> ve <em>schalte Stift aus</em> bloğuyla Robo çizmeden ilerler. Çizmeye devam etmek için <em>schalte Stift ein</em> bloklu bir tuş daha gerekir, örneğin <strong>a</strong>. Tuşu seçmek için başlangıç bloğundaki tuş alanına dokun.",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Hâlâ eksik var: Robo dönmeli ve “Hui!” (vay!) demeli.",
-"Robo sagt „Hui!“. Dreht er sich auch?": "Robo “Hui!” (vay!) diyor. Dönüyor mu da?"
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "Hâlâ eksik var: Robo dönmeli ve “Juhu!” (vay!) demeli.",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "Robo “Juhu!” (vay!) diyor. Dönüyor mu da?"
 }

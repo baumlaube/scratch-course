@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">Plus</span> Robo jumps with the space bar <span class=\"chip\">if you are fast</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "Build a script: When you press the <strong>space bar</strong>, Robo jumps up and lands in his place again. You should be able to see the jump!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">Practice</span> Tap instead of a key",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "Build a script: When you <strong>tap Robo</strong> (or click him), he turns 90 degrees and says “Hui!” (whee!). Then tap Robo.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "Build a script: When you <strong>tap Robo</strong> (or click him), he turns 90 degrees and says “Juhu!” (whee!). Then tap Robo.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ Expedition</span> The magic board",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen.": "Robo holds the pen. Build a remote control that you can draw with: With ⚑ the pen is switched on, and with the arrows Robo moves around. Use it to draw a letter made of straight lines, for example L, E or H. Do you want a gap? With the <strong>space bar</strong> and <em>schalte Stift aus</em> Robo moves without drawing.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "Get the block <em>Wenn Taste Leertaste gedrückt wird</em> from <strong>Ereignisse</strong> (Events). In the field, choose <strong>Pfeil nach rechts</strong> (right arrow).",
@@ -169,10 +169,10 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "Robo does not jump up. Which block brings him up?",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "Robo does not land again. What brings him back down?",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Robo jumps so fast that you cannot see it. What belongs <strong>between</strong> up and down?",
-"Hui!": "Hui! (whee!)",
+"Juhu!": "Juhu! (whee!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Now tap Robo (or click him).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Robo turns. Does he also say “Hui!” (whee!)?",
+"Robo dreht sich. Sagt er auch „Juhu!“?": "Robo turns. Does he also say “Juhu!” (whee!)?",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Robo holds the pen. Build a remote control that you can draw with: With ⚑ the pen is switched on, and with the arrows Robo moves around. Use it to draw a letter made of straight lines, for example L, E or H. Do you want a gap? With the <strong>space bar</strong> and <em>schalte Stift aus</em> Robo moves without drawing. To go on drawing, you need one more key with <em>schalte Stift ein</em>, for example <strong>a</strong>. To choose it, tap the key field in the start block.",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Something is still missing: Robo should turn and say “Hui!” (whee!).",
-"Robo sagt „Hui!“. Dreht er sich auch?": "Robo says “Hui!” (whee!). Does he turn, too?"
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "Something is still missing: Robo should turn and say “Juhu!” (whee!).",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "Robo says “Juhu!” (whee!). Does he turn, too?"
 }

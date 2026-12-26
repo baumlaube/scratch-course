@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">Плюс</span> Робо підстрибує, коли натиснути пробіл <span class=\"chip\">якщо швидко впораєшся</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "Склади скрипт: коли натиснути <strong>пробіл</strong>, Робо підстрибує вгору і знову приземляється на своє місце. Стрибок має бути видно!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">Вправи</span> Натискаємо на спрайт замість клавіші",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "Склади скрипт: коли натиснути <strong>на Робо</strong> (пальцем або мишкою), він повертається на 90 градусів і каже «Hui!» (ух!). Потім натисни на Робо.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "Склади скрипт: коли натиснути <strong>на Робо</strong> (пальцем або мишкою), він повертається на 90 градусів і каже «Juhu!» (ух!). Потім натисни на Робо.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ Експедиція</span> Чарівна дошка",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen.": "Робо тримає олівець. Склади пульт керування, яким можна малювати: коли натиснути ⚑, олівець опускається, а стрілками ти водиш Робо. Намалюй так літеру з прямих ліній, наприклад L, E або H. Потрібен проміжок? Якщо додати <strong>пробіл</strong> і <em>schalte Stift aus</em>, Робо рухається, не малюючи.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "У категорії <strong>Ereignisse</strong> (Події) візьми блок <em>Wenn Taste Leertaste gedrückt wird</em>. У полі вибери <strong>Pfeil nach rechts</strong> (стрілка праворуч).",
@@ -169,10 +169,10 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "Робо не підстрибує. Який блок піднімає його вгору?",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "Робо не приземляється. Що поверне його вниз?",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Робо стрибає так швидко, що цього зовсім не видно. Що треба поставити <strong>між</strong> рухом угору й рухом униз?",
-"Hui!": "Hui! (ух!)",
+"Juhu!": "Juhu! (ух!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Тепер натисни на Робо (пальцем або мишкою).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Робо повертається. А чи каже він «Hui!» (ух!)?",
+"Robo dreht sich. Sagt er auch „Juhu!“?": "Робо повертається. А чи каже він «Juhu!» (ух!)?",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Робо тримає олівець. Склади пульт керування, яким можна малювати: коли натиснути ⚑, олівець опускається, а стрілками ти водиш Робо. Намалюй так літеру з прямих ліній, наприклад L, E або H. Потрібен проміжок? Якщо додати <strong>пробіл</strong> і <em>schalte Stift aus</em>, Робо рухається, не малюючи. Щоб малювати далі, потрібна ще одна клавіша з блоком <em>schalte Stift ein</em>, наприклад <strong>a</strong>. Щоб її вибрати, натисни на поле клавіші в початковому блоці.",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Ще не все: Робо має повернутися і сказати «Hui!» (ух!).",
-"Robo sagt „Hui!“. Dreht er sich auch?": "Робо каже «Hui!» (ух!). А чи він повертається?"
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "Ще не все: Робо має повернутися і сказати «Juhu!» (ух!).",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "Робо каже «Juhu!» (ух!). А чи він повертається?"
 }

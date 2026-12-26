@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">پلاس</span> روبو با کلید فاصله می‌پرد <span class=\"chip\">اگر زود تمام کردی</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "یک اسکریپت بساز: وقتی <strong>کلید فاصله</strong> فشار داده شود، روبو بالا می‌پرد و دوباره سر جایش فرود می‌آید. پرش باید دیده شود!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">تمرین</span> لمس کردن به جای کلید",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "یک اسکریپت بساز: وقتی <strong>روبو لمس شود</strong> (یا روی او کلیک شود)، 90 درجه می‌چرخد و «Hui!» (وای!) می‌گوید. بعد روبو را لمس کن.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "یک اسکریپت بساز: وقتی <strong>روبو لمس شود</strong> (یا روی او کلیک شود)، 90 درجه می‌چرخد و «Juhu!» (وای!) می‌گوید. بعد روبو را لمس کن.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ اکتشاف</span> تخته‌ی جادویی",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "روبو قلم را در دست دارد. یک کنترل از دور بساز که با آن نقاشی کنی: با ⚑ قلم پایین می‌آید و با پیکان‌ها روبو به هر طرف می‌رود. با آن یک حرف از خط‌های صاف بکش، مثلاً L، E یا H. می‌خواهی بین خط‌ها جای خالی باشد؟ با <strong>کلید فاصله</strong> و قطعه‌ی <em>schalte Stift aus</em> روبو بدون کشیدن حرکت می‌کند. برای ادامه‌ی نقاشی به یک کلید دیگر با قطعه‌ی <em>schalte Stift ein</em> نیاز داری، مثلاً <strong>a</strong>. برای این کار در قطعه‌ی شروع خانه‌ی کلید را لمس کن.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "از دسته‌ی <strong>Ereignisse</strong> (رویدادها) قطعه‌ی <em>Wenn Taste Leertaste gedrückt wird</em> را بیاور. در خانه‌ی آن <strong>Pfeil nach rechts</strong> (پیکان راست) را انتخاب کن.",
@@ -169,9 +169,9 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "روبو بالا نمی‌پرد. کدام قطعه او را بالا می‌برد؟",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "روبو دوباره فرود نمی‌آید. چه چیزی او را به پایین برمی‌گرداند؟",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "روبو آن‌قدر تند می‌پرد که اصلاً دیده نمی‌شود. چه چیزی باید <strong>بین</strong> بالا و پایین بیاید؟",
-"Hui!": "Hui! (وای!)",
+"Juhu!": "Juhu! (وای!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "حالا روبو را لمس کن (یا روی او کلیک کن).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "روبو می‌چرخد. آیا «Hui!» هم می‌گوید؟",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "هنوز چیزی کم است: روبو باید بچرخد و «Hui!» بگوید.",
-"Robo sagt „Hui!“. Dreht er sich auch?": "روبو «Hui!» می‌گوید. ولی آیا می‌چرخد؟"
+"Robo dreht sich. Sagt er auch „Juhu!“?": "روبو می‌چرخد. آیا «Juhu!» هم می‌گوید؟",
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "هنوز چیزی کم است: روبو باید بچرخد و «Juhu!» بگوید.",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "روبو «Juhu!» می‌گوید. ولی آیا می‌چرخد؟"
 }

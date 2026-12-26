@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">Плюс</span> Нажми пробел – и Робо прыгнет <span class=\"chip\">если быстро справишься</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "Собери скрипт: когда нажимают <strong>пробел</strong>, Робо подпрыгивает и снова приземляется на своё место. Прыжок должен быть виден!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">Упражнения</span> Нажимаем на Робо вместо клавиши",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "Собери скрипт: когда <strong>нажимают на Робо</strong> (пальцем или мышкой), он поворачивается на 90 градусов и говорит «Hui!» (ух!). Потом нажми на Робо.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "Собери скрипт: когда <strong>нажимают на Робо</strong> (пальцем или мышкой), он поворачивается на 90 градусов и говорит «Juhu!» (ух!). Потом нажми на Робо.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ Экспедиция</span> Волшебная доска",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen.": "Робо держит перо. Собери пульт, которым можно рисовать: при нажатии на ⚑ перо опускается, а стрелки двигают Робо. Нарисуй так букву из прямых линий, например L, E или H. Нужен промежуток? С <strong>пробелом</strong> и блоком <em>schalte Stift aus</em> Робо едет и не рисует.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "В категории <strong>Ereignisse</strong> (События) возьми блок <em>Wenn Taste Leertaste gedrückt wird</em>. В поле выбери <strong>Pfeil nach rechts</strong> (стрелка вправо).",
@@ -169,10 +169,10 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "Робо не подпрыгивает. Какой блок поднимет его вверх?",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "Робо не приземляется. Что вернёт его вниз?",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Робо прыгает так быстро, что этого совсем не видно. Что нужно поставить <strong>между</strong> «вверх» и «вниз»?",
-"Hui!": "Hui! (ух!)",
+"Juhu!": "Juhu! (ух!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Теперь нажми на Робо.",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Робо поворачивается. А говорит ли он «Hui!» (ух!)?",
+"Robo dreht sich. Sagt er auch „Juhu!“?": "Робо поворачивается. А говорит ли он «Juhu!» (ух!)?",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Робо держит перо. Собери пульт, которым можно рисовать: при нажатии на ⚑ перо опускается, а стрелки двигают Робо. Нарисуй так букву из прямых линий, например L, E или H. Нужен промежуток? С <strong>пробелом</strong> и блоком <em>schalte Stift aus</em> Робо едет и не рисует. Чтобы рисовать дальше, нужна ещё одна клавиша с блоком <em>schalte Stift ein</em>, например <strong>a</strong>. Чтобы её выбрать, нажми на поле клавиши в начальном блоке.",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Ещё не всё: Робо должен повернуться и сказать «Hui!» (ух!).",
-"Robo sagt „Hui!“. Dreht er sich auch?": "Робо говорит «Hui!» (ух!). А он поворачивается?"
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "Ещё не всё: Робо должен повернуться и сказать «Juhu!» (ух!).",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "Робо говорит «Juhu!» (ух!). А он поворачивается?"
 }

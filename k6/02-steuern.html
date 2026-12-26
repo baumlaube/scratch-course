@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=c24b7b60e0">
 <link rel="stylesheet" href="../assets/buehne.css?v=e1331205cf">
-<script src="../assets/i18n.js?v=0b659363ab" data-page="k6-02-steuern" data-langs="de,en,uk,ru,ar,tr,fa,ro,sq"></script>
+<script src="../assets/i18n.js?v=0b659363ab" data-page="k6-02-steuern" data-langs="de,en,uk,ru,ar,tr,fa,ro,sq,pl"></script>
 <script src="../assets/kurs.js?v=8b1c59115e"></script>
 <script src="../assets/register.js?v=97065f9845"></script>
 <script src="../assets/buehne.js?v=1560e6c82e"></script>
@@ -176,7 +176,7 @@
 
     <section id="ueb-3" data-tab="★ Antippen statt Taste" data-stufe="frei">
     <h3><span class="badge ueben">Üben</span> Antippen statt Taste</h3>
-    <p>Bau ein Skript: Wenn man <strong>Robo antippt</strong> (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.</p>
+    <p>Bau ein Skript: Wenn man <strong>Robo antippt</strong> (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.</p>
     <div id="bklick"></div>
     </section>
 
@@ -397,12 +397,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Freiwillig */
   B.create($("bklick"), { mode: "frei", start: { x: 0, y: 0, dir: 90 },
-    palette: [["click"], ["right", 90], ["say", "Hui!", 1]],
+    palette: [["click"], ["right", 90], ["say", "Juhu!", 1]],
     check(tr) {
       if (tr.anlass !== "click") return tr.skripte.some((s) => s[0] && s[0].op === "click") ? "Jetzt tipp auf Robo (oder klick ihn an)." : null;
       const dreht = tr.skripte.some((s) => s[0] && s[0].op === "click" && s.some((n) => n.op === "right"));
-      if (!tr.says.includes("Hui!")) return dreht ? "Robo dreht sich. Sagt er auch „Hui!“?" : "Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.";
-      return dreht ? true : "Robo sagt „Hui!“. Dreht er sich auch?";
+      if (!tr.says.includes("Juhu!")) return dreht ? "Robo dreht sich. Sagt er auch „Juhu!“?" : "Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.";
+      return dreht ? true : "Robo sagt „Juhu!“. Dreht er sich auch?";
     },
     ok: "✔ Robo reagiert aufs Antippen – das geht auch am iPad ohne Tastatur." });
   B.create($("bzauber"), { mode: "frei", start: { x: -120, y: 80, dir: 90 },

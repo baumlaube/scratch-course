@@ -1,0 +1,1535 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Plik → Zapisz na swoim komputerze"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Plik → Wczytaj z komputera"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"kiedy ten duszek jest kliknięty"
+],
+[
+"stoppe andere Skripte der Figur",
+"zatrzymaj inne skrypty duszka"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"zmień tło na następne"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"następne tło"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"kiedy scena jest kliknięta"
+],
+[
+"erzeuge Klon von mir selbst",
+"utwórz swojego klona"
+],
+[
+"wird Farbe schwarz berührt?",
+"dotyka koloru czarnego?"
+],
+[
+"wird Farbe Schwarz berührt?",
+"dotyka koloru czarnego?"
+],
+[
+"wechsle zum nächsten Kostüm",
+"zmień kostium na następny"
+],
+[
+"wechsle zum nächsten Kostüm",
+"następny kostium"
+],
+[
+"wird Farbe orange berührt?",
+"dotyka koloru pomarańczowego?"
+],
+[
+"Wenn ich als Klon entstehe",
+"kiedy zaczynam jako klon"
+],
+[
+"schalte Grafikeffekte aus",
+"wyczyść efekty graficzne"
+],
+[
+"wird Mauszeiger berührt?",
+"dotyka wskaźnika myszy?"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Edycja → Tryb turbo"
+],
+[
+"wird Farbe grün berührt?",
+"dotyka koloru zielonego?"
+],
+[
+"wird Farbe blau berührt?",
+"dotyka koloru niebieskiego?"
+],
+[
+"wird Farbe gelb berührt?",
+"dotyka koloru żółtego?"
+],
+[
+"wird Farbe lila berührt?",
+"dotyka koloru fioletowego?"
+],
+[
+"wird Farbe weiß berührt?",
+"dotyka koloru białego?"
+],
+[
+"wird Farbe Grün berührt?",
+"dotyka koloru zielonego?"
+],
+[
+"schalte Klangeffekte aus",
+"usuń efekty dźwiękowe"
+],
+[
+"spiele Schlaginstrument",
+"zagraj na perkusji"
+],
+[
+"Beschriftung hinzufügen",
+"Dodaj etykietę"
+],
+[
+"wird Farbe rot berührt?",
+"dotyka koloru czerwonego?"
+],
+[
+"wird Farbe Rot berührt?",
+"dotyka koloru czerwonego?"
+],
+[
+"falls … , dann … sonst",
+"jeżeli …, to … w przeciwnym razie"
+],
+[
+"wiederhole fortlaufend",
+"powtarzaj zawsze"
+],
+[
+"wird der Rand berührt?",
+"dotyka krawędzi?"
+],
+[
+"Wird der Rand berührt?",
+"dotyka krawędzi?"
+],
+[
+"Eingabefeld hinzufügen",
+"Dodaj pole na dane"
+],
+[
+"Erweiterung hinzufügen",
+"Dodaj rozszerzenie"
+],
+[
+"wiederhole fortlaufend",
+"zawsze"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"kiedy kliknięto ⚑"
+],
+[
+"Alle Figuren verbergen",
+"ukryj wszystkie duszki"
+],
+[
+"Wenn das Bühnenbild zu",
+"kiedy tło zmieni się na"
+],
+[
+"wird Farbe … berührt?",
+"dotyka koloru …?"
+],
+[
+"vorheriges Bühnenbild",
+"poprzednie tło"
+],
+[
+"zufälliges Bühnenbild",
+"losowo wybrane tło"
+],
+[
+"setze Stoppuhr zurück",
+"resetuj stoper"
+],
+[
+"wechsle zu Bühnenbild",
+"zmień tło na"
+],
+[
+"setze Ziehbarkeit auf",
+"ustaw tryb przeciągania na"
+],
+[
+"falls … dann … sonst",
+"jeżeli …, to … w przeciwnym razie"
+],
+[
+"stoppe dieses Skript",
+"zatrzymaj ten skrypt"
+],
+[
+"ändere Lautstärke um",
+"zmień głośność o"
+],
+[
+"setze Lautstärke auf",
+"ustaw głośność na"
+],
+[
+"setze Instrument auf",
+"ustaw instrument na"
+],
+[
+"ändere Stiftfarbe um",
+"zmień kolor pisaka o"
+],
+[
+"ändere Farbstärke um",
+"zmień odcień pisaka o"
+],
+[
+"ändere Stiftdicke um",
+"zmień grubość pisaka o"
+],
+[
+"setze Stiftfarbe auf",
+"ustaw kolor pisaka na"
+],
+[
+"setze Farbstärke auf",
+"ustaw odcień pisaka na"
+],
+[
+"setze Stiftdicke auf",
+"ustaw grubość pisaka na"
+],
+[
+"nächstes Bühnenbild",
+"następne tło"
+],
+[
+"Maustaste gedrückt?",
+"przycisk myszy jest naciśnięty?"
+],
+[
+"hinterlasse Abdruck",
+"odbij stempel"
+],
+[
+"ändere Stift Farbe",
+"zmień kolor pisaka"
+],
+[
+"wird Rand berührt?",
+"dotyka krawędzi?"
+],
+[
+"Klänge → Aufnehmen",
+"Dźwięki → Nagraj"
+],
+[
+"lösche diesen Klon",
+"usuń tego klona"
+],
+[
+"pralle vom Rand ab",
+"jeżeli na krawędzi, odbij się"
+],
+[
+"stoppe alle Klänge",
+"zatrzymaj wszystkie dźwięki"
+],
+[
+"setze Richtung auf",
+"ustaw kierunek na"
+],
+[
+"drehe dich rechts",
+"obróć się w prawo ↻"
+],
+[
+"gehe 10er Schritt",
+"przesuń się o 10 kroków"
+],
+[
+"sende … und warte",
+"nadaj komunikat … i czekaj"
+],
+[
+"Bühnenbild wählen",
+"Wybierz tło"
+],
+[
+"setze Dehnung auf",
+"ustaw rozciągnięcie na"
+],
+[
+"schalte Stift ein",
+"przyłóż pisak"
+],
+[
+"schalte Stift aus",
+"podnieś pisak"
+],
+[
+"ändere Dehnung um",
+"zmień rozciągnięcie o"
+],
+[
+"wechsle zu Kostüm",
+"zmień kostium na"
+],
+[
+"setze Drehtyp auf",
+"ustaw styl obrotu na"
+],
+[
+"drehe dich links",
+"obróć się w lewo ↺"
+],
+[
+"Stunde im Moment",
+"obecna godzina"
+],
+[
+"Für alle Figuren",
+"Dla wszystkich duszków"
+],
+[
+"für alle Figuren",
+"Dla wszystkich duszków"
+],
+[
+"erzeuge Klon von",
+"utwórz klona duszka"
+],
+[
+"Wenn diese Figur",
+"kiedy ten duszek dotknie"
+],
+[
+"Zufallszahl von",
+"losowa liczba od"
+],
+[
+"warte 1 Sekunde",
+"czekaj 1 sekundę"
+],
+[
+"Zufallsposition",
+"losowa pozycja"
+],
+[
+"nächstes Kostüm",
+"następny kostium"
+],
+[
+"Maus x-Position",
+"x myszy"
+],
+[
+"Maus y-Position",
+"y myszy"
+],
+[
+"ändere Größe um",
+"zmień rozmiar o"
+],
+[
+"setze Größe auf",
+"ustaw rozmiar na"
+],
+[
+"drehe dich ↺ um",
+"obróć się ↺ o"
+],
+[
+"drehe dich ↻ um",
+"obróć się ↻ o"
+],
+[
+"ändere Tempo um",
+"zmień tempo o"
+],
+[
+"setze Tempo auf",
+"ustaw tempo na"
+],
+[
+"setze Richtung",
+"ustaw kierunek"
+],
+[
+"Jahr im Moment",
+"obecny rok"
+],
+[
+"Neue Nachricht",
+"Nowy komunikat"
+],
+[
+"verstecke dich",
+"ukryj się"
+],
+[
+"verstecke dich",
+"ukryj"
+],
+[
+"Tage seit 2000",
+"dni od 2000"
+],
+[
+"wiederhole bis",
+"powtarzaj, aż"
+],
+[
+"Entfernung von",
+"odległość od"
+],
+[
+"falls … sonst",
+"jeżeli … w przeciwnym razie"
+],
+[
+"Kostüm wählen",
+"Wybierz kostium"
+],
+[
+"Neue Variable",
+"Utwórz zmienną"
+],
+[
+"Vollbildmodus",
+"Pełny ekran"
+],
+[
+"Kostüm Nummer",
+"numer kostiumu"
+],
+[
+"ändere Effekt",
+"zmień efekt"
+],
+[
+"drehe dich zu",
+"ustaw w kierunku:"
+],
+[
+"falls … dann",
+"jeżeli …, to"
+],
+[
+"stoppe alles",
+"zatrzymaj wszystko"
+],
+[
+"drehe dich ↻",
+"obróć się ↻"
+],
+[
+"drehe dich ↺",
+"obróć się ↺"
+],
+[
+"ändere Stift",
+"zmień pisak"
+],
+[
+"Meine Blöcke",
+"Moje bloki"
+],
+[
+"Figur wählen",
+"Wybierz duszka"
+],
+[
+"Klang wählen",
+"Wybierz dźwięk"
+],
+[
+"Bühnenbilder",
+"Tła"
+],
+[
+"Benutzername",
+"nazwa użytkownika"
+],
+[
+"lösche alles",
+"wyczyść wszystko"
+],
+[
+"setze Effekt",
+"ustaw efekt"
+],
+[
+"spiele Klang",
+"zagraj dźwięk"
+],
+[
+"Zufallszahl",
+"losowa liczba"
+],
+[
+"setze … auf",
+"ustaw … na"
+],
+[
+"ändere … um",
+"zmień … o"
+],
+[
+"Duplizieren",
+"Duplikuj"
+],
+[
+"duplizieren",
+"duplikuj"
+],
+[
+"setze Stift",
+"ustaw pisak"
+],
+[
+"setze Größe",
+"ustaw rozmiar"
+],
+[
+"Datei → Neu",
+"Plik → Nowy"
+],
+[
+"Neuer Block",
+"Utwórz blok"
+],
+[
+"Großanzeige",
+"powiększony widok"
+],
+[
+"Kostüm Name",
+"nazwa kostiumu"
+],
+[
+"ist online?",
+"czy jest online?"
+],
+[
+"Benutzer-ID",
+"ID użytkownika"
+],
+[
+"ändere x um",
+"zmień x o"
+],
+[
+"setze x auf",
+"ustaw x na"
+],
+[
+"ändere y um",
+"zmień y o"
+],
+[
+"setze y auf",
+"ustaw y na"
+],
+[
+"drehe dich",
+"obróć się"
+],
+[
+"Stiftdicke",
+"grubość pisaka"
+],
+[
+"wiederhole",
+"powtórz"
+],
+[
+"spiele Ton",
+"zagraj nutę"
+],
+[
+"Operatoren",
+"Wyrażenia"
+],
+[
+"Ereignisse",
+"Zdarzenia"
+],
+[
+"Mauszeiger",
+"wskaźnik myszy"
+],
+[
+"zeige dich",
+"pokaż się"
+],
+[
+"zeige dich",
+"pokaż"
+],
+[
+"x-Position",
+"pozycja x"
+],
+[
+"y-Position",
+"pozycja y"
+],
+[
+"Lautstärke",
+"głośność"
+],
+[
+"Wenn Taste",
+"kiedy klawisz"
+],
+[
+"wird Farbe",
+"dotyka koloru:"
+],
+[
+"Definiere",
+"definiuj"
+],
+[
+"Variablen",
+"Zmienne"
+],
+[
+"Steuerung",
+"Kontrola"
+],
+[
+"Aufnehmen",
+"Nagraj"
+],
+[
+"Füllfarbe",
+"Kolor wypełnienia"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"warte bis",
+"czekaj, aż"
+],
+[
+"gleite in",
+"leć przez"
+],
+[
+"Länge von",
+"długość"
+],
+[
+"Kopieren",
+"Kopiuj"
+],
+[
+"Einfügen",
+"Wklej"
+],
+[
+"ändere x",
+"zmień x"
+],
+[
+"ändere y",
+"zmień y"
+],
+[
+"hebe auf",
+"podnieś"
+],
+[
+"pausiere",
+"zrób pauzę"
+],
+[
+"Aussehen",
+"Wygląd"
+],
+[
+"Bewegung",
+"Ruch"
+],
+[
+"Malstift",
+"Pisak"
+],
+[
+"Rechteck",
+"Prostokąt"
+],
+[
+"Richtung",
+"kierunek"
+],
+[
+"Stoppuhr",
+"stoper"
+],
+[
+"Malstift",
+"Pisak"
+],
+[
+"Wenn ich",
+"kiedy otrzymam"
+],
+[
+"verbinde",
+"połącz"
+],
+[
+"Löschen",
+"Usuń"
+],
+[
+"löschen",
+"usuń"
+],
+[
+"setze x",
+"ustaw x"
+],
+[
+"Kostüme",
+"Kostiumy"
+],
+[
+"Antwort",
+"odpowiedź"
+],
+[
+"gehe zu",
+"idź do"
+],
+[
+"Zeichen",
+"znak"
+],
+[
+"stoppe",
+"zatrzymaj"
+],
+[
+"gleite",
+"leć"
+],
+[
+"Fühlen",
+"Czujniki"
+],
+[
+"Klänge",
+"Dźwięki"
+],
+[
+"stoppe",
+"zatrzymaj"
+],
+[
+"ändere",
+"zmień"
+],
+[
+"falls",
+"jeżeli"
+],
+[
+"nicht",
+"nie"
+],
+[
+"Klang",
+"Dźwięk"
+],
+[
+"Malen",
+"Maluj"
+],
+[
+"Bühne",
+"Scena"
+],
+[
+"Kreis",
+"Okrąg"
+],
+[
+"Linie",
+"Linia"
+],
+[
+"sonst",
+"w przeciwnym razie"
+],
+[
+"Größe",
+"rozmiar"
+],
+[
+"laut?",
+"głośno?"
+],
+[
+"Musik",
+"Muzyka"
+],
+[
+"Tempo",
+"tempo"
+],
+[
+"warte",
+"czekaj"
+],
+[
+"sende",
+"nadaj komunikat"
+],
+[
+"denke",
+"pomyśl"
+],
+[
+"Farbe",
+"kolor"
+],
+[
+"frage",
+"zapytaj"
+],
+[
+"Taste",
+"klawisz"
+],
+[
+"setze",
+"ustaw"
+],
+[
+"dann",
+"to"
+],
+[
+"oder",
+"lub"
+],
+[
+"sage",
+"powiedz"
+],
+[
+"gehe",
+"przesuń się o"
+],
+[
+"wird",
+"dotyka:"
+],
+[
+"und",
+"i"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"zagraj na perkusji {0} przez {1} uderzeń"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"kiedy tło zmieni się na {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"zmień tło na {0} i czekaj"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"zamień {0} z {1} na {2}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"kiedy ten duszek dotknie {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"kiedy klawisz {0} zostanie naciśnięty"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"leć przez {0} s do x: {1} y: {2}"
+],
+[
+"sende {0} an alle und warte",
+"nadaj komunikat {0} i czekaj"
+],
+[
+"setze Richtung auf {0} Grad",
+"ustaw kierunek na {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"leć przez {0} sekund do x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"zagraj nutę {0} przez {1} uderzeń"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"kiedy tło zmieni się na {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"jeżeli {0}, to … w przeciwnym razie …"
+],
+[
+"nicht Taste {0} gedrückt?",
+"klawisz {0} nie jest naciśnięty?"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"zmień tło na {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"ustaw tryb przeciągania na {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"ustaw głośność na {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"obróć się ↺ o {0} stopni"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"obróć się ↻ o {0} stopni"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"losowa liczba od {0} do {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"zmień głośność o {0}"
+],
+[
+"setze Instrument auf {0}",
+"ustaw instrument na {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"zmień kolor pisaka o {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"zmień odcień pisaka o {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"zmień grubość pisaka o {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"ustaw kolor pisaka na {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"ustaw odcień pisaka na {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"ustaw grubość pisaka na {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"ustaw głośność na {0}"
+],
+[
+"denke {0} für {1} Sekunden",
+"pomyśl {0} przez {1} s"
+],
+[
+"setze Dehnung auf {0} %",
+"ustaw rozciągnięcie na {0} %"
+],
+[
+"denke {0} für {1} Sekunden",
+"pomyśl {0} przez {1} sekund"
+],
+[
+"setze Dehnung auf {0} %",
+"ustaw rozciąganie na {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"dotyka koloru: {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"obróć się o {0} stopni"
+],
+[
+"setze Richtung auf {0}",
+"ustaw kierunek na: {0}"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"leć przez {0} s do: {1}"
+],
+[
+"sage {0} für {1} Sekunden",
+"powiedz {0} przez {1} s"
+],
+[
+"verstecke Variable {0!}",
+"ukryj zmienną {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"powiedz {0} przez {1} sekund"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"leć przez {0} sekund do {1}"
+],
+[
+"setze Dehnung auf {0}",
+"ustaw rozciągnięcie na {0}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"wstaw {0} na {1} pozycji z {2}"
+],
+[
+"Wenn ich {0} empfange",
+"kiedy otrzymam {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"zmień efekt {0} o {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"ustaw efekt {0} na {1}"
+],
+[
+"ändere Dehnung um {0}",
+"zmień rozciągnięcie o {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"zmień kostium na {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"ustaw styl obrotu na {0}"
+],
+[
+"spiele Klang {0} ganz",
+"graj dźwięk {0} aż się skończy"
+],
+[
+"erzeuge Klon von {0}",
+"utwórz klona duszka {0}"
+],
+[
+"lösche alles aus {0!}",
+"usuń wszystko z {0}"
+],
+[
+"pausiere {0} Schläge",
+"zrób pauzę na {0} uderzeń"
+],
+[
+"ändere Stift {0} um {1}",
+"zmień {0} pisaka o {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"ustaw {0} pisaka na {1}"
+],
+[
+"Wenn diese Figur {0}",
+"kiedy ten duszek dotknie {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"numer kostiumu = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"klawisz {0} jest naciśnięty?"
+],
+[
+"verstecke Liste {0!}",
+"ukryj listę {0}"
+],
+[
+"ändere Größe um {0}",
+"zmień rozmiar o {0}"
+],
+[
+"setze Größe auf {0}",
+"ustaw rozmiar na {0}"
+],
+[
+"gehe {0} er Schritt",
+"przesuń się o {0} kroków"
+],
+[
+"Farbe {0} berührt {1}?",
+"kolor {0} dotyka koloru {1}?"
+],
+[
+"frage {0} und warte",
+"zapytaj {0} i czekaj"
+],
+[
+"Taste {0} gedrückt?",
+"klawisz {0} jest naciśnięty?"
+],
+[
+"ändere Tempo um {0}",
+"zmień tempo o {0}"
+],
+[
+"setze Tempo auf {0}",
+"ustaw tempo na {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"obróć się ↺ o {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"obróć się ↻ o {0}"
+],
+[
+"wiederhole {0}-mal",
+"powtórz {0} razy"
+],
+[
+"Entfernung von {0}",
+"odległość od: {0}"
+],
+[
+"warte {0} Sekunden",
+"czekaj {0} s"
+],
+[
+"wiederhole {0} mal",
+"powtórz {0} razy"
+],
+[
+"warte {0} Sekunden",
+"czekaj {0} sekund"
+],
+[
+"wiederhole bis {0}",
+"powtarzaj, aż {0}"
+],
+[
+"zeige Variable {0!}",
+"pokaż zmienną {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"dodaj {0} do {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"pozycja {0} na liście {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"idź do x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"odległość od {0}"
+],
+[
+"drehe dich um {0}",
+"obróć się o {0}"
+],
+[
+"gehe {0} Schritte",
+"przesuń się o {0} kroków"
+],
+[
+"sende {0} an alle",
+"nadaj komunikat {0}"
+],
+[
+"drehe dich zu {0}",
+"ustaw w kierunku: {0}"
+],
+[
+"verbinde {0} und {1}",
+"połącz {0} i {1}"
+],
+[
+"wird {0} berührt?",
+"dotyka: {0}?"
+],
+[
+"falls {0} , dann",
+"jeżeli {0}, to"
+],
+[
+"falls {0}, dann {1}",
+"jeżeli {0}, to {1}"
+],
+[
+"Element {0!} von {1}",
+"element {0} z {1}"
+],
+[
+"Zeichen {0} von {1}",
+"znak {0} z {1}"
+],
+[
+"spiele Klang {0}",
+"zagraj dźwięk {0}"
+],
+[
+"falls {0}, dann",
+"jeżeli {0}, to"
+],
+[
+"lösche {0!} aus {1}",
+"usuń {0} z {1}"
+],
+[
+"zeige Liste {0!}",
+"pokaż listę {0}"
+],
+[
+"ändere x um {0}",
+"zmień x o {0}"
+],
+[
+"setze x auf {0}",
+"ustaw x na {0}"
+],
+[
+"ändere y um {0}",
+"zmień y o {0}"
+],
+[
+"setze y auf {0}",
+"ustaw y na {0}"
+],
+[
+"drehe dich {0}",
+"obróć się {0}"
+],
+[
+"wiederhole {0}",
+"powtórz {0} razy"
+],
+[
+"spiele Ton {0}",
+"zagraj nutę {0}"
+],
+[
+"setze {0!} auf {1}",
+"ustaw {0} na {1}"
+],
+[
+"ändere {0!} um {1}",
+"zmień {0} o {1}"
+],
+[
+"Bühnenbild {0}",
+"tło {0}"
+],
+[
+"Wenn Taste {0}",
+"kiedy klawisz {0}"
+],
+[
+"wird Farbe {0}",
+"dotyka koloru: {0}"
+],
+[
+"Definiere {0}",
+"definiuj {0}"
+],
+[
+"setze {0!} auf",
+"ustaw {0} na"
+],
+[
+"ändere {0!} um",
+"zmień {0} o"
+],
+[
+"ändere um {0}",
+"zmień o {0}"
+],
+[
+"setze auf {0}",
+"ustaw na {0}"
+],
+[
+"{0} im Moment",
+"{0} (teraz)"
+],
+[
+"Länge von {0}",
+"długość: {0}"
+],
+[
+"Länge von {0!}",
+"długość: {0}"
+],
+[
+"warte bis {0}",
+"czekaj, aż {0}"
+],
+[
+"Länge von {0!}",
+"długość {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} zawiera {1}?"
+],
+[
+"Länge von {0}",
+"długość {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} zawiera {1}?"
+],
+[
+"{0} im Moment",
+"obecny {0}"
+],
+[
+"{0} gerundet",
+"zaokrąglone {0}"
+],
+[
+"pausiere {0}",
+"zrób pauzę {0}"
+],
+[
+"{0} gerundet",
+"zaokrąglij {0}"
+],
+[
+"Wenn ich {0}",
+"kiedy otrzymam {0}"
+],
+[
+"drehe ↻ {0}",
+"obróć się ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"obróć się ↺ {0}"
+],
+[
+"gehe zu {0}",
+"idź do: {0}"
+],
+[
+"Wenn {0} > {1}",
+"kiedy {0} > {1}"
+],
+[
+"gehe zu {0}",
+"idź do {0}"
+],
+[
+"Kostüm {0}",
+"kostium {0}"
+],
+[
+"falls {0}",
+"jeżeli {0}"
+],
+[
+"drehe {0}",
+"obróć się {0}"
+],
+[
+"denke {0}",
+"pomyśl {0}"
+],
+[
+"{0} oder {1}",
+"{0} lub {1}"
+],
+[
+"nicht {0}",
+"nie {0}"
+],
+[
+"warte {0}",
+"czekaj {0}"
+],
+[
+"sende {0}",
+"nadaj komunikat {0}"
+],
+[
+"frage {0}",
+"zapytaj {0}"
+],
+[
+"Taste {0}",
+"klawisz {0}"
+],
+[
+"sage {0}",
+"powiedz {0}"
+],
+[
+"{0} und {1}",
+"{0} i {1}"
+],
+[
+"{0} mod {1}",
+"reszta z dzielenia {0} przez {1}"
+],
+[
+"{0} von {1}",
+"{0} z {1}"
+],
+[
+"gehe {0}",
+"przesuń się o {0}"
+],
+[
+"wird {0}",
+"dotyka: {0}"
+]
+],
+"w": {
+"alles": "wszystko",
+"dieses Skript": "ten skrypt",
+"andere Skripte der Figur": "inne skrypty duszka",
+"mir selbst": "siebie",
+"Stoppuhr": "stoper",
+"Lautstärke": "głośność",
+"Leertaste": "spacja",
+"Pfeil nach links": "strzałka w lewo",
+"Pfeil nach rechts": "strzałka w prawo",
+"Pfeil nach unten": "strzałka w dół",
+"Pfeil nach oben": "strzałka w górę",
+"beliebiges": "dowolny",
+"Farbe": "kolor",
+"Fischauge": "rybie oko",
+"Wirbel": "wir",
+"Pixel": "piksele",
+"Mosaik": "mozaika",
+"Helligkeit": "jasność",
+"Durchsichtigkeit": "duch (przezroczystość)",
+"Nummer": "numer",
+"links": "lewo",
+"rechts": "prawo",
+"Mauszeiger": "wskaźnik myszy",
+"Zufallsrichtung": "losowy kierunek",
+"Zufallsposition": "losowa pozycja",
+"links-rechts": "lewo-prawo",
+"nicht drehen": "nie obracaj",
+"rundherum": "dookoła",
+"Rand": "krawędź",
+"ziehbar": "z przeciąganiem",
+"nicht ziehbar": "bez przeciągania",
+"Jahr": "rok",
+"Monat": "miesiąc",
+"Datum": "dzień",
+"Wochentag": "dzień tygodnia",
+"Stunde": "godzina",
+"Minute": "minuta",
+"Sekunde": "sekunda",
+"Basstrommel": "bęben basowy",
+"Bongo": "bongo",
+"Cabasa": "cabasa",
+"Klangstäbe": "klawesy (dwa patyczki)",
+"Geschlossene Hi-Hat": "zamknięty hi-hat",
+"Konga": "konga",
+"Kuhglocke": "krowi dzwonek",
+"Crash-Becken": "talerz crash",
+"Cuíca": "cuíca",
+"Güiro": "güiro",
+"Klatschen": "klaskanie",
+"Offene Hi-Hat": "otwarty hi-hat",
+"Side-Stick": "uderzenie o obręcz",
+"Snare-Drum": "werbel",
+"Tamburin": "tamburyn",
+"Triangel": "trójkąt (instrument)",
+"Vibraslap": "vibraslap",
+"Holzblock": "drewniany klocek",
+"Bass-Gitarre": "gitara basowa",
+"Fagott": "fagot",
+"Cello": "wiolonczela",
+"Chor": "chór",
+"Klarinette": "klarnet",
+"E-Gitarre": "gitara elektryczna",
+"E-Piano": "pianino elektryczne",
+"Querflöte": "flet poprzeczny",
+"Gitarre": "gitara",
+"Marimba": "marimba",
+"Musikbox": "pozytywka",
+"Orgel": "organy",
+"Klavier": "pianino",
+"Pizzicato": "pizzicato",
+"Saxophon": "saksofon",
+"Steel-Drum": "stalowy bęben",
+"Lead-Synthesizer": "syntezator Lead",
+"Pad-Synthesizer": "syntezator Pad",
+"Posaune": "puzon",
+"Vibraphon": "wibrafon",
+"Blockflöte": "flet prosty",
+"Sättigung": "nasycenie",
+"Transparenz": "przezroczystość",
+"Höhe": "wysokość dźwięku",
+"Pfeil …": "strzałka …",
+"rot": "czerwony",
+"grün": "zielony",
+"blau": "niebieski",
+"gelb": "żółty",
+"lila": "fioletowy",
+"orange": "pomarańczowy",
+"schwarz": "czarny",
+"weiß": "biały",
+"Schwarz": "czarny",
+"Rot": "czerwony",
+"Grün": "zielony",
+"Antwort": "odpowiedź"
+}
+}

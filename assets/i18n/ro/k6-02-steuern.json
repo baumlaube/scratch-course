@@ -38,7 +38,7 @@
 "Plus Robo springt mit der Leertaste für Schnelle": "<span class=\"badge plus\">Plus</span> Robo sare cu tasta spațiu <span class=\"chip\">dacă termini repede</span>",
 "Bau ein Skript: Wenn man die Leertaste drückt, springt Robo hoch und landet wieder an seinem Platz. Man soll den Sprung sehen!": "Construiește un script: Când apeși <strong>tasta spațiu</strong>, Robo sare în sus și aterizează din nou la locul lui. Săritura trebuie să se vadă!",
 "Üben Antippen statt Taste": "<span class=\"badge ueben\">Exersează</span> Apasă pe Robo, nu pe tastă",
-"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Hui!“. Tipp dann auf Robo.": "Construiește un script: Când <strong>apeși pe Robo</strong> (sau dai clic pe el), el se rotește cu 90 de grade și spune „Hui!” (iuhu!). Apoi apasă pe Robo.",
+"Bau ein Skript: Wenn man Robo antippt (oder anklickt), dreht er sich um 90 Grad und sagt „Juhu!“. Tipp dann auf Robo.": "Construiește un script: Când <strong>apeși pe Robo</strong> (sau dai clic pe el), el se rotește cu 90 de grade și spune „Juhu!” (iuhu!). Apoi apasă pe Robo.",
 "★ Expedition Die Zaubertafel": "<span class=\"badge expedition\">★ Expediție</span> Tabla magică",
 "Robo hält den Malstift. Bau eine Fernsteuerung, mit der du malst: Bei ⚑ wird der Stift eingeschaltet, mit den Pfeilen fährt Robo herum. Male damit einen Buchstaben aus geraden Linien, zum Beispiel L, E oder H. Willst du eine Lücke? Mit der Leertaste und schalte Stift aus fährt Robo, ohne zu malen. Zum Weitermalen brauchst du noch eine Taste mit schalte Stift ein, zum Beispiel a. Tipp dafür im Startblock auf das Tasten-Feld.": "Robo ține stiloul. Construiește o telecomandă cu care desenezi: la ⚑ stiloul coboară, iar cu săgețile Robo se plimbă pe scenă. Desenează așa o literă din linii drepte, de exemplu L, E sau H. Vrei un loc gol? Cu <strong>tasta spațiu</strong> și <em>schalte Stift aus</em>, Robo merge fără să deseneze. Ca să desenezi mai departe, îți mai trebuie o tastă cu <em>schalte Stift ein</em>, de exemplu <strong>a</strong>. Pentru asta apasă pe câmpul tastei din blocul de pornire.",
 "Bei Ereignisse den Block Wenn Taste Leertaste gedrückt wird holen. Im Feld Pfeil nach rechts wählen.": "Ia de la <strong>Ereignisse</strong> (Evenimente) blocul <em>Wenn Taste Leertaste gedrückt wird</em>. În câmp alege <strong>Pfeil nach rechts</strong> (săgeată dreapta).",
@@ -169,9 +169,9 @@
 "Robo springt nicht hoch. Welcher Block bringt ihn nach oben?": "Robo nu sare în sus. Ce bloc îl duce în sus?",
 "Robo landet nicht wieder. Was bringt ihn zurück nach unten?": "Robo nu aterizează din nou. Ce îl aduce înapoi jos?",
 "Robo springt so schnell, dass man es gar nicht sieht. Was gehört zwischen hoch und runter?": "Robo sare atât de repede, încât nici nu se vede. Ce pui <strong>între</strong> urcare și coborâre?",
-"Hui!": "Hui! (iuhu!)",
+"Juhu!": "Juhu! (iuhu!)",
 "Jetzt tipp auf Robo (oder klick ihn an).": "Acum apasă pe Robo (sau dă clic pe el).",
-"Robo dreht sich. Sagt er auch „Hui!“?": "Robo se rotește. Spune și „Hui!” (iuhu!)?",
-"Es fehlt noch: Robo soll sich drehen und „Hui!“ sagen.": "Mai lipsește ceva: Robo trebuie să se rotească și să spună „Hui!” (iuhu!).",
-"Robo sagt „Hui!“. Dreht er sich auch?": "Robo spune „Hui!” (iuhu!). Se și rotește?"
+"Robo dreht sich. Sagt er auch „Juhu!“?": "Robo se rotește. Spune și „Juhu!” (iuhu!)?",
+"Es fehlt noch: Robo soll sich drehen und „Juhu!“ sagen.": "Mai lipsește ceva: Robo trebuie să se rotească și să spună „Juhu!” (iuhu!).",
+"Robo sagt „Juhu!“. Dreht er sich auch?": "Robo spune „Juhu!” (iuhu!). Se și rotește?"
 }
