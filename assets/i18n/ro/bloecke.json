@@ -1,0 +1,1474 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Fișier → Salvează pe calculatorul tău"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Fișier → Încarcă de pe calculatorul tău"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"când se dă clic pe acest personaj"
+],
+[
+"stoppe andere Skripte der Figur",
+"oprește celelalte scripturi ale personajului"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"decorul următor"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"când se dă clic pe scenă"
+],
+[
+"erzeuge Klon von mir selbst",
+"creează o clonă a mea"
+],
+[
+"wechsle zum nächsten Kostüm",
+"costumul următor"
+],
+[
+"Wenn ich als Klon entstehe",
+"când apar ca o clonă"
+],
+[
+"schalte Grafikeffekte aus",
+"anulează efectele grafice"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Editează → Modul Turbo"
+],
+[
+"schalte Klangeffekte aus",
+"șterge efectele audio"
+],
+[
+"spiele Schlaginstrument",
+"cântă la tobă"
+],
+[
+"Beschriftung hinzufügen",
+"Adaugă o etichetă"
+],
+[
+"wiederhole fortlaufend",
+"repetă la infinit"
+],
+[
+"falls … , dann … sonst",
+"dacă … atunci … altfel"
+],
+[
+"wird der Rand berührt?",
+"atinge marginea?"
+],
+[
+"Wird der Rand berührt?",
+"atinge marginea?"
+],
+[
+"Eingabefeld hinzufügen",
+"Adaugă o intrare"
+],
+[
+"Erweiterung hinzufügen",
+"Adaugă o extensie"
+],
+[
+"wiederhole fortlaufend",
+"la infinit"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"când se dă clic pe ⚑"
+],
+[
+"Alle Figuren verbergen",
+"ascunde toate personajele"
+],
+[
+"Wenn das Bühnenbild zu",
+"când decorul se schimbă la"
+],
+[
+"setze Stoppuhr zurück",
+"resetează cronometrul"
+],
+[
+"wird Farbe … berührt?",
+"atinge culoarea …?"
+],
+[
+"vorheriges Bühnenbild",
+"decorul anterior"
+],
+[
+"zufälliges Bühnenbild",
+"decor aleatoriu"
+],
+[
+"setze Stoppuhr zurück",
+"resetează cronometru"
+],
+[
+"wechsle zu Bühnenbild",
+"schimbă decorul la"
+],
+[
+"setze Ziehbarkeit auf",
+"setează mod tragere"
+],
+[
+"falls … dann … sonst",
+"dacă … atunci … altfel"
+],
+[
+"stoppe dieses Skript",
+"oprește acest script"
+],
+[
+"ändere Lautstärke um",
+"modifică volumul cu"
+],
+[
+"setze Lautstärke auf",
+"setează volumul la"
+],
+[
+"setze Instrument auf",
+"setează instrumentul la"
+],
+[
+"ändere Stiftfarbe um",
+"modifică culoarea stiloului cu"
+],
+[
+"ändere Farbstärke um",
+"schimbă nuanța stiloului cu"
+],
+[
+"ändere Stiftdicke um",
+"modifică grosimea stiloului cu"
+],
+[
+"setze Stiftfarbe auf",
+"setează culoarea stiloului la"
+],
+[
+"setze Farbstärke auf",
+"setează nuanța stiloului la"
+],
+[
+"setze Stiftdicke auf",
+"setează grosimea stiloului la"
+],
+[
+"hinterlasse Abdruck",
+"ștampilează"
+],
+[
+"nächstes Bühnenbild",
+"decorul următor"
+],
+[
+"Maustaste gedrückt?",
+"butonul mouse-ului e apăsat?"
+],
+[
+"hinterlasse Abdruck",
+"ștampila"
+],
+[
+"ändere Stift Farbe",
+"modifică culoarea stiloului"
+],
+[
+"wird Rand berührt?",
+"atinge marginea?"
+],
+[
+"Klänge → Aufnehmen",
+"Sunete → Înregistrează"
+],
+[
+"lösche diesen Klon",
+"șterge această clonă"
+],
+[
+"pralle vom Rand ab",
+"dacă atinge marginea, ricoșează"
+],
+[
+"stoppe alle Klänge",
+"oprește toate sunetele"
+],
+[
+"setze Richtung auf",
+"orientează-te în direcția"
+],
+[
+"drehe dich rechts",
+"rotește-te la dreapta ↻"
+],
+[
+"gehe 10er Schritt",
+"mergi 10 pași"
+],
+[
+"schalte Stift ein",
+"coboară stiloul"
+],
+[
+"schalte Stift aus",
+"ridică stiloul"
+],
+[
+"sende … und warte",
+"difuzează … și așteaptă"
+],
+[
+"Bühnenbild wählen",
+"Alege un decor"
+],
+[
+"schalte Stift ein",
+"stilou jos"
+],
+[
+"schalte Stift aus",
+"stilou sus"
+],
+[
+"ändere Dehnung um",
+"modifică lărgimea cu"
+],
+[
+"setze Dehnung auf",
+"setează lărgimea"
+],
+[
+"wechsle zu Kostüm",
+"schimbă costumul la"
+],
+[
+"setze Drehtyp auf",
+"setează stilul de rotație"
+],
+[
+"drehe dich links",
+"rotește-te la stânga ↺"
+],
+[
+"Stunde im Moment",
+"ora curentă"
+],
+[
+"Für alle Figuren",
+"Pentru toate personajele"
+],
+[
+"für alle Figuren",
+"Pentru toate personajele"
+],
+[
+"erzeuge Klon von",
+"creează o clonă a"
+],
+[
+"Wenn diese Figur",
+"când acest personaj atinge"
+],
+[
+"Zufallszahl von",
+"număr aleatoriu între"
+],
+[
+"warte 1 Sekunde",
+"așteaptă 1 secundă"
+],
+[
+"Zufallsposition",
+"poziție aleatoare"
+],
+[
+"nächstes Kostüm",
+"costumul următor"
+],
+[
+"Maus x-Position",
+"poziția x a mouse-ului"
+],
+[
+"Maus y-Position",
+"poziția y a mouse-ului"
+],
+[
+"Maus x-Position",
+"mouse x"
+],
+[
+"Maus y-Position",
+"mouse y"
+],
+[
+"ändere Größe um",
+"modifică mărimea cu"
+],
+[
+"setze Größe auf",
+"setează mărimea la"
+],
+[
+"drehe dich ↺ um",
+"rotește-te ↺"
+],
+[
+"drehe dich ↻ um",
+"rotește-te ↻"
+],
+[
+"ändere Tempo um",
+"modifică tempoul cu"
+],
+[
+"setze Tempo auf",
+"setează tempoul la"
+],
+[
+"setze Richtung",
+"orientează-te în direcția"
+],
+[
+"verstecke dich",
+"ascunde-te"
+],
+[
+"Neue Nachricht",
+"Mesaj nou"
+],
+[
+"Jahr im Moment",
+"anul curent"
+],
+[
+"verstecke dich",
+"ascunde"
+],
+[
+"Tage seit 2000",
+"zile din 2000"
+],
+[
+"wiederhole bis",
+"repetă până când"
+],
+[
+"Entfernung von",
+"distanța până la"
+],
+[
+"falls … sonst",
+"dacă … altfel"
+],
+[
+"Kostüm wählen",
+"Alege un costum"
+],
+[
+"Neue Variable",
+"Creează o variabilă"
+],
+[
+"Vollbildmodus",
+"Ecran complet"
+],
+[
+"ändere Effekt",
+"modifică efectul"
+],
+[
+"drehe dich zu",
+"orientează-te spre"
+],
+[
+"falls … dann",
+"dacă … atunci"
+],
+[
+"stoppe alles",
+"oprește tot"
+],
+[
+"drehe dich ↻",
+"rotește-te ↻"
+],
+[
+"drehe dich ↺",
+"rotește-te ↺"
+],
+[
+"ändere Stift",
+"modifică stiloul"
+],
+[
+"Meine Blöcke",
+"Blocurile mele"
+],
+[
+"Figur wählen",
+"Alege un personaj"
+],
+[
+"Klang wählen",
+"Alege un sunet"
+],
+[
+"Bühnenbilder",
+"Decoruri"
+],
+[
+"Benutzername",
+"nume utilizator"
+],
+[
+"lösche alles",
+"șterge tot"
+],
+[
+"setze Effekt",
+"setează efectul"
+],
+[
+"spiele Klang",
+"pornește sunetul"
+],
+[
+"Zufallszahl",
+"număr aleatoriu"
+],
+[
+"setze … auf",
+"setează … la"
+],
+[
+"ändere … um",
+"modifică … cu"
+],
+[
+"Duplizieren",
+"Duplică"
+],
+[
+"duplizieren",
+"duplică"
+],
+[
+"setze Stift",
+"setează stiloul"
+],
+[
+"setze Größe",
+"setează mărimea"
+],
+[
+"Datei → Neu",
+"Fișier → Nou"
+],
+[
+"Neuer Block",
+"Creează un bloc"
+],
+[
+"Großanzeige",
+"afișare mare"
+],
+[
+"ist online?",
+"online?"
+],
+[
+"Benutzer-ID",
+"id utilizator"
+],
+[
+"ändere x um",
+"modifică x cu"
+],
+[
+"setze x auf",
+"setează x la"
+],
+[
+"ändere y um",
+"modifică y cu"
+],
+[
+"setze y auf",
+"setează y la"
+],
+[
+"Lautstärke",
+"volum"
+],
+[
+"drehe dich",
+"rotește-te"
+],
+[
+"Stiftdicke",
+"grosimea stiloului"
+],
+[
+"wiederhole",
+"repetă"
+],
+[
+"zeige dich",
+"arată-te"
+],
+[
+"spiele Ton",
+"cântă nota"
+],
+[
+"Operatoren",
+"Operatori"
+],
+[
+"Ereignisse",
+"Evenimente"
+],
+[
+"Mauszeiger",
+"cursorul mouse-ului"
+],
+[
+"zeige dich",
+"arată"
+],
+[
+"x-Position",
+"poziția x"
+],
+[
+"y-Position",
+"poziția y"
+],
+[
+"Lautstärke",
+"intensitatea sunetului"
+],
+[
+"Lautstärke",
+"volum"
+],
+[
+"Wenn Taste",
+"când tasta"
+],
+[
+"wird Farbe",
+"atinge culoarea"
+],
+[
+"Definiere",
+"definește"
+],
+[
+"Variablen",
+"Variabile"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"Aufnehmen",
+"Înregistrează"
+],
+[
+"Füllfarbe",
+"Umplere"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"warte bis",
+"așteaptă până când"
+],
+[
+"gleite in",
+"glisează în"
+],
+[
+"Länge von",
+"lungimea lui"
+],
+[
+"Kopieren",
+"Copiază"
+],
+[
+"Einfügen",
+"Lipește"
+],
+[
+"ändere x",
+"modifică x"
+],
+[
+"ändere y",
+"modifică y"
+],
+[
+"hebe auf",
+"ridică"
+],
+[
+"pausiere",
+"fă o pauză de"
+],
+[
+"Aussehen",
+"Aspect"
+],
+[
+"Bewegung",
+"Mișcare"
+],
+[
+"Malstift",
+"Stilou"
+],
+[
+"Rechteck",
+"Dreptunghi"
+],
+[
+"Richtung",
+"direcția"
+],
+[
+"Stoppuhr",
+"cronometru"
+],
+[
+"Malstift",
+"Stilou"
+],
+[
+"Wenn ich",
+"când primesc"
+],
+[
+"verbinde",
+"alătură"
+],
+[
+"Zeichen",
+"caracterul"
+],
+[
+"Löschen",
+"Șterge"
+],
+[
+"löschen",
+"șterge"
+],
+[
+"setze x",
+"setează x"
+],
+[
+"Kostüme",
+"Costume"
+],
+[
+"Antwort",
+"răspuns"
+],
+[
+"gehe zu",
+"mergi la"
+],
+[
+"stoppe",
+"oprește"
+],
+[
+"gleite",
+"glisează"
+],
+[
+"Fühlen",
+"Detectare"
+],
+[
+"Klänge",
+"Sunete"
+],
+[
+"stoppe",
+"stop"
+],
+[
+"ändere",
+"modifică"
+],
+[
+"Tempo",
+"tempo"
+],
+[
+"falls",
+"dacă"
+],
+[
+"nicht",
+"nu"
+],
+[
+"Klang",
+"Sunet"
+],
+[
+"Malen",
+"Desenează"
+],
+[
+"Bühne",
+"Scenă"
+],
+[
+"Kreis",
+"Cerc"
+],
+[
+"Linie",
+"Linie"
+],
+[
+"sonst",
+"altfel"
+],
+[
+"Größe",
+"mărime"
+],
+[
+"laut?",
+"tare?"
+],
+[
+"Musik",
+"Muzica"
+],
+[
+"Tempo",
+"ritm"
+],
+[
+"warte",
+"așteaptă"
+],
+[
+"sende",
+"difuzează"
+],
+[
+"denke",
+"gândește"
+],
+[
+"Farbe",
+"culoarea"
+],
+[
+"frage",
+"întreabă"
+],
+[
+"Taste",
+"tasta"
+],
+[
+"setze",
+"setează"
+],
+[
+"dann",
+"atunci"
+],
+[
+"oder",
+"sau"
+],
+[
+"sage",
+"spune"
+],
+[
+"gehe",
+"mergi"
+],
+[
+"wird",
+"atinge"
+],
+[
+"und",
+"și"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"cântă la tobă {0} pentru {1} bătăi"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"când decorul se schimbă la {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"schimbă decorul la {0} și așteaptă"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"înlocuiește item {0} din {1} cu {2}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"când acest personaj atinge {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"când tasta {0} este apăsată"
+],
+[
+"setze Richtung auf {0} Grad",
+"orientează-te în direcția {0}"
+],
+[
+"sende {0} an alle und warte",
+"difuzează {0} și așteaptă"
+],
+[
+"setze Richtung auf {0} Grad",
+"orientează-te în direcția {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"glisează în {0} secunde la x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"cântă nota {0} pentru {1} bătăi"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"când decorul se schimbă la {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"dacă {0} atunci … altfel …"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"schimbă decorul la {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"setează mod tragere {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"setează volumul la {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"rotește-te ↺ {0} grade"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"rotește-te ↻ {0} grade"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"număr aleatoriu între {0} și {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"modifică volumul cu {0}"
+],
+[
+"setze Instrument auf {0}",
+"setează instrumentul la {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"modifică culoarea stiloului cu {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"schimbă nuanța stiloului cu {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"modifică grosimea stiloului cu {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"setează culoarea stiloului la {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"setează nuanța stiloului la {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"setează grosimea stiloului la {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"setează volumul la {0}"
+],
+[
+"denke {0} für {1} Sekunden",
+"gândește {0} pentru {1} secunde"
+],
+[
+"setze Dehnung auf {0} %",
+"setează lărgimea {0}"
+],
+[
+"wird Farbe {0} berührt?",
+"atinge culoarea {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"rotește-te {0} grade"
+],
+[
+"setze Richtung auf {0}",
+"orientează-te în direcția {0}"
+],
+[
+"verstecke Variable {0!}",
+"ascunde variabila {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"spune {0} pentru {1} secunde"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"glisează în {0} secunde la {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"inserează {0} la {1} din {2}"
+],
+[
+"Wenn ich {0} empfange",
+"când primesc {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"modifică efectul {0} cu {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"setează efectul {0} la {1}"
+],
+[
+"ändere Dehnung um {0}",
+"modifică lărgimea cu {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"schimbă costumul la {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"setează stilul de rotație {0}"
+],
+[
+"spiele Klang {0} ganz",
+"redă sunetul {0} până la final"
+],
+[
+"setze Dehnung auf {0}",
+"setează lărgimea {0}"
+],
+[
+"erzeuge Klon von {0}",
+"creează o clonă a {0}"
+],
+[
+"lösche alles aus {0!}",
+"șterge tot din {0}"
+],
+[
+"pausiere {0} Schläge",
+"fă o pauză de {0} bătăi"
+],
+[
+"ändere Stift {0} um {1}",
+"modifică {0} stiloului cu {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"setează {0} stiloului la {1}"
+],
+[
+"Wenn diese Figur {0}",
+"când acest personaj atinge {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"costumul număr = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"tasta {0} e apăsată?"
+],
+[
+"verstecke Liste {0!}",
+"ascunde lista {0}"
+],
+[
+"ändere Größe um {0}",
+"modifică mărimea cu {0}"
+],
+[
+"setze Größe auf {0}",
+"setează mărimea la {0}"
+],
+[
+"gehe {0} er Schritt",
+"mergi {0} pași"
+],
+[
+"Farbe {0} berührt {1}?",
+"culoarea {0} atinge {1}?"
+],
+[
+"frage {0} und warte",
+"întreabă {0} și așteaptă"
+],
+[
+"Taste {0} gedrückt?",
+"tasta {0} e apăsată?"
+],
+[
+"ändere Tempo um {0}",
+"modifică tempoul cu {0}"
+],
+[
+"setze Tempo auf {0}",
+"setează tempoul la {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"rotește-te ↺ {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"rotește-te ↻ {0}"
+],
+[
+"wiederhole {0}-mal",
+"repetă de {0} ori"
+],
+[
+"wiederhole {0} mal",
+"repetă de {0} ori"
+],
+[
+"wiederhole {0} mal",
+"repetă {0}"
+],
+[
+"warte {0} Sekunden",
+"așteaptă {0} secunde"
+],
+[
+"wiederhole bis {0}",
+"repetă până când {0}"
+],
+[
+"zeige Variable {0!}",
+"arată variabila {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"adaugă {0} la {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"nr. elementului {0} în {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"mergi la x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"distanța până la {0}"
+],
+[
+"drehe dich um {0}",
+"rotește-te {0}"
+],
+[
+"gehe {0} Schritte",
+"mergi {0} pași"
+],
+[
+"sende {0} an alle",
+"difuzează {0}"
+],
+[
+"drehe dich zu {0}",
+"orientează-te spre {0}"
+],
+[
+"verbinde {0} und {1}",
+"alătură {0} și {1}"
+],
+[
+"wird {0} berührt?",
+"atinge {0}?"
+],
+[
+"Zeichen {0} von {1}",
+"caracterul {0} din {1}"
+],
+[
+"falls {0} , dann",
+"dacă {0} atunci"
+],
+[
+"falls {0}, dann {1}",
+"dacă {0} atunci {1}"
+],
+[
+"Element {0!} von {1}",
+"element {0} din {1}"
+],
+[
+"Zeichen {0} von {1}",
+"litera {0} din {1}"
+],
+[
+"spiele Klang {0}",
+"pornește sunetul {0}"
+],
+[
+"falls {0}, dann",
+"dacă {0} atunci"
+],
+[
+"lösche {0!} aus {1}",
+"șterge {0} din {1}"
+],
+[
+"zeige Liste {0!}",
+"arată lista {0}"
+],
+[
+"ändere x um {0}",
+"modifică x cu {0}"
+],
+[
+"setze x auf {0}",
+"setează x la {0}"
+],
+[
+"ändere y um {0}",
+"modifică y cu {0}"
+],
+[
+"setze y auf {0}",
+"setează y la {0}"
+],
+[
+"drehe dich {0}",
+"rotește-te {0}"
+],
+[
+"wiederhole {0}",
+"repetă de {0} ori"
+],
+[
+"spiele Ton {0}",
+"cântă nota {0}"
+],
+[
+"setze {0!} auf {1}",
+"setează {0} la {1}"
+],
+[
+"ändere {0!} um {1}",
+"modifică {0} cu {1}"
+],
+[
+"Bühnenbild {0}",
+"decor {0}"
+],
+[
+"Wenn Taste {0}",
+"când tasta {0}"
+],
+[
+"wird Farbe {0}",
+"atinge culoarea {0}"
+],
+[
+"Definiere {0}",
+"definește {0}"
+],
+[
+"setze {0!} auf",
+"setează {0} la"
+],
+[
+"ändere {0!} um",
+"modifică {0} cu"
+],
+[
+"ändere um {0}",
+"modifică cu {0}"
+],
+[
+"setze auf {0}",
+"setează la {0}"
+],
+[
+"{0} im Moment",
+"{0} (acum)"
+],
+[
+"warte bis {0}",
+"așteaptă până când {0}"
+],
+[
+"Länge von {0!}",
+"lungimea lui {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} conține {1}?"
+],
+[
+"Länge von {0}",
+"lungimea lui {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} conține {1}?"
+],
+[
+"{0} im Moment",
+"{0} curent(ă)"
+],
+[
+"{0} gerundet",
+"rotunjește {0}"
+],
+[
+"pausiere {0}",
+"fă o pauză de {0}"
+],
+[
+"{0} gerundet",
+"rotunjește {0}"
+],
+[
+"Wenn ich {0}",
+"când primesc {0}"
+],
+[
+"drehe ↻ {0}",
+"rotește-te ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"rotește-te ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"când {0} > {1}"
+],
+[
+"gehe zu {0}",
+"mergi la {0}"
+],
+[
+"Kostüm {0}",
+"costumul {0}"
+],
+[
+"falls {0}",
+"dacă {0}"
+],
+[
+"drehe {0}",
+"rotește-te {0}"
+],
+[
+"denke {0}",
+"gândește {0}"
+],
+[
+"{0} oder {1}",
+"{0} sau {1}"
+],
+[
+"nicht {0}",
+"nu {0}"
+],
+[
+"warte {0}",
+"așteaptă {0}"
+],
+[
+"sende {0}",
+"difuzează {0}"
+],
+[
+"frage {0}",
+"întreabă {0}"
+],
+[
+"Taste {0}",
+"tasta {0}"
+],
+[
+"sage {0}",
+"spune {0}"
+],
+[
+"{0} und {1}",
+"{0} și {1}"
+],
+[
+"{0} mod {1}",
+"{0} mod {1}"
+],
+[
+"{0} von {1}",
+"{0} din {1}"
+],
+[
+"gehe {0}",
+"mergi {0}"
+],
+[
+"wird {0}",
+"atinge {0}"
+]
+],
+"w": {
+"alles": "tot",
+"dieses Skript": "acest script",
+"andere Skripte der Figur": "celelalte scripturi ale personajului",
+"mir selbst": "mea",
+"Stoppuhr": "cronometru",
+"Lautstärke": "volum",
+"Leertaste": "spațiu",
+"Pfeil nach links": "săgeată stânga",
+"Pfeil nach rechts": "săgeată dreapta",
+"Pfeil nach unten": "săgeată jos",
+"Pfeil nach oben": "săgeată sus",
+"beliebiges": "orice tastă",
+"Farbe": "culoarea",
+"Fischauge": "ochi de pește",
+"Wirbel": "vârtej",
+"Pixel": "pixelare",
+"Mosaik": "mozaic",
+"Helligkeit": "strălucirea",
+"Durchsichtigkeit": "fantomă (transparență)",
+"Nummer": "număr",
+"links": "stânga",
+"rechts": "dreapta",
+"Mauszeiger": "cursorul mouse-ului",
+"Zufallsrichtung": "direcție aleatoare",
+"Zufallsposition": "poziție aleatoare",
+"links-rechts": "stânga-dreapta",
+"nicht drehen": "nu te roti",
+"rundherum": "de jur împrejur",
+"Rand": "marginea",
+"ziehbar": "activat",
+"nicht ziehbar": "dezactivat",
+"Jahr": "anul",
+"Monat": "luna",
+"Datum": "data",
+"Wochentag": "ziua săptămânii",
+"Stunde": "ora",
+"Minute": "minutul",
+"Sekunde": "secunda",
+"Basstrommel": "Tobă mare",
+"Bongo": "Bongo",
+"Cabasa": "Cabasa",
+"Klangstäbe": "claves (două bețe)",
+"Geschlossene Hi-Hat": "Hi-Hat închis",
+"Konga": "Conga",
+"Kuhglocke": "talangă",
+"Crash-Becken": "Cinel Crash",
+"Cuíca": "Cuica",
+"Güiro": "Guiro",
+"Klatschen": "bătut din palme",
+"Offene Hi-Hat": "Hi-Hat deschis",
+"Side-Stick": "Bătaie pe margine",
+"Snare-Drum": "Tobă Snare",
+"Tamburin": "Tamburină",
+"Triangel": "trianglu",
+"Vibraslap": "Vibraslap",
+"Holzblock": "Bloc de lemn",
+"Bass-Gitarre": "Bass",
+"Fagott": "Fagot",
+"Cello": "Violoncel",
+"Chor": "cor (voci)",
+"Klarinette": "Clarinet",
+"E-Gitarre": "Chitară electrică",
+"E-Piano": "Pian electric",
+"Querflöte": "Flaut",
+"Gitarre": "Chitară",
+"Marimba": "Marimba",
+"Musikbox": "Cutie muzicală",
+"Orgel": "Orgă",
+"Klavier": "Pian",
+"Pizzicato": "Pizzicato",
+"Saxophon": "Saxofon",
+"Steel-Drum": "Tobă din oțel",
+"Lead-Synthesizer": "Synth Lead",
+"Pad-Synthesizer": "Synth Pad",
+"Posaune": "Trombon",
+"Vibraphon": "Vibrafon",
+"Blockflöte": "Flaut de lemn",
+"Sättigung": "saturația",
+"Transparenz": "transparența",
+"Pfeil …": "săgeată …",
+"rot": "roșu",
+"grün": "verde",
+"blau": "albastru",
+"gelb": "galben",
+"lila": "mov",
+"orange": "portocaliu",
+"schwarz": "negru",
+"weiß": "alb",
+"Schwarz": "negru",
+"Rot": "roșu",
+"Grün": "verde",
+"Antwort": "răspuns"
+}
+}
