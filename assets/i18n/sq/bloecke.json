@@ -1,0 +1,1410 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Skedari → Ruaje në kompjuterin tënd"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Skedari → Ngarko nga kompjuteri yt"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"kur klikohet ky personazh"
+],
+[
+"stoppe andere Skripte der Figur",
+"ndalo skriptet e tjera të personazhit"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"kalo te sfondi tjetër"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"kur klikohet skena"
+],
+[
+"erzeuge Klon von mir selbst",
+"krijo një klon të vetes"
+],
+[
+"wechsle zum nächsten Kostüm",
+"kalo te kostumi tjetër"
+],
+[
+"Wenn ich als Klon entstehe",
+"kur krijohem si klon"
+],
+[
+"schalte Grafikeffekte aus",
+"hiq efektet grafike"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Përpuno → Modaliteti turbo"
+],
+[
+"schalte Klangeffekte aus",
+"hiq efektet e tingullit"
+],
+[
+"spiele Schlaginstrument",
+"luaj bateri"
+],
+[
+"Beschriftung hinzufügen",
+"Shto një etiketë"
+],
+[
+"falls … , dann … sonst",
+"nëse … atëherë … përndryshe"
+],
+[
+"wird der Rand berührt?",
+"prek skajin?"
+],
+[
+"Wird der Rand berührt?",
+"prek skajin?"
+],
+[
+"Eingabefeld hinzufügen",
+"Shto një fushë hyrjeje"
+],
+[
+"Erweiterung hinzufügen",
+"Shto një shtesë"
+],
+[
+"wiederhole fortlaufend",
+"përsërit pa fund"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"kur klikohet ⚑"
+],
+[
+"Alle Figuren verbergen",
+"fshih të gjitha personazhet"
+],
+[
+"Wenn das Bühnenbild zu",
+"kur sfondi ndryshon në"
+],
+[
+"wird Farbe … berührt?",
+"prek ngjyrën …?"
+],
+[
+"vorheriges Bühnenbild",
+"sfondi i mëparshëm"
+],
+[
+"zufälliges Bühnenbild",
+"sfond i rastësishëm"
+],
+[
+"setze Stoppuhr zurück",
+"rinis kronometrin"
+],
+[
+"wechsle zu Bühnenbild",
+"ndërro sfondin në"
+],
+[
+"setze Ziehbarkeit auf",
+"vendos zvarritjen:"
+],
+[
+"falls … dann … sonst",
+"nëse … atëherë … përndryshe"
+],
+[
+"stoppe dieses Skript",
+"ndalo këtë skript"
+],
+[
+"ändere Lautstärke um",
+"ndrysho volumin me"
+],
+[
+"setze Lautstärke auf",
+"vendos volumin në"
+],
+[
+"setze Instrument auf",
+"vendos instrumentin:"
+],
+[
+"ändere Stiftfarbe um",
+"ndrysho ngjyrën e lapsit me"
+],
+[
+"ändere Farbstärke um",
+"ndrysho nuancën e lapsit me"
+],
+[
+"ändere Stiftdicke um",
+"ndrysho trashësinë e lapsit me"
+],
+[
+"setze Stiftfarbe auf",
+"vendos ngjyrën e lapsit në"
+],
+[
+"setze Farbstärke auf",
+"vendos nuancën e lapsit në"
+],
+[
+"setze Stiftdicke auf",
+"vendos trashësinë e lapsit në"
+],
+[
+"nächstes Bühnenbild",
+"sfondi tjetër"
+],
+[
+"Maustaste gedrückt?",
+"është shtypur butoni i mausit?"
+],
+[
+"hinterlasse Abdruck",
+"lër një gjurmë"
+],
+[
+"ändere Stift Farbe",
+"ndrysho ngjyrën e lapsit"
+],
+[
+"wird Rand berührt?",
+"prek skajin?"
+],
+[
+"Klänge → Aufnehmen",
+"Tingujt → Regjistro"
+],
+[
+"lösche diesen Klon",
+"fshi këtë klon"
+],
+[
+"pralle vom Rand ab",
+"nëse je te skaji, kthehu mbrapsht"
+],
+[
+"stoppe alle Klänge",
+"ndalo të gjithë tingujt"
+],
+[
+"setze Richtung auf",
+"vendos drejtimin në"
+],
+[
+"drehe dich rechts",
+"rrotullohu djathtas ↻"
+],
+[
+"gehe 10er Schritt",
+"ec 10 hapa"
+],
+[
+"sende … und warte",
+"dërgo … dhe prit"
+],
+[
+"Bühnenbild wählen",
+"Zgjidh një sfond"
+],
+[
+"schalte Stift ein",
+"ule lapsin"
+],
+[
+"schalte Stift aus",
+"ngrije lapsin"
+],
+[
+"ändere Dehnung um",
+"ndrysho zgjatjen me"
+],
+[
+"setze Dehnung auf",
+"vendos zgjatjen në"
+],
+[
+"wechsle zu Kostüm",
+"ndërro kostumin në"
+],
+[
+"setze Drehtyp auf",
+"vendos llojin e rrotullimit:"
+],
+[
+"drehe dich links",
+"rrotullohu majtas ↺"
+],
+[
+"Stunde im Moment",
+"ora tani"
+],
+[
+"Für alle Figuren",
+"Për të gjitha personazhet"
+],
+[
+"für alle Figuren",
+"Për të gjitha personazhet"
+],
+[
+"erzeuge Klon von",
+"krijo një klon të"
+],
+[
+"Wenn diese Figur",
+"kur ky personazh prek"
+],
+[
+"Zufallszahl von",
+"numër i rastësishëm nga"
+],
+[
+"warte 1 Sekunde",
+"prit 1 sekondë"
+],
+[
+"nächstes Kostüm",
+"kostumi tjetër"
+],
+[
+"Zufallsposition",
+"vend i rastësishëm"
+],
+[
+"Maus x-Position",
+"pozicioni x i mausit"
+],
+[
+"Maus y-Position",
+"pozicioni y i mausit"
+],
+[
+"ändere Größe um",
+"ndrysho madhësinë me"
+],
+[
+"setze Größe auf",
+"vendos madhësinë në"
+],
+[
+"drehe dich ↺ um",
+"rrotullohu ↺ me"
+],
+[
+"drehe dich ↻ um",
+"rrotullohu ↻ me"
+],
+[
+"ändere Tempo um",
+"ndrysho tempon me"
+],
+[
+"setze Tempo auf",
+"vendos tempon në"
+],
+[
+"setze Richtung",
+"vendos drejtimin"
+],
+[
+"Neue Nachricht",
+"Mesazh i ri"
+],
+[
+"Jahr im Moment",
+"viti tani"
+],
+[
+"verstecke dich",
+"fshihu"
+],
+[
+"Tage seit 2000",
+"ditë që nga viti 2000"
+],
+[
+"wiederhole bis",
+"përsërit derisa"
+],
+[
+"Entfernung von",
+"largësia nga"
+],
+[
+"falls … sonst",
+"nëse … përndryshe"
+],
+[
+"Kostüm wählen",
+"Zgjidh një kostum"
+],
+[
+"Neue Variable",
+"Krijo një variabël"
+],
+[
+"Vollbildmodus",
+"Ekran i plotë"
+],
+[
+"ändere Effekt",
+"ndrysho efektin"
+],
+[
+"drehe dich zu",
+"kthehu nga"
+],
+[
+"falls … dann",
+"nëse … atëherë"
+],
+[
+"stoppe alles",
+"ndalo gjithçka"
+],
+[
+"drehe dich ↻",
+"rrotullohu ↻"
+],
+[
+"drehe dich ↺",
+"rrotullohu ↺"
+],
+[
+"ändere Stift",
+"ndrysho lapsin"
+],
+[
+"Meine Blöcke",
+"Blloqet e mia"
+],
+[
+"Figur wählen",
+"Zgjidh një personazh"
+],
+[
+"Klang wählen",
+"Zgjidh një tingull"
+],
+[
+"Bühnenbilder",
+"Sfondet"
+],
+[
+"Benutzername",
+"emri i përdoruesit"
+],
+[
+"lösche alles",
+"fshi gjithçka"
+],
+[
+"setze Effekt",
+"vendos efektin"
+],
+[
+"spiele Klang",
+"luaj tingullin"
+],
+[
+"Zufallszahl",
+"numër i rastësishëm"
+],
+[
+"setze … auf",
+"vendos … në"
+],
+[
+"ändere … um",
+"ndrysho … me"
+],
+[
+"Duplizieren",
+"Dyfisho"
+],
+[
+"duplizieren",
+"dyfisho"
+],
+[
+"setze Stift",
+"vendos lapsin"
+],
+[
+"setze Größe",
+"vendos madhësinë"
+],
+[
+"Datei → Neu",
+"Skedari → I ri"
+],
+[
+"Neuer Block",
+"Krijo një bllok"
+],
+[
+"Großanzeige",
+"shfaqje e madhe"
+],
+[
+"ist online?",
+"është në linjë?"
+],
+[
+"Benutzer-ID",
+"numri i përdoruesit"
+],
+[
+"ändere x um",
+"ndrysho x me"
+],
+[
+"setze x auf",
+"vendos x në"
+],
+[
+"ändere y um",
+"ndrysho y me"
+],
+[
+"setze y auf",
+"vendos y në"
+],
+[
+"drehe dich",
+"rrotullohu"
+],
+[
+"Stiftdicke",
+"trashësia e lapsit"
+],
+[
+"wiederhole",
+"përsërit"
+],
+[
+"spiele Ton",
+"luaj notën"
+],
+[
+"Operatoren",
+"Operatorët"
+],
+[
+"Ereignisse",
+"Ngjarjet"
+],
+[
+"Mauszeiger",
+"treguesi i mausit"
+],
+[
+"zeige dich",
+"shfaqu"
+],
+[
+"x-Position",
+"pozicioni x"
+],
+[
+"y-Position",
+"pozicioni y"
+],
+[
+"Lautstärke",
+"volumi"
+],
+[
+"Wenn Taste",
+"kur shtypet tasti"
+],
+[
+"wird Farbe",
+"prek ngjyrën"
+],
+[
+"Definiere",
+"përkufizo"
+],
+[
+"Variablen",
+"Variablat"
+],
+[
+"Steuerung",
+"Kontrolli"
+],
+[
+"Aufnehmen",
+"Regjistro"
+],
+[
+"Füllfarbe",
+"Ngjyra e mbushjes"
+],
+[
+"Steuerung",
+"Kontrolli"
+],
+[
+"warte bis",
+"prit derisa"
+],
+[
+"gleite in",
+"rrëshqit për"
+],
+[
+"Länge von",
+"gjatësia e"
+],
+[
+"Kopieren",
+"Kopjo"
+],
+[
+"Einfügen",
+"Ngjit"
+],
+[
+"ändere x",
+"ndrysho x"
+],
+[
+"ändere y",
+"ndrysho y"
+],
+[
+"hebe auf",
+"merre"
+],
+[
+"pausiere",
+"bëj pauzë"
+],
+[
+"Aussehen",
+"Pamja"
+],
+[
+"Bewegung",
+"Lëvizja"
+],
+[
+"Malstift",
+"Lapsi"
+],
+[
+"Rechteck",
+"Drejtkëndësh"
+],
+[
+"Richtung",
+"drejtimi"
+],
+[
+"Stoppuhr",
+"kronometri"
+],
+[
+"Malstift",
+"Lapsi"
+],
+[
+"Wenn ich",
+"kur marr"
+],
+[
+"verbinde",
+"bashko"
+],
+[
+"Zeichen",
+"shenja"
+],
+[
+"Löschen",
+"Fshi"
+],
+[
+"löschen",
+"fshi"
+],
+[
+"setze x",
+"vendos x"
+],
+[
+"Kostüme",
+"Kostumet"
+],
+[
+"Antwort",
+"përgjigjja"
+],
+[
+"gehe zu",
+"shko te"
+],
+[
+"gleite",
+"rrëshqit"
+],
+[
+"Fühlen",
+"Ndjesia"
+],
+[
+"Klänge",
+"Tingujt"
+],
+[
+"stoppe",
+"ndalo"
+],
+[
+"ändere",
+"ndrysho"
+],
+[
+"falls",
+"nëse"
+],
+[
+"nicht",
+"jo"
+],
+[
+"Klang",
+"Tingulli"
+],
+[
+"Malen",
+"Vizato"
+],
+[
+"Bühne",
+"Skena"
+],
+[
+"Kreis",
+"Rreth"
+],
+[
+"Linie",
+"Vijë"
+],
+[
+"sonst",
+"përndryshe"
+],
+[
+"Größe",
+"madhësia"
+],
+[
+"laut?",
+"ka zhurmë?"
+],
+[
+"Musik",
+"Muzika"
+],
+[
+"Tempo",
+"tempoja"
+],
+[
+"warte",
+"prit"
+],
+[
+"sende",
+"dërgo"
+],
+[
+"denke",
+"mendo"
+],
+[
+"Farbe",
+"ngjyra"
+],
+[
+"frage",
+"pyet"
+],
+[
+"Taste",
+"është shtypur tasti"
+],
+[
+"setze",
+"vendos"
+],
+[
+"dann",
+"atëherë"
+],
+[
+"oder",
+"ose"
+],
+[
+"sage",
+"thuaj"
+],
+[
+"gehe",
+"ec"
+],
+[
+"wird",
+"prek"
+],
+[
+"und",
+"dhe"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"luaj bateri: {0} për {1} rrahje"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"kur sfondi ndryshon në {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"ndërro sfondin në {0} dhe prit"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"zëvendëso elementin {0} të {1} me {2}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"kur ky personazh prek {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"kur shtypet tasti {0}"
+],
+[
+"sende {0} an alle und warte",
+"dërgo {0} te të gjithë dhe prit"
+],
+[
+"setze Richtung auf {0} Grad",
+"vendos drejtimin në {0} gradë"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"rrëshqit për {0} sek. te x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"luaj notën {0} për {1} rrahje"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"kur sfondi ndryshon në {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"nëse {0} atëherë … përndryshe …"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"ndërro sfondin në {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"vendos zvarritjen: {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"vendos volumin në {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"rrotullohu ↺ me {0} gradë"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"rrotullohu ↻ me {0} gradë"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"numër i rastësishëm nga {0} deri në {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"ndrysho volumin me {0}"
+],
+[
+"setze Instrument auf {0}",
+"vendos instrumentin: {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"ndrysho ngjyrën e lapsit me {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"ndrysho nuancën e lapsit me {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"ndrysho trashësinë e lapsit me {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"vendos ngjyrën e lapsit në {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"vendos nuancën e lapsit në {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"vendos trashësinë e lapsit në {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"vendos volumin në {0}"
+],
+[
+"denke {0} für {1} Sekunden",
+"mendo {0} për {1} sekonda"
+],
+[
+"setze Dehnung auf {0} %",
+"vendos zgjatjen në {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"prek ngjyrën {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"rrotullohu me {0} gradë"
+],
+[
+"setze Richtung auf {0}",
+"vendos drejtimin në {0}"
+],
+[
+"verstecke Variable {0!}",
+"fshih variablin {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"thuaj {0} për {1} sekonda"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"rrëshqit për {0} sek. te {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"fut {0} te vendi {1} në {2}"
+],
+[
+"Wenn ich {0} empfange",
+"kur marr {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"ndrysho efektin {0} me {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"vendos efektin {0} në {1}"
+],
+[
+"ändere Dehnung um {0}",
+"ndrysho zgjatjen me {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"ndërro kostumin në {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"vendos llojin e rrotullimit: {0}"
+],
+[
+"spiele Klang {0} ganz",
+"luaj tingullin {0} deri në fund"
+],
+[
+"setze Dehnung auf {0}",
+"vendos zgjatjen në {0}"
+],
+[
+"erzeuge Klon von {0}",
+"krijo një klon të {0}"
+],
+[
+"lösche alles aus {0!}",
+"fshi gjithçka nga {0}"
+],
+[
+"pausiere {0} Schläge",
+"bëj pauzë {0} rrahje"
+],
+[
+"ändere Stift {0} um {1}",
+"ndrysho te lapsi: {0} me {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"vendos te lapsi: {0} në {1}"
+],
+[
+"Wenn diese Figur {0}",
+"kur ky personazh prek {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"numri i kostumit = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"është shtypur tasti {0}?"
+],
+[
+"verstecke Liste {0!}",
+"fshih listën {0}"
+],
+[
+"ändere Größe um {0}",
+"ndrysho madhësinë me {0}"
+],
+[
+"setze Größe auf {0}",
+"vendos madhësinë në {0}"
+],
+[
+"gehe {0} er Schritt",
+"ec {0} hapa"
+],
+[
+"Farbe {0} berührt {1}?",
+"ngjyra {0} prek ngjyrën {1}?"
+],
+[
+"frage {0} und warte",
+"pyet {0} dhe prit"
+],
+[
+"Taste {0} gedrückt?",
+"është shtypur tasti {0}?"
+],
+[
+"ändere Tempo um {0}",
+"ndrysho tempon me {0}"
+],
+[
+"setze Tempo auf {0}",
+"vendos tempon në {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"rrotullohu ↺ me {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"rrotullohu ↻ me {0}"
+],
+[
+"wiederhole {0}-mal",
+"përsërit {0} herë"
+],
+[
+"wiederhole {0} mal",
+"përsërit {0} herë"
+],
+[
+"warte {0} Sekunden",
+"prit {0} sekonda"
+],
+[
+"wiederhole bis {0}",
+"përsërit derisa {0}"
+],
+[
+"zeige Variable {0!}",
+"shfaq variablin {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"shto {0} te {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"numri i {0} në {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"shko te x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"largësia nga {0}"
+],
+[
+"drehe dich um {0}",
+"rrotullohu me {0}"
+],
+[
+"gehe {0} Schritte",
+"ec {0} hapa"
+],
+[
+"sende {0} an alle",
+"dërgo {0} te të gjithë"
+],
+[
+"drehe dich zu {0}",
+"kthehu nga {0}"
+],
+[
+"verbinde {0} und {1}",
+"bashko {0} dhe {1}"
+],
+[
+"wird {0} berührt?",
+"prek {0}?"
+],
+[
+"Zeichen {0} von {1}",
+"shenja {0} e {1}"
+],
+[
+"falls {0} , dann",
+"nëse {0} atëherë"
+],
+[
+"falls {0}, dann {1}",
+"nëse {0} atëherë {1}"
+],
+[
+"Element {0!} von {1}",
+"elementi {0} i {1}"
+],
+[
+"Zeichen {0} von {1}",
+"shenja {0} e {1}"
+],
+[
+"spiele Klang {0}",
+"luaj tingullin {0}"
+],
+[
+"falls {0}, dann",
+"nëse {0} atëherë"
+],
+[
+"lösche {0!} aus {1}",
+"fshi {0} nga {1}"
+],
+[
+"zeige Liste {0!}",
+"shfaq listën {0}"
+],
+[
+"ändere x um {0}",
+"ndrysho x me {0}"
+],
+[
+"setze x auf {0}",
+"vendos x në {0}"
+],
+[
+"ändere y um {0}",
+"ndrysho y me {0}"
+],
+[
+"setze y auf {0}",
+"vendos y në {0}"
+],
+[
+"drehe dich {0}",
+"rrotullohu {0}"
+],
+[
+"wiederhole {0}",
+"përsërit {0} herë"
+],
+[
+"spiele Ton {0}",
+"luaj notën {0}"
+],
+[
+"setze {0!} auf {1}",
+"vendos {0} në {1}"
+],
+[
+"ändere {0!} um {1}",
+"ndrysho {0} me {1}"
+],
+[
+"Bühnenbild {0}",
+"sfondi: {0}"
+],
+[
+"Wenn Taste {0}",
+"kur shtypet tasti {0}"
+],
+[
+"wird Farbe {0}",
+"prek ngjyrën {0}"
+],
+[
+"Definiere {0}",
+"përkufizo {0}"
+],
+[
+"setze {0!} auf",
+"vendos {0} në"
+],
+[
+"ändere {0!} um",
+"ndrysho {0} me"
+],
+[
+"ändere um {0}",
+"ndrysho me {0}"
+],
+[
+"setze auf {0}",
+"vendos në {0}"
+],
+[
+"warte bis {0}",
+"prit derisa {0}"
+],
+[
+"Länge von {0!}",
+"gjatësia e {0}"
+],
+[
+"{0!} enthält {1}?",
+"{0} përmban {1}?"
+],
+[
+"Länge von {0}",
+"gjatësia e {0}"
+],
+[
+"{0} enthält {1}?",
+"{0} përmban {1}?"
+],
+[
+"{0} im Moment",
+"{0} tani"
+],
+[
+"{0} gerundet",
+"{0} e rrumbullakosur"
+],
+[
+"pausiere {0}",
+"bëj pauzë {0}"
+],
+[
+"{0} gerundet",
+"{0} e rrumbullakosur"
+],
+[
+"Wenn ich {0}",
+"kur marr {0}"
+],
+[
+"drehe ↻ {0}",
+"rrotullohu ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"rrotullohu ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"kur {0} > {1}"
+],
+[
+"gehe zu {0}",
+"shko te {0}"
+],
+[
+"Kostüm {0}",
+"kostumi: {0}"
+],
+[
+"falls {0}",
+"nëse {0}"
+],
+[
+"drehe {0}",
+"rrotullohu {0}"
+],
+[
+"denke {0}",
+"mendo {0}"
+],
+[
+"{0} oder {1}",
+"{0} ose {1}"
+],
+[
+"nicht {0}",
+"jo {0}"
+],
+[
+"warte {0}",
+"prit {0}"
+],
+[
+"sende {0}",
+"dërgo {0}"
+],
+[
+"frage {0}",
+"pyet {0}"
+],
+[
+"Taste {0}",
+"është shtypur tasti {0}"
+],
+[
+"sage {0}",
+"thuaj {0}"
+],
+[
+"{0} und {1}",
+"{0} dhe {1}"
+],
+[
+"{0} mod {1}",
+"mbetja e {0} : {1}"
+],
+[
+"{0} von {1}",
+"{0} nga {1}"
+],
+[
+"gehe {0}",
+"ec {0}"
+],
+[
+"wird {0}",
+"prek {0}"
+]
+],
+"w": {
+"alles": "gjithçka",
+"dieses Skript": "këtë skript",
+"andere Skripte der Figur": "skriptet e tjera të personazhit",
+"mir selbst": "vetes",
+"Stoppuhr": "kronometri",
+"Lautstärke": "volumi",
+"Leertaste": "hapësirë",
+"Pfeil nach links": "shigjeta majtas",
+"Pfeil nach rechts": "shigjeta djathtas",
+"Pfeil nach unten": "shigjeta poshtë",
+"Pfeil nach oben": "shigjeta lart",
+"beliebiges": "çfarëdo tasti",
+"Farbe": "ngjyra",
+"Fischauge": "sy peshku",
+"Wirbel": "vorbull",
+"Pixel": "piksel",
+"Mosaik": "mozaik",
+"Helligkeit": "ndriçimi",
+"Durchsichtigkeit": "tejdukshmëria",
+"Nummer": "numri",
+"links": "majtas",
+"rechts": "djathtas",
+"Mauszeiger": "treguesi i mausit",
+"Zufallsrichtung": "drejtim i rastësishëm",
+"Zufallsposition": "vend i rastësishëm",
+"links-rechts": "majtas-djathtas",
+"nicht drehen": "mos u rrotullo",
+"rundherum": "në të gjitha drejtimet",
+"Rand": "skajin",
+"ziehbar": "zvarritet",
+"nicht ziehbar": "nuk zvarritet",
+"Jahr": "viti",
+"Monat": "muaji",
+"Datum": "data",
+"Wochentag": "dita e javës",
+"Stunde": "ora",
+"Minute": "minuta",
+"Sekunde": "sekonda",
+"Basstrommel": "daulle e madhe",
+"Bongo": "bongo",
+"Cabasa": "kabasa",
+"Klangstäbe": "klaves (dy shkopinj)",
+"Geschlossene Hi-Hat": "hi-hat i mbyllur",
+"Konga": "konga",
+"Kuhglocke": "këmborë",
+"Crash-Becken": "pjatë crash",
+"Cuíca": "kuika",
+"Güiro": "guiro",
+"Klatschen": "duartrokitje",
+"Offene Hi-Hat": "hi-hat i hapur",
+"Side-Stick": "goditje anësore (side stick)",
+"Snare-Drum": "daulle e vogël (snare)",
+"Tamburin": "dajre",
+"Triangel": "trekëndësh (instrument)",
+"Vibraslap": "vibraslap",
+"Holzblock": "bllok druri",
+"Bass-Gitarre": "kitarë bas",
+"Fagott": "fagot",
+"Cello": "violonçel",
+"Chor": "kor",
+"Klarinette": "klarinetë",
+"E-Gitarre": "kitarë elektrike",
+"E-Piano": "piano elektrike",
+"Querflöte": "flaut",
+"Gitarre": "kitarë",
+"Marimba": "marimbë",
+"Musikbox": "kuti muzikore",
+"Orgel": "organo",
+"Klavier": "piano",
+"Pizzicato": "pizzicato",
+"Saxophon": "saksofon",
+"Steel-Drum": "daulle çeliku",
+"Lead-Synthesizer": "sintetizator lead",
+"Pad-Synthesizer": "sintetizator pad",
+"Posaune": "trombon",
+"Vibraphon": "vibrafon",
+"Blockflöte": "blokflaut",
+"Sättigung": "ngopja e ngjyrës",
+"Transparenz": "tejdukshmëria",
+"rot": "e kuqe",
+"grün": "e gjelbër",
+"blau": "blu",
+"gelb": "e verdhë",
+"lila": "vjollcë",
+"orange": "portokalli",
+"schwarz": "e zezë",
+"weiß": "e bardhë",
+"Schwarz": "e zezë",
+"Rot": "e kuqe",
+"Grün": "e gjelbër",
+"Pfeil …": "shigjeta …",
+"Antwort": "përgjigjja"
+}
+}
