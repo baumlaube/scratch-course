@@ -308,8 +308,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const top = tr.script, schleife = top.find((n) => n.op === "until");
     const setz = ALLE(top, (n) => n.op === "setvar" && n.args.v === "Versuche")[0], aend = ALLE(top, (n) => n.op === "changevar")[0];
     if (!setz) return "Vor dem Spiel muss der Zähler auf 0. Es fehlt <em>setze Versuche auf 0</em>.";
-    if (setz && schleife && schleife.body.includes(setz)) return "<em>setze Versuche auf 0</em> steht in der Schleife – so fängt der Zähler jede Runde wieder bei 0 an. Er gehört <strong>vor</strong> die Schleife.";
-    if (setz && top.indexOf(setz) > top.indexOf(schleife)) return "<em>setze Versuche auf 0</em> steht hinter der Schleife. Er gehört <strong>vor</strong> die Schleife – vor dem Spiel.";
+    if (setz && schleife && schleife.body.includes(setz)) return "<em>setze Versuche auf 0</em> steht in der Schleife – so fängt der Zähler jede Runde wieder bei 0 an. Der Block gehört <strong>vor</strong> die Schleife.";
+    if (setz && top.indexOf(setz) > top.indexOf(schleife)) return "<em>setze Versuche auf 0</em> steht hinter der Schleife. Der Block gehört <strong>vor</strong> die Schleife – vor dem Spiel.";
     if (!aend || (schleife && !schleife.body.includes(aend))) return "Jeder Rateversuch soll zählen: <em>ändere Versuche um 1</em> gehört <strong>in</strong> die Schleife.";
     return "Spiel eine Runde und schau auf <em>Versuche</em>: Zählt der Zähler bei jedem Versuch um 1 weiter?";
   }
@@ -323,7 +323,7 @@ document.addEventListener("DOMContentLoaded", () => {
     script: ["!flag", ZUFALL, ["!until", ["!eq", ["!answer"], ["!var", "Zahl"]], [["setvar", "Versuche", 0], ["!ask", "Rate meine Zahl!"], ["!changevar", "Versuche", 1]]], ENDE],
     check: zaehlerCheck, ok: "✔ Fall gelöst! Der Zähler startet einmal – vor der Schleife." });
   hints($("hints5"), [
-    "In der Werte-Tabelle steht <em>Versuche</em> abwechselnd auf 0 und 1. Er kommt nie über 1 hinaus.",
+    "In der Werte-Tabelle steht <em>Versuche</em> abwechselnd auf 0 und 1. Der Zähler kommt nie über 1 hinaus.",
     "Der Block <em>setze Versuche auf 0</em> läuft in <strong>jeder</strong> Runde der Schleife.",
     "Lösung: Zieh <em>setze Versuche auf 0</em> aus der Schleife und häng ihn direkt unter <em>setze Zahl auf …</em> – also vor die Schleife.",
   ]);

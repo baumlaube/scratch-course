@@ -80,7 +80,7 @@
 "Der Farbkreis ist rund: 100 ist wieder Rot.": "Koło barw jest okrągłe: 100 to znów czerwony.",
 "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?": "Rozeta z 8 kwadratów. O ile stopni Robo obraca się po każdym kwadracie?",
 "Dann liegen die Quadrate doppelt – 8 × 90 = 720.": "Wtedy kwadraty leżą jeden na drugim – 8 × 90 = 720.",
-"8 × 8 = 64 – das ist nicht einmal herum.": "8 × 8 = 64 – to nie jest raz dookoła.",
+"8 × 8 = 64 – das ist keine ganze Drehung.": "8 × 8 = 64 – to nie jest pełny obrót.",
 "Was ändert dieses Skript in jeder Runde?": "Co ten skrypt zmienia przy każdym powtórzeniu?",
 "die Stiftdicke": "grubość pisaka",
 "die Stiftfarbe": "kolor pisaka",

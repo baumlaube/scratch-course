@@ -80,7 +80,7 @@
 "Der Farbkreis ist rund: 100 ist wieder Rot.": "Các màu xếp thành vòng tròn: đến 100 lại là màu đỏ.",
 "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?": "Một hoa văn tròn có 8 hình vuông. Sau mỗi hình vuông, Robo xoay bao nhiêu độ?",
 "Dann liegen die Quadrate doppelt – 8 × 90 = 720.": "Như vậy các hình vuông nằm chồng lên nhau: 8 × 90 = 720.",
-"8 × 8 = 64 – das ist nicht einmal herum.": "8 × 8 = 64 – còn chưa đủ một vòng.",
+"8 × 8 = 64 – das ist keine ganze Drehung.": "8 × 8 = 64 – còn chưa đủ một vòng.",
 "Was ändert dieses Skript in jeder Runde?": "Trong mỗi lần lặp, đoạn lệnh này thay đổi điều gì?",
 "die Stiftdicke": "độ dày nét bút",
 "die Stiftfarbe": "màu bút",

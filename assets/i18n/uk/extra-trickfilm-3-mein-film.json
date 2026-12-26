@@ -163,7 +163,7 @@
 "Beim zweiten Start sieht man Robo nicht – aber das Skript läuft (die Zeit vergeht).": "Під час другого запуску Робо не видно – але скрипт працює (час іде).",
 "Am Ende steht verstecke dich. Das gilt auch noch beim nächsten Start.": "У кінці стоїть <em>verstecke dich</em>. Це діє і під час наступного запуску.",
 "Lösung: Zieh zeige dich direkt unter die Flagge.": "Розв’язок: перетягни <em>zeige dich</em> одразу під прапорець.",
-"Super! Speicher deinen Film und zeig ihn jemandem.": "Чудово! Збережи свій фільм і покажи його комусь.",
+"Super! Speichere deinen Film und zeig ihn jemandem.": "Чудово! Збережи свій фільм і покажи його комусь.",
 "In die Schleife gehört ändere Größe um 5.": "У циклі має стояти <em>ändere Größe um 5</em>.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "Без <em>warte</em> Робо росте так швидко, що цього майже не видно.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "Робо росте – а під час наступного запуску ще більше. Бракує початкового стану: постав <em>setze Größe auf 50 %</em> на початок.",

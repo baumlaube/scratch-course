@@ -80,7 +80,7 @@
 "Der Farbkreis ist rund: 100 ist wieder Rot.": "Renk çemberi yuvarlaktır: 100 yine kırmızıdır.",
 "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?": "8 kareden oluşan bir rozet. Robo her kareden sonra kaç derece döner?",
 "Dann liegen die Quadrate doppelt – 8 × 90 = 720.": "O zaman kareler üst üste gelir: 8 × 90 = 720.",
-"8 × 8 = 64 – das ist nicht einmal herum.": "8 × 8 = 64. Bu bir tam dönüş etmez.",
+"8 × 8 = 64 – das ist keine ganze Drehung.": "8 × 8 = 64. Bu bir tam dönüş etmez.",
 "Was ändert dieses Skript in jeder Runde?": "Bu kod dizisi her turda neyi değiştiriyor?",
 "die Stiftdicke": "kalem kalınlığını",
 "die Stiftfarbe": "kalem rengini",

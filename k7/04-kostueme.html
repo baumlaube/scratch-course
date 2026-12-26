@@ -298,7 +298,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Jedes Bild muss kurz stehen bleiben, sonst sieht das Auge nur Flackern." },
     { q: "Robo hat 3 Kostüme und trägt Kostüm 2. Welches trägt er nach diesem Skript?", html: sm([["repeat", 4, [["costume"]]]]),
       options: ["Kostüm 3", "Kostüm 2", "Kostüm 6"], right: 0,
-      miss: [null, "Zähl mit: Nach jedem Block ein Kostüm weiter. Nach dem dritten kommt wieder das erste.", "Es gibt nur 3 Kostüme – nach dem dritten kommt wieder das erste."],
+      miss: [null, "Zähl mit: Nach jeder Runde ein Kostüm weiter. Nach dem dritten kommt wieder das erste.", "Es gibt nur 3 Kostüme – nach dem dritten kommt wieder das erste."],
       why: "2 → 3 → 1 → 2 → 3." },
     { q: "Robo soll jede Animation mit dem Arm unten beginnen. Welcher Block kommt an den Anfang?",
       options: [sm([["costumeto", "Robo-a"]]), sm([["costume"]]), sm([["wait", 1]])], right: 0,
@@ -322,7 +322,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "In jeder Runde: ein Stück gehen, nächstes Kostüm, kurz warten." },
     { q: "Robo hat 2 Kostüme und trägt Kostüm 1. Welches trägt er nach diesem Skript?", html: sm([["repeat", 3, [["costume"]]]]),
       options: ["Kostüm 2", "Kostüm 1", "Kostüm 3", "Kostüm 4"], right: 0,
-      miss: [null, "Zähl mit: Nach jedem Block ein Kostüm weiter. Bei 2 Kostümen geht es hin und her.", "Robo hat nur 2 Kostüme.", "Robo hat nur 2 Kostüme."],
+      miss: [null, "Zähl mit: Nach jeder Runde ein Kostüm weiter. Bei 2 Kostümen geht es hin und her.", "Robo hat nur 2 Kostüme.", "Robo hat nur 2 Kostüme."],
       why: "1 → 2 → 1 → 2." },
   ]);
 

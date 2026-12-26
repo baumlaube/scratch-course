@@ -163,7 +163,7 @@
 "Beim zweiten Start sieht man Robo nicht – aber das Skript läuft (die Zeit vergeht).": "Przy drugim starcie nie widać Robo – ale skrypt działa (czas płynie).",
 "Am Ende steht verstecke dich. Das gilt auch noch beim nächsten Start.": "Na końcu jest <em>verstecke dich</em>. To obowiązuje także przy następnym starcie.",
 "Lösung: Zieh zeige dich direkt unter die Flagge.": "Rozwiązanie: Przeciągnij <em>zeige dich</em> bezpośrednio pod flagę.",
-"Super! Speicher deinen Film und zeig ihn jemandem.": "Super! Zapisz swój film i pokaż go komuś.",
+"Super! Speichere deinen Film und zeig ihn jemandem.": "Super! Zapisz swój film i pokaż go komuś.",
 "In die Schleife gehört ändere Größe um 5.": "W pętli powinien być blok <em>ändere Größe um 5</em>.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "Bez bloku <em>warte</em> Robo rośnie tak szybko, że prawie tego nie widać.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "Robo rośnie – a przy następnym starcie jeszcze bardziej. Brakuje stanu początkowego: wstaw <em>setze Größe auf 50 %</em> na początku.",

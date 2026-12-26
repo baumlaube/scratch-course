@@ -80,7 +80,7 @@
 "Der Farbkreis ist rund: 100 ist wieder Rot.": "Цвета идут по кругу: 100 – это снова красный.",
 "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?": "Розетка из 8 квадратов. На сколько градусов Робо поворачивается после каждого квадрата?",
 "Dann liegen die Quadrate doppelt – 8 × 90 = 720.": "Тогда квадраты лягут друг на друга: 8 × 90 = 720.",
-"8 × 8 = 64 – das ist nicht einmal herum.": "8 × 8 = 64 – это меньше полного оборота.",
+"8 × 8 = 64 – das ist keine ganze Drehung.": "8 × 8 = 64 – это меньше полного оборота.",
 "Was ändert dieses Skript in jeder Runde?": "Что меняет этот скрипт при каждом повторе?",
 "die Stiftdicke": "толщину пера",
 "die Stiftfarbe": "цвет пера",

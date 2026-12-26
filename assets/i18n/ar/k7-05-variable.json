@@ -52,7 +52,7 @@
 "🎬 Jetzt du: Freund und Falle": "🎬 الآن دورك: الصديق والفخ",
 "Zwei Figuren, eine Variable Punkte: Tippt man die eine an, gibt es einen Punkt. Tippt man die andere an, wird einer abgezogen. Die angetippte Figur springt danach an einen zufälligen Platz.": "شخصيتان ومتغير واحد <strong>Punkte</strong> (النقاط): إذا لمسنا الأولى، نحصل على نقطة. وإذا لمسنا الأخرى، نخسر نقطة. بعد ذلك تقفز الشخصية التي لمسناها إلى مكان عشوائي.",
 "Fertig, wenn beide Figuren dieselbe Anzeige verändern und das Spiel bei 0 anfängt.": "<strong>تنتهي عندما</strong> تغيّر الشخصيتان العدّاد نفسه وتبدأ اللعبة من 0.",
-"💾 Speicher es unter dem Namen Fangspiel (Datei → Auf deinem Computer speichern). In den nächsten Lektionen kannst du es Stück für Stück weiterbauen.": "💾 احفظه بالاسم <strong>Fangspiel</strong> (لعبة «التقط») (<em>Datei → Auf deinem Computer speichern</em>). في الدروس القادمة يمكنك أن تطوّره خطوة بعد خطوة.",
+"💾 Speichere es unter dem Namen Fangspiel (Datei → Auf deinem Computer speichern). In den nächsten Lektionen kannst du es Stück für Stück weiterbauen.": "💾 احفظه بالاسم <strong>Fangspiel</strong> (لعبة «التقط») (<em>Datei → Auf deinem Computer speichern</em>). في الدروس القادمة يمكنك أن تطوّره خطوة بعد خطوة.",
 "Die Variable Punkte muss für alle Figuren gelten. Sonst kann die zweite Figur sie nicht ändern.": "المتغير <strong>Punkte</strong> (النقاط) يجب أن يكون <strong>für alle Figuren</strong> (لكل الشخصيات). وإلا لا تستطيع الشخصية الثانية أن تغيّره.",
 "Freund: ändere Punkte um 1. Falle: ändere Punkte um -1.": "الصديق: <em>ändere Punkte um 1</em>. الفخ: <em>ändere Punkte um -1</em>.",
 "Unter beide kommt gehe zu Zufallsposition (Bewegung).": "تحت كل منهما ضع اللبنة <em>gehe zu Zufallsposition</em> (من الفئة Bewegung، الحركة).",

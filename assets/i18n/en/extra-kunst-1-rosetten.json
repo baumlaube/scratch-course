@@ -80,7 +80,7 @@
 "Der Farbkreis ist rund: 100 ist wieder Rot.": "The color circle is round: 100 is red again.",
 "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?": "A rosette made of 8 squares. How many degrees does Robo turn after each square?",
 "Dann liegen die Quadrate doppelt – 8 × 90 = 720.": "Then the squares lie on top of each other – 8 × 90 = 720.",
-"8 × 8 = 64 – das ist nicht einmal herum.": "8 × 8 = 64 – that is not once all the way around.",
+"8 × 8 = 64 – das ist keine ganze Drehung.": "8 × 8 = 64 – that is not a full turn.",
 "Was ändert dieses Skript in jeder Runde?": "What does this script change in every round?",
 "die Stiftdicke": "the thickness of the pen",
 "die Stiftfarbe": "the color of the pen",

@@ -159,7 +159,7 @@
 "Beim zweiten Start sieht man Robo nicht – aber das Skript läuft (die Zeit vergeht).": "At the second start you do not see Robo – but the script is running (time passes).",
 "Am Ende steht verstecke dich. Das gilt auch noch beim nächsten Start.": "At the end there is <em>verstecke dich</em>. This is still true at the next start.",
 "Lösung: Zieh zeige dich direkt unter die Flagge.": "Solution: Drag <em>zeige dich</em> directly below the flag.",
-"Super! Speicher deinen Film und zeig ihn jemandem.": "Great! Save your film and show it to someone.",
+"Super! Speichere deinen Film und zeig ihn jemandem.": "Great! Save your film and show it to someone.",
 "In die Schleife gehört ändere Größe um 5.": "<em>ändere Größe um 5</em> belongs in the loop.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "Without <em>warte</em>, Robo grows so fast that you can hardly see it.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "Robo grows – and at the next start he grows even more. The start state is missing: put <em>setze Größe auf 50 %</em> at the beginning.",

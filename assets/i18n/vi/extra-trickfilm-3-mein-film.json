@@ -163,7 +163,7 @@
 "Beim zweiten Start sieht man Robo nicht – aber das Skript läuft (die Zeit vergeht).": "Lần chạy thứ hai không nhìn thấy Robo – nhưng đoạn lệnh vẫn đang chạy (thời gian vẫn trôi).",
 "Am Ende steht verstecke dich. Das gilt auch noch beim nächsten Start.": "Ở cuối có <em>verstecke dich</em>. Đến lần chạy sau, khối đó vẫn còn tác dụng.",
 "Lösung: Zieh zeige dich direkt unter die Flagge.": "Lời giải: Kéo <em>zeige dich</em> vào ngay dưới lá cờ.",
-"Super! Speicher deinen Film und zeig ihn jemandem.": "Tuyệt vời! Hãy lưu phim của bạn và cho ai đó xem.",
+"Super! Speichere deinen Film und zeig ihn jemandem.": "Tuyệt vời! Hãy lưu phim của bạn và cho ai đó xem.",
 "In die Schleife gehört ändere Größe um 5.": "Trong vòng lặp phải có <em>ändere Größe um 5</em>.",
 "Ohne warte wächst Robo so schnell, dass man es kaum sieht.": "Không có <em>warte</em>, Robo to lên nhanh đến mức gần như không nhìn kịp.",
 "Robo wächst – und beim nächsten Start noch weiter. Der Startzustand fehlt: setze Größe auf 50 % an den Anfang.": "Robo to dần – và lần chạy sau lại to thêm nữa. Thiếu trạng thái ban đầu: đặt <em>setze Größe auf 50 %</em> ở đầu.",

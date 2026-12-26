@@ -80,7 +80,7 @@
 "Der Farbkreis ist rund: 100 ist wieder Rot.": "Кольори йдуть по колу: 100 – це знову червоний.",
 "Eine Rosette aus 8 Quadraten. Um wie viel Grad dreht Robo nach jedem Quadrat?": "Розетка з 8 квадратів. На скільки градусів повертається Робо після кожного квадрата?",
 "Dann liegen die Quadrate doppelt – 8 × 90 = 720.": "Тоді квадрати ляжуть один на одного – 8 × 90 = 720.",
-"8 × 8 = 64 – das ist nicht einmal herum.": "8 × 8 = 64 – це не повний оберт.",
+"8 × 8 = 64 – das ist keine ganze Drehung.": "8 × 8 = 64 – це не повний оберт.",
 "Was ändert dieses Skript in jeder Runde?": "Що змінює цей скрипт у кожному колі циклу?",
 "die Stiftdicke": "товщину олівця",
 "die Stiftfarbe": "колір олівця",
