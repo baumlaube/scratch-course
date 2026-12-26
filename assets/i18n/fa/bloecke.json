@@ -1,0 +1,1727 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"فایل ← ذخیره در کامپیوتر"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"فایل ← بارگذاری از کامپیوتر"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"وقتی این شخصیت کلیک شد"
+],
+[
+"stoppe andere Skripte der Figur",
+"اسکریپت‌های دیگر این شخصیت را متوقف کن"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"پس‌زمینه‌ی بعدی"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"وقتی صحنه کلیک شد"
+],
+[
+"wechsle zum nächsten Kostüm",
+"حالت بعدی"
+],
+[
+"Wenn ich als Klon entstehe",
+"وقتی به‌عنوان کپی ساخته شدم"
+],
+[
+"Wenn ich als Klon entstehe",
+"وقتی به‌عنوان یک مشابه شروع کردم"
+],
+[
+"schalte Grafikeffekte aus",
+"جلوه‌های گرافیکی را پاک کن"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"ویرایش ← حالت سریع"
+],
+[
+"schalte Klangeffekte aus",
+"افکت‌های صدا را پاک کن"
+],
+[
+"spiele Schlaginstrument",
+"ساز ضربی را بنواز"
+],
+[
+"Beschriftung hinzufügen",
+"افزودن برچسب"
+],
+[
+"falls … , dann … sonst",
+"اگر … آنگاه … وگرنه"
+],
+[
+"wiederhole fortlaufend",
+"برای همیشه تکرار کن"
+],
+[
+"wird der Rand berührt?",
+"به لبه خورده؟"
+],
+[
+"Wird der Rand berührt?",
+"به لبه خورده؟"
+],
+[
+"Eingabefeld hinzufügen",
+"افزودن ورودی"
+],
+[
+"Erweiterung hinzufügen",
+"افزودن افزونه"
+],
+[
+"wiederhole fortlaufend",
+"برای همیشه"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"وقتی ⚑ کلیک شد"
+],
+[
+"Alle Figuren verbergen",
+"همه‌ی شخصیت‌ها را پنهان کن"
+],
+[
+"Wenn das Bühnenbild zu",
+"وقتی پس‌زمینه به"
+],
+[
+"wird Farbe … berührt?",
+"به رنگ … خورده؟"
+],
+[
+"vorheriges Bühnenbild",
+"پس‌زمینه‌ی قبلی"
+],
+[
+"zufälliges Bühnenbild",
+"پس‌زمینه‌ی تصادفی"
+],
+[
+"setze Stoppuhr zurück",
+"بازنشانی زمان سنج"
+],
+[
+"wechsle zu Bühnenbild",
+"تغییر پس‌زمینه به"
+],
+[
+"setze Ziehbarkeit auf",
+"قابل جابه‌جا کردن با ماوس"
+],
+[
+"falls … dann … sonst",
+"اگر … آنگاه … وگرنه"
+],
+[
+"stoppe dieses Skript",
+"این اسکریپت را متوقف کن"
+],
+[
+"ändere Stiftfarbe um",
+"رنگ قلم را تغییر بده"
+],
+[
+"ändere Stiftdicke um",
+"ضخامت قلم را تغییر بده"
+],
+[
+"setze Stiftfarbe auf",
+"رنگ قلم … شود"
+],
+[
+"setze Stiftdicke auf",
+"ضخامت قلم … شود"
+],
+[
+"setze Lautstärke auf",
+"بلندی صدا … شود"
+],
+[
+"ändere Lautstärke um",
+"بلندی صدا را تغییر بده"
+],
+[
+"setze Instrument auf",
+"ساز … شود"
+],
+[
+"ändere Farbstärke um",
+"تغییر سایه قلم به اندازه"
+],
+[
+"setze Farbstärke auf",
+"سایه‌ی قلم"
+],
+[
+"Maustaste gedrückt?",
+"دکمه‌ی ماوس فشرده شده؟"
+],
+[
+"hinterlasse Abdruck",
+"مُهر بزن"
+],
+[
+"nächstes Bühnenbild",
+"پس‌زمینه‌ی بعدی"
+],
+[
+"Maustaste gedrückt?",
+"دکمه‌ی ماوس پایین نگه داشته شده؟"
+],
+[
+"hinterlasse Abdruck",
+"مُـهـر بزن"
+],
+[
+"setze Richtung auf",
+"جهت را تعیین کن"
+],
+[
+"pralle vom Rand ab",
+"اگر به لبه رسیدی، برگرد"
+],
+[
+"lösche diesen Klon",
+"این کپی را حذف کن"
+],
+[
+"wird Rand berührt?",
+"به لبه خورده؟"
+],
+[
+"ändere Stift Farbe",
+"رنگ قلم را تغییر بده"
+],
+[
+"Klänge → Aufnehmen",
+"صداها ← ضبط"
+],
+[
+"lösche diesen Klon",
+"این مشابه را حذف کن"
+],
+[
+"pralle vom Rand ab",
+"اگر به لبه رسیدی، برگرد"
+],
+[
+"stoppe alle Klänge",
+"همه‌ی صدا‌ها را متوقف کن"
+],
+[
+"gehe 10er Schritt",
+"10 گام حرکت کن"
+],
+[
+"drehe dich rechts",
+"به راست بچرخ ↻"
+],
+[
+"setze Drehtyp auf",
+"نوع چرخش … شود"
+],
+[
+"wechsle zu Kostüm",
+"تغییر حالت به"
+],
+[
+"Bühnenbild Nummer",
+"شماره‌ی پس‌زمینه"
+],
+[
+"wird ( ) berührt?",
+"به ( ) خورده؟"
+],
+[
+"sende … und warte",
+"پیام … را بفرست و صبر کن"
+],
+[
+"schalte Stift ein",
+"قلم را پایین بیاور"
+],
+[
+"schalte Stift aus",
+"قلم را بالا ببر"
+],
+[
+"Bühnenbild wählen",
+"انتخاب پس‌زمینه"
+],
+[
+"schalte Stift ein",
+"قلم پایین بیاید"
+],
+[
+"schalte Stift aus",
+"قلم بالا برود"
+],
+[
+"ändere Dehnung um",
+"تغییر کشیدگی به اندازه‌ی"
+],
+[
+"setze Dehnung auf",
+"کشیدگی %"
+],
+[
+"drehe dich links",
+"به چپ بچرخ ↺"
+],
+[
+"erzeuge Klon von",
+"کپی بساز از"
+],
+[
+"Stunde im Moment",
+"ساعت کنونی"
+],
+[
+"Für alle Figuren",
+"برای همه‌ی شخصیت‌ها"
+],
+[
+"für alle Figuren",
+"برای همه‌ی شخصیت‌ها"
+],
+[
+"Wenn diese Figur",
+"وقتی این شخصیت به"
+],
+[
+"warte 1 Sekunde",
+"1 ثانیه صبر کن"
+],
+[
+"Zufallszahl von",
+"عدد تصادفی از"
+],
+[
+"setze Größe auf",
+"اندازه برابر … شود"
+],
+[
+"ändere Größe um",
+"اندازه را تغییر بده"
+],
+[
+"nächstes Kostüm",
+"حالت بعدی"
+],
+[
+"Bühnenbild Name",
+"نام پس‌زمینه"
+],
+[
+"wird … berührt?",
+"به … خورده؟"
+],
+[
+"Zufallsposition",
+"مکان تصادفی"
+],
+[
+"setze Tempo auf",
+"سرعت نواختن … شود"
+],
+[
+"ändere Tempo um",
+"سرعت نواختن را تغییر بده"
+],
+[
+"Maus x-Position",
+"مکان x ماوس"
+],
+[
+"Maus y-Position",
+"مکان y ماوس"
+],
+[
+"drehe dich ↺ um",
+"بچرخ ↺"
+],
+[
+"drehe dich ↻ um",
+"بچرخ ↻"
+],
+[
+"setze Richtung",
+"جهت را تعیین کن"
+],
+[
+"wiederhole bis",
+"تکرار کن تا وقتی که"
+],
+[
+"Entfernung von",
+"فاصله تا"
+],
+[
+"Neue Nachricht",
+"پیام جدید"
+],
+[
+"Jahr im Moment",
+"سال کنونی"
+],
+[
+"verstecke dich",
+"پنهان شو"
+],
+[
+"Tage seit 2000",
+"تعداد روز‌ها از سال ۲۰۰۰ میلادی تا کنون"
+],
+[
+"falls … sonst",
+"اگر … وگرنه"
+],
+[
+"drehe dich zu",
+"رو کن به"
+],
+[
+"ändere Effekt",
+"جلوه را تغییر بده"
+],
+[
+"Kostüm wählen",
+"انتخاب حالت"
+],
+[
+"Kostüm Nummer",
+"شماره‌ی حالت"
+],
+[
+"Neue Variable",
+"ساختن متغیر"
+],
+[
+"Vollbildmodus",
+"تمام صفحه"
+],
+[
+"falls … dann",
+"اگر … آنگاه"
+],
+[
+"stoppe alles",
+"همه را متوقف کن"
+],
+[
+"drehe dich ↻",
+"بچرخ ↻"
+],
+[
+"drehe dich ↺",
+"بچرخ ↺"
+],
+[
+"setze Effekt",
+"جلوه را تعیین کن"
+],
+[
+"ändere Stift",
+"قلم را تغییر بده"
+],
+[
+"spiele Klang",
+"صدا را پخش کن"
+],
+[
+"Meine Blöcke",
+"قطعه‌های من"
+],
+[
+"Figur wählen",
+"انتخاب شخصیت"
+],
+[
+"Klang wählen",
+"انتخاب صدا"
+],
+[
+"Bühnenbilder",
+"پس‌زمینه‌ها"
+],
+[
+"Benutzername",
+"نام کاربری"
+],
+[
+"lösche alles",
+"همه را پاک کن"
+],
+[
+"Zufallszahl",
+"عدد تصادفی"
+],
+[
+"setze … auf",
+"… برابر … شود"
+],
+[
+"ändere … um",
+"… را به اندازه‌ی … تغییر بده"
+],
+[
+"ändere x um",
+"x را تغییر بده"
+],
+[
+"ändere y um",
+"y را تغییر بده"
+],
+[
+"setze x auf",
+"x برابر … شود"
+],
+[
+"setze y auf",
+"y برابر … شود"
+],
+[
+"setze Größe",
+"اندازه را تعیین کن"
+],
+[
+"Kostüm Name",
+"نام حالت"
+],
+[
+"setze Stift",
+"قلم را تنظیم کن"
+],
+[
+"Datei → Neu",
+"فایل ← جدید"
+],
+[
+"Neuer Block",
+"ساختن قطعه"
+],
+[
+"Duplizieren",
+"تکثیر"
+],
+[
+"duplizieren",
+"تکثیر"
+],
+[
+"Großanzeige",
+"نمایش بزرگ"
+],
+[
+"ist online?",
+"online?"
+],
+[
+"Benutzer-ID",
+"شناسه‌ی کاربر"
+],
+[
+"wiederhole",
+"تکرار کن"
+],
+[
+"drehe dich",
+"بچرخ"
+],
+[
+"wird Farbe",
+"به رنگ خورده؟"
+],
+[
+"Stiftdicke",
+"ضخامت قلم"
+],
+[
+"Lautstärke",
+"بلندی صدا"
+],
+[
+"spiele Ton",
+"نت را بنواز"
+],
+[
+"Operatoren",
+"عملگرها"
+],
+[
+"Ereignisse",
+"رویدادها"
+],
+[
+"Mauszeiger",
+"نشانگر ماوس"
+],
+[
+"zeige dich",
+"ظاهر شو"
+],
+[
+"x-Position",
+"مکان x"
+],
+[
+"y-Position",
+"مکان y"
+],
+[
+"Lautstärke",
+"بلندی صدا"
+],
+[
+"Wenn Taste",
+"وقتی کلید"
+],
+[
+"Definiere",
+"تعریف کن"
+],
+[
+"gleite in",
+"سُر بخور"
+],
+[
+"warte bis",
+"صبر کن تا"
+],
+[
+"Länge von",
+"طول"
+],
+[
+"Variablen",
+"متغیرها"
+],
+[
+"Steuerung",
+"کنترل"
+],
+[
+"Aufnehmen",
+"ضبط"
+],
+[
+"Füllfarbe",
+"رنگ داخل"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"ändere x",
+"x را تغییر بده"
+],
+[
+"ändere y",
+"y را تغییر بده"
+],
+[
+"hebe auf",
+"بردار"
+],
+[
+"Wenn ich",
+"وقتی پیام را دریافت کردم"
+],
+[
+"pausiere",
+"سکوت کن"
+],
+[
+"verbinde",
+"بچسبان"
+],
+[
+"Aussehen",
+"ظاهر"
+],
+[
+"Bewegung",
+"حرکت"
+],
+[
+"Malstift",
+"قلم"
+],
+[
+"Kopieren",
+"کپی"
+],
+[
+"Einfügen",
+"جای‌گذاری"
+],
+[
+"Rechteck",
+"مستطیل"
+],
+[
+"Richtung",
+"جهت"
+],
+[
+"Stoppuhr",
+"زمان سنج"
+],
+[
+"Malstift",
+"قلم"
+],
+[
+"setze x",
+"x را تعیین کن"
+],
+[
+"Löschen",
+"حذف"
+],
+[
+"löschen",
+"حذف"
+],
+[
+"Kostüme",
+"حالت‌ها"
+],
+[
+"Antwort",
+"پاسخ"
+],
+[
+"gehe zu",
+"برو به"
+],
+[
+"Zeichen",
+"حرف"
+],
+[
+"gleite",
+"سُر بخور"
+],
+[
+"Fühlen",
+"تشخیص"
+],
+[
+"Klänge",
+"صداها"
+],
+[
+"stoppe",
+"توقف"
+],
+[
+"ändere",
+"تغییر بده"
+],
+[
+"falls",
+"اگر"
+],
+[
+"nicht",
+"نه"
+],
+[
+"warte",
+"صبر کن"
+],
+[
+"denke",
+"فکر کن"
+],
+[
+"frage",
+"بپرس"
+],
+[
+"Taste",
+"کلید"
+],
+[
+"sende",
+"پیام بفرست"
+],
+[
+"Klang",
+"صدا"
+],
+[
+"Malen",
+"نقاشی"
+],
+[
+"Bühne",
+"صحنه"
+],
+[
+"Kreis",
+"دایره"
+],
+[
+"Linie",
+"خط"
+],
+[
+"sonst",
+"وگرنه"
+],
+[
+"Größe",
+"اندازه"
+],
+[
+"laut?",
+"صدا بلند است؟"
+],
+[
+"Musik",
+"موسیقی"
+],
+[
+"Tempo",
+"سرعت نواختن"
+],
+[
+"Farbe",
+"رنگ"
+],
+[
+"setze",
+"تعیین کن"
+],
+[
+"dann",
+"آنگاه"
+],
+[
+"oder",
+"یا"
+],
+[
+"gehe",
+"حرکت کن"
+],
+[
+"sage",
+"بگو"
+],
+[
+"wird",
+"خورده به"
+],
+[
+"und",
+"و"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"ساز ضربی {0} را {1} ضرب بنواز"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"نواختن درامز {0} در مدت {1} ضرب"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"وقتی پس‌زمینه به {0} تغییر کرد"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"تغییر پس‌زمینه به {0} و صبر کن"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"جایگزینی ردیف {0} {1} با {2}"
+],
+[
+"Wenn diese Figur {0} berührt",
+"وقتی این شخصیت به {0} خورد"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"وقتی کلید {0} فشرده شد"
+],
+[
+"setze Richtung auf {0} Grad",
+"جهت برابر {0} درجه شود"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"در {0} ثانیه سُر بخور به x: {1} y: {2}"
+],
+[
+"sende {0} an alle und warte",
+"پیام {0} را به همه بفرست و صبر کن"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"نت {0} را {1} ضرب بنواز"
+],
+[
+"sende {0} an alle und warte",
+"پخش سراسری {0} و صبر کن"
+],
+[
+"setze Richtung auf {0} Grad",
+"در جهت {0} قرار بگیر"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"سر بخور در {0} ثانیه به x: {1} و y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"نواختن نت {0} در مدت {1} ضرب"
+],
+[
+"setze Lautstärke auf {0} %",
+"بلندی صدا {0} % شود"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"وقتی پس‌زمینه به {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"اگر {0} آنگاه … وگرنه …"
+],
+[
+"ändere Stift Farbe um {0}",
+"رنگ قلم را به اندازه‌ی {0} تغییر بده"
+],
+[
+"setze Stift Farbe auf {0}",
+"رنگ قلم برابر {0} شود"
+],
+[
+"setze Lautstärke auf {0}%",
+"بلندی صدا {0} % شود"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"تغییر پس‌زمینه به {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"قابل جابه‌جا کردن با ماوس {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"بلندی صدا % {0} شود"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"عدد تصادفی از {0} تا {1}"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"↻ {0} درجه بچرخ"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"↺ {0} درجه بچرخ"
+],
+[
+"ändere Stiftfarbe um {0}",
+"رنگ قلم را به اندازه‌ی {0} تغییر بده"
+],
+[
+"ändere Stiftdicke um {0}",
+"ضخامت قلم را به اندازه‌ی {0} تغییر بده"
+],
+[
+"setze Lautstärke auf {0}",
+"بلندی صدا {0} شود"
+],
+[
+"ändere Lautstärke um {0}",
+"بلندی صدا را به اندازه‌ی {0} تغییر بده"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"بچرخ ↺ {0} درجه"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"بچرخ ↻ {0} درجه"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"انتخاب تصادفی بین {0} تا {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"تغییر بلندی صدا به اندازه‌ی {0}"
+],
+[
+"setze Instrument auf {0}",
+"ساز {0} شود"
+],
+[
+"ändere Stiftfarbe um {0}",
+"تغییر رنگ قلم به اندازه {0} تا"
+],
+[
+"ändere Farbstärke um {0}",
+"تغییر سایه قلم به اندازه {0} تا"
+],
+[
+"ändere Stiftdicke um {0}",
+"تغییر ضخامت قلم به اندازه {0} تا"
+],
+[
+"setze Stiftfarbe auf {0}",
+"رنگ قلم {0} شود"
+],
+[
+"setze Farbstärke auf {0}",
+"سایه‌ی قلم {0} شود"
+],
+[
+"setze Stiftdicke auf {0}",
+"ضخامت قلم {0} شود"
+],
+[
+"denke {0} für {1} Sekunden",
+"فکر کن {0} به مدت {1} ثانیه"
+],
+[
+"wird Farbe {0} berührt?",
+"به رنگ {0} خورده؟"
+],
+[
+"denke {0} für {1} Sekunden",
+"فکر کن به {0} به مدت {1} ثانیه"
+],
+[
+"setze Dehnung auf {0} %",
+"کشیدگی % {0} شود"
+],
+[
+"wird Farbe {0} berührt?",
+"خوردی به رنگ {0} ؟"
+],
+[
+"drehe dich um {0} Grad",
+"{0} درجه بچرخ"
+],
+[
+"setze Richtung auf {0}",
+"جهت برابر {0} شود"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"در {0} ثانیه سُر بخور به {1}"
+],
+[
+"sage {0} für {1} Sekunden",
+"بگو {0} به مدت {1} ثانیه"
+],
+[
+"verstecke Variable {0!}",
+"متغیر {0} را پنهان کن"
+],
+[
+"sage {0} für {1} Sekunden",
+"بگو {0} به مدت {1} ثانیه"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"سر بخور در {0} ثانیه به {1}"
+],
+[
+"setze Größe auf {0} %",
+"اندازه برابر {0} % شود"
+],
+[
+"setze Drehtyp auf {0}",
+"نوع چرخش {0} شود"
+],
+[
+"ändere Effekt {0} um {1}",
+"جلوه‌ی {0} را به اندازه‌ی {1} تغییر بده"
+],
+[
+"setze Effekt {0} auf {1}",
+"جلوه‌ی {0} برابر {1} شود"
+],
+[
+"Wenn ich {0} empfange",
+"وقتی پیام {0} را دریافت کردم"
+],
+[
+"spiele Klang {0} ganz",
+"صدای {0} را تا آخر پخش کن"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"درج {0} در {1} {2}"
+],
+[
+"Wenn ich {0} empfange",
+"وقتی {0} را دریافت کردم"
+],
+[
+"ändere Effekt {0} um {1}",
+"تغییر جلوه‌ی {0} به اندازه‌ی {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"جلوه‌ی {0} {1} شود"
+],
+[
+"ändere Dehnung um {0}",
+"تغییر کشیدگی به اندازه‌ی {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"تغییر حالت به {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"حالت گردش {0} شود"
+],
+[
+"spiele Klang {0} ganz",
+"پخش صدای {0} تا انتها"
+],
+[
+"setze Effekt {0} auf {1}",
+"افکت {0} {1} شود"
+],
+[
+"ändere Effekt {0} um {1}",
+"تغییر افکت {0} به اندازه‌ی {1}"
+],
+[
+"setze Dehnung auf {0}",
+"کشیدگی % {0}"
+],
+[
+"setze Größe auf {0}%",
+"اندازه برابر {0} % شود"
+],
+[
+"erzeuge Klon von {0}",
+"یک کپی از {0} بساز"
+],
+[
+"ändere Stift {0} um {1}",
+"{0} قلم را به اندازه‌ی {1} تغییر بده"
+],
+[
+"setze Stift {0} auf {1}",
+"{0} قلم برابر {1} شود"
+],
+[
+"pausiere {0} Schläge",
+"{0} ضرب سکوت کن"
+],
+[
+"erzeuge Klon von {0}",
+"مشابه {0} را بساز"
+],
+[
+"lösche alles aus {0!}",
+"حذف همه‌ از {0}"
+],
+[
+"pausiere {0} Schläge",
+"{0} ضرب سکوت کن"
+],
+[
+"ändere Stift {0} um {1}",
+"تغییر {0} قلم به اندازه {1} تا"
+],
+[
+"setze Stift {0} auf {1}",
+"{0} {1} شود"
+],
+[
+"Wenn diese Figur {0}",
+"وقتی این شخصیت به {0}"
+],
+[
+"gehe {0} er Schritt",
+"{0} گام حرکت کن"
+],
+[
+"setze Größe auf {0}",
+"اندازه برابر {0} شود"
+],
+[
+"ändere Größe um {0}",
+"اندازه را به اندازه‌ی {0} تغییر بده"
+],
+[
+"frage {0} und warte",
+"بپرس {0} و صبر کن"
+],
+[
+"Kostüm Nummer = {0}",
+"شماره‌ی حالت = {0}"
+],
+[
+"Farbe {0} berührt {1}?",
+"رنگ {0} به رنگ {1} خورده؟"
+],
+[
+"Taste {0} gedrückt?",
+"کلید {0} فشرده شده؟"
+],
+[
+"setze Tempo auf {0}",
+"سرعت نواختن {0} شود"
+],
+[
+"ändere Tempo um {0}",
+"سرعت نواختن را به اندازه‌ی {0} تغییر بده"
+],
+[
+"verstecke Liste {0!}",
+"لیست {0} را پنهان کن"
+],
+[
+"ändere Größe um {0}",
+"تغییر اندازه به مقدار {0} تا"
+],
+[
+"setze Größe auf {0}",
+"اندازه {0} شود"
+],
+[
+"gehe {0} er Schritt",
+"حرکت کن {0} گام"
+],
+[
+"Farbe {0} berührt {1}?",
+"رنگ {0} به {1} خورد؟"
+],
+[
+"frage {0} und warte",
+"بپرس {0} و صبر کن"
+],
+[
+"Taste {0} gedrückt?",
+"کلید {0} فشرده شده؟"
+],
+[
+"ändere Tempo um {0}",
+"تغییر سرعت نواختن به اندازه {0} تا"
+],
+[
+"setze Tempo auf {0}",
+"سرعت نواختن {0} شود"
+],
+[
+"drehe dich ↺ um {0}",
+"بچرخ ↺ {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"بچرخ ↻ {0}"
+],
+[
+"wiederhole {0} mal",
+"{0} بار تکرار کن"
+],
+[
+"wiederhole {0}-mal",
+"{0} بار تکرار کن"
+],
+[
+"warte {0} Sekunden",
+"{0} ثانیه صبر کن"
+],
+[
+"gehe {0}er Schritt",
+"{0} گام حرکت کن"
+],
+[
+"wiederhole bis {0}",
+"تکرار کن تا وقتی که {0}"
+],
+[
+"x-Position von {0}",
+"مکان x شخصیت {0}"
+],
+[
+"y-Position von {0}",
+"مکان y شخصیت {0}"
+],
+[
+"wiederhole {0} mal",
+"تکرار کن {0}"
+],
+[
+"warte {0} Sekunden",
+"صبر کن {0} ثانیه"
+],
+[
+"wiederhole bis {0}",
+"تکرار کن تا اینکه {0}"
+],
+[
+"zeige Variable {0!}",
+"متغیر {0} را نمایش بده"
+],
+[
+"füge {0!} zu {1} hinzu",
+"افزودن {0} به {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"# ردیف {0} در {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"برو به x: {0} و y: {1}"
+],
+[
+"Entfernung von {0}",
+"فاصله تا {0}"
+],
+[
+"warte {0} Sekunde",
+"{0} ثانیه صبر کن"
+],
+[
+"gehe {0} Schritte",
+"{0} گام حرکت کن"
+],
+[
+"drehe dich um {0}",
+"{0} بچرخ"
+],
+[
+"drehe dich zu {0}",
+"رو کن به {0}"
+],
+[
+"wird {0} berührt?",
+"به {0} خورده؟"
+],
+[
+"sende {0} an alle",
+"پیام {0} را به همه بفرست"
+],
+[
+"verbinde {0} und {1}",
+"{0} و {1} را به هم بچسبان"
+],
+[
+"sende {0} an alle",
+"پخش سراسری {0}"
+],
+[
+"drehe dich zu {0}",
+"به سمت {0} قرار بگیر"
+],
+[
+"verbinde {0} und {1}",
+"چسباندن {0} به {1}"
+],
+[
+"wird {0} berührt?",
+"خوردی به {0} ؟"
+],
+[
+"falls {0} , dann",
+"اگر {0} آنگاه"
+],
+[
+"falls {0}, dann {1}",
+"اگر {0} آنگاه {1}"
+],
+[
+"spiele Klang {0}",
+"صدای {0} را پخش کن"
+],
+[
+"Zeichen {0} von {1}",
+"حرف شماره‌ی {0} از {1}"
+],
+[
+"Element {0!} von {1}",
+"ردیف {0} در {1}"
+],
+[
+"Zeichen {0} von {1}",
+"حرف {0} {1}"
+],
+[
+"spiele Klang {0}",
+"شروع صدای {0}"
+],
+[
+"falls {0}, dann",
+"اگر {0} آنگاه"
+],
+[
+"ändere x um {0}",
+"x را به اندازه‌ی {0} تغییر بده"
+],
+[
+"ändere y um {0}",
+"y را به اندازه‌ی {0} تغییر بده"
+],
+[
+"falls {0}, dann",
+"اگر {0} آنگاه"
+],
+[
+"lösche {0!} aus {1}",
+"حذف {0} از {1}"
+],
+[
+"zeige Liste {0!}",
+"لیست {0} را نمایش بده"
+],
+[
+"ändere x um {0}",
+"تغییر x به اندازه‌ی {0}"
+],
+[
+"setze x auf {0}",
+"x برابر {0} شود"
+],
+[
+"ändere y um {0}",
+"تغییر y به اندازه‌ی {0}"
+],
+[
+"setze y auf {0}",
+"y برابر {0} شود"
+],
+[
+"wiederhole {0}",
+"{0} بار تکرار کن"
+],
+[
+"drehe dich {0}",
+"{0} بچرخ"
+],
+[
+"setze {0!} auf {1}",
+"{0} برابر {1} شود"
+],
+[
+"ändere {0!} um {1}",
+"{0} را به اندازه‌ی {1} تغییر بده"
+],
+[
+"Bühnenbild {0}",
+"پس‌زمینه‌ی {0}"
+],
+[
+"wird Farbe {0}",
+"به رنگ {0} خورده؟"
+],
+[
+"spiele Ton {0}",
+"نت {0} را بنواز"
+],
+[
+"setze {0!} auf {1}",
+"{0} برابر {1} شود"
+],
+[
+"ändere {0!} um {1}",
+"تغییر {0} به اندازه‌ی {1}"
+],
+[
+"Bühnenbild {0}",
+"{0} پس‌زمینه‌"
+],
+[
+"Wenn Taste {0}",
+"وقتی کلید {0}"
+],
+[
+"Definiere {0}",
+"تعریف کن: {0}"
+],
+[
+"setze {0!} auf",
+"{0} برابر … شود"
+],
+[
+"ändere {0!} um",
+"{0} را تغییر بده"
+],
+[
+"ändere um {0}",
+"به اندازه‌ی {0} تغییر بده"
+],
+[
+"setze auf {0}",
+"برابر {0} شود"
+],
+[
+"warte bis {0}",
+"صبر کن تا {0}"
+],
+[
+"warte bis {0}",
+"صبر کن تا {0}"
+],
+[
+"Länge von {0!}",
+"طول {0}"
+],
+[
+"{0!} enthält {1}?",
+"در {0} {1} هست؟"
+],
+[
+"Länge von {0}",
+"طول {0}"
+],
+[
+"{0} enthält {1}?",
+"در {0} {1} هست؟"
+],
+[
+"{0} im Moment",
+"همین {0}"
+],
+[
+"Wenn ich {0}",
+"وقتی پیام {0} را دریافت کردم"
+],
+[
+"pausiere {0}",
+"{0} سکوت کن"
+],
+[
+"{0} gerundet",
+"گردشده‌ی {0}"
+],
+[
+"{0} gerundet",
+"گرد شده‌ی {0}"
+],
+[
+"drehe ↻ {0}",
+"بچرخ ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"بچرخ ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"وقتی {0} > {1}"
+],
+[
+"Wenn {0} > {1}",
+"وقتی {1} < {0} شد"
+],
+[
+"gehe zu {0}",
+"برو به {0}"
+],
+[
+"Kostüm {0}",
+"حالت {0}"
+],
+[
+"Kostüm {0}",
+"{0} حالت"
+],
+[
+"falls {0}",
+"اگر {0}"
+],
+[
+"nicht {0}",
+"نه {0}"
+],
+[
+"warte {0}",
+"{0} صبر کن"
+],
+[
+"drehe {0}",
+"{0} بچرخ"
+],
+[
+"denke {0}",
+"فکر کن {0}"
+],
+[
+"frage {0}",
+"بپرس {0}"
+],
+[
+"Taste {0}",
+"کلید {0}"
+],
+[
+"sende {0}",
+"پیام {0} را بفرست"
+],
+[
+"denke {0}",
+"فکر کن به {0}"
+],
+[
+"{0} oder {1}",
+"{0} یا {1}"
+],
+[
+"nicht {0}",
+"چنین نیست که {0}"
+],
+[
+"gehe {0}",
+"{0} گام حرکت کن"
+],
+[
+"sage {0}",
+"بگو {0}"
+],
+[
+"wird {0}",
+"به {0} خورده؟"
+],
+[
+"{0} mod {1}",
+"باقی‌مانده‌ی {0} ÷ {1}"
+],
+[
+"{0} von {1}",
+"{0} از {1}"
+],
+[
+"sage {0}",
+"بگو {0}"
+],
+[
+"{0} und {1}",
+"{0} و {1}"
+],
+[
+"{0} mod {1}",
+"باقیمانده‌ی تقسیم {0} بر {1}"
+],
+[
+"{0} von {1}",
+"{0} {1}"
+]
+],
+"w": {
+"alles": "همه",
+"dieses Skript": "این اسکریپت",
+"andere Skripte der Figur": "اسکریپت‌های دیگر این شخصیت",
+"mir selbst": "خودم",
+"Stoppuhr": "زمان سنج",
+"Lautstärke": "بلندی صدا",
+"Leertaste": "فاصله",
+"Pfeil nach links": "پیکان چپ",
+"Pfeil nach rechts": "پیکان راست",
+"Pfeil nach unten": "پیکان پایین",
+"Pfeil nach oben": "پیکان بالا",
+"beliebiges": "هر کلیدی",
+"Farbe": "رنگ",
+"Fischauge": "چشم ماهی",
+"Wirbel": "گردابی",
+"Pixel": "شطرنجی",
+"Mosaik": "موزاييکی",
+"Helligkeit": "روشنایی",
+"Durchsichtigkeit": "شفافیت (روح)",
+"Nummer": "شماره",
+"links": "چپ",
+"rechts": "راست",
+"Mauszeiger": "نشانگر ماوس",
+"Zufallsrichtung": "جهت تصادفی",
+"Zufallsposition": "مکان تصادفی",
+"links-rechts": "چپ-راست",
+"nicht drehen": "گردش ممنوع",
+"rundherum": "همه طرف",
+"Rand": "لبه",
+"ziehbar": "باشد",
+"nicht ziehbar": "نباشد",
+"Jahr": "سال",
+"Monat": "ماه",
+"Datum": "تاریخ",
+"Wochentag": "روز هفته",
+"Stunde": "ساعت",
+"Minute": "دقیقه",
+"Sekunde": "ثانیه",
+"Basstrommel": "طبل بزرگ",
+"Bongo": "طبل بانگو",
+"Cabasa": "جغجغه‌ی کاباسا",
+"Klangstäbe": "کلاوس (دو چوب)",
+"Geschlossene Hi-Hat": "های‌هت بسته",
+"Konga": "تیمپوی مدل کنگا",
+"Kuhglocke": "زنگوله",
+"Crash-Becken": "سنج کراش",
+"Cuíca": "طبل مدل کویکا",
+"Güiro": "جغجغه‌ی چوبی گویرو",
+"Klatschen": "دست زدن",
+"Offene Hi-Hat": "های‌هت باز",
+"Side-Stick": "ضربه‌ی کنار طبل",
+"Snare-Drum": "طبل کوچک",
+"Tamburin": "دایره زنگی",
+"Triangel": "مثلث (ساز)",
+"Vibraslap": "ضربه‌ی ارتعاشی",
+"Holzblock": "قطعه‌ی چوبی",
+"Bass-Gitarre": "گیتار بیس",
+"Fagott": "باسون",
+"Cello": "ویولن سل",
+"Chor": "گروه کر",
+"Klarinette": "کلارینت",
+"E-Gitarre": "گیتار الکتریک",
+"E-Piano": "پیانو الکتریک",
+"Querflöte": "فلوت",
+"Gitarre": "گیتار",
+"Marimba": "ماریمبا",
+"Musikbox": "جعبه‌ی موسیقی",
+"Orgel": "ارگ",
+"Klavier": "پیانو",
+"Pizzicato": "پیتزیکاتو",
+"Saxophon": "ساکسیفون",
+"Steel-Drum": "طبل فولادی",
+"Lead-Synthesizer": "سینتی‌سایزر Lead",
+"Pad-Synthesizer": "سینتی‌سایزر Pad",
+"Posaune": "ترومبون",
+"Vibraphon": "ویبرافون",
+"Blockflöte": "فلوت چوبی",
+"Sättigung": "شدت رنگ",
+"Transparenz": "شفافیت",
+"Pfeil …": "پیکان …",
+"Größe": "اندازه",
+"rot": "قرمز",
+"grün": "سبز",
+"blau": "آبی",
+"gelb": "زرد",
+"lila": "بنفش",
+"orange": "نارنجی",
+"schwarz": "سیاه",
+"weiß": "سفید",
+"Schwarz": "سیاه",
+"Rot": "قرمز",
+"Grün": "سبز",
+"Antwort": "پاسخ"
+}
+}

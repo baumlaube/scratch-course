@@ -284,6 +284,7 @@ footer .legal a { color: inherit; }
 [dir="rtl"] em, [dir="rtl"] code, [dir="rtl"] kbd { unicode-bidi: plaintext; }          /* deutscher Blockname im arabischen Satz: eigene Richtung */
 [dir="rtl"] .sb-static { width: max-content; }                                            /* Skript im Text beginnt rechts, breite Skripte bleiben scrollbar */
 [dir="rtl"] .bl-x { direction: rtl; unicode-bidi: isolate; }
+[dir="rtl"] .wort small { direction: ltr; unicode-bidi: isolate; text-align: right; }                         /* sonst steht bei „größer als“ ein gespiegeltes < */
 /* Text rund um die Bühne in Leserichtung */
 [dir="rtl"] .buehne :is(.buehne-fb, .buehne-label, .buehne-oft, .buehne-empty, .buehne-tip, .pad-tip, .buehne-studio, .buehne-tools, .btn) { direction: rtl; }
 [dir="rtl"] .buehne :is(.buehne-fb, .buehne-label, .buehne-empty, .buehne-tip, .pad-tip) { text-align: right; }

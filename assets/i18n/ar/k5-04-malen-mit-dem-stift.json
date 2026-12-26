@@ -16,7 +16,7 @@
 "zwei Linien mit Lücke": "<svg aria-hidden=\"true\" height=\"20\" viewbox=\"0 0 60 20\" width=\"60\"><path d=\"M3 10H25M35 10H57\" stroke=\"currentColor\" stroke-width=\"3\"></path></svg><br/>خطين بينهما فراغ",
 "nur eine kurze Linie": "<svg aria-hidden=\"true\" height=\"20\" viewbox=\"0 0 60 20\" width=\"60\"><path d=\"M3 10H25\" stroke=\"currentColor\" stroke-width=\"3\"></path></svg><br/>خطًا قصيرًا واحدًا فقط",
 "Stift ein: Robo malt, wenn er geht.Stift aus: Robo geht, ohne zu malen.": "<strong>Stift ein (القلم نازل على الورقة):</strong> يرسم روبو عندما يتحرك.<br/><strong>Stift aus (القلم مرفوع):</strong> يتحرك روبو دون أن يرسم.",
-"Drehen malt nie – egal ob der Stift ein oder aus ist. Der Stift bleibt so, bis ein anderer Stift-Block kommt.": "الاستدارة لا ترسم أبدًا – سواء كان القلم نازلًا أو مرفوعًا. يبقى القلم على حاله حتى تأتي لبنة قلم أخرى.",
+"Drehen malt nie – egal, ob der Stift ein oder aus ist. Der Stift bleibt so, bis ein anderer Stift-Block kommt.": "الاستدارة لا ترسم أبدًا – سواء كان القلم نازلًا أو مرفوعًا. يبقى القلم على حاله حتى تأتي لبنة قلم أخرى.",
 "3 Die Lücke im Strich 5 Minuten": "<span class=\"step-no\">3</span> الفراغ في الخط <span class=\"chip\">5 دقائق</span>",
 "Auf der Bühne siehst du eine graue, gestrichelte Form. Das ist die Vorlage: Robo soll genau darüber malen. Hier sind es ein kurzer Strich, eine große Lücke und ein langer Strich. Zieh die Blöcke in der richtigen Reihenfolge ins Skript.": "ترى على المنصة شكلًا رماديًا متقطعًا. هذا هو <strong>النموذج</strong>: على روبو أن يرسم فوقه بالضبط. هنا يتكوّن من خط قصير، وفراغ كبير، وخط طويل. اسحب اللبنات إلى المقطع البرمجي بالترتيب الصحيح.",
 "4 Eine Ecke nach Maß 4 Minuten": "<span class=\"step-no\">4</span> زاوية بالقياس الصحيح <span class=\"chip\">4 دقائق</span>",
