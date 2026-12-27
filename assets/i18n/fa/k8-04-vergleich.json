@@ -30,7 +30,7 @@
 "Plus Wer ist älter? für Schnelle": "<span class=\"badge plus\">پلاس</span> سن چه کسی بیشتر است؟ <span class=\"chip\">اگر زود تمام کردی</span>",
 "Der Bot fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript. Die Variable Erste merkt sich das Alter der ersten Person. Denn die zweite Frage überschreibt Antwort. Du brauchst nicht alle Blöcke. Nach jedem Start testet die Bühne drei Fälle und trägt sie in die Tabelle ein.": "بات سن دو نفر را می‌پرسد و می‌گوید «Die erste Person ist älter.» (سن نفر اول بیشتر است.)، «Die zweite Person ist älter.» (سن نفر دوم بیشتر است.) یا «Gleich alt!» (هم‌سن!). اسکریپت را بساز. متغیر <em>Erste</em> (اول) سن نفر اول را نگه می‌دارد. چون با سؤال دوم، مقدار <em>Antwort</em> عوض می‌شود. به همه‌ی قطعه‌ها نیاز نداری. بعد از هر شروع، صحنه سه مورد را آزمایش می‌کند و در جدول می‌نویسد.",
 "Üben Welche Zahlen testest du?": "<span class=\"badge ueben\">تمرین</span> کدام عددها را آزمایش می‌کنی؟",
-"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen drei Zahlen testet er am besten?": "در استخر روباز، کودکان <strong>کمتر از 6 سال</strong> پول ورودی نمی‌دهند. Jonas برای آن یک برنامه می‌سازد. <strong>فکر کن:</strong> بهتر است با کدام سه عدد آزمایش کند؟",
+"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen Zahlen testet er am besten?": "در استخر روباز، کودکان <strong>کمتر از 6 سال</strong> پول ورودی نمی‌دهند. Jonas برای آن یک برنامه می‌سازد. <strong>فکر کن:</strong> بهتر است با کدام عددها آزمایش کند؟",
 "1, 10 und 50": "1، 10 و 50",
 "nur 6": "فقط 6",
 "5, 6 und 7": "5، 6 و 7",

@@ -30,7 +30,7 @@
 "Plus Wer ist älter? für Schnelle": "<span class=\"badge plus\">Плюс</span> Хто старший? <span class=\"chip\">якщо швидко впораєшся</span>",
 "Robo fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript. Die Variable Erste merkt sich das Alter der ersten Person. Denn die zweite Frage überschreibt Antwort. Du brauchst nicht alle Blöcke. Nach jedem Start testet die Bühne drei Fälle und trägt sie in die Tabelle ein.": "Робо запитує у двох людей, скільки їм років, і каже «Die erste Person ist älter.» (Перша особа старша.), «Die zweite Person ist älter.» (Друга особа старша.) або «Gleich alt!» (Однаковий вік!). Збери скрипт. Змінна <em>Erste</em> (перша) запам’ятовує вік першої особи, бо друге запитання перезаписує <em>Antwort</em>. Не всі блоки потрібні. Після кожного старту сцена перевіряє три випадки і записує їх у таблицю.",
 "Üben Welche Zahlen testest du?": "<span class=\"badge ueben\">Вправи</span> Які числа ти тестуєш?",
-"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen drei Zahlen testet er am besten?": "У відкритому басейні діти, яким <strong>ще немає 6 років</strong>, не платять за вхід. Jonas створює для цього програму. <strong>Подумай:</strong> з якими трьома числами її найкраще тестувати?",
+"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen Zahlen testet er am besten?": "У відкритому басейні діти, яким <strong>ще немає 6 років</strong>, не платять за вхід. Jonas створює для цього програму. <strong>Подумай:</strong> з якими числами її найкраще тестувати?",
 "1, 10 und 50": "1, 10 і 50",
 "nur 6": "лише 6",
 "5, 6 und 7": "5, 6 і 7",

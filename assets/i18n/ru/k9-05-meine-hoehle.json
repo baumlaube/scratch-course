@@ -187,7 +187,7 @@
 "Ineinander geht in Scratch nicht.": "Один внутри другого в Scratch нельзя.",
 "Untereinander ist schneller.": "Друг под другом – быстрее.",
 "Ineinander geht – aber dann würde ein falls nur geprüft, wenn das äußere wahr ist.": "Один внутри другого можно, но тогда блок falls (если) проверялся бы, только если условие внешнего истинно.",
-"Ineinander würde z. B. ▲ nur prüfen, wenn auch ▶ gedrückt ist.": "Если вложить их друг в друга, то, например, ▲ проверялась бы, только если нажата и ▶.",
+"Ineinander würde z. B. ▲ nur geprüft, wenn auch ▶ gedrückt ist.": "Если вложить их друг в друга, то, например, ▲ проверялась бы, только если нажата и ▶.",
 "Vier unabhängige Fragen: Jede Taste wirkt für sich, auch zusammen mit einer anderen.": "Четыре независимых вопроса: каждая клавиша действует сама по себе, в том числе вместе с другой.",
 "✔ Die Rotoren drehen sich – zwei Skripte laufen gleichzeitig.": "✔ Винты вращаются – два скрипта работают одновременно.",
 "Das Spiel prüft, ob die Drohne Lila berührt. Eine größere Drohne berührt es früher.": "Игра проверяет, касается ли дрон фиолетового. Дрон побольше коснётся его раньше.",

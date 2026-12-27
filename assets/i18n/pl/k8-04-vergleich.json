@@ -30,7 +30,7 @@
 "Plus Wer ist älter? für Schnelle": "<span class=\"badge plus\">Plus</span> Kto jest starszy? <span class=\"chip\">jeśli szybko skończysz</span>",
 "Der Bot fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript. Die Variable Erste merkt sich das Alter der ersten Person. Denn die zweite Frage überschreibt Antwort. Du brauchst nicht alle Blöcke. Nach jedem Start testet die Bühne drei Fälle und trägt sie in die Tabelle ein.": "Bot pyta dwie osoby o wiek i mówi „Die erste Person ist älter.” (pierwsza osoba jest starsza.), „Die zweite Person ist älter.” (druga osoba jest starsza.) albo „Gleich alt!” (tyle samo lat!). Zbuduj skrypt. Zmienna <em>Erste</em> (pierwsza) przechowuje wiek pierwszej osoby. Bo drugie pytanie zastępuje to, co jest w bloku <em>Antwort</em>. Nie potrzebujesz wszystkich bloków. Po każdym starcie scena testuje trzy przypadki i wpisuje je do tabeli.",
 "Üben Welche Zahlen testest du?": "<span class=\"badge ueben\">Ćwiczenia</span> Jakie liczby testujesz?",
-"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen drei Zahlen testet er am besten?": "Na basenie dzieci <strong>poniżej 6 lat</strong> nie płacą za wstęp. Jonas buduje taki program. <strong>Pomyśl:</strong> Jakie trzy liczby najlepiej wybrać do testu?",
+"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen Zahlen testet er am besten?": "Na basenie dzieci <strong>poniżej 6 lat</strong> nie płacą za wstęp. Jonas buduje taki program. <strong>Pomyśl:</strong> Jakie liczby najlepiej wybrać do testu?",
 "1, 10 und 50": "1, 10 i 50",
 "nur 6": "tylko 6",
 "5, 6 und 7": "5, 6 i 7",

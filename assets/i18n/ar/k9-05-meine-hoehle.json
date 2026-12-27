@@ -187,7 +187,7 @@
 "Ineinander geht in Scratch nicht.": "لا يمكن في Scratch وضع بعضها داخل بعض.",
 "Untereinander ist schneller.": "وضعها بعضها تحت بعض أسرع.",
 "Ineinander geht – aber dann würde ein falls nur geprüft, wenn das äußere wahr ist.": "يمكن وضعها بعضها داخل بعض، لكن عندئذٍ لا تُفحَص لبنة «falls» (إذا) الداخلية إلا إذا كان شرط الخارجية صحيحًا.",
-"Ineinander würde z. B. ▲ nur prüfen, wenn auch ▶ gedrückt ist.": "لو كانت بعضها داخل بعض، لفُحص ▲ مثلًا فقط عندما يكون ▶ مضغوطًا أيضًا.",
+"Ineinander würde z. B. ▲ nur geprüft, wenn auch ▶ gedrückt ist.": "لو كانت بعضها داخل بعض، لفُحص ▲ مثلًا فقط عندما يكون ▶ مضغوطًا أيضًا.",
 "Vier unabhängige Fragen: Jede Taste wirkt für sich, auch zusammen mit einer anderen.": "أربعة أسئلة مستقلة: كل مفتاح يعمل وحده، ومع مفتاح آخر أيضًا.",
 "✔ Die Rotoren drehen sich – zwei Skripte laufen gleichzeitig.": "✔ المراوح تدور، ومقطعان برمجيان يعملان في الوقت نفسه.",
 "Das Spiel prüft, ob die Drohne Lila berührt. Eine größere Drohne berührt es früher.": "تفحص اللعبة هل تلامس الطائرة اللون البنفسجي. والطائرة الأكبر تلامسه أبكر.",

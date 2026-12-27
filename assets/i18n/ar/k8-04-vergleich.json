@@ -30,7 +30,7 @@
 "Plus Wer ist älter? für Schnelle": "<span class=\"badge plus\">إضافي</span> من الأكبر عمرًا؟ <span class=\"chip\">لمن ينتهي بسرعة</span>",
 "Robo fragt zwei Personen nach ihrem Alter und sagt „Die erste Person ist älter.“, „Die zweite Person ist älter.“ oder „Gleich alt!“. Bau das Skript. Die Variable Erste merkt sich das Alter der ersten Person. Denn die zweite Frage überschreibt Antwort. Du brauchst nicht alle Blöcke. Nach jedem Start testet die Bühne drei Fälle und trägt sie in die Tabelle ein.": "يسأل روبو شخصين عن عمرهما، ثم يقول «Die erste Person ist älter.» (الشخص الأول أكبر عمرًا.) أو «Die zweite Person ist älter.» (الشخص الثاني أكبر عمرًا.) أو «Gleich alt!» (العمر نفسه!). ركّب المقطع البرمجي. المتغير <em>Erste</em> (الأول) يحفظ عمر الشخص الأول، لأن السؤال الثاني يضع إجابة جديدة مكان القديمة في <em>Antwort</em>. لا تحتاج إلى كل اللبنات. بعد كل بدء تختبر المنصة ثلاث حالات وتكتبها في الجدول.",
 "Üben Welche Zahlen testest du?": "<span class=\"badge ueben\">تمارين</span> أي أعداد تختبر؟",
-"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen drei Zahlen testet er am besten?": "في المسبح لا يدفع الأطفال <strong>الذين عمرهم أقل من 6 سنوات</strong> ثمن الدخول. يبني Jonas برنامجًا لذلك. <strong>فكّر:</strong> ما أفضل ثلاثة أعداد للاختبار؟",
+"Im Freibad zahlen Kinder unter 6 Jahren keinen Eintritt. Jonas baut dafür ein Programm. Überleg: Mit welchen Zahlen testet er am besten?": "في المسبح لا يدفع الأطفال <strong>الذين عمرهم أقل من 6 سنوات</strong> ثمن الدخول. يبني Jonas برنامجًا لذلك. <strong>فكّر:</strong> ما أفضل الأعداد للاختبار؟",
 "1, 10 und 50": "1 و 10 و 50",
 "nur 6": "6 فقط",
 "5, 6 und 7": "5 و 6 و 7",

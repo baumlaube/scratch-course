@@ -187,7 +187,7 @@
 "Ineinander geht in Scratch nicht.": "Scratch không cho lồng các khối này vào nhau.",
 "Untereinander ist schneller.": "Xếp nối tiếp nhau thì chạy nhanh hơn.",
 "Ineinander geht – aber dann würde ein falls nur geprüft, wenn das äußere wahr ist.": "Lồng vào nhau vẫn được – nhưng khi đó khối falls (nếu) bên trong chỉ được kiểm tra nếu khối bên ngoài đúng.",
-"Ineinander würde z. B. ▲ nur prüfen, wenn auch ▶ gedrückt ist.": "Nếu lồng vào nhau, ví dụ phím ▲ chỉ được kiểm tra khi phím ▶ cũng đang được bấm.",
+"Ineinander würde z. B. ▲ nur geprüft, wenn auch ▶ gedrückt ist.": "Nếu lồng vào nhau, ví dụ phím ▲ chỉ được kiểm tra khi phím ▶ cũng đang được bấm.",
 "Vier unabhängige Fragen: Jede Taste wirkt für sich, auch zusammen mit einer anderen.": "Bốn câu hỏi độc lập: Mỗi phím có tác dụng riêng, kể cả khi bấm cùng phím khác.",
 "✔ Die Rotoren drehen sich – zwei Skripte laufen gleichzeitig.": "✔ Cánh quạt đang quay – hai đoạn lệnh chạy cùng lúc.",
 "Das Spiel prüft, ob die Drohne Lila berührt. Eine größere Drohne berührt es früher.": "Trò chơi kiểm tra xem drone có chạm màu tím không. Drone to hơn sẽ chạm sớm hơn.",
