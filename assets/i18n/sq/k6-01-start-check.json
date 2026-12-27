@@ -127,7 +127,7 @@
 "Es fehlen noch die Schleifen.": "Mungojnë ende ciklet.",
 "Die zweite Schleife muss in die erste.": "Cikli i dytë duhet të jetë <strong>brenda</strong> të parit.",
 "Die Drehung um 90 Grad gehört nach dem Dreieck – also unter die innere Schleife, aber noch in die äußere.": "Rrotullimi me 90 gradë vjen <strong>pas</strong> trekëndëshit – pra nën ciklin e brendshëm, por ende në ciklin e jashtëm.",
-"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich um 120 Grad.": "Një trekëndësh: wiederhole 3 mal – gehe 60, drehe dich 120 Grad (përsërit 3 herë – ec 60 hapa, rrotullohu 120 gradë).",
+"Ein Dreieck: wiederhole 3 mal – gehe 60, drehe dich um 120 Grad.": "Një trekëndësh: wiederhole 3 mal – gehe 60, drehe dich um 120 Grad (përsërit 3 herë – ec 60 hapa, rrotullohu 120 gradë).",
 "Nach jedem Dreieck dreht sich Robo um 90 Grad. Dann malt er das nächste.": "Pas çdo trekëndëshi Robo rrotullohet 90 gradë. Pastaj vizaton tjetrin.",
 "Lösung: wiederhole 4 mal → darin wiederhole 3 mal (mit gehe 60 und drehe dich ↻ um 120 Grad) und darunter drehe dich ↻ um 90 Grad.": "Zgjidhja: <em>wiederhole 4 mal</em> → brenda tij <em>wiederhole 3 mal</em> (me <em>gehe 60</em> dhe <em>drehe dich ↻ um 120 Grad</em>) dhe nën të <em>drehe dich ↻ um 90 Grad</em>.",
 "Die Treppe stimmt! Aber du hast {} Blöcke. Es geht mit 7: Was wiederholt sich?": "Shkalla është e saktë! Por numri i blloqeve të tua: {}. Mjaftojnë 7: Çfarë përsëritet?"

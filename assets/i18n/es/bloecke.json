@@ -1,0 +1,1524 @@
+{
+"m": [
+[
+"Datei → Auf deinem Computer speichern",
+"Archivo → Guardar en tu ordenador"
+],
+[
+"Datei → Von deinem Computer hochladen",
+"Archivo → Cargar desde tu ordenador"
+],
+[
+"Wenn diese Figur angeklickt wird",
+"al hacer clic en este personaje"
+],
+[
+"stoppe andere Skripte der Figur",
+"detener otros scripts del personaje"
+],
+[
+"wechsle zum nächsten Bühnenbild",
+"siguiente fondo"
+],
+[
+"Wenn die Bühne angeklickt wird",
+"al hacer clic en el escenario"
+],
+[
+"nicht wird der Rand berührt?",
+"no ¿tocando borde?"
+],
+[
+"wird Farbe schwarz berührt?",
+"¿tocando el color negro?"
+],
+[
+"wird Farbe Schwarz berührt?",
+"¿tocando el color negro?"
+],
+[
+"erzeuge Klon von mir selbst",
+"crear clon de mí mismo"
+],
+[
+"wechsle zum nächsten Kostüm",
+"siguiente disfraz"
+],
+[
+"wird Farbe orange berührt?",
+"¿tocando el color naranja?"
+],
+[
+"wird Farbe (lila) berührt?",
+"¿tocando el color (morado)?"
+],
+[
+"Wenn ich als Klon entstehe",
+"al comenzar como clon"
+],
+[
+"schalte Grafikeffekte aus",
+"quitar efectos gráficos"
+],
+[
+"wird Farbe grün berührt?",
+"¿tocando el color verde?"
+],
+[
+"wird Farbe blau berührt?",
+"¿tocando el color azul?"
+],
+[
+"wird Farbe gelb berührt?",
+"¿tocando el color amarillo?"
+],
+[
+"wird Farbe lila berührt?",
+"¿tocando el color morado?"
+],
+[
+"wird Farbe weiß berührt?",
+"¿tocando el color blanco?"
+],
+[
+"wird Farbe Grün berührt?",
+"¿tocando el color verde?"
+],
+[
+"drehe dich zu Mauszeiger",
+"apuntar hacia el puntero del ratón"
+],
+[
+"wird Mauszeiger berührt?",
+"¿tocando puntero del ratón?"
+],
+[
+"nicht wird Rand berührt?",
+"no ¿tocando borde?"
+],
+[
+"Bearbeiten → Turbo-Modus",
+"Editar → Activar el modo Turbo"
+],
+[
+"schalte Klangeffekte aus",
+"quitar efectos de sonido"
+],
+[
+"wird Farbe rot berührt?",
+"¿tocando el color rojo?"
+],
+[
+"wird Farbe Rot berührt?",
+"¿tocando el color rojo?"
+],
+[
+"spiele Schlaginstrument",
+"tocar percusión"
+],
+[
+"Beschriftung hinzufügen",
+"Añadir una etiqueta"
+],
+[
+"falls … , dann … sonst",
+"si … entonces … si no"
+],
+[
+"wird der Rand berührt?",
+"¿tocando borde?"
+],
+[
+"Wird der Rand berührt?",
+"¿tocando borde?"
+],
+[
+"Eingabefeld hinzufügen",
+"Añadir una entrada"
+],
+[
+"Erweiterung hinzufügen",
+"Añadir extensión"
+],
+[
+"wiederhole fortlaufend",
+"por siempre"
+],
+[
+"Wenn ⚑ angeklickt wird",
+"al hacer clic en ⚑"
+],
+[
+"Alle Figuren verbergen",
+"esconder todos los personajes"
+],
+[
+"Wenn das Bühnenbild zu",
+"cuando el fondo cambie a"
+],
+[
+"wird Farbe … berührt?",
+"¿tocando el color …?"
+],
+[
+"vorheriges Bühnenbild",
+"fondo anterior"
+],
+[
+"zufälliges Bühnenbild",
+"fondo aleatorio"
+],
+[
+"setze Stoppuhr zurück",
+"reiniciar cronómetro"
+],
+[
+"wechsle zu Bühnenbild",
+"cambiar fondo a"
+],
+[
+"setze Ziehbarkeit auf",
+"fijar modo de arrastre a"
+],
+[
+"falls … dann … sonst",
+"si … entonces … si no"
+],
+[
+"stoppe dieses Skript",
+"detener este script"
+],
+[
+"ändere Lautstärke um",
+"cambiar volumen en"
+],
+[
+"setze Lautstärke auf",
+"fijar volumen al"
+],
+[
+"setze Instrument auf",
+"fijar instrumento a"
+],
+[
+"ändere Stiftfarbe um",
+"cambiar color de lápiz en"
+],
+[
+"ändere Farbstärke um",
+"cambiar sombra de lápiz en"
+],
+[
+"ändere Stiftdicke um",
+"cambiar tamaño de lápiz en"
+],
+[
+"setze Stiftfarbe auf",
+"fijar color de lápiz a"
+],
+[
+"setze Farbstärke auf",
+"fijar sombra de lápiz a"
+],
+[
+"setze Stiftdicke auf",
+"fijar tamaño de lápiz a"
+],
+[
+"nächstes Bühnenbild",
+"siguiente fondo"
+],
+[
+"Maustaste gedrückt?",
+"¿ratón presionado?"
+],
+[
+"hinterlasse Abdruck",
+"sellar"
+],
+[
+"ändere Stift Farbe",
+"cambiar color de lápiz"
+],
+[
+"wird Rand berührt?",
+"¿tocando borde?"
+],
+[
+"Klänge → Aufnehmen",
+"Sonidos → Grabar"
+],
+[
+"lösche diesen Klon",
+"eliminar este clon"
+],
+[
+"pralle vom Rand ab",
+"si toca un borde, rebotar"
+],
+[
+"stoppe alle Klänge",
+"detener todos los sonidos"
+],
+[
+"setze Richtung auf",
+"apuntar en dirección"
+],
+[
+"drehe dich rechts",
+"girar a la derecha ↻"
+],
+[
+"Bühnenbild Nummer",
+"número de fondo"
+],
+[
+"gehe 10er Schritt",
+"mover 10 pasos"
+],
+[
+"sende … und warte",
+"enviar … a todos y esperar"
+],
+[
+"Sekunde im Moment",
+"segundo actual"
+],
+[
+"Bühnenbild wählen",
+"Elige un fondo"
+],
+[
+"schalte Stift ein",
+"bajar lápiz"
+],
+[
+"schalte Stift aus",
+"subir lápiz"
+],
+[
+"ändere Dehnung um",
+"sumar al estiramiento"
+],
+[
+"setze Dehnung auf",
+"fijar estiramiento al"
+],
+[
+"wechsle zu Kostüm",
+"cambiar disfraz a"
+],
+[
+"setze Drehtyp auf",
+"fijar estilo de rotación a"
+],
+[
+"drehe dich links",
+"girar a la izquierda ↺"
+],
+[
+"Stunde im Moment",
+"hora actual"
+],
+[
+"Minute im Moment",
+"minuto actual"
+],
+[
+"Für alle Figuren",
+"Para todos los personajes"
+],
+[
+"für alle Figuren",
+"para todos los personajes"
+],
+[
+"erzeuge Klon von",
+"crear clon de"
+],
+[
+"Wenn diese Figur",
+"cuando el personaje toque"
+],
+[
+"Zufallszahl von",
+"número aleatorio entre"
+],
+[
+"warte 1 Sekunde",
+"esperar 1 segundo"
+],
+[
+"Bühnenbild Name",
+"nombre de fondo"
+],
+[
+"Zufallsposition",
+"posición aleatoria"
+],
+[
+"nächstes Kostüm",
+"siguiente disfraz"
+],
+[
+"wird … berührt?",
+"¿tocando …?"
+],
+[
+"Maus x-Position",
+"posición x del ratón"
+],
+[
+"Maus y-Position",
+"posición y del ratón"
+],
+[
+"ändere Größe um",
+"cambiar tamaño en"
+],
+[
+"setze Größe auf",
+"fijar tamaño al"
+],
+[
+"drehe dich ↺ um",
+"girar ↺"
+],
+[
+"drehe dich ↻ um",
+"girar ↻"
+],
+[
+"ändere Tempo um",
+"cambiar tempo en"
+],
+[
+"setze Tempo auf",
+"dar al tempo el valor"
+],
+[
+"setze Richtung",
+"apuntar en dirección"
+],
+[
+"Neue Nachricht",
+"Nuevo mensaje"
+],
+[
+"Jahr im Moment",
+"año actual"
+],
+[
+"verstecke dich",
+"esconder"
+],
+[
+"Tage seit 2000",
+"días desde el 2000"
+],
+[
+"wiederhole bis",
+"repetir hasta que"
+],
+[
+"Entfernung von",
+"distancia a"
+],
+[
+"falls … sonst",
+"si … si no"
+],
+[
+"Kostüm wählen",
+"Elige un disfraz"
+],
+[
+"Kostüm Nummer",
+"número de disfraz"
+],
+[
+"Neue Variable",
+"Crear una variable"
+],
+[
+"Vollbildmodus",
+"Modo pantalla completa"
+],
+[
+"ändere Effekt",
+"sumar al efecto"
+],
+[
+"drehe dich zu",
+"apuntar hacia"
+],
+[
+"falls … dann",
+"si … entonces"
+],
+[
+"stoppe alles",
+"detener todo"
+],
+[
+"drehe dich ↻",
+"girar ↻"
+],
+[
+"drehe dich ↺",
+"girar ↺"
+],
+[
+"ändere Stift",
+"cambiar … de lápiz"
+],
+[
+"Meine Blöcke",
+"Mis bloques"
+],
+[
+"Figur wählen",
+"Elige un personaje"
+],
+[
+"Klang wählen",
+"Elige un sonido"
+],
+[
+"Bühnenbilder",
+"Fondos"
+],
+[
+"Benutzername",
+"nombre de usuario"
+],
+[
+"lösche alles",
+"borrar todo"
+],
+[
+"setze Effekt",
+"dar al efecto"
+],
+[
+"spiele Klang",
+"iniciar sonido"
+],
+[
+"Zufallszahl",
+"número aleatorio"
+],
+[
+"setze … auf",
+"dar a … el valor"
+],
+[
+"ändere … um",
+"sumar a …"
+],
+[
+"Kostüm Name",
+"nombre de disfraz"
+],
+[
+"Duplizieren",
+"Duplicar"
+],
+[
+"duplizieren",
+"duplicar"
+],
+[
+"setze Stift",
+"fijar … de lápiz"
+],
+[
+"setze Größe",
+"fijar tamaño"
+],
+[
+"Datei → Neu",
+"Archivo → Nuevo"
+],
+[
+"Neuer Block",
+"Crear un bloque"
+],
+[
+"Großanzeige",
+"tamaño grande"
+],
+[
+"ist online?",
+"¿está en línea?"
+],
+[
+"Benutzer-ID",
+"id de usuario"
+],
+[
+"ändere x um",
+"sumar a x"
+],
+[
+"setze x auf",
+"dar a x el valor"
+],
+[
+"ändere y um",
+"sumar a y"
+],
+[
+"setze y auf",
+"dar a y el valor"
+],
+[
+"drehe dich",
+"girar"
+],
+[
+"Stiftdicke",
+"tamaño de lápiz"
+],
+[
+"wiederhole",
+"repetir"
+],
+[
+"wird Farbe",
+"¿tocando el color …?"
+],
+[
+"spiele Ton",
+"tocar nota"
+],
+[
+"Operatoren",
+"Operadores"
+],
+[
+"Ereignisse",
+"Eventos"
+],
+[
+"Mauszeiger",
+"puntero del ratón"
+],
+[
+"Lautstärke",
+"volumen"
+],
+[
+"zeige dich",
+"mostrar"
+],
+[
+"x-Position",
+"posición en x"
+],
+[
+"y-Position",
+"posición en y"
+],
+[
+"Lautstärke",
+"volumen"
+],
+[
+"Wenn Taste",
+"al presionar tecla"
+],
+[
+"Definiere",
+"definir"
+],
+[
+"Variablen",
+"Variables"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"Aufnehmen",
+"Grabar"
+],
+[
+"Füllfarbe",
+"Rellenar"
+],
+[
+"Steuerung",
+"Control"
+],
+[
+"warte bis",
+"esperar hasta que"
+],
+[
+"gleite in",
+"deslizar en"
+],
+[
+"Länge von",
+"longitud de"
+],
+[
+"Kopieren",
+"Copiar"
+],
+[
+"Einfügen",
+"Pegar"
+],
+[
+"ändere x",
+"sumar a x"
+],
+[
+"ändere y",
+"sumar a y"
+],
+[
+"hebe auf",
+"recoger"
+],
+[
+"pausiere",
+"silencio"
+],
+[
+"Aussehen",
+"Apariencia"
+],
+[
+"Bewegung",
+"Movimiento"
+],
+[
+"Malstift",
+"Lápiz"
+],
+[
+"Rechteck",
+"Rectángulo"
+],
+[
+"Richtung",
+"dirección"
+],
+[
+"Stoppuhr",
+"cronómetro"
+],
+[
+"Malstift",
+"Lápiz"
+],
+[
+"Wenn ich",
+"al recibir"
+],
+[
+"verbinde",
+"unir"
+],
+[
+"Löschen",
+"Borrar"
+],
+[
+"löschen",
+"borrar"
+],
+[
+"setze x",
+"dar a x el valor"
+],
+[
+"Kostüme",
+"Disfraces"
+],
+[
+"Antwort",
+"respuesta"
+],
+[
+"gehe zu",
+"ir a"
+],
+[
+"Zeichen",
+"letra"
+],
+[
+"stoppe",
+"detener"
+],
+[
+"gleite",
+"deslizar"
+],
+[
+"Fühlen",
+"Sensores"
+],
+[
+"Klänge",
+"Sonidos"
+],
+[
+"stoppe",
+"detener"
+],
+[
+"ändere",
+"sumar"
+],
+[
+"falls",
+"si"
+],
+[
+"nicht",
+"no"
+],
+[
+"Taste",
+"tecla"
+],
+[
+"Farbe",
+"color"
+],
+[
+"Klang",
+"Sonido"
+],
+[
+"Malen",
+"Pinta"
+],
+[
+"Bühne",
+"Escenario"
+],
+[
+"Kreis",
+"Círculo"
+],
+[
+"Linie",
+"Línea"
+],
+[
+"sonst",
+"si no"
+],
+[
+"Größe",
+"tamaño"
+],
+[
+"laut?",
+"¿ruidoso?"
+],
+[
+"Musik",
+"Música"
+],
+[
+"Tempo",
+"tempo"
+],
+[
+"warte",
+"esperar"
+],
+[
+"sende",
+"enviar"
+],
+[
+"denke",
+"pensar"
+],
+[
+"frage",
+"preguntar"
+],
+[
+"setze",
+"dar el valor"
+],
+[
+"dann",
+"entonces"
+],
+[
+"oder",
+"o"
+],
+[
+"wird",
+"¿tocando …?"
+],
+[
+"sage",
+"decir"
+],
+[
+"gehe",
+"mover"
+],
+[
+"und",
+"y"
+],
+[
+"spiele Schlaginstrument {0} für {1} Schläge",
+"tocar percusión {0} durante {1} tiempos"
+],
+[
+"Wenn das Bühnenbild zu {0} wechselt",
+"cuando el fondo cambie a {0}"
+],
+[
+"wechsle zu Bühnenbild {0} und warte",
+"cambiar fondo a {0} y esperar"
+],
+[
+"ersetze Element {0!} von {1} durch {2}",
+"reemplazar elemento {0} de {1} con {2}"
+],
+[
+"nicht wird Farbe {0} berührt?",
+"no ¿tocando el color {0}?"
+],
+[
+"Wenn diese Figur {0} berührt",
+"cuando el personaje toque {0}"
+],
+[
+"Wenn Taste {0} gedrückt wird",
+"al presionar tecla {0}"
+],
+[
+"setze Richtung auf {0} Grad",
+"apuntar en dirección {0} grados"
+],
+[
+"sende {0} an alle und warte",
+"enviar {0} a todos y esperar"
+],
+[
+"setze Richtung auf {0} Grad",
+"apuntar en dirección {0}"
+],
+[
+"gleite in {0} Sek. zu x:{1} y:{2}",
+"deslizar en {0} segundos a x: {1} y: {2}"
+],
+[
+"spiele Ton {0} für {1} Schläge",
+"tocar nota {0} durante {1} tiempos"
+],
+[
+"Wenn das Bühnenbild zu {0}",
+"cuando el fondo cambie a {0}"
+],
+[
+"falls {0}, dann … sonst …",
+"si {0} entonces … si no …"
+],
+[
+"nicht Taste {0} gedrückt?",
+"no ¿tecla {0} presionada?"
+],
+[
+"wechsle zu Bühnenbild {0}",
+"cambiar fondo a {0}"
+],
+[
+"setze Ziehbarkeit auf {0}",
+"fijar modo de arrastre a {0}"
+],
+[
+"setze Lautstärke auf {0}%",
+"fijar volumen al {0}%"
+],
+[
+"drehe dich ↺ um {0} Grad",
+"girar ↺ {0} grados"
+],
+[
+"drehe dich ↻ um {0} Grad",
+"girar ↻ {0} grados"
+],
+[
+"Zufallszahl von {0} bis {1}",
+"número aleatorio entre {0} y {1}"
+],
+[
+"ändere Lautstärke um {0}",
+"cambiar volumen en {0}"
+],
+[
+"setze Instrument auf {0}",
+"fijar instrumento a {0}"
+],
+[
+"ändere Stiftfarbe um {0}",
+"cambiar color de lápiz en {0}"
+],
+[
+"ändere Farbstärke um {0}",
+"cambiar sombra de lápiz en {0}"
+],
+[
+"ändere Stiftdicke um {0}",
+"cambiar tamaño de lápiz en {0}"
+],
+[
+"setze Stiftfarbe auf {0}",
+"fijar color de lápiz a {0}"
+],
+[
+"setze Farbstärke auf {0}",
+"fijar sombra de lápiz a {0}"
+],
+[
+"setze Stiftdicke auf {0}",
+"fijar tamaño de lápiz a {0}"
+],
+[
+"setze Lautstärke auf {0}",
+"fijar volumen al {0}"
+],
+[
+"nicht wird {0} berührt?",
+"no ¿tocando {0}?"
+],
+[
+"denke {0} für {1} Sekunden",
+"pensar {0} durante {1} segundos"
+],
+[
+"setze Dehnung auf {0} %",
+"fijar estiramiento al {0} %"
+],
+[
+"wird Farbe {0} berührt?",
+"¿tocando el color {0}?"
+],
+[
+"drehe dich um {0} Grad",
+"girar {0} grados"
+],
+[
+"setze Richtung auf {0}",
+"apuntar en dirección {0}"
+],
+[
+"verstecke Variable {0!}",
+"esconder variable {0}"
+],
+[
+"sage {0} für {1} Sekunden",
+"decir {0} durante {1} segundos"
+],
+[
+"gleite in {0} Sek. zu {1}",
+"deslizar en {0} segundos a {1}"
+],
+[
+"füge {0!} bei {1} in {2} ein",
+"insertar {0} en {1} de {2}"
+],
+[
+"Wenn ich {0} empfange",
+"al recibir {0}"
+],
+[
+"ändere Effekt {0} um {1}",
+"sumar al efecto {0} {1}"
+],
+[
+"setze Effekt {0} auf {1}",
+"dar al efecto {0} el valor {1}"
+],
+[
+"ändere Dehnung um {0}",
+"sumar al estiramiento {0}"
+],
+[
+"wechsle zu Kostüm {0}",
+"cambiar disfraz a {0}"
+],
+[
+"setze Drehtyp auf {0}",
+"fijar estilo de rotación a {0}"
+],
+[
+"spiele Klang {0} ganz",
+"tocar sonido {0} hasta que termine"
+],
+[
+"setze Dehnung auf {0}",
+"fijar estiramiento al {0}"
+],
+[
+"erzeuge Klon von {0}",
+"crear clon de {0}"
+],
+[
+"lösche alles aus {0!}",
+"eliminar todo de {0}"
+],
+[
+"pausiere {0} Schläge",
+"silencio de {0} tiempos"
+],
+[
+"ändere Stift {0} um {1}",
+"cambiar {0} de lápiz en {1}"
+],
+[
+"setze Stift {0} auf {1}",
+"fijar {0} de lápiz a {1}"
+],
+[
+"Wenn diese Figur {0}",
+"cuando el personaje toque {0}"
+],
+[
+"Kostüm Nummer = {0}",
+"número de disfraz = {0}"
+],
+[
+"Taste {0} gedrückt?",
+"¿tecla {0} presionada?"
+],
+[
+"verstecke Liste {0!}",
+"esconder lista {0}"
+],
+[
+"ändere Größe um {0}",
+"cambiar tamaño en {0}"
+],
+[
+"setze Größe auf {0}",
+"fijar tamaño al {0}"
+],
+[
+"gehe {0} er Schritt",
+"mover {0} pasos"
+],
+[
+"Farbe {0} berührt {1}?",
+"¿color {0} tocando {1}?"
+],
+[
+"frage {0} und warte",
+"preguntar {0} y esperar"
+],
+[
+"Taste {0} gedrückt?",
+"¿tecla {0} presionada?"
+],
+[
+"ändere Tempo um {0}",
+"cambiar tempo en {0}"
+],
+[
+"setze Tempo auf {0}",
+"dar al tempo el valor {0}"
+],
+[
+"drehe dich ↺ um {0}",
+"girar ↺ {0}"
+],
+[
+"drehe dich ↻ um {0}",
+"girar ↻ {0}"
+],
+[
+"wiederhole {0}-mal",
+"repetir {0} veces"
+],
+[
+"wiederhole {0} mal",
+"repetir {0} veces"
+],
+[
+"warte {0} Sekunden",
+"esperar {0} segundos"
+],
+[
+"wiederhole bis {0}",
+"repetir hasta que {0}"
+],
+[
+"zeige Variable {0!}",
+"mostrar variable {0}"
+],
+[
+"füge {0!} zu {1} hinzu",
+"añadir {0} a {1}"
+],
+[
+"Nummer von {0!} in {1}",
+"número de elemento de {0} en {1}"
+],
+[
+"gehe zu x: {0} y: {1}",
+"ir a x: {0} y: {1}"
+],
+[
+"Entfernung von {0}",
+"distancia a {0}"
+],
+[
+"drehe dich um {0}",
+"girar {0}"
+],
+[
+"gehe {0} Schritte",
+"mover {0} pasos"
+],
+[
+"sende {0} an alle",
+"enviar {0} a todos"
+],
+[
+"drehe dich zu {0}",
+"apuntar hacia {0}"
+],
+[
+"verbinde {0} und {1}",
+"unir {0} y {1}"
+],
+[
+"wird {0} berührt?",
+"¿tocando {0}?"
+],
+[
+"falls {0} , dann",
+"si {0} entonces"
+],
+[
+"falls {0}, dann {1}",
+"si {0} entonces {1}"
+],
+[
+"Element {0!} von {1}",
+"elemento {0} de {1}"
+],
+[
+"Zeichen {0} von {1}",
+"letra {0} de {1}"
+],
+[
+"spiele Klang {0}",
+"iniciar sonido {0}"
+],
+[
+"falls {0}, dann",
+"si {0} entonces"
+],
+[
+"lösche {0!} aus {1}",
+"eliminar {0} de {1}"
+],
+[
+"zeige Liste {0!}",
+"mostrar lista {0}"
+],
+[
+"ändere x um {0}",
+"sumar a x {0}"
+],
+[
+"setze x auf {0}",
+"dar a x el valor {0}"
+],
+[
+"ändere y um {0}",
+"sumar a y {0}"
+],
+[
+"setze y auf {0}",
+"dar a y el valor {0}"
+],
+[
+"drehe dich {0}",
+"girar {0}"
+],
+[
+"wiederhole {0}",
+"repetir {0} veces"
+],
+[
+"wird Farbe {0}",
+"¿tocando el color {0}?"
+],
+[
+"spiele Ton {0}",
+"tocar nota {0}"
+],
+[
+"setze {0!} auf {1}",
+"dar a {0} el valor {1}"
+],
+[
+"ändere {0!} um {1}",
+"sumar a {0} {1}"
+],
+[
+"Bühnenbild {0}",
+"{0} de fondo"
+],
+[
+"Wenn Taste {0}",
+"al presionar tecla {0}"
+],
+[
+"Definiere {0}",
+"definir {0}"
+],
+[
+"setze {0!} auf",
+"dar a {0} el valor"
+],
+[
+"ändere {0!} um",
+"sumar a {0}"
+],
+[
+"ändere um {0}",
+"sumar {0}"
+],
+[
+"setze auf {0}",
+"dar el valor {0}"
+],
+[
+"{0} im Moment",
+"{0} actual"
+],
+[
+"warte bis {0}",
+"esperar hasta que {0}"
+],
+[
+"Länge von {0!}",
+"longitud de {0}"
+],
+[
+"{0!} enthält {1}?",
+"¿{1} está en {0}?"
+],
+[
+"Länge von {0}",
+"longitud de {0}"
+],
+[
+"{0} enthält {1}?",
+"¿{1} está en {0}?"
+],
+[
+"{0} im Moment",
+"{0} actual"
+],
+[
+"pausiere {0}",
+"silencio de {0}"
+],
+[
+"{0} gerundet",
+"redondear {0}"
+],
+[
+"Wenn ich {0}",
+"al recibir {0}"
+],
+[
+"drehe ↻ {0}",
+"girar ↻ {0}"
+],
+[
+"drehe ↺ {0}",
+"girar ↺ {0}"
+],
+[
+"Wenn {0} > {1}",
+"cuando {0} > {1}"
+],
+[
+"gehe zu {0}",
+"ir a {0}"
+],
+[
+"Kostüm {0}",
+"{0} de disfraz"
+],
+[
+"falls {0}",
+"si {0}"
+],
+[
+"drehe {0}",
+"girar {0}"
+],
+[
+"Taste {0}",
+"tecla {0}"
+],
+[
+"denke {0}",
+"pensar {0}"
+],
+[
+"{0} oder {1}",
+"{0} o {1}"
+],
+[
+"nicht {0}",
+"no {0}"
+],
+[
+"warte {0}",
+"esperar {0}"
+],
+[
+"sende {0}",
+"enviar {0}"
+],
+[
+"frage {0}",
+"preguntar {0}"
+],
+[
+"wird {0}",
+"¿tocando {0}?"
+],
+[
+"sage {0}",
+"decir {0}"
+],
+[
+"{0} und {1}",
+"{0} y {1}"
+],
+[
+"{0} mod {1}",
+"{0} módulo {1}"
+],
+[
+"{0} von {1}",
+"{0} de {1}"
+],
+[
+"gehe {0}",
+"mover {0}"
+]
+],
+"w": {
+"alles": "todos",
+"dieses Skript": "este script",
+"andere Skripte der Figur": "otros scripts del personaje",
+"mir selbst": "mí mismo",
+"Stoppuhr": "cronómetro",
+"Lautstärke": "volumen",
+"Leertaste": "espacio",
+"Pfeil nach links": "flecha izquierda",
+"Pfeil nach rechts": "flecha derecha",
+"Pfeil nach unten": "flecha abajo",
+"Pfeil nach oben": "flecha arriba",
+"beliebiges": "cualquiera",
+"Farbe": "color",
+"Fischauge": "ojo de pez",
+"Wirbel": "remolino",
+"Pixel": "pixelar",
+"Mosaik": "mosaico",
+"Helligkeit": "brillo",
+"Durchsichtigkeit": "desvanecer (transparencia)",
+"Nummer": "número",
+"Name": "nombre",
+"links": "izquierda",
+"rechts": "derecha",
+"Mauszeiger": "puntero del ratón",
+"Zufallsrichtung": "dirección aleatoria",
+"Zufallsposition": "posición aleatoria",
+"links-rechts": "izquierda-derecha",
+"nicht drehen": "no rotar",
+"rundherum": "en todas las direcciones",
+"Rand": "borde",
+"ziehbar": "arrastrable",
+"nicht ziehbar": "no arrastrable",
+"Jahr": "año",
+"Monat": "mes",
+"Datum": "día",
+"Wochentag": "día de la semana",
+"Stunde": "hora",
+"Minute": "minuto",
+"Sekunde": "segundo",
+"Basstrommel": "Bombo",
+"Bongo": "Bongo",
+"Cabasa": "Cabasa",
+"Klangstäbe": "Claves",
+"Geschlossene Hi-Hat": "Hi-hat cerrado",
+"Konga": "Conga",
+"Kuhglocke": "Cencerro",
+"Crash-Becken": "Platillo crash",
+"Cuíca": "Cuica",
+"Güiro": "Güiro",
+"Klatschen": "Palmada",
+"Offene Hi-Hat": "Hi-hat abierto",
+"Side-Stick": "Golpe lateral",
+"Snare-Drum": "Caja",
+"Tamburin": "Pandereta",
+"Triangel": "Triángulo",
+"Vibraslap": "Vibraslap",
+"Holzblock": "Caja china",
+"Bass-Gitarre": "Bajo",
+"Fagott": "Fagot",
+"Cello": "Violonchelo",
+"Chor": "Coro",
+"Klarinette": "Clarinete",
+"E-Gitarre": "Guitarra eléctrica",
+"E-Piano": "Piano eléctrico",
+"Querflöte": "Flauta",
+"Gitarre": "Guitarra",
+"Marimba": "Marimba",
+"Musikbox": "Caja de música",
+"Orgel": "Órgano",
+"Klavier": "Piano",
+"Pizzicato": "Pizzicato",
+"Saxophon": "Saxofón",
+"Steel-Drum": "Tambor metálico",
+"Lead-Synthesizer": "Sintetizador melódico",
+"Pad-Synthesizer": "Sintetizador de fondo",
+"Posaune": "Trombón",
+"Vibraphon": "Vibráfono",
+"Blockflöte": "Flauta de madera",
+"Sättigung": "saturación",
+"Transparenz": "transparencia",
+"Höhe": "altura",
+"Pfeil …": "flecha …",
+"rot": "rojo",
+"grün": "verde",
+"blau": "azul",
+"gelb": "amarillo",
+"lila": "morado",
+"orange": "naranja",
+"schwarz": "negro",
+"weiß": "blanco",
+"Schwarz": "negro",
+"Rot": "rojo",
+"Grün": "verde",
+"Antwort": "respuesta"
+}
+}
